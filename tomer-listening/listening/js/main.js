@@ -81,7 +81,7 @@ const INSIDE_LUMINA = location.pathname.includes('/tomer-listening/');
 const appBack = INSIDE_LUMINA ? document.createElement('a') : null;
 if (appBack) {
   appBack.className = 'ls-app-back';
-  appBack.innerHTML = '<span aria-hidden="true">←</span> Lumina';
+  appBack.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg><span>Lumina</span>';
   $('#themeToggle').before(appBack);
 }
 function luminaHref(route) {
@@ -101,21 +101,21 @@ function drawCrumbs(route) {
     : `<a href="${p.href}">${esc(p.label)}</a><i aria-hidden="true">›</i>`).join('');
 }
 
-const THEME_KEY = 'listening.theme';
+// Tema Lumina ile ortak (js/luminaTheme.js): aynı açık/koyu mod ve renk paleti.
+// Simge Lumina'daki gibi: koyu temada 🌙, açık temada ☀️.
 const themeBtn = $('#themeToggle');
-function applyTheme(theme) {
-  document.body.classList.toggle('light-theme', theme === 'light');
-  themeBtn.innerHTML = theme === 'light' ? ICONS.moon : ICONS.sun;
-  themeBtn.setAttribute('aria-label', theme === 'light' ? 'Koyu temaya geç' : 'Açık temaya geç');
+function drawThemeBtn() {
+  const light = window.LuminaTheme ? window.LuminaTheme.isLight() : document.body.classList.contains('light-theme');
+  themeBtn.textContent = light ? '☀️' : '🌙';
+  themeBtn.setAttribute('aria-label', light ? 'Koyu temaya geç' : 'Açık temaya geç');
+  themeBtn.title = 'Karanlık / Aydınlık Mod';
 }
-let theme = 'dark';
-try { theme = localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark'; } catch { /* gizli mod */ }
-applyTheme(theme);
+drawThemeBtn();
 listen(themeBtn, 'click', () => {
-  theme = theme === 'light' ? 'dark' : 'light';
-  applyTheme(theme);
-  try { localStorage.setItem(THEME_KEY, theme); } catch { /* gizli mod */ }
+  window.LuminaTheme?.toggle();
+  drawThemeBtn();
 });
+window.addEventListener('storage', drawThemeBtn);
 
 // ── ekranlar ────────────────────────────────────────────────
 async function show(route) {
