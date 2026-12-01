@@ -310,6 +310,17 @@ function getTestSentence(wordStr) {
     return `Lütfen şu kelimenin doğru karşılığını seçiniz: ______`;
 }
 
+// Oturum sonu: yarıştaki gibi Doğru / Yanlış / Toplam Kelime / Başarı Oranı
+function sessionStatsHtml(correct, wrong, total) {
+    const rate = Math.round((correct / Math.max(1, correct + wrong)) * 100);
+    return `<div class="race-results-stats session-stats">
+        <div class="race-result-stat"><span class="stat-val">${correct}</span><span class="stat-lbl">Doğru</span></div>
+        <div class="race-result-stat"><span class="stat-val">${wrong}</span><span class="stat-lbl">Yanlış</span></div>
+        <div class="race-result-stat"><span class="stat-val">${total}</span><span class="stat-lbl">Toplam Kelime</span></div>
+        <div class="race-result-stat"><span class="stat-val">${rate}%</span><span class="stat-lbl">Başarı Oranı</span></div>
+    </div>`;
+}
+
 function startTestMode(isErrorMode = false, useAllWords = false) {
     const p = loadProgress();
     const gp = getGroupProgress(p, state.currentGroup);
@@ -339,6 +350,15 @@ function startTestMode(isErrorMode = false, useAllWords = false) {
         return;
     }
     
+    // İlerlemede kayıtlı ama artık listede olmayan kelimeleri çıkar (yoksa test yarıda donuyordu)
+    const validIds = new Set(wordsInGroup.map(w => w.id));
+    pool = [...new Set(pool)].filter(id => validIds.has(id));
+    if (pool.length === 0) {
+        alert(isErrorMode ? "Test modunda tekrar edilecek hatanız bulunmuyor." : "Bu grupta test edilecek kelime bulunamadı.");
+        return;
+    }
+    state.testLastArgs = [isErrorMode, useAllWords];
+    state.testUnique = pool.length;
     state.testQueue = pool.sort(() => Math.random() - 0.5);
     state.testIndex = 0;
     state.testCorrect = 0;
@@ -358,8 +378,13 @@ function showNextTestQuestion() {
     }
     
     const wordId = state.testQueue[state.testIndex];
-    const wordsInGroup = activeWords()[`group${state.currentGroup}`];
+    const wordsInGroup = activeWords()[`group${state.currentGroup}`] || [];
     const targetWordObj = wordsInGroup.find(w => w.id === wordId);
+    if (!targetWordObj) {               // kelime bulunamadıysa takılma, sonrakine geç
+        state.testIndex++;
+        showNextTestQuestion();
+        return;
+    }
     
     const sentence = getTestSentence(targetWordObj.en.trim());
     document.getElementById('testSentence').textContent = sentence;
@@ -367,11 +392,15 @@ function showNextTestQuestion() {
     
     // Generate 3 random wrong options from the known pool
     let options = [targetWordObj];
-    let knownPool = state.testQueue.filter(id => id !== wordId);
-    knownPool = knownPool.sort(() => Math.random() - 0.5);
-    
-    for (let i = 0; i < 3 && i < knownPool.length; i++) {
-        options.push(wordsInGroup.find(w => w.id === knownPool[i]));
+    // Yanlış şıklar: aynı anlamlı tekrar olmasın, önce oturumdaki kelimeler, yetmezse gruptakiler
+    const seen = new Set([targetWordObj.en]);
+    const others = [...new Set(state.testQueue), ...wordsInGroup.map(w => w.id)]
+        .filter(id => id !== wordId)
+        .sort(() => Math.random() - 0.5);
+    for (const id of others) {
+        if (options.length >= 4) break;
+        const w = wordsInGroup.find(x => x.id === id);
+        if (w && !seen.has(w.en)) { seen.add(w.en); options.push(w); }
     }
     
     // Shuffle options
@@ -455,8 +484,9 @@ function checkTestAnswer(selectedId, targetId, btn) {
     saveProgress(p);
     state.testIndex++;
     
+    const myToken = state.testToken = (state.testToken || 0) + 1;
     setTimeout(() => {
-        showNextTestQuestion();
+        if (state.testToken === myToken) showNextTestQuestion();
     }, 1500);
 }
 
@@ -464,17 +494,17 @@ function endTestSession() {
     document.getElementById('testProgressFill').style.width = '100%';
     document.getElementById('testProgressText').textContent = `${state.testQueue.length} / ${state.testQueue.length}`;
     
-    const statsEl = document.getElementById('testCompleteStats');
-    statsEl.innerHTML = `
-        <div class="stat-item"><span class="val">${state.testCorrect}</span><span class="lbl">Doğru</span></div>
-        <div class="stat-item"><span class="val">${state.testWrong}</span><span class="lbl">Yanlış</span></div>
-    `;
+    document.getElementById('testOptions').innerHTML = '';
+    document.getElementById('testCompleteStats').innerHTML =
+        sessionStatsHtml(state.testCorrect, state.testWrong, state.testUnique || state.testQueue.length);
     
     document.getElementById('testSessionComplete').classList.remove('hidden');
 }
 
 // Event Listeners for Test Mode
-document.getElementById('btnRestartTest')?.addEventListener('click', () => startTestMode());
+// "Karışık devam et": aynı kelimelerle baştan, yeniden karıştırarak
+document.getElementById('btnRestartTest')?.addEventListener('click', () => startTestMode(...(state.testLastArgs || [])));
+document.getElementById('btnHomeTest')?.addEventListener('click', () => showScreen('languageScreen'));
 document.getElementById('btnBackTest')?.addEventListener('click', () => showScreen('testHubScreen'));
 document.getElementById('btnBackToGroupTest')?.addEventListener('click', () => showScreen('testHubScreen'));
 
@@ -503,6 +533,15 @@ function startWriteMode(isErrorMode = false, useAllWords = false) {
         return;
     }
     
+    const validIds = new Set(wordsInGroup.map(w => w.id));
+    pool = [...new Set(pool)].filter(id => validIds.has(id));
+    if (pool.length === 0) {
+        alert(isErrorMode ? "Yazı modunda tekrar edilecek hatanız bulunmuyor." : "Bu grupta yazı pratiği yapacak kelime bulunamadı.");
+        return;
+    }
+    state.writeLastArgs = [isErrorMode, useAllWords];
+    state.writeUnique = pool.length;
+    state.writeBusy = false;
     state.writeQueue = pool.sort(() => Math.random() - 0.5);
     state.writeIndex = 0;
     state.writeCorrect = 0;
@@ -524,7 +563,13 @@ function showNextWriteWord() {
     }
     
     const wordId = state.writeQueue[state.writeIndex];
-    const wordObj = activeWords()[`group${state.currentGroup}`].find(w => w.id === wordId);
+    const wordObj = (activeWords()[`group${state.currentGroup}`] || []).find(w => w.id === wordId);
+    if (!wordObj) {                     // kelime bulunamadıysa takılma, sonrakine geç
+        state.writeIndex++;
+        showNextWriteWord();
+        return;
+    }
+    state.writeBusy = false;
     
     document.getElementById('writeWordTr').textContent = wordObj.tr;
     document.getElementById('writeInput').value = '';
@@ -551,9 +596,12 @@ function writeAnswerOk(input, en) {
 
 function checkWriteAnswer() {
     if (state.writeIndex >= state.writeQueue.length) return;
+    if (state.writeBusy) return;        // cevap gösterilirken Enter'a tekrar basılırsa iki kez sayılmasın
     
     const wordId = state.writeQueue[state.writeIndex];
-    const wordObj = activeWords()[`group${state.currentGroup}`].find(w => w.id === wordId);
+    const wordObj = (activeWords()[`group${state.currentGroup}`] || []).find(w => w.id === wordId);
+    if (!wordObj) { state.writeIndex++; showNextWriteWord(); return; }
+    state.writeBusy = true;
     const userInput = document.getElementById('writeInput').value.trim().toLowerCase();
     const correctAnswer = wordObj.en.trim().toLowerCase();
     const feedbackEl = document.getElementById('writeFeedback');
@@ -590,8 +638,9 @@ function checkWriteAnswer() {
     saveProgress(p);
     state.writeIndex++;
     
+    const myToken = state.writeToken = (state.writeToken || 0) + 1;
     setTimeout(() => {
-        showNextWriteWord();
+        if (state.writeToken === myToken) showNextWriteWord();
     }, 1500);
 }
 
@@ -599,11 +648,9 @@ function endWriteSession() {
     document.getElementById('writeProgressFill').style.width = '100%';
     document.getElementById('writeProgressText').textContent = `${state.writeQueue.length} / ${state.writeQueue.length}`;
     
-    const statsEl = document.getElementById('writeCompleteStats');
-    statsEl.innerHTML = `
-        <div class="stat-item"><span class="val">${state.writeCorrect}</span><span class="lbl">Doğru</span></div>
-        <div class="stat-item"><span class="val">${state.writeWrong}</span><span class="lbl">Yanlış</span></div>
-    `;
+    state.writeBusy = true;
+    document.getElementById('writeCompleteStats').innerHTML =
+        sessionStatsHtml(state.writeCorrect, state.writeWrong, state.writeUnique || state.writeQueue.length);
     
     document.getElementById('writeSessionComplete').classList.remove('hidden');
 }
@@ -615,7 +662,8 @@ document.getElementById('btnCheckWrite')?.addEventListener('click', checkWriteAn
 document.getElementById('writeInput')?.addEventListener('keypress', function(e) {
     if (e.key === 'Enter') checkWriteAnswer();
 });
-document.getElementById('btnRestartWrite')?.addEventListener('click', () => startWriteMode());
+document.getElementById('btnRestartWrite')?.addEventListener('click', () => startWriteMode(...(state.writeLastArgs || [])));
+document.getElementById('btnHomeWrite')?.addEventListener('click', () => showScreen('languageScreen'));
 document.getElementById('btnBackWrite')?.addEventListener('click', () => showScreen('writeHubScreen'));
 document.getElementById('btnBackToGroupWrite')?.addEventListener('click', () => showScreen('writeHubScreen'));
 
