@@ -386,9 +386,15 @@ function showNextTestQuestion() {
         return;
     }
     
-    const sentence = getTestSentence(targetWordObj.en.trim());
-    document.getElementById('testSentence').textContent = sentence;
-    document.getElementById('testTrHint').textContent = `(İpucu: ${targetWordObj.tr})`;
+    if (targetWordObj.verbForms) {
+        // V1-V2-V3: fiil ve anlamı soru, şıklar V2 / V3
+        document.getElementById('testSentence').textContent = targetWordObj.tr;
+        document.getElementById('testTrHint').textContent = '(V2 / V3 hâllerini seç)';
+    } else {
+        const sentence = getTestSentence(targetWordObj.en.trim());
+        document.getElementById('testSentence').textContent = sentence;
+        document.getElementById('testTrHint').textContent = `(İpucu: ${targetWordObj.tr})`;
+    }
     
     // Generate 3 random wrong options from the known pool
     let options = [targetWordObj];
@@ -572,6 +578,8 @@ function showNextWriteWord() {
     state.writeBusy = false;
     
     document.getElementById('writeWordTr').textContent = wordObj.tr;
+    const wi = document.getElementById('writeInput');
+    if (wi) wi.placeholder = wordObj.verbForms ? 'V2 / V3 yaz (ör. went / gone)' : 'Kelimeyi buraya yaz...';
     document.getElementById('writeInput').value = '';
     document.getElementById('writeInput').focus();
     document.getElementById('writeFeedback').textContent = '';
@@ -583,6 +591,25 @@ function showNextWriteWord() {
 
 // "水 (mizu)" / "το νερό (to neró)" gibi okunuşlu kelimelerde asıl yazı da, okunuş da kabul edilir.
 // Okunuşta aksan ve ʿ işaretleri aranmaz (kyō = kyo); Yunancada artikel yazılmasa da olur.
+// V1-V2-V3 kelimesi: "went gone", "went/gone", "went, gone" hepsi kabul; çift biçimlilerde (spelt/spelled) biri yeter
+function verbFormsOk(input, wordObj) {
+    const norm = t => t.toLowerCase().replace(/\s+/g, ' ').trim();
+    const a2 = String(wordObj.v2).split('/').map(norm), a3 = String(wordObj.v3).split('/').map(norm);
+    const ok = (x, y) => a2.includes(norm(x)) && a3.includes(norm(y));
+    const s = norm(input);
+    if (!s) return false;
+    if (s === norm(wordObj.en)) return true;
+    for (const sep of ['/', ',', ';', ' - ', '-']) {
+        if (s.includes(sep)) {
+            const parts = s.split(sep);
+            if (parts.length === 2 && ok(parts[0], parts[1])) return true;
+        }
+    }
+    const t = s.split(' ');
+    for (let i = 1; i < t.length; i++) if (ok(t.slice(0, i).join(' '), t.slice(i).join(' '))) return true;
+    return false;
+}
+
 function writeAnswerOk(input, en) {
     const full = en.trim().toLowerCase();
     if (input === full) return true;
@@ -609,7 +636,7 @@ function checkWriteAnswer() {
     const p = loadProgress();
     const gp = getGroupProgress(p, state.currentGroup);
     
-    if (writeAnswerOk(userInput, wordObj.en)) {
+    if (wordObj.verbForms ? verbFormsOk(userInput, wordObj) : writeAnswerOk(userInput, wordObj.en)) {
         state.writeCorrect++;
         feedbackEl.style.color = "var(--accent-ok)";
         feedbackEl.textContent = "✅ Doğru!";

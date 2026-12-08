@@ -206,8 +206,8 @@ function renderDashboard() {
         </svg>
         <div class="ring-pct">${wordCount > 0 ? pct + '%' : '—'}</div>
       </div>
-      <span class="group-num">${i}</span>
-      <span class="group-label" style="font-size:0.6rem; text-align:center; max-width:90px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${activeGroupName(i)}">${activeGroupName(i)}</span>
+      <span class="group-num">${groupCardNum(i)}</span>
+      <span class="group-label" style="font-size:0.6rem; text-align:center; max-width:90px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${activeGroupName(i)}">${groupCardLabel(i)}</span>
       <span class="group-label" style="font-size:0.65rem; color:var(--accent-1);">${wordCount || '—'} kelime</span>
       ${dotsHTML}
     `;
