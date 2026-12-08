@@ -132,9 +132,16 @@ function renderCard() {
     document.getElementById('fcProgressFill').style.width = pct + '%';
     document.getElementById('fcProgressText').textContent = `${idx + 1} / ${total}`;
 
-    document.getElementById('cardWordFront').textContent = word.en || '—';
-    document.getElementById('cardWordBack').textContent = word.tr || '—';
-    document.getElementById('cardWordBackEn').textContent = word.en || '';
+    if (word.verbForms) {
+        // V1-V2-V3 kartı: ön yüz "go – gitmek", arka yüz "went / gone"
+        document.getElementById('cardWordFront').textContent = word.tr || '—';
+        document.getElementById('cardWordBack').textContent = word.en || '—';
+        document.getElementById('cardWordBackEn').textContent = word.tr || '';
+    } else {
+        document.getElementById('cardWordFront').textContent = word.en || '—';
+        document.getElementById('cardWordBack').textContent = word.tr || '—';
+        document.getElementById('cardWordBackEn').textContent = word.en || '';
+    }
 
     document.getElementById('btnWrong').disabled = false;
     document.getElementById('btnCorrect').disabled = false;

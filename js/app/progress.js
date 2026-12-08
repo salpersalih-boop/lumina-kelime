@@ -14,8 +14,21 @@ function activeLSKey() {
     return AuthManager.progressKey(state.lang);
 }
 
+// Grup kartı: özel adlı gruplarda (TÖMER 13. ünite fiilleri) büyük numara ve kısa etiket
+function groupCardNum(i) {
+    const lang = LANGUAGE_BY_CODE[state.lang];
+    const n = lang && lang.groupCards && lang.groupCards[i];
+    return n ? n.num : i;
+}
+function groupCardLabel(i) {
+    const lang = LANGUAGE_BY_CODE[state.lang];
+    const n = lang && lang.groupCards && lang.groupCards[i];
+    return n ? n.label : activeGroupName(i);
+}
+
 function activeGroupName(i) {
     const lang = LANGUAGE_BY_CODE[state.lang];
+    if (lang && lang.groupNames && lang.groupNames[i]) return lang.groupNames[i];
     return `${(lang && lang.groupLabel) || 'Grup'} ${i}`;
 }
 
@@ -25,6 +38,9 @@ function loadProgress() {
         const raw = localStorage.getItem(activeLSKey());
         if (!raw) return buildEmptyProgress();
         const p = JSON.parse(raw);
+        // Kelime listesi yenilendiyse eski kimliklere ait ilerleme yanlış kelimeleri işaretler: sıfırdan başla
+        const lang = LANGUAGE_BY_CODE[state.lang];
+        if (lang && lang.wordsVersion && p.wv !== lang.wordsVersion) return buildEmptyProgress();
         if (!p.timeLogs) p.timeLogs = [];
         return p;
     } catch {
@@ -34,6 +50,8 @@ function loadProgress() {
 
 function buildEmptyProgress() {
     const p = { timeLogs: [] };
+    const lang = LANGUAGE_BY_CODE[state.lang];
+    if (lang && lang.wordsVersion) p.wv = lang.wordsVersion;
     for (let i = 1; i <= activeTotalGroups(); i++) {
         p[`group${i}`] = { known: [], errors: [], unsure: [], testErrors: [], writeErrors: [] };
     }

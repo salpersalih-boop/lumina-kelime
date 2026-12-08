@@ -146,7 +146,8 @@ const parseNorvecceCsv   = text => buildWordList(text, 1, 3);
 const parseFutbolCsv     = text => buildWordList(text, 1, 3);   // [Sıra;Kelime;Tür;Türkçe]
 const parseSimpleCsv     = text => buildWordList(text, 1, 3);   // Basit listeler (İtalyanca … Arapça, Çince, Hintçe, Ukraynaca, Danca, Endonezce, Katalanca, Hırvatça, Macarca, Arnavutça, Çekçe, Farsça, Latince) [Sıra;Kelime;Tür;Türkçe]
 
-// TÖMER kelime dosyaları: [Ünite;Kelime;Tür;Türkçe] — grup = ünite numarası
+// TÖMER kelime dosyaları: [Ünite;Kelime;Tür;Türkçe;V1;V2;V3] — grup = ünite numarası
+// V1-V2-V3 satırları (13 = düzensiz, 14 = düzenli fiiller): Kelime = "went / gone", Türkçe = "go – gitmek"
 function parseUnitCsv(csvText) {
     const rows = parseDelimited(csvText).slice(1);
     const parsed = [];
@@ -155,7 +156,10 @@ function parseUnitCsv(csvText) {
         const english = (parts[1] || '').trim();
         const turkish = (parts[3] || '').trim();
         if (!unit || !english || !turkish) continue;
-        parsed.push({ id: parsed.length + 1, groupId: unit, english, turkish });
+        const w = { id: parsed.length + 1, groupId: unit, english, turkish };
+        const v1 = (parts[4] || '').trim(), v2 = (parts[5] || '').trim(), v3 = (parts[6] || '').trim();
+        if (v1 && v2 && v3) { w.v1 = v1; w.v2 = v2; w.v3 = v3; w.verbForms = true; }
+        parsed.push(w);
     }
     return { words: parsed, verbs: [] };
 }
@@ -213,7 +217,10 @@ const LANGUAGES = [
 ['a1', 'a2', 'b1', 'b2'].forEach(lv => LANGUAGES.push({
     code: 'tomer' + lv, key: 'Tomer' + lv.toUpperCase(), label: `TÖMER ${lv.toUpperCase()}`, upper: `TÖMER ${lv.toUpperCase()}`,
     flag: '🇬🇧', short: lv.toUpperCase(), tts: 'en-US', theme: 'tomer', csv: `tomer/${lv}/words.csv`, api: null,
-    parse: parseUnitCsv, defaultGroups: 12, sub: `TÖMER ${lv.toUpperCase()} · Kelimeler`, groupLabel: 'Ünite', hidden: true,
+    parse: parseUnitCsv, defaultGroups: 14, sub: `TÖMER ${lv.toUpperCase()} · Kelimeler`, groupLabel: 'Ünite', hidden: true,
+    groupNames: { 13: 'Ünite 13 · Düzensiz Fiiller', 14: 'Ünite 13 · Düzenli Fiiller' },
+    groupCards: { 13: { num: 13, label: 'Düzensiz Fiil' }, 14: { num: 13, label: 'Düzenli Fiil' } },
+    wordsVersion: 2,   // kelime listesi değişti: eski listeye ait ilerleme (kelime kimlikleri) geçersiz
     loader: () => TomerModule.wordsCsv(lv)   // yerel dosya ya da hesaba özel bulut kopyası
 }));
 const LANGUAGE_BY_CODE = Object.fromEntries(LANGUAGES.map(l => [l.code, l]));
@@ -321,7 +328,8 @@ async function loadLanguageData(langName) {
     const cfg = LANGUAGE_BY_KEY[langName];
     if (cfg) {
         const maxGroup = wordsData.reduce((m, w) => Math.max(m, w.groupId || 1), 1);
-        groupCounts[cfg.code] = Math.max(groupCountFor(wordsData.length), maxGroup);
+        // Ünite dosyalarında grup = ünite numarası (kelime sayısından grup üretme)
+        groupCounts[cfg.code] = cfg.parse === parseUnitCsv ? maxGroup : Math.max(groupCountFor(wordsData.length), maxGroup);
     }
 
     allWords = {};
@@ -334,7 +342,8 @@ async function loadLanguageData(langName) {
             tr: word.turkish || word.tr || '',
             v1: word.v1,
             v2: word.v2,
-            v3: word.v3
+            v3: word.v3,
+            verbForms: !!word.verbForms
         });
     });
 
