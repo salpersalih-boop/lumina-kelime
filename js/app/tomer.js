@@ -82,6 +82,21 @@ const TomerModule = (() => {
         return (grammarCache[levelId] = g);
     }
 
+    // Kur atlama sınavları (exams.json) — yoksa null
+    const examsCache = {};
+    async function loadExams(levelId) {
+        if (levelId in examsCache) return examsCache[levelId];
+        let x = null;
+        try {
+            if (source === 'cloud') x = JSON.parse((await cloudGet(`${levelId}_exams`)).json);
+            else {
+                const r = await fetch(`${BASE}${levelId}/exams.json`, { cache: 'no-store' });
+                if (r.ok) x = await r.json();
+            }
+        } catch { x = null; }
+        return (examsCache[levelId] = x);
+    }
+
     async function wordsCsv(levelId) {
         if (source === 'cloud') return (await cloudGet(`${levelId}_words`)).csv;
         return fetchCsvText(`tomer/${levelId}/words.csv`);
@@ -100,6 +115,8 @@ const TomerModule = (() => {
                 const w = await fetchCsvText(`tomer/${l.id}/words.csv`);
                 await col.doc(`${l.id}_grammar`).set({ json: g, updatedAt: now });
                 await col.doc(`${l.id}_words`).set({ csv: w, updatedAt: now });
+                const xr = await fetch(`${BASE}${l.id}/exams.json`, { cache: 'no-store' });
+                if (xr.ok) await col.doc(`${l.id}_exams`).set({ json: await xr.text(), updatedAt: now });
             }
             await col.doc('index').set({ json: JSON.stringify(index), updatedAt: now });
             alert('✅ TÖMER içeriği hesabına yüklendi. Canlı sitede bu hesapla giriş yapınca TÖMER açılacak.');
@@ -116,7 +133,7 @@ const TomerModule = (() => {
         cloudBusy = true; open();
         try {
             const ids = ['index'];
-            (index ? index.levels : []).forEach(l => ids.push(`${l.id}_grammar`, `${l.id}_words`));
+            (index ? index.levels : []).forEach(l => ids.push(`${l.id}_grammar`, `${l.id}_words`, `${l.id}_exams`));
             await Promise.all(ids.map(id => col.doc(id).delete()));
             alert('Buluttaki TÖMER içeriği silindi.');
         } catch (e) {
@@ -262,6 +279,7 @@ const TomerModule = (() => {
         if (!level || !level.available) return;
         try { grammar = await loadGrammar(level.id); }
         catch (e) { alert('TÖMER içeriği yüklenemedi: ' + e.message); return; }
+        await loadExams(level.id);
         showLevel();
     }
 
@@ -290,6 +308,15 @@ const TomerModule = (() => {
               <span class="tm-choice-icon">🩹</span><strong>Hatalarım</strong>
               <span>${n ? `${n} soru seni bekliyor · her biri 2 kez doğru çözülünce çıkar` : 'Hatan yok 🎉'}</span>
             </button>`; })()}
+            ${(() => {
+                const ex = examsCache[level.id];
+                if (!ex || !(ex.exams || []).length) return '';
+                const done = Object.keys(p.exams || {}).filter(k => k.startsWith(level.id + ':')).length;
+                return `<button type="button" class="tm-choice-card tx-card" data-act="exams">
+                  <span class="tm-choice-icon">🎓</span><strong>Kur Atlama Sınavı</strong>
+                  <span>${escapeHtml(ex.short || '')} · ${ex.exams.length} deneme${done ? ` · ${done} çözüldü` : ''}</span>
+                </button>`;
+            })()}
             ${hasListening(level.id) ? `<a class="tm-choice-card" href="${listeningUrl(level.id)}">
               <span class="tm-choice-icon">🎧</span><strong>Dinleme</strong>
               <span>Kolay · Orta · Zor · kısa ve uzun metinler, sorular</span>
@@ -742,10 +769,11 @@ const TomerModule = (() => {
             case 'next': next(); break;
             case 'cloud-up': uploadToCloud(); break;
             case 'cloud-del': deleteFromCloud(); break;
+            case 'exams': TomerExam.showList(); break;
         }
     }
     function bind() {
-        ['tomerScreen', 'tomerLevelScreen', 'tomerGrammarScreen', 'tomerTopicScreen', 'tomerTestScreen', 'tomerStatsScreen', 'tomerTestsScreen']
+        ['tomerScreen', 'tomerLevelScreen', 'tomerGrammarScreen', 'tomerTopicScreen', 'tomerTestScreen', 'tomerStatsScreen', 'tomerTestsScreen', 'tomerExamsScreen', 'tomerExamResultScreen']
             .forEach(id => $(id)?.addEventListener('click', onClick));
         // Klavye: test sırasında 1-4 ile şık, Enter ile sonraki
         document.addEventListener('keydown', e => {
@@ -767,6 +795,9 @@ const TomerModule = (() => {
             case 'tomerTopicScreen':   return [...L, 'grammar', topicId];
             case 'tomerTestsScreen':   return [...L, 'tests'];
             case 'tomerStatsScreen':   return [...L, 'stats'];
+            case 'tomerExamsScreen':   return [...L, 'sinav'];
+            case 'tomerExamScreen':    return TomerExam.currentId() ? [...L, 'sinav', TomerExam.currentId()] : [...L, 'sinav'];
+            case 'tomerExamResultScreen': return TomerExam.currentId() ? [...L, 'sinav', TomerExam.currentId(), 'sonuc'] : [...L, 'sinav'];
             case 'tomerTestScreen':
                 if (!test) return [...L, 'grammar'];
                 if (test.kind === 'book') return [...L, 'tests', topicId];
@@ -797,8 +828,24 @@ const TomerModule = (() => {
             if (id && grammar.tests.some(t => t.id === id)) startBookTest(id);
         } else if (section === 'stats') {
             showStats();
+        } else if (section === 'sinav') {
+            await TomerExam.showList();
+            if (id && segs[3] === 'sonuc') await TomerExam.review(id);
+            else if (id) await TomerExam.resumeIfOpen(id);
         }
     }
+
+    TomerExam.init({
+        level: () => level,
+        loadProgress, saveProgress, loadExams, showLevel,
+        backBtn,
+        showTopic: id => showTopic(id),
+        hasTopic: id => !!(grammar && grammar.topics.some(t => t.id === id)),
+        topicTitle: id => {
+            const t = grammar && grammar.topics.find(x => x.id === id);
+            return t ? `${t.id} ${t.tr}` : id;
+        }
+    });
 
     return {
         checkAvailability, open, wordsCsv, isAvailable: () => available, getSource: () => source, route, restore,
@@ -810,6 +857,8 @@ const TomerModule = (() => {
             if (id === 'tomerStatsScreen') { showStats(); return true; }
             if (id === 'tomerTestsScreen' && grammar.tests) { showTests(); return true; }
             if (id === 'tomerTopicScreen' && topicId) { showTopic(topicId); return true; }
+            if (id === 'tomerExamsScreen') { TomerExam.showList(); return true; }
+            if (id === 'tomerExamScreen') return TomerExam.refreshExam();
             return false;
         }
     };
