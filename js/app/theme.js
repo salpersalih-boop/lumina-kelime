@@ -1,5 +1,6 @@
 /* ============================================================
-   LUMINA — GÖRÜNÜM VE RENK TEMASI
+   LUMINA — AYARLAR: TASARIM VE RENK TEMASI
+   - Tasarım: Klasik + 3 Karma tasarım (stilleri css/designs.css)
    - Tema modu: Açık / Koyu / Sistem
    - Hazır paletler (Klasik Siyah dahil), kendi renklerini HEX ile seçme
    - Kişisel renk koleksiyonu (isimlendir, tek tıkla uygula, sil)
@@ -11,7 +12,16 @@ const ThemeManager = (() => {
     const MODE_KEY = 'lumina_theme';             // 'light' | 'dark' | 'system'
     const PALETTE_KEY = 'lumina_palette';        // { id, a1, a2 }
     const COLLECTION_KEY = 'lumina_palette_collection';
+    const DESIGN_KEY = 'lumina_design';           // 'klasik' | 'gece' | 'okyanus' | 'mor'
     const MAX_COLLECTION = 30;
+
+    // Yeni tasarım eklerken index.html'in başındaki kısa betikteki listeye de yaz
+    const DESIGNS = [
+        { id: 'klasik', name: 'Klasik', desc: 'Alıştığın görünüm' },
+        { id: 'gece', name: 'Gece ve Altın', desc: 'Lacivert, altın' },
+        { id: 'okyanus', name: 'Okyanus', desc: 'Turkuaz, yuvarlak' },
+        { id: 'mor', name: 'Mor ve Pembe', desc: 'Mor, neon pembe' }
+    ];
 
     const DEFAULT_PALETTE = { id: 'lumina', name: 'Lumina', a1: '#6366f1', a2: '#3b82f6' };
     const PRESETS = [
@@ -29,6 +39,7 @@ const ThemeManager = (() => {
 
     const HEX_RE = /^#[0-9a-f]{6}$/i;
     let mode = 'dark';
+    let design = 'klasik';
     let palette = { ...DEFAULT_PALETTE };
     let collection = [];
     let appliedProps = [];
@@ -55,6 +66,8 @@ const ThemeManager = (() => {
         try {
             const m = localStorage.getItem(MODE_KEY);
             mode = ['light', 'dark', 'system'].includes(m) ? m : 'dark';
+            const d = localStorage.getItem(DESIGN_KEY);
+            design = DESIGNS.some(x => x.id === d) ? d : 'klasik';
             const p = JSON.parse(localStorage.getItem(PALETTE_KEY) || 'null');
             if (p && normHex(p.a1) && normHex(p.a2)) {
                 const preset = PRESETS.find(x => x.id === p.id);
@@ -67,6 +80,7 @@ const ThemeManager = (() => {
     function save() {
         try {
             localStorage.setItem(MODE_KEY, mode);
+            localStorage.setItem(DESIGN_KEY, design);
             localStorage.setItem(PALETTE_KEY, JSON.stringify({ id: palette.id, a1: palette.a1, a2: palette.a2 }));
             localStorage.setItem(COLLECTION_KEY, JSON.stringify(collection));
         } catch { /* depolama kapalı */ }
@@ -91,8 +105,13 @@ const ThemeManager = (() => {
         document.querySelector('.theme-icon-dark')?.classList.toggle('hidden', light);
         document.querySelector('.theme-icon-light')?.classList.toggle('hidden', !light);
 
+        const karma = design !== 'klasik';
+        body.classList.toggle('ds-karma', karma);
+        DESIGNS.forEach(d => body.classList.toggle('design-' + d.id, d.id === design));
+
         clearProps();
-        if (palette.id !== 'lumina') {
+        // Paletler Klasik'e aittir; Karma tasarımların renkleri css/designs.css'ten gelir
+        if (!karma && palette.id !== 'lumina') {
             const { a1, a2 } = palette;
             setProp('--accent-1', a1);
             setProp('--accent-2', a2);
@@ -123,6 +142,10 @@ const ThemeManager = (() => {
         if (document.getElementById('themeModal')) renderModal();
     }
 
+    function setDesign(id) {
+        if (!DESIGNS.some(d => d.id === id)) return;
+        design = id; save(); apply();
+    }
     function setMode(m) { mode = m; save(); apply(); }
     function setPalette(p) {
         const preset = PRESETS.find(x => x.id === p.id);
@@ -138,7 +161,16 @@ const ThemeManager = (() => {
     }
 
     function renderModal() {
-        const classicOn = mode === 'dark' && palette.id === 'klasik';
+        const list = $('designList');
+        const hadFocus = list.contains(document.activeElement);
+        list.innerHTML = DESIGNS.map(d => `
+            <button type="button" class="ds-opt${d.id === design ? ' active' : ''}" role="radio" aria-checked="${d.id === design}" data-design="${d.id}">
+              <span class="ds-mini ${d.id}" aria-hidden="true">${'<i></i>'.repeat(7)}</span>
+              <b>${d.name}</b><small>${d.desc}</small>
+            </button>`).join('');
+        if (hadFocus) list.querySelector('.active')?.focus();
+
+        const classicOn = design === 'klasik' && mode === 'dark' && palette.id === 'klasik';
         document.querySelectorAll('#themeModeRow [data-mode]').forEach(b => {
             const m = b.dataset.mode;
             b.classList.toggle('active', m === 'classic' ? classicOn : m === 'dark' ? mode === 'dark' && !classicOn : m === mode);
@@ -168,6 +200,10 @@ const ThemeManager = (() => {
     }
 
     function bindModal() {
+        $('designList').addEventListener('click', e => {
+            const b = e.target.closest('[data-design]');
+            if (b) setDesign(b.dataset.design);
+        });
         $('themeModeRow').addEventListener('click', e => {
             const b = e.target.closest('[data-mode]');
             if (!b) return;
@@ -176,7 +212,7 @@ const ThemeManager = (() => {
                 // Tek tuşla eski siyah koyu tema
                 mode = 'dark';
                 setPalette(PRESETS.find(x => x.id === 'klasik'));
-            } else if (m === 'dark' && palette.id === 'klasik') {
+            } else if (m === 'dark' && design === 'klasik' && palette.id === 'klasik') {
                 // "Koyu Mod" = Lumina'nın mavi-indigo koyu teması
                 mode = 'dark';
                 setPalette(DEFAULT_PALETTE);
@@ -245,5 +281,5 @@ const ThemeManager = (() => {
         apply();
     }
 
-    return { init, open, setMode, getMode: () => mode, isLight };
+    return { init, open, setMode, setDesign, getDesign: () => design, getMode: () => mode, isLight };
 })();

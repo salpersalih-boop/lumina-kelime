@@ -5928,7 +5928,8 @@ body.light-theme .lang-btn[class*="-theme"] {
    GÖRÜNÜM & RENK TEMASI penceresi
 ═══════════════════════════════════════ */
 .modal-card.th-card-wide { max-width: 720px; max-height: calc(100dvh - 40px); overflow-y: auto; }
-.th-body { gap: 10px; }
+.th-body, .th-klasik { gap: 10px; }
+.th-klasik { display: flex; flex-direction: column; }
 .th-lead, .th-hint { color: var(--text-muted); font-size: 0.88rem; line-height: 1.5; }
 .th-title { margin-top: 10px; font-size: 0.98rem; font-weight: 700; color: var(--text-primary); }
 .th-title span { font-weight: 500; font-size: 0.8rem; color: var(--text-muted); }
@@ -6812,3 +6813,6 @@ body.light-theme #flashcardScreen .btn-correct { color: #166534; border-color: r
 
 /* Test ve Yazı Merkezi: içerik ekran kenarına yapışmasın */
 @media (max-width: 768px) { #testHubScreen, #writeHubScreen { padding-left: 14px; padding-right: 14px; padding-top: 14px; } }
+
+/* Test ve yazı ekranı: üst satır geniş ekranda kenara yapışmasın */
+@media (min-width: 769px) { #testScreen, #writeScreen { padding: 20px 24px; } }
