@@ -37,18 +37,19 @@ const Nav = (() => {
         history.go(-steps);
     }
 
-    // showScreen() her çağrıldığında
+    // showScreen() her çağrıldığında. Daha önce gezilmiş bir ekrana dönülüyorsa true verir (kaydırma yeri geri gelsin)
     function recordScreen(id) {
-        if (!supported || applying) return;
+        if (applying) return true;
+        if (!supported) return false;
         // Aynı ekran başka içerikle yeniden çizildi (ör. sonraki konu): yalnızca adresi güncelle
-        if (id === top()) { if (ignorePops === 0) syncUrl(id); return; }
+        if (id === top()) { if (ignorePops === 0) syncUrl(id); return false; }
 
         // Giriş ekranı geçmişte tutulmaz: çıkış yapınca ya da ilk açılışta yığın sıfırlanır
         if (id === 'authScreen' || stack.length === 0 || top() === 'authScreen') {
             stack.length = 0;
             stack.push(id);
             write('replaceState', id);
-            return;
+            return false;
         }
         // Açık pencere varken ekran değişirse: pencere girdisinin yerine yeni ekranı yaz
         if (top().startsWith('modal:')) {
@@ -56,7 +57,7 @@ const Nav = (() => {
             if (stack.lastIndexOf(id) === -1) {
                 stack.push(id);
                 write('replaceState', id);
-                return;
+                return false;
             }
         }
 
@@ -64,10 +65,11 @@ const Nav = (() => {
         const earlier = stack.lastIndexOf(id);
         if (earlier !== -1) {
             goBackTo(earlier);
-            return;
+            return true;
         }
         stack.push(id);
         write('pushState', id);
+        return false;
     }
 
     function recordModalOpen(modalId) {
@@ -160,6 +162,8 @@ const Nav = (() => {
         syncUrl();
     }
 
+    // Tarayıcı eski kaydırma yerine geç dönüp sayfayı zıplatmasın: yeri showScreen ayarlar
+    if (supported && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
     if (supported) window.addEventListener('popstate', onPopState);
 
     return { recordScreen, recordModalOpen, recordModalClose };

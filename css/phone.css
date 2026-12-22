@@ -1,0 +1,46 @@
+/* ============================================================
+   LUMINA — TELEFONDA KART EKRANI: "Ortada"
+   Kısa kart ve düğmeler ekranın ortasında tek grup; üstte geri oku, çubuk, sayı ve karıştır.
+   Yalnızca dik telefonda çalışır (genişlik 600px'e kadar). Renkler seçili tasarımdan gelir.
+   Çift id (#flashcardScreen#flashcardScreen): designs.css'teki kuralların önüne geçmek için.
+============================================================ */
+@media (max-width: 600px) and (min-height: 461px) {
+    /* Zemindeki ızgara bu ekranda daha sönük */
+    body:has(#flashcardScreen.active)::before { opacity: .6; }
+
+    #flashcardScreen#flashcardScreen { padding: 12px 18px calc(16px + env(safe-area-inset-bottom, 0px)); gap: 0; }
+
+    /* Üst satır */
+    #flashcardScreen#flashcardScreen .fc-header { gap: 10px; margin: 0; }
+    #flashcardScreen#flashcardScreen .fc-header .btn-back { flex: 0 0 44px; width: 44px; height: 44px; max-width: none; padding: 0; margin-left: -12px; justify-content: center; background: none; border-color: transparent; box-shadow: none; color: var(--text-dim); }
+    #flashcardScreen #fcGroupTitle, #flashcardScreen#flashcardScreen .fc-mode-badge { display: none; }
+    #flashcardScreen#flashcardScreen .fc-progress-wrap { flex: 1 1 auto; display: flex; flex-direction: row; align-items: center; gap: 12px; }
+    #flashcardScreen#flashcardScreen .fc-progress-bar { flex: 1; }
+    #flashcardScreen#flashcardScreen .fc-progress-text { flex: none; font-size: .85rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+    #flashcardScreen#flashcardScreen .btn-shuffle { width: 44px; height: 44px; margin-right: -12px; background: none; border-color: transparent; box-shadow: none; }
+
+    /* Kart */
+    #flashcardScreen#flashcardScreen .card-scene { flex: 0 1 clamp(220px, 40dvh, 300px); min-height: 170px; margin: auto 0 12px; }
+    #flashcardScreen#flashcardScreen .card-face { gap: 10px; padding: 18px 20px; border-radius: 26px; border-color: transparent; box-shadow: none;
+        background: color-mix(in srgb, var(--ds-solid, var(--bg-card)) 93%, var(--text-primary)); }
+    body.light-theme #flashcardScreen#flashcardScreen .card-face { background: #fff; border-color: var(--border); box-shadow: 0 8px 26px rgba(30, 40, 90, .1); }
+    #flashcardScreen#flashcardScreen .card-lang-tag { display: none; }
+    #flashcardScreen#flashcardScreen .card-front-row { flex-direction: column-reverse; gap: 4px; }
+    #flashcardScreen#flashcardScreen .btn-audio { width: 44px; height: 44px; padding: 0; font-size: 1.15rem; background: none; border-color: transparent; box-shadow: none; }
+    #flashcardScreen#flashcardScreen .card-word { font-size: 2.5rem; line-height: 1.1; letter-spacing: -.02em; }
+    #flashcardScreen#flashcardScreen .card-word.is-long { font-size: 1.75rem; }
+    #flashcardScreen#flashcardScreen .card-word.is-xlong { font-size: 1.3rem; line-height: 1.25; letter-spacing: 0; }
+    #flashcardScreen#flashcardScreen .card-hint { position: static; transform: none; font-size: .92rem; color: var(--text-muted); }
+    #flashcardScreen#flashcardScreen .card-back-en { border: 0; padding: 0; }
+    #flashcardScreen#flashcardScreen .card-word-en-small { font-size: 1rem; font-weight: 500; color: var(--text-muted); }
+
+    /* Düğmeler: küçük, yan yana, yalnızca yazı */
+    #flashcardScreen#flashcardScreen .answer-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 auto; }
+    #flashcardScreen#flashcardScreen .answer-btns > button { min-height: 48px; padding: 0 2px; border: 1px solid transparent; border-radius: 14px; font-size: .875rem; font-weight: 600; box-shadow: none;
+        color: var(--text-primary); background: color-mix(in srgb, var(--text-primary) 10%, transparent); }
+    #flashcardScreen#flashcardScreen .answer-btns > .btn-correct { background: var(--ds-ok, linear-gradient(100deg, #4ade80, #22c55e)); color: var(--on-ok, #052e16); font-weight: 700; }
+    #flashcardScreen#flashcardScreen .answer-btns :is(svg, .ans-ic) { display: none; }
+}
+@media (max-width: 340px) and (min-height: 461px) {
+    #flashcardScreen#flashcardScreen .answer-btns > button { font-size: .78rem; }
+}

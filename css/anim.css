@@ -5,15 +5,9 @@
    Bu dosyayı ve index.html'deki satırını kaldırınca eski hareketler geri gelir.
 ============================================================ */
 
-/* ── 1. EKRAN GEÇİŞİ: Zıpla ── */
-.screen { animation: lxHop .55s cubic-bezier(.3, .7, .3, 1) both; }
-.race-results-card { animation: lxHop .55s cubic-bezier(.3, .7, .3, 1) both; }
-@keyframes lxHop {
-    0% { opacity: 0; transform: translateY(-46px) scaleY(.92); }
-    55% { opacity: 1; transform: translateY(0) scaleY(1.03); }
-    78% { transform: translateY(-6px) scaleY(.99); }
-    100% { opacity: 1; transform: none; }
-}
+/* ── 1. EKRAN GEÇİŞİ: Sırayla ── kutuları js/app/dashboard.js → revealScreen oynatır */
+.screen { animation: none; isolation: isolate; }
+.race-results-card { animation: lxFocus .42s cubic-bezier(.2, .9, .3, 1) both; }
 
 /* ── 2. KART: Işık ──
    Işık, dönen .card'a değil yüzlerine verilir: .card'a filter konursa 3B dönüş bozulur */

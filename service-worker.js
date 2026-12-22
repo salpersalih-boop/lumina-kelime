@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lumina-cache-v60';
+const CACHE_NAME = 'lumina-cache-v62';
 // index.html'deki ?v= sürümü değiştiğinde CACHE_NAME'i de artırın
 const STATIC_ASSETS = [
   './',
@@ -7,6 +7,7 @@ const STATIC_ASSETS = [
   './css/style.css',
   './css/designs.css',
   './css/anim.css',
+  './css/phone.css',
   './img/logo.png',
   './img/favicon.png',
   './js/firebase-config.js',
