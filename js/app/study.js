@@ -67,7 +67,7 @@ function startSession(mode) {
     const words = activeWords()[key] || [];
 
     if (words.length === 0) {
-        alert(`Grup ${groupNum} henüz boş.`);
+        showMessage(`Grup ${groupNum} henüz boş.`, { title: 'Kelime yok', icon: '📭' });
         return;
     }
 
@@ -90,7 +90,7 @@ function startSession(mode) {
     }
 
     if (indices.length === 0) {
-        alert('Bu modda çalışılacak kelime yok!');
+        showMessage('Bu bölümde çalışılacak kelime yok.', { title: 'Kelime yok', icon: '📭' });
         return;
     }
 

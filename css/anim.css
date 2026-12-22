@@ -1,0 +1,173 @@
+/* ============================================================
+   LUMINA — ANİMASYONLAR (style.css ve designs.css'ten SONRA yüklenir)
+   Bütün tasarımlarda aynıdır; renkleri temadaki değişkenlerden alır.
+   Adlar lx… ile başlar, style.css'teki hareketlerin üstüne yazmaz.
+   Bu dosyayı ve index.html'deki satırını kaldırınca eski hareketler geri gelir.
+============================================================ */
+
+/* ── 1. EKRAN GEÇİŞİ: Zıpla ── */
+.screen { animation: lxHop .55s cubic-bezier(.3, .7, .3, 1) both; }
+.race-results-card { animation: lxHop .55s cubic-bezier(.3, .7, .3, 1) both; }
+@keyframes lxHop {
+    0% { opacity: 0; transform: translateY(-46px) scaleY(.92); }
+    55% { opacity: 1; transform: translateY(0) scaleY(1.03); }
+    78% { transform: translateY(-6px) scaleY(.99); }
+    100% { opacity: 1; transform: none; }
+}
+
+/* ── 2. KART: Işık ──
+   Işık, dönen .card'a değil yüzlerine verilir: .card'a filter konursa 3B dönüş bozulur */
+.card-scene.anim-in { animation: lxLightIn .45s ease both; }
+.card-scene.anim-out { animation: lxLightOut .2s ease both; }
+#flashCard.flipped .card-back, #flashCard:not(.flipped) .card-front { animation: lxFace .75s ease; }
+@keyframes lxLightIn { from { opacity: 0; filter: blur(10px) brightness(2.2); } to { opacity: 1; filter: none; } }
+@keyframes lxLightOut { from { opacity: 1; filter: none; } to { opacity: 0; filter: blur(12px) brightness(2); } }
+@keyframes lxFace { 0% { filter: brightness(1); } 45% { filter: brightness(1.9) saturate(1.2); } 100% { filter: brightness(1); } }
+
+/* ── 3. DOĞRU VE YANLIŞ: Deste ──
+   Bilinen cevap desteden uçar. Yanlışta ya da süre dolunca doğru cevap yerinde kalır, okunabilsin */
+.quiz-option-btn.correct, .tm-option.correct, #testOptions .ans-show { animation: lxLift .5s cubic-bezier(.3, .7, .2, 1); }
+.quiz-option-btn.correct.picked, #testOptions .ans-ok { opacity: 1; animation: lxFly .55s cubic-bezier(.4, .1, .6, 1) .3s both; }
+#testOptions .ans-ok { animation-delay: .65s; }
+.quiz-option-btn.wrong, .speed-match-item.wrong-flash, .tm-option.wrong, #testOptions .ans-bad { animation: lxSlideBack .5s cubic-bezier(.3, .7, .2, 1); }
+.quiz-option-btn.disabled.correct, .quiz-option-btn.disabled.wrong { opacity: 1; }
+@keyframes lxLift { 40% { transform: translateY(-8px) rotate(-1deg); } }
+@keyframes lxFly { 0% { opacity: 1; transform: none; } 25% { opacity: 1; transform: translateY(-9px); } 100% { opacity: 0; transform: translate(150px, -46px) rotate(13deg); } }
+@keyframes lxSlideBack { 0%, 100% { transform: none; } 32% { transform: translateX(20px) rotate(1deg); } }
+
+/* ── 4. PENCERE: Odak ── */
+.modal-card, .logout-box, .ld-card { animation: lxFocus .42s cubic-bezier(.2, .9, .3, 1) both; }
+@keyframes lxFocus { from { opacity: 0; transform: scale(.66); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+
+/* ── 5. İLERLEME ÇUBUĞU: Basamak ── */
+.fc-progress-fill, .mg-progress-fill, .race-rank-fill { transition: width .8s steps(5, end); }
+
+/* ── 6. SON SANİYELER: Kenar ── (body'de durur: ekranların kendi hareketi kenarı kaydırmasın) */
+body:has(#matchScreen.active.mg-danger)::after,
+body:has(.screen.active .race-timer-fill.warning):not(:has(.screen.active .race-results:not(.hidden))):not(:has(.screen.active .race-countdown-overlay:not(.hidden)))::after {
+    content: ''; position: fixed; inset: 0; z-index: 250; pointer-events: none;
+    box-shadow: inset 0 0 70px 12px rgba(239, 68, 68, .6); animation: lxEdge 1.1s ease-in-out infinite;
+}
+@keyframes lxEdge { 0%, 100% { opacity: .12; } 50% { opacity: 1; } }
+#matchScreen.mg-danger .mg-wrap, .mg-timer.beat, .mg-timer.danger::after { animation: none; }
+
+/* ── 7. KOMBO VE SERİ: Alev ── */
+.mg-combo.hot i { animation: lxFlame .55s ease-in-out infinite alternate; }
+.race-combo, .mg-combo.pop { animation: lxCombo .6s ease; }
+@keyframes lxFlame { from { transform: scale(1) rotate(-7deg); } to { transform: scale(1.3) rotate(7deg); filter: drop-shadow(0 -6px 10px rgba(255, 200, 80, .9)); } }
+@keyframes lxCombo { 40% { transform: scale(1.28); text-shadow: 0 -4px 18px rgba(255, 138, 61, .95), 0 0 26px rgba(255, 201, 74, .9); } }
+
+/* ── 8. YENİ REKOR (Yarış): Havai fişek ── patlamalar js/app/race.js → triggerRaceCelebration */
+.race-results-card:has(.is-alltime-record) .race-results-icon { animation: lxFirework 1.1s cubic-bezier(.3, .8, .3, 1) both; }
+@keyframes lxFirework { 0% { opacity: 0; transform: translateY(110px) scale(.5); } 55% { opacity: 1; transform: translateY(-14px) scale(1.12); } 100% { opacity: 1; transform: none; } }
+
+/* ── 9. SKOR AÇILMASI: Halka ── */
+@property --lx-ring { syntax: '<percentage>'; inherits: false; initial-value: 100%; }
+.results-score-value { position: relative; width: 112px; height: 112px; margin: 8px auto 2px; display: grid; place-items: center; font-size: 2.1rem; line-height: 1; animation: lxScore .6s cubic-bezier(.3, .8, .3, 1) both; }
+.results-score-value::before {
+    content: ''; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+    background: conic-gradient(currentColor var(--lx-ring), color-mix(in srgb, currentColor 18%, transparent) 0);
+    -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px));
+    mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px));
+    animation: lxRing 1.1s cubic-bezier(.3, .8, .3, 1) .15s both;
+}
+@keyframes lxScore { from { opacity: 0; transform: scale(.75); } to { opacity: 1; transform: none; } }
+@keyframes lxRing { from { --lx-ring: 0%; } to { --lx-ring: 100%; } }
+@media (max-width: 600px), (max-height: 700px) { .results-score-value { width: 92px; height: 92px; font-size: 1.7rem; } }
+
+/* ── 10. MÜKEMMEL TUR: Yıldız ── */
+.mg-perfect-ic { animation: lxStar 1s cubic-bezier(.3, .7, .3, 1) .1s both; }
+.mg-perfect-card h3 { animation: lxStarText .8s cubic-bezier(.3, .7, .3, 1) .3s both; }
+@keyframes lxStar { 0% { opacity: 0; transform: scale(.2) rotate(-60deg); } 45% { opacity: 1; transform: scale(1.4) rotate(12deg); } 70% { transform: scale(.93) rotate(-4deg); } 100% { opacity: 1; transform: none; } }
+@keyframes lxStarText { 0% { opacity: 0; transform: scale(.2); } 55% { opacity: 1; transform: scale(1.18); } 100% { opacity: 1; transform: none; } }
+
+/* ── 11. DÜŞÜK SKOR (Yarış): Dürtme ── */
+.is-loser .results-score-value, .is-alltime-low .results-score-value { animation: lxScore .6s cubic-bezier(.3, .8, .3, 1) both, lxNudge .7s cubic-bezier(.3, 1.4, .5, 1) 1s; }
+.race-results-card:has(.is-loser, .is-alltime-low) .btn-primary { animation: lxPulse .9s ease-out 1.5s 3; }
+@keyframes lxNudge { 30% { transform: translateY(-10px); } 62% { transform: translateY(3px); } }
+@keyframes lxPulse { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-1) 60%, transparent); } to { box-shadow: 0 0 0 16px transparent; } }
+
+/* ── 12. YARIŞ GERİ SAYIMI: Kayar ── her sayıda js/app/race.js → replayAnim ile yeniden başlar */
+.race-countdown-overlay { overflow: hidden; }
+.race-countdown-num { animation: lxSlide .7s cubic-bezier(.3, .9, .3, 1) both; }
+@keyframes lxSlide { 0% { opacity: 0; transform: translateX(110px); } 28%, 74% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateX(-110px); } }
+
+/* ── 13. UÇAN PUAN: Skora uç ── --dx/--dy: skor kutusuna uzaklık (js/app/match.js → floatText) */
+.mg-float.fly { animation: lxFlyTo .8s cubic-bezier(.45, 0, .5, 1) both; }
+@keyframes lxFlyTo {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(.5); }
+    25% { opacity: 1; transform: translate(-50%, calc(-50% - 34px)) scale(1.25); }
+    88% { opacity: 1; }
+    100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.6); }
+}
+#mgScore.bump { animation: lxBump .4s cubic-bezier(.3, 1.6, .5, 1); }
+#mgScore.bump.late { animation-delay: .72s; }
+@keyframes lxBump { 45% { transform: scale(1.3); } }
+
+/* ── 14. SEVİYE ATLAMA: Devralır ── */
+.race-rank-badge { position: relative; }
+.rank-icon { display: inline-block; }
+.rank-icon.rank-new { animation: lxTakeover 1.2s cubic-bezier(.3, .8, .3, 1) .45s both; }
+.rank-old { position: absolute; top: 0; left: 50%; font-size: 2rem; pointer-events: none; animation: lxLeave .8s ease .35s both; }
+@keyframes lxTakeover { 0% { opacity: 0; transform: scale(.3); filter: blur(8px); } 55% { opacity: 1; transform: scale(1.5); filter: drop-shadow(0 0 16px rgba(250, 204, 21, .9)); } 100% { opacity: 1; transform: none; filter: none; } }
+@keyframes lxLeave { from { opacity: 1; transform: translateX(-50%); } to { opacity: 0; transform: translateX(calc(-50% - 22px)) scale(.6); } }
+
+/* ── 15. DOĞRU EŞLEŞME: Dol ── */
+.mg-tile.ok { color: #fff; background: linear-gradient(#16a34a, #16a34a) no-repeat 0 100% / 100% 100% var(--bg-card); animation: lxFill .5s cubic-bezier(.3, .7, .3, 1); }
+.mg-tile.ok::before { animation: none; }
+.speed-match-item.matched { background: linear-gradient(rgba(34, 197, 94, .3), rgba(34, 197, 94, .3)) no-repeat 0 100% / 100% 100% var(--bg-card); animation: lxFill .5s cubic-bezier(.3, .7, .3, 1); }
+@keyframes lxFill { from { background-size: 100% 0; } to { background-size: 100% 100%; } }
+
+/* ── 16. SONUÇ SAHNELERİ ── */
+@keyframes lxUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.mg-result .mg-scene-title { animation: lxUp .5s cubic-bezier(.2, 1.4, .4, 1) var(--lx-t, .4s) both; }
+.mg-result .mg-scene-sub { animation: lxUp .5s ease calc(var(--lx-t, .4s) + .15s) both; }
+
+/* Yeni rekor: Zirve — çizgi yükselir, kupa tepeye konar */
+.mg-result.scene-record { --lx-t: .75s; }
+.scene-record .mg-scene-ic::before { display: none; }
+.scene-record .mg-scene-ic { animation: lxLand 1.05s cubic-bezier(.3, .7, .3, 1) .4s both; }
+.scene-record .mg-scene-ic span { animation: mgTrophyGlow 1.6s ease-in-out 1.5s infinite; }
+.lx-peak { position: absolute; left: 0; right: 0; top: 36px; width: 100%; height: 106px; -webkit-mask: linear-gradient(#000 75%, transparent); mask: linear-gradient(#000 75%, transparent); }
+.lx-peak path:first-child { fill: rgba(250, 204, 21, .16); animation: mgFade .9s ease .3s both; }
+.lx-peak path:last-child { fill: none; stroke: #facc15; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; animation: lxDraw 1s cubic-bezier(.3, .8, .3, 1) both; }
+@keyframes lxDraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes lxLand { 0% { opacity: 0; transform: translateY(-80px) scale(.7); } 55% { opacity: 1; transform: translateY(0) scale(1.15); } 78% { transform: translateY(-7px) scale(.98); } 100% { opacity: 1; transform: none; } }
+
+/* Harika iş: Fırlat — çizilmiş roket dik yükselir, alevi altından çıkar */
+.mg-result.scene-good { --lx-t: .7s; }
+.scene-good .mg-scene-ic { width: 76px; height: 112px; margin-bottom: 58px; border-radius: 0; background: none; box-shadow: none; animation: lxLaunch 1.3s cubic-bezier(.3, .7, .25, 1) both; }
+.scene-good .mg-scene-ic span { display: block; position: relative; z-index: 1; animation: lxHover 2.2s ease-in-out 1.3s infinite; }
+.lx-rocket { display: block; width: 74px; height: 111px; overflow: visible; }
+.lx-fire { transform-box: fill-box; transform-origin: 50% 0; animation: lxThrust .13s ease-in-out infinite alternate; }
+.scene-good .mg-scene-ic::after { display: none; }
+@keyframes lxLaunch { 0% { opacity: 0; transform: translateY(230px) scale(.6); } 45% { opacity: 1; transform: translateY(-20px) scale(1.08); } 70% { transform: translateY(8px); } 100% { opacity: 1; transform: none; } }
+@keyframes lxHover { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-11px) rotate(1.5deg); } }
+@keyframes lxThrust { from { transform: scale(.86, .76); opacity: .85; } to { transform: scale(1.1, 1.18); opacity: 1; } }
+
+/* Öncekinden düşük: Şarj — alev güç toplar, dolunca parlar */
+.scene-worse .mg-result-card { animation: mgCardIn .55s cubic-bezier(.2, 1.4, .4, 1) both; }
+.scene-worse .mg-scene-ic { animation: lxCharge 1.5s cubic-bezier(.3, .8, .4, 1) .1s both; }
+@keyframes lxCharge {
+    0% { opacity: 0; transform: scale(.3); } 25% { opacity: 1; transform: scale(1.08); } 40% { transform: scale(.94); }
+    58% { transform: scale(.97); filter: drop-shadow(0 0 0 #f97316); } 74% { transform: scale(1.22); filter: drop-shadow(0 0 30px #f97316); } 100% { opacity: 1; transform: none; filter: none; }
+}
+/* Isınma turu: Şarj — style.css'teki şimşek → 💪 dolumu zaten bu sahne, olduğu gibi kalır */
+
+/* Yarış, en düşük skorun: Sahne ışığı — ortalık kararır, üstten ışık düşer */
+.race-results-card:has(.is-alltime-low) { position: relative; overflow: hidden; }
+.race-results-card:has(.is-alltime-low)::before { content: ''; position: absolute; left: 50%; top: 0; width: 340px; height: 300px; margin-left: -170px; pointer-events: none;
+    background: radial-gradient(ellipse 60% 78% at 50% 24%, rgba(255, 236, 190, .34), transparent 72%); transform-origin: 50% 0; animation: lxSpot 1.5s cubic-bezier(.3, .8, .3, 1) both; }
+.race-results-card:has(.is-alltime-low) > * { position: relative; }
+.race-results-card:has(.is-alltime-low) :is(.race-results-icon, h3) { animation: lxLit 1.1s cubic-bezier(.3, .8, .3, 1) .25s both; }
+.race-results-card:has(.is-alltime-low) h3 { animation-delay: .5s; }
+@keyframes lxSpot { 0% { opacity: 0; transform: scale(.25); } 35% { opacity: 1; transform: none; } 100% { opacity: .9; transform: none; } }
+@keyframes lxLit { from { opacity: 0; filter: brightness(.15) blur(7px); transform: scale(.9); } to { opacity: 1; filter: none; transform: none; } }
+
+/* ── 17. HAREKETİ AZALT (cihaz ayarı) ── */
+@media (prefers-reduced-motion: reduce) {
+    .screen, .race-results-card, .race-results-card::before, .race-results-card *, .card-scene, .card-face, .quiz-option-btn, .speed-match-item, .tm-option, #testOptions button,
+    .modal-card, .logout-box, .ld-card, .race-combo, .race-countdown-num, .results-score-value::before, .rank-icon, body::after, .mg-float { animation: none !important; }
+    .rank-old { display: none; }
+    .fc-progress-fill, .mg-progress-fill, .race-rank-fill { transition: none; }
+}

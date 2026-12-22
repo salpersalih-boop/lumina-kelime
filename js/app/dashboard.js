@@ -190,7 +190,7 @@ function renderDashboard() {
         const circumference = 2 * Math.PI * 18;
         const offset = circumference - (pct / 100) * circumference;
 
-        let ringColor = '#7c6ef7';
+        let ringColor = 'var(--accent-1)';   // renk paletine uyar
         if (pct === 100) ringColor = '#4ee8a0';
         else if (pct >= 60) ringColor = '#5ec4f5';
 
@@ -214,7 +214,7 @@ function renderDashboard() {
         <svg viewBox="0 0 44 44">
           <circle class="ring-bg"   cx="22" cy="22" r="18"/>
           <circle class="ring-fill" cx="22" cy="22" r="18"
-            stroke="${ringColor}"
+            style="stroke:${ringColor}"
             stroke-dasharray="${circumference}"
             stroke-dashoffset="${offset}"/>
         </svg>

@@ -180,6 +180,32 @@ function openRaceHub() {
     showScreen('raceHubScreen');
 }
 
+// Aynı öğede CSS animasyonunu baştan başlatır (hareketler: css/anim.css)
+function replayAnim(el) {
+    el.style.animation = 'none';
+    void el.offsetWidth;
+    el.style.animation = '';
+}
+
+// Seviye atlama: son görülen rütbe. Hesap değişirse ya da puan sıfırlanırsa hareket oynamaz
+let lastRank = null;
+function showRankUp(rank, level) {
+    const iconEl = document.querySelector('.rank-icon');
+    const uid = (AuthManager.getSession() || {}).uid || '';
+    const prev = lastRank;
+    lastRank = { uid, level, icon: rank.icon };
+    iconEl.textContent = rank.icon;
+    iconEl.classList.remove('rank-new');
+    document.querySelector('.rank-old')?.remove();
+    if (!prev || prev.uid !== uid || level <= prev.level) return;
+    const old = document.createElement('span');
+    old.className = 'rank-old';
+    old.textContent = prev.icon;
+    iconEl.parentElement.appendChild(old);
+    iconEl.classList.add('rank-new');
+    setTimeout(() => old.remove(), 1500);
+}
+
 function refreshRaceHubUI() {
     const stats = RaceStatsManager.getStats();
     document.getElementById('rsTotalScore').textContent = stats.totalScore.toLocaleString();
@@ -190,7 +216,7 @@ function refreshRaceHubUI() {
     // Rank
     const { rank, nextRank, level } = getRaceRank(stats.totalScore);
     document.getElementById('raceRankTitle').textContent = rank.title;
-    document.querySelector('.rank-icon').textContent = rank.icon;
+    showRankUp(rank, level);
 
     const fill = document.getElementById('raceRankFill');
     const text = document.getElementById('raceRankText');
@@ -224,8 +250,8 @@ function showRaceStatsModal() {
     openModal('raceStatsModal');
 }
 
-window.resetRaceStats = function () {
-    if (confirm('Tüm yarış istatistiklerin silinecek. Emin misin?')) {
+window.resetRaceStats = async function () {
+    if (await askConfirm('Tüm yarış istatistiklerin silinecek. Bu geri alınamaz.', { title: 'İstatistikler sıfırlansın mı?', icon: '🗑️', ok: 'Sıfırla', danger: true })) {
         RaceStatsManager.reset();
         closeModal('raceStatsModal');
         refreshRaceHubUI();
@@ -279,7 +305,7 @@ function showScorePop(x, y, text, negative) {
 
 // ── RACE WIN / CELEBRATION EFFECTS (4 Senaryo) ──
 //
-//  alltime_record   → Tüm zamanların yeni rekoru  : 🏆 Altın konfeti, 3 dalga, yıldız yağmuru
+//  alltime_record   → Tüm zamanların yeni rekoru  : 🏆 Havai fişek, yıldız yağmuru
 //  alltime_low      → Tüm zamanların en kötüsü    : 💔 Siyah/kırmızı duman, düşen kül parçaları
 //  better_than_last → Öncekinden iyi               : 🎉 Renkli konfeti, 2 dalga
 //  worse_than_last  → Öncekinden kötü              : 😞 Sarı/turuncu duman, kıvılcım
@@ -293,17 +319,17 @@ function triggerRaceCelebration(scenario) {
 
     switch (scenario) {
         case 'alltime_record': {
-            // 3 dalga altın konfeti + yıldız yağmuru
+            // Havai fişek: sırayla patlayan toplar + yıldız yağmuru
             const gold = ['#facc15', '#fde047', '#f59e0b', '#ffffff', '#6366f1', '#ec4899', '#22c55e'];
-            const wave = () => {
-                fx.burst({ x: 0,     y: H,       angle: -Math.PI / 3,       spread: 0.75, power: 22, count: 80, colors: gold });
-                fx.burst({ x: W,     y: H,       angle: -2 * Math.PI / 3,   spread: 0.75, power: 22, count: 80, colors: gold });
-                fx.burst({ x: W/2,   y: H * 0.2, angle: -Math.PI / 2,       spread: Math.PI * 1.3, power: 13, count: 50, colors: gold, shapes: ['star', 'star', 'glow'] });
-            };
-            wave();
-            setTimeout(wave, 400);
-            setTimeout(wave, 800);
-            setTimeout(wave, 1200);
+            const boom = (px, py, colors) => fx.burst({
+                x: W * px, y: H * py, spread: Math.PI * 2, power: 12, count: 60, gravity: 0.09, drag: 0.965,
+                life: 85, size: 8, colors, shapes: ['glow', 'star', 'circle']
+            });
+            [[0.5, 0.2, gold], [0.18, 0.28, ['#22d3ee', '#7dd3fc', '#ffffff']], [0.82, 0.26, ['#ec4899', '#f9a8d4', '#ffffff']],
+             [0.3, 0.14, ['#22c55e', '#a7f3d0', '#ffffff']], [0.7, 0.13, gold]]
+                .forEach(([px, py, c], i) => setTimeout(() => {
+                    if (document.querySelector('.screen.active .race-results:not(.hidden)')) boom(px, py, c);   // sonuç kapandıysa patlama
+                }, 500 + i * 280));
             setTimeout(() => fx.burst({
                 x: W / 2, y: -20, angle: Math.PI / 2, spread: 0.65, power: 3.5, jitter: W,
                 count: 140, gravity: 0.07, sway: 1.3, life: 280, colors: gold, shapes: ['rect', 'star']
@@ -463,6 +489,7 @@ function runCountdown(countdownId, numId, callback) {
     overlay.classList.remove('hidden');
     let count = 3;
     numEl.textContent = count;
+    replayAnim(numEl);
 
     const cd = { overlay, interval: null, timeout: null };
     activeCountdown = cd;
@@ -470,8 +497,10 @@ function runCountdown(countdownId, numId, callback) {
         count--;
         if (count > 0) {
             numEl.textContent = count;
+            replayAnim(numEl);
         } else {
             numEl.textContent = 'GO!';
+            replayAnim(numEl);
             clearInterval(cd.interval);
             cd.timeout = setTimeout(() => {
                 overlay.classList.add('hidden');
@@ -507,7 +536,7 @@ const TypingRace = (() => {
     function start() {
         words = getRandomWords(TOTAL_WORDS);
         if (words.length === 0) {
-            alert('Kelime bulunamadı. Lütfen önce bir dil seçin ve kelime yükleyin.');
+            showMessage('Önce bir dil seç, sonra yarışa başla.', { title: 'Kelime bulunamadı', icon: '📭' });
             return;
         }
         currentIndex = 0;
@@ -603,6 +632,7 @@ const TypingRace = (() => {
 
         document.getElementById('typingCurrentScore').textContent = score;
         document.getElementById('typingCombo').textContent = combo > 1 ? `🔥 x${combo}` : '';
+        replayAnim(document.getElementById('typingCombo'));
         document.getElementById('typingInput').className = 'typing-race-input correct';
 
         const fb = document.getElementById('typingFeedback');
@@ -679,7 +709,7 @@ const QuickQuiz = (() => {
     function start() {
         allPool = getAllWordsFlat();
         if (allPool.length < 4) {
-            alert('En az 4 kelime gerekli. Lütfen önce bir dil seçin ve kelime yükleyin.');
+            showMessage('Bu yarış için en az 4 kelime gerekli. Önce bir dil seç.', { title: 'Kelime yetmiyor', icon: '📭' });
             return;
         }
         words = shuffleArray(allPool).slice(0, Math.min(TOTAL_QS, allPool.length));
@@ -762,7 +792,7 @@ const QuickQuiz = (() => {
         document.querySelectorAll('.quiz-option-btn').forEach(b => b.classList.add('disabled'));
 
         if (isCorrect) {
-            btn.classList.add('correct');
+            btn.classList.add('correct', 'picked');   // picked: bilinen cevap desteden uçar
             totalCorrect++;
             combo++;
             const speedBonus = Math.round(Math.max(0, timeLeft) * 8);
@@ -772,6 +802,7 @@ const QuickQuiz = (() => {
 
             document.getElementById('quizCurrentScore').textContent = score;
             document.getElementById('quizCombo').textContent = combo > 1 ? `🔥 x${combo}` : '';
+            replayAnim(document.getElementById('quizCombo'));
             document.getElementById('quizFeedback').textContent = `✅ Doğru! +${qScore} puan (${responseTime.toFixed(1)}s)`;
             document.getElementById('quizFeedback').style.color = 'var(--accent-ok)';
         } else {
@@ -866,7 +897,7 @@ const SpeedMatch = (() => {
     function start() {
         const allWords = getAllWordsFlat();
         if (allWords.length < PAIR_COUNT) {
-            alert('En az 6 kelime gerekli. Lütfen önce bir dil seçin ve kelime yükleyin.');
+            showMessage('Bu yarış için en az 6 kelime gerekli. Önce bir dil seç.', { title: 'Kelime yetmiyor', icon: '📭' });
             return;
         }
         pairs = shuffleArray(allWords).slice(0, PAIR_COUNT);
@@ -948,6 +979,7 @@ const SpeedMatch = (() => {
 
             document.getElementById('matchCurrentScore').textContent = score;
             document.getElementById('matchCombo').textContent = combo > 1 ? `🔥 x${combo}` : '';
+            replayAnim(document.getElementById('matchCombo'));
 
             // Mark as matched
             document.querySelectorAll(`.speed-match-item[data-idx="${selectedEn}"]`).forEach(el => {

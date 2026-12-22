@@ -25,8 +25,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     // Reset Progress Button
-    document.getElementById('btnResetProgress')?.addEventListener('click', () => {
-        if (confirm('Tüm ilerlemeniz kalıcı olarak silinecek. Emin misiniz?')) {
+    document.getElementById('btnResetProgress')?.addEventListener('click', async () => {
+        if (await askConfirm('Bu dildeki tüm ilerlemen kalıcı olarak silinecek. Bu geri alınamaz.', { title: 'İlerleme sıfırlansın mı?', icon: '🗑️', ok: 'Sıfırla', danger: true })) {
             resetActiveProgress();
             renderDashboard();
         }

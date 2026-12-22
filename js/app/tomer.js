@@ -106,8 +106,8 @@ const TomerModule = (() => {
     // Yerel içeriği hesaba yükle (yalnızca firestore.rules'taki e-posta yazabilir)
     async function uploadToCloud() {
         const col = cloudCol();
-        if (!col) { alert('Önce Google hesabınla (salpersalih@gmail.com) giriş yapmalısın.'); return; }
-        if (source !== 'local') { alert('Yükleme için uygulamayı kendi bilgisayarında (Baslat.bat) açmalısın.'); return; }
+        if (!col) { showMessage('Önce Google hesabınla (salpersalih@gmail.com) giriş yapmalısın.', { title: 'Giriş gerekli', icon: '🔑' }); return; }
+        if (source !== 'local') { showMessage('Yükleme için uygulamayı kendi bilgisayarında, Baslat.bat ile açmalısın.', { title: 'Bilgisayarından yükle', icon: '💻' }); return; }
         cloudBusy = true; open();
         try {
             const now = Date.now();
@@ -120,25 +120,25 @@ const TomerModule = (() => {
                 if (xr.ok) await col.doc(`${l.id}_exams`).set({ json: await xr.text(), updatedAt: now });
             }
             await col.doc('index').set({ json: JSON.stringify(index), updatedAt: now });
-            alert('✅ TÖMER içeriği hesabına yüklendi. Canlı sitede bu hesapla giriş yapınca TÖMER açılacak.');
+            showMessage('Canlı sitede ve telefonda bu hesapla giriş yapınca TÖMER açılır.', { title: 'TÖMER hesabına yüklendi', icon: '☁️', tone: 'ok' });
         } catch (e) {
-            alert(e.code === 'permission-denied'
-                ? '⛔ Yetki yok. firestore.rules dosyasını Firebase\'de yayınladığından ve salpersalih@gmail.com ile giriş yaptığından emin ol.'
-                : 'Yükleme başarısız: ' + (e.message || e));
+            showMessage(e.code === 'permission-denied'
+                ? 'Yetki yok. firestore.rules dosyasını Firebase\'de yayınladığından ve salpersalih@gmail.com ile giriş yaptığından emin ol.'
+                : String(e.message || e), { title: 'Yüklenemedi', tone: 'error' });
         } finally { cloudBusy = false; open(); }
     }
 
     async function deleteFromCloud() {
         const col = cloudCol();
-        if (!col || !confirm('TÖMER içeriği buluttan silinsin mi? (İlerleme kayıtların silinmez.)')) return;
+        if (!col || !await askConfirm('İlerleme kayıtların silinmez.', { title: 'TÖMER içeriği buluttan silinsin mi?', icon: '☁️', ok: 'Sil', danger: true })) return;
         cloudBusy = true; open();
         try {
             const ids = ['index'];
             (index ? index.levels : []).forEach(l => ids.push(`${l.id}_grammar`, `${l.id}_words`, `${l.id}_exams`));
             await Promise.all(ids.map(id => col.doc(id).delete()));
-            alert('Buluttaki TÖMER içeriği silindi.');
+            showToast('Buluttaki TÖMER içeriği silindi');
         } catch (e) {
-            alert(e.code === 'permission-denied' ? '⛔ Yetki yok.' : 'Silinemedi: ' + (e.message || e));
+            showMessage(e.code === 'permission-denied' ? 'Bu hesabın silme yetkisi yok.' : String(e.message || e), { title: 'Silinemedi', tone: 'error' });
         } finally { cloudBusy = false; await checkAvailability(); if (available) open(); else showScreen('languageScreen'); }
     }
 
@@ -282,7 +282,7 @@ const TomerModule = (() => {
         level = index.levels.find(l => sameId(l.id, levelId));
         if (!level || !level.available) return;
         try { grammar = await loadGrammar(level.id); }
-        catch (e) { alert('TÖMER içeriği yüklenemedi: ' + e.message); return; }
+        catch (e) { showMessage(String(e.message), { title: 'TÖMER açılamadı', tone: 'error' }); return; }
         await loadExams(level.id);
         showLevel();
     }
@@ -406,7 +406,7 @@ const TomerModule = (() => {
     }
     function startMistakeTest() {
         const list = mistakeList(loadProgress());
-        if (!list.length) { alert('Hatalarım listen boş 🎉 Testlerde yanlış yaptığın sorular burada toplanır.'); return; }
+        if (!list.length) { showMessage('Testlerde yanlış yaptığın sorular burada toplanır.', { title: 'Hatan yok!', icon: '🎉', tone: 'ok' }); return; }
         topicId = 'mistakes';
         const qs = shuffle(list.map(x => x.q));
         startTest('mistakes', qs, [...new Set(qs.map(q => q.topic))]);
@@ -501,7 +501,7 @@ const TomerModule = (() => {
             });
         });
         if (!pool.length) {
-            alert('Henüz eksik konu yok. Önce birkaç konu testi çöz; %80\'in altında kalan konular burada toplanır.');
+            showMessage('Önce birkaç konu testi çöz. %80\'in altında kalan konular burada toplanır.', { title: 'Henüz eksik konu yok', icon: '🎯' });
             return;
         }
         pool.sort((a, b) => b.w - a.w);
