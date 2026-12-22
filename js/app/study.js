@@ -113,11 +113,14 @@ function startSession(mode) {
     renderCard();
 }
 
+let cardBusy = false;   // kart değişirken ikinci dokunuş kart atlatmasın
+
 function renderCard() {
     const total = state.sessionQueue.length;
     const idx = state.sessionIndex;
 
     if (idx >= total) {
+        cardBusy = false;
         showSessionComplete();
         return;
     }
@@ -126,7 +129,10 @@ function renderCard() {
 
     const card = document.getElementById('flashCard');
     state.isFlipped = false;
+    // Kart dönüş animasyonu OLMADAN ön yüze alınır: yoksa dönerken yeni kelimenin arka yüzü (cevap) görünür
+    card.style.transition = 'none';
     card.classList.remove('flipped');
+    void card.offsetWidth;
 
     const pct = total > 0 ? Math.round((idx / total) * 100) : 0;
     document.getElementById('fcProgressFill').style.width = pct + '%';
@@ -143,6 +149,16 @@ function renderCard() {
         document.getElementById('cardWordBackEn').textContent = word.en || '';
     }
 
+    // Uzun kalıp ve cümleler karta sığsın
+    ['cardWordFront', 'cardWordBack'].forEach(id => {
+        const el = document.getElementById(id), n = el.textContent.length;
+        el.classList.toggle('is-long', n > 22 && n <= 44);
+        el.classList.toggle('is-xlong', n > 44);
+    });
+    void card.offsetWidth;
+    card.style.transition = '';
+    cardBusy = false;
+
     document.getElementById('btnWrong').disabled = false;
     document.getElementById('btnCorrect').disabled = false;
     document.getElementById('btnUnsure').disabled = false;
@@ -154,6 +170,7 @@ function renderCard() {
 }
 
 function flipCard() {
+    if (cardBusy) return;
     if (state.sessionIndex >= state.sessionQueue.length) return;
 
     state.isFlipped = !state.isFlipped;
@@ -167,7 +184,8 @@ function flipCard() {
 }
 
 function answerCard(type) {
-    if (state.sessionIndex >= state.sessionQueue.length) return;
+    if (cardBusy || state.sessionIndex >= state.sessionQueue.length) return;
+    cardBusy = true;
     const { idx, word } = state.sessionQueue[state.sessionIndex];
 
     if (state.currentMode === 'sandbox') {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lumina-cache-v55';
+const CACHE_NAME = 'lumina-cache-v56';
 // index.html'deki ?v= sürümü değiştiğinde CACHE_NAME'i de artırın
 const STATIC_ASSETS = [
   './',
@@ -21,6 +21,7 @@ const STATIC_ASSETS = [
   './js/app/ui.js',
   './js/app/theme.js',
   './js/app/tomer-exam.js',
+  './js/app/tomer-order.js',
   './js/app/tomer.js',
   './js/app/dersler.js',
   './js/app/router.js',
