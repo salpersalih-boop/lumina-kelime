@@ -151,10 +151,11 @@ document.addEventListener('DOMContentLoaded', async () => {
             ...shuffled
         ];
 
+        // Yalnızca simge değişir: uzun yazı üst satırı kaydırıyordu
         const btn = document.getElementById('btnShuffleSession');
-        const oldText = btn.innerHTML;
-        btn.innerHTML = '✅ İlerisi Karıştırıldı';
-        setTimeout(() => btn.innerHTML = oldText, 1000);
+        btn.textContent = '✅';
+        clearTimeout(btn._t);
+        btn._t = setTimeout(() => { btn.textContent = '🔀'; }, 900);
 
         renderCard();
     });

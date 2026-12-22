@@ -3,6 +3,19 @@
    Ekran geçişleri, dil kelime sayıları, dashboard çizimi
 ============================================================ */
 
+// ── EKRAN YÜKSEKLİĞİ ──
+// Ekranların üstündeki sabit alan (üst çubuk + varsa e-posta doğrulama şeridi) ölçülür;
+// css/style.css'te .screen yüksekliği bundan düşülür, böylece alttaki düğmeler ekranın dışına taşmaz.
+function updateChromeHeight() {
+    const h = ['.global-top-bar', '.verify-banner'].reduce((sum, sel) => sum + (document.querySelector(sel)?.offsetHeight || 0), 0);
+    document.documentElement.style.setProperty('--chrome-h', h + 'px');
+}
+if ('ResizeObserver' in window) {
+    const ro = new ResizeObserver(updateChromeHeight);
+    document.querySelectorAll('.global-top-bar, .verify-banner').forEach(el => ro.observe(el));
+}
+window.addEventListener('resize', updateChromeHeight);
+
 // ── SCREENS MANAGER ──
 function showScreen(id) {
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
@@ -25,6 +38,7 @@ function showScreen(id) {
             if (session) updateUserUI(session);
         }
     }
+    updateChromeHeight();
 
     if (switchLangBtn) {
         if (id === 'authScreen' || id === 'languageScreen') {

@@ -21,10 +21,11 @@ const Nav = (() => {
     const write = (method, entry) => history[method]({ lumina: entry, idx: stack.length - 1 }, '', urlOf(entry));
 
     // Görünen ekranın adresini, geçmişe yeni girdi eklemeden güncelle
-    function syncUrl() {
+    function syncUrl(id) {
         if (!supported || typeof Router === 'undefined' || !history.state || !history.state.lumina) return;
         if (history.state.lumina.startsWith('modal:')) return;
-        const url = Router.current();
+        // id: bu anda henüz görünür yapılmamış olabilir (showScreen önce kaydı yazar)
+        const url = id ? Router.urlFor(id) : Router.current();
         if (url !== location.pathname + location.search) history.replaceState(history.state, '', url);
     }
 
@@ -40,7 +41,7 @@ const Nav = (() => {
     function recordScreen(id) {
         if (!supported || applying) return;
         // Aynı ekran başka içerikle yeniden çizildi (ör. sonraki konu): yalnızca adresi güncelle
-        if (id === top()) { if (ignorePops === 0) syncUrl(); return; }
+        if (id === top()) { if (ignorePops === 0) syncUrl(id); return; }
 
         // Giriş ekranı geçmişte tutulmaz: çıkış yapınca ya da ilk açılışta yığın sıfırlanır
         if (id === 'authScreen' || stack.length === 0 || top() === 'authScreen') {

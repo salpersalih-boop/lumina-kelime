@@ -139,7 +139,7 @@ body.theme-futbol {
 ═══════════════════════════════════════ */
 .screen {
     display: none;
-    min-height: 100dvh;
+    min-height: calc(100dvh - var(--chrome-h, 0px));   /* üst çubuk düşülür (js/app/dashboard.js) */
     animation: screenIn 0.4s ease both;
 }
 
@@ -6714,3 +6714,101 @@ body.light-theme .tx-score.good .tx-big { color: #15803d; } body.light-theme .tx
   .tx-top .tm-back { padding: 6px 8px; }
 }
 .tx-audio .btn-primary, .tx-pager .btn-primary, .tx-pager .btn-secondary { white-space: nowrap; }
+
+
+/* ═══════════════════════════════════════
+   KART ÇALIŞMA EKRANI — her ekran boyuna sığar
+   Üst satır sabit, kart + düğmeler tek blok hâlinde ortalanır; sayfa kaymaz.
+═══════════════════════════════════════ */
+#flashcardScreen {
+    max-width: 760px;
+    height: calc(100dvh - var(--chrome-h, 0px));
+    min-height: 0;
+    padding: clamp(10px, 2.4vh, 24px) clamp(12px, 3vw, 24px) calc(clamp(12px, 2.6vh, 28px) + env(safe-area-inset-bottom, 0px));
+    gap: clamp(10px, 2.2vh, 22px);
+}
+#flashcardScreen .fc-header { flex: 0 0 auto; flex-wrap: nowrap; gap: 10px; }
+#flashcardScreen .fc-header .btn-back { flex: 0 1 auto; min-width: 0; max-width: 45%; }
+#flashcardScreen #fcGroupTitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#flashcardScreen .fc-header .btn-back svg { flex: 0 0 auto; }
+#flashcardScreen .fc-progress-wrap { flex: 1 1 60px; min-width: 56px; }
+#flashcardScreen .fc-progress-text { font-size: .78rem; white-space: nowrap; }
+#flashcardScreen .fc-mode-badge { flex: 0 0 auto; }
+#flashcardScreen .btn-shuffle { flex: 0 0 auto; width: 42px; height: 40px; padding: 0; display: grid; place-items: center; }
+
+#flashcardScreen .card-scene { flex: 0 1 clamp(300px, 62dvh, 620px); min-height: 130px; margin-top: clamp(0px, 1.5vh, 20px); align-items: stretch; }
+#flashcardScreen .card { max-width: none; height: 100%; }
+#flashcardScreen .card-face { padding: clamp(14px, 3vh, 36px) clamp(16px, 4vw, 40px); gap: clamp(8px, 1.8vh, 16px); overflow: hidden; }
+#flashcardScreen .card-front { background: linear-gradient(150deg, color-mix(in srgb, var(--accent-1) 16%, var(--bg-card)), var(--bg-surface)); border-color: color-mix(in srgb, var(--accent-1) 38%, transparent); }
+#flashcardScreen .card-back { background: linear-gradient(150deg, color-mix(in srgb, var(--accent-2) 20%, var(--bg-card)), var(--bg-surface)); border-color: color-mix(in srgb, var(--accent-2) 48%, transparent); box-shadow: var(--shadow-md); }
+#flashcardScreen .card-front-row { display: flex; align-items: center; justify-content: center; gap: 14px; max-width: 100%; }
+#flashcardScreen .card-front-row .btn-audio { flex: 0 0 auto; }
+#flashcardScreen .card-word { font-size: clamp(1.7rem, 1.1rem + 3.2vw, 3rem); min-width: 0; text-wrap: balance; }
+#flashcardScreen .card-word.is-long { font-size: clamp(1.35rem, 1rem + 2vw, 2.2rem); }
+#flashcardScreen .card-word.is-xlong { font-size: clamp(1.1rem, .9rem + 1.3vw, 1.7rem); line-height: 1.3; }
+#flashcardScreen .card-back-en { padding-top: clamp(8px, 1.6vh, 14px); border-top: 1px solid color-mix(in srgb, var(--text-primary) 16%, transparent); min-width: 40%; }
+#flashcardScreen .card-word-en-small { font-size: clamp(1rem, .9rem + .5vw, 1.25rem); font-style: normal; font-weight: 600; color: var(--text-dim); }
+#flashcardScreen .card-lang-tag { font-size: .72rem; }
+#flashcardScreen .card-hint { font-size: .78rem; bottom: clamp(8px, 2vh, 18px); }
+
+#flashcardScreen .answer-btns { flex: 0 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1.6vw, 14px); margin-bottom: auto; }
+#flashcardScreen .answer-btns > button { width: 100%; max-width: none; min-width: 0; min-height: 54px; padding: 10px 8px; font-size: .95rem; gap: 8px; justify-content: center; white-space: nowrap; }
+@media (max-width: 480px) {
+    #flashcardScreen .fc-header { gap: 8px; }
+    #flashcardScreen .fc-header .btn-back { max-width: 38%; }
+    #flashcardScreen .card-scene { flex: 1 1 auto; max-height: 640px; }
+    #flashcardScreen .answer-btns > button { font-size: .84rem; gap: 5px; padding: 10px 4px; }
+    #flashcardScreen .answer-btns svg { width: 17px; height: 17px; flex: 0 0 auto; }
+}
+@media (max-height: 460px) {           /* telefon yatay */
+    #flashcardScreen .card-hint { display: none; }
+    #flashcardScreen .card-scene { flex: 1 1 auto; }
+    #flashcardScreen .answer-btns > button { min-height: 44px; }
+    #flashcardScreen .card-word { font-size: 1.6rem; }
+    #flashcardScreen .card-word.is-xlong { font-size: 1.1rem; }
+}
+
+/* ═══════════════════════════════════════
+   TÖMER · 🧩 CÜMLE KUR (js/app/tomer-order.js)
+═══════════════════════════════════════ */
+.to-level { text-align: center; font-size: .85rem; font-weight: 600; color: var(--text-dim); }
+.to-tr { padding: 0; }
+.to-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; min-height: 84px; padding: 14px 12px;
+    border: 2px dashed color-mix(in srgb, var(--accent-1) 45%, transparent); border-radius: 18px; background: color-mix(in srgb, var(--accent-1) 6%, var(--bg-surface)); }
+.to-line.ok { border-style: solid; border-color: #22c55e; background: rgba(34, 197, 94, .1); }
+.to-line.no { border-style: solid; border-color: #ef4444; background: rgba(239, 68, 68, .1); }
+.to-empty { color: var(--text-muted); font-size: .92rem; }
+.to-end { font-size: 1.4rem; font-weight: 800; color: var(--text-muted); }
+.to-pool { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.to-chip { min-height: 46px; min-width: 46px; padding: 9px 16px; border-radius: 13px; font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer;
+    color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border-hover, var(--border)); box-shadow: 0 3px 0 color-mix(in srgb, var(--text-primary) 14%, transparent); touch-action: manipulation; }
+.to-chip:active:not(:disabled) { transform: translateY(2px); box-shadow: none; }
+.to-chip.used { opacity: .22; box-shadow: none; }
+.to-chip.in:last-of-type:not(:disabled) { animation: toPop .18s ease; }
+.to-chip:disabled { cursor: default; }
+.to-chip.miss { border-color: #f59e0b; background: color-mix(in srgb, #f59e0b 16%, var(--bg-card)); }
+.to-chip.miss.on { background: #f59e0b; color: #1f1500; }
+.to-miss { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 12px; border-radius: 16px; border: 1px solid color-mix(in srgb, #f59e0b 40%, transparent); }
+.to-miss > span { font-size: .85rem; font-weight: 700; color: #f59e0b; }
+body.light-theme .to-miss > span { color: #92400e; }
+.to-miss > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.to-actions button:disabled { opacity: .45; cursor: not-allowed; }
+.to-sol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 6px; }
+.to-sol span { padding: 5px 10px; border-radius: 9px; font-weight: 700; color: var(--text-primary); background: rgba(34, 197, 94, .18); animation: toIn .3s ease both; animation-delay: calc(var(--i) * .14s); }
+.to-sol span.miss { background: #f59e0b; color: #1f1500; }
+.to-say { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg-surface); cursor: pointer; font-size: 1rem; }
+@keyframes toPop { from { transform: scale(.8); } }
+@keyframes toIn { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 480px) { .to-chip { padding: 8px 13px; font-size: 1rem; } .to-pool, .to-miss > div { gap: 8px; } .to-line { padding: 12px 8px; } }
+@media (prefers-reduced-motion: reduce) { .to-chip, .to-sol span { animation: none !important; } }
+@media (max-width: 360px) {
+    #flashcardScreen .answer-btns { gap: 6px; }
+    #flashcardScreen .answer-btns > button { font-size: .76rem; gap: 4px; padding: 10px 2px; }
+    #flashcardScreen .answer-btns svg { width: 14px; height: 14px; }
+}
+body.light-theme #flashcardScreen .btn-wrong { color: #b91c1c; border-color: rgba(185, 28, 28, .4); }
+body.light-theme #flashcardScreen .btn-unsure { color: #854d0e; border-color: rgba(161, 98, 7, .45); background: rgba(234, 179, 8, .18); }
+body.light-theme #flashcardScreen .btn-correct { color: #166534; border-color: rgba(22, 101, 52, .4); }
+
+/* Test ve Yazı Merkezi: içerik ekran kenarına yapışmasın */
+@media (max-width: 768px) { #testHubScreen, #writeHubScreen { padding-left: 14px; padding-right: 14px; padding-top: 14px; } }

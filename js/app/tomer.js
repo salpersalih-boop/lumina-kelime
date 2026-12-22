@@ -9,6 +9,7 @@
    Gramer: konu → özet/notlar → test → sonuç; analiz, akıllı geri bildirim, grafikler.
    Ünite sonu testleri (grammar.json → unitTests): 1. ünitede karma test; 2. üniteden itibaren
    ünite tekrarı + 1. üniteden o üniteye kadar kümülatif karma test.
+   🧩 Cümle Kur (topics[].order varsa): kelimeleri sıralama; ekranı js/app/tomer-order.js.
    Ünite 13 · Hatalarım: tüm testlerde yanlış yapılan sorular toplanır; burada 2 kez doğru çözülünce çıkar.
    Şıkların yeri her testte karışır (ezberi önlemek için).
    İlerleme: localStorage + Firestore senkronu (progress/tomergr).
@@ -221,7 +222,10 @@ const TomerModule = (() => {
     function questionIndex() {
         if (qIndex && qIndexFor === grammar) return qIndex;
         qIndex = new Map(); qIndexFor = grammar;
-        grammar.topics.forEach(t => t.questions.forEach(q => qIndex.set(q.id, { ...q, topic: t.id })));
+        grammar.topics.forEach(t => {
+            t.questions.forEach(q => qIndex.set(q.id, { ...q, topic: t.id }));
+            (t.order || []).forEach(o => qIndex.set(o.id, TomerOrder.toQuestion(o, t)));
+        });
         (grammar.tests || []).forEach(t => t.questions.forEach(q => qIndex.set(q.id, { ...q, topic: t.id })));
         unitTests().forEach(u => u.questions.forEach(q => qIndex.set(q.id, { ...q, topic: q.topic || u.id, ut: u.id })));
         return qIndex;
@@ -348,7 +352,7 @@ const TomerModule = (() => {
                     return `
                     <button type="button" class="tm-topic" data-topic="${escapeHtml(t.id)}">
                       <span class="tm-topic-code">${escapeHtml(t.id)}</span>
-                      <span class="tm-topic-name"><strong>${escapeHtml(t.tr)}</strong><small>${escapeHtml(t.title)} · ${t.questions.length} soru</small></span>
+                      <span class="tm-topic-name"><strong>${escapeHtml(t.tr)}</strong><small>${escapeHtml(t.title)} · ${t.questions.length} soru${(t.order || []).length ? ` · 🧩 ${t.order.length} cümle` : ''}</small></span>
                       <span class="tm-pill ${accClass(s && s.acc)}">${s ? '%' + s.acc : 'Yeni'}</span>
                     </button>`;
                 }).join('')}
@@ -453,6 +457,7 @@ const TomerModule = (() => {
           <article class="tm-notes">${renderNotes(t.notes)}</article>
           <div class="tm-actions">
             <button type="button" class="btn-primary" data-act="start">Teste Başla (${Math.min(TEST_SIZE, t.questions.length)} soru)</button>
+            ${(t.order || []).length ? `<button type="button" class="btn-secondary" data-act="order">🧩 Cümle Kur (${t.order.length})</button>` : ''}
           </div>`;
         showScreen('tomerTopicScreen');
     }
@@ -462,7 +467,7 @@ const TomerModule = (() => {
         if (!questions.length) return;
         test = {
             kind, topics,
-            questions: questions.map(q => ({ ...q, opts: shuffle(q.o) })),
+            questions: questions.map(q => q.kind === 'order' ? { ...q, st: TomerOrder.prepare(q.ord) } : { ...q, opts: shuffle(q.o) }),
             i: 0, answers: []
         };
         renderQuestion();
@@ -473,6 +478,14 @@ const TomerModule = (() => {
         const t = grammar.topics.find(x => x.id === topicId);
         if (!t) return;
         startTest('topic', shuffle(t.questions).slice(0, TEST_SIZE).map(q => ({ ...q, topic: t.id })), [t.id]);
+    }
+
+    // 🧩 Cümle Kur: önce kolaylar (bütün kelimeler var), sonra eksik kelimeli zorlar
+    function startOrderTest() {
+        const t = grammar.topics.find(x => x.id === topicId);
+        if (!t || !(t.order || []).length) return;
+        const easy = shuffle(t.order.filter(o => !o.miss)), hard = shuffle(t.order.filter(o => o.miss));
+        startTest('order', [...easy, ...hard].map(o => TomerOrder.toQuestion(o, t)), [t.id]);
     }
 
     function startWeakTest() {
@@ -501,22 +514,25 @@ const TomerModule = (() => {
         const n = test.questions.length;
         const answered = test.answers[test.i];
         const correct = q.o[0];
+        const byTopic = test.kind === 'topic' || test.kind === 'order';
+        const isOrder = q.kind === 'order';
         wrap('tomerTestScreen').innerHTML = `
-          ${test.kind === 'book' ? backBtn('Testler', 'tests') : backBtn(test.kind === 'topic' ? 'Konuya dön' : 'Konular', test.kind === 'topic' ? 'topic' : 'grammar')}
+          ${test.kind === 'book' ? backBtn('Testler', 'tests') : backBtn(byTopic ? 'Konuya dön' : 'Konular', byTopic ? 'topic' : 'grammar')}
           ${test.kind === 'mistakes' ? `<p class="tm-qmeta">🩹 Hatalarım · bu soruyu ${MISTAKE_GOAL} kez doğru çözünce listeden çıkar${(loadProgress().mistakes[`${level.id}:${q.id}`] || {}).ok ? ' · 1 kez doğru çözdün' : ''}</p>` : ''}
           <div class="tm-progress"><div style="width:${Math.round(test.i / n * 100)}%"></div></div>
           <p class="tm-qmeta">Soru ${test.i + 1} / ${n}${q.no && test.kind === 'book' ? ' (kitapta ' + q.no + '. soru)' : ''}${test.kind === 'unit' ? ' · ' + escapeHtml(topicTitle(test.topics.length && q.ut ? q.ut : q.topic)) : ''} · ${escapeHtml(topicTitle(q.topic))}${q.tag && test.kind === 'book' ? ' · ' + escapeHtml(q.tag) : ''}${q.src === 'kitap' ? ' · <span class="tm-src">kitaptan</span>' : ''}</p>
-          <h2 class="tm-question">${inline(q.q).replace(/___/g, '<span class="tm-blank">____</span>')}</h2>
+          ${isOrder ? TomerOrder.body(q, q.st, answered) : `<h2 class="tm-question">${inline(q.q).replace(/___/g, '<span class="tm-blank">____</span>')}</h2>
           <div class="tm-options">
             ${q.opts.map((o, k) => {
                 let cls = '';
                 if (answered) cls = o === correct ? ' correct' : (o === answered.choice ? ' wrong' : ' dim');
                 return `<button type="button" class="tm-option${cls}" data-opt="${k}"${answered ? ' disabled' : ''}>${'ABCD'[k]}) ${escapeHtml(optLabel(o))}</button>`;
             }).join('')}
-          </div>
+          </div>`}
           ${answered ? `
             <div class="tm-feedback ${answered.ok ? 'ok' : 'no'}">
-              <strong>${answered.ok ? '✅ Doğru!' : `❌ Yanlış. Doğrusu: ${escapeHtml(optLabel(correct))}`}</strong>
+              <strong>${answered.ok ? '✅ Doğru!' : isOrder ? '❌ Yanlış. Doğrusu:' : `❌ Yanlış. Doğrusu: ${escapeHtml(optLabel(correct))}`}</strong>
+              ${isOrder ? TomerOrder.solution(q) : ''}
               ${answered.cleared ? '<p>🎉 Bu soruyu 2 kez doğru çözdün, Hatalarım\'dan çıktı.</p>' : ''}
               ${!answered.ok && test.kind !== 'mistakes' ? '<p class="tm-src">🩹 Hatalarım\'a eklendi.</p>' : ''}
               <p>${inline(q.ex)}</p>
@@ -526,9 +542,22 @@ const TomerModule = (() => {
 
     function answer(k) {
         const q = test.questions[test.i];
-        if (test.answers[test.i]) return;
-        const choice = q.opts[k];
-        const ok = choice === q.o[0];
+        if (test.answers[test.i] || !q.opts) return;
+        record(q, q.opts[k], q.opts[k] === q.o[0]);
+    }
+    function checkOrder() {
+        const q = test && test.questions[test.i];
+        if (!q || q.kind !== 'order' || test.answers[test.i] || !TomerOrder.isFull(q.st)) return;
+        record(q, TomerOrder.display(q, q.st), TomerOrder.check(q, q.st));
+    }
+    function pickChip(k) {
+        const q = test && test.questions[test.i];
+        if (!q || q.kind !== 'order' || test.answers[test.i]) return;
+        if (k === null) q.st.line = []; else TomerOrder.toggle(q.st, k);
+        renderQuestion();
+    }
+
+    function record(q, choice, ok) {
         test.answers[test.i] = { choice, ok };
 
         // Her cevap anında kaydedilir (test yarıda bırakılsa da analiz eksik kalmaz)
@@ -616,10 +645,10 @@ const TomerModule = (() => {
           <div class="tm-actions">
             ${test.kind === 'mistakes'
                 ? (mistakeList(p).length ? `<button type="button" class="btn-primary" data-act="mistakes">🩹 Kalan Hataları Çöz (${mistakeList(p).length})</button>` : '<p class="tm-good">🎉 Hatalarım listen boşaldı!</p>')
-                : `<button type="button" class="btn-primary" data-act="${{ topic: 'start', book: 'retest', unit: 'uretest' }[test.kind] || 'weak'}">🔁 Tekrar Çöz</button>`}
+                : `<button type="button" class="btn-primary" data-act="${{ topic: 'start', order: 'order', book: 'retest', unit: 'uretest' }[test.kind] || 'weak'}">🔁 Tekrar Çöz</button>`}
             ${test.kind !== 'mistakes' && wrongList.length ? `<button type="button" class="btn-secondary" data-act="mistakes">🩹 Hatalarım (${mistakeList(p).length})</button>` : ''}
             ${test.kind === 'book' ? '<button type="button" class="btn-secondary" data-act="tests">🧾 Testler</button>' : ''}
-            ${test.kind === 'topic' ? '<button type="button" class="btn-secondary" data-act="topic">📖 Konu Notları</button>' : ''}
+            ${test.kind === 'topic' || test.kind === 'order' ? '<button type="button" class="btn-secondary" data-act="topic">📖 Konu Notları</button>' : ''}
             <button type="button" class="btn-secondary" data-act="stats">📊 Analiz</button>
             <button type="button" class="btn-secondary" data-act="grammar">Konular</button>
           </div>`;
@@ -751,6 +780,8 @@ const TomerModule = (() => {
         if (tp) { showTopic(tp.dataset.topic); return; }
         const op = e.target.closest('[data-opt]');
         if (op && !op.disabled) { answer(+op.dataset.opt); return; }
+        const ch = e.target.closest('[data-chip]');
+        if (ch) { if (!ch.disabled) pickChip(ch.dataset.chip); return; }
         const act = e.target.closest('[data-act]')?.dataset.act;
         switch (act) {
             case 'langs': showScreen('languageScreen'); break;
@@ -762,6 +793,10 @@ const TomerModule = (() => {
             case 'retest': startBookTest(topicId); break;
             case 'topic': showTopic(topicId); break;
             case 'start': startTopicTest(); break;
+            case 'order': startOrderTest(); break;
+            case 'order-clear': pickChip(null); break;
+            case 'order-check': checkOrder(); break;
+            case 'order-say': playAudio(test.questions[test.i].ord.s, 'en-GB'); break;
             case 'weak': startWeakTest(); break;
             case 'uretest': startUnitTest(topicId); break;
             case 'mistakes': startMistakeTest(); break;
@@ -780,7 +815,8 @@ const TomerModule = (() => {
             if (!$('tomerTestScreen')?.classList.contains('active') || !test) return;
             const k = /^[1-4]$/.test(e.key) ? +e.key - 1 : 'abcd'.indexOf(e.key.toLowerCase());
             if (e.key.length === 1 && k >= 0) { const b = document.querySelector(`#tomerTestScreen [data-opt="${k}"]`); if (b && !b.disabled) b.click(); }
-            else if (e.key === 'Enter') document.querySelector('#tomerTestScreen [data-act="next"]')?.click();
+            else if (e.key === 'Enter' && !e.target.closest?.('button')) document.querySelector('#tomerTestScreen [data-act="next"], #tomerTestScreen [data-act="order-check"]')?.click();
+            else if (e.key === 'Backspace') { const l = document.querySelectorAll('#tomerTestScreen .to-line .to-chip:not(:disabled)'); if (l.length) { e.preventDefault(); l[l.length - 1].click(); } }
         });
     }
     bind();
@@ -802,6 +838,7 @@ const TomerModule = (() => {
                 if (!test) return [...L, 'grammar'];
                 if (test.kind === 'book') return [...L, 'tests', topicId];
                 if (test.kind === 'topic') return [...L, 'grammar', topicId, 'test'];
+                if (test.kind === 'order') return [...L, 'grammar', topicId, 'cumle'];
                 if (test.kind === 'unit') return [...L, 'grammar', 'unite', topicId];
                 if (test.kind === 'mistakes') return [...L, 'grammar', 'hatalarim'];
                 return [...L, 'grammar', 'review'];

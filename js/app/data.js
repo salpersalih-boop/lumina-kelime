@@ -359,7 +359,7 @@ function updateAppTitle(langName) {
     });
     document.title = lang ? `Lumina · ${lang.label}` : 'Lumina';
     // Kart ve hızlı yazma üzerindeki dil etiketi (önceden her dilde "EN" yazıyordu)
-    document.querySelectorAll('.card-lang-tag:not(.tr), .typing-lang-tag:not(.tr)').forEach(el => { el.textContent = lang ? lang.short : 'EN'; });
+    document.querySelectorAll('.card-lang-tag:not(.tr), .typing-lang-tag:not(.tr)').forEach(el => { el.textContent = !lang || lang.theme === 'tomer' ? 'EN' : lang.short; });   // TÖMER'de kısa ad seviye (A1), kartın dili İngilizce
 }
 
 async function loadVerbsLabData() {

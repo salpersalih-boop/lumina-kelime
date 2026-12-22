@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=51" />
+  <link rel="stylesheet" href="css/style.css?v=52" />
 </head>
 
 <body>
@@ -634,7 +634,7 @@
         <span class="fc-progress-text" id="fcProgressText"></span>
       </div>
       <span class="fc-mode-badge" id="fcModeBadge"></span>
-      <button class="btn-shuffle" id="btnShuffleSession" title="Kalan Kelimeleri Karıştır">🔀</button>
+      <button class="btn-shuffle" id="btnShuffleSession" title="Kalan Kelimeleri Karıştır" aria-label="Kalan kelimeleri karıştır">🔀</button>
     </div>
 
     <!-- Card -->
@@ -642,7 +642,7 @@
       <div class="card" id="flashCard">
         <div class="card-face card-front">
           <span class="card-lang-tag">EN</span>
-          <div style="display:flex; align-items:center; gap: 12px; justify-content:center;">
+          <div class="card-front-row">
             <p class="card-word" id="cardWordFront"></p>
             <button class="btn-audio" id="btnAudioFront" aria-label="Dinle"
               onclick="event.stopPropagation(); playAudio(document.getElementById('cardWordFront').textContent)">🔊</button>
@@ -652,7 +652,9 @@
         <div class="card-face card-back">
           <span class="card-lang-tag tr">TR</span>
           <p class="card-word" id="cardWordBack"></p>
-          <p class="card-word-en-small" id="cardWordBackEn"></p>
+          <div class="card-back-en">
+            <p class="card-word-en-small" id="cardWordBackEn"></p>
+          </div>
         </div>
       </div>
     </div>
@@ -1404,27 +1406,28 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="js/firebase-config.js"></script>
-  <script src="js/utils.js?v=51"></script>
-  <script src="js/auth.js?v=51"></script>
+  <script src="js/utils.js?v=52"></script>
+  <script src="js/auth.js?v=52"></script>
   <!-- Uygulama (sıra önemli: aynı global kapsamı paylaşırlar) -->
-  <script src="js/app/nav.js?v=51"></script>
-  <script src="js/app/state.js?v=51"></script>
-  <script src="js/app/data.js?v=51"></script>
-  <script src="js/app/progress.js?v=51"></script>
-  <script src="js/app/dashboard.js?v=51"></script>
-  <script src="js/app/study.js?v=51"></script>
-  <script src="js/app/lab.js?v=51"></script>
-  <script src="js/app/match.js?v=51"></script>
-  <script src="js/app/ui.js?v=51"></script>
-  <script src="js/app/theme.js?v=51"></script>
-  <script src="js/app/tomer-exam.js?v=51"></script>
-  <script src="js/app/tomer.js?v=51"></script>
-  <script src="js/app/dersler.js?v=51"></script>
-  <script src="js/app/router.js?v=51"></script>
-  <script src="js/app/main.js?v=51"></script>
-  <script src="js/app/test-write.js?v=51"></script>
-  <script src="js/app/race.js?v=51"></script>
-  <script src="js/app/account.js?v=51"></script>
+  <script src="js/app/nav.js?v=52"></script>
+  <script src="js/app/state.js?v=52"></script>
+  <script src="js/app/data.js?v=52"></script>
+  <script src="js/app/progress.js?v=52"></script>
+  <script src="js/app/dashboard.js?v=52"></script>
+  <script src="js/app/study.js?v=52"></script>
+  <script src="js/app/lab.js?v=52"></script>
+  <script src="js/app/match.js?v=52"></script>
+  <script src="js/app/ui.js?v=52"></script>
+  <script src="js/app/theme.js?v=52"></script>
+  <script src="js/app/tomer-exam.js?v=52"></script>
+  <script src="js/app/tomer-order.js?v=52"></script>
+  <script src="js/app/tomer.js?v=52"></script>
+  <script src="js/app/dersler.js?v=52"></script>
+  <script src="js/app/router.js?v=52"></script>
+  <script src="js/app/main.js?v=52"></script>
+  <script src="js/app/test-write.js?v=52"></script>
+  <script src="js/app/race.js?v=52"></script>
+  <script src="js/app/account.js?v=52"></script>
 </body>
 
 </html>
