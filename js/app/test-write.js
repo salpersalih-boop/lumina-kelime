@@ -343,10 +343,10 @@ function startTestMode(isErrorMode = false, useAllWords = false) {
     }
     
     if (pool.length < 4 && !isErrorMode) {
-        alert("Test modunu başlatmak için bu grupta en az 4 kelime gereklidir.");
+        showMessage('Test için bu grupta en az 4 kelime olmalı.', { title: 'Kelime yetmiyor', icon: '📭' });
         return;
     } else if (pool.length === 0 && isErrorMode) {
-        alert("Test modunda tekrar edilecek hatanız bulunmuyor.");
+        showMessage('Test modunda tekrar edilecek hatan bulunmuyor.', { title: 'Hatan yok!', icon: '🎉', tone: 'ok' });
         return;
     }
     
@@ -354,7 +354,7 @@ function startTestMode(isErrorMode = false, useAllWords = false) {
     const validIds = new Set(wordsInGroup.map(w => w.id));
     pool = [...new Set(pool)].filter(id => validIds.has(id));
     if (pool.length === 0) {
-        alert(isErrorMode ? "Test modunda tekrar edilecek hatanız bulunmuyor." : "Bu grupta test edilecek kelime bulunamadı.");
+        isErrorMode ? showMessage('Test modunda tekrar edilecek hatan bulunmuyor.', { title: 'Hatan yok!', icon: '🎉', tone: 'ok' }) : showMessage('Bu grupta test edilecek kelime bulunamadı.', { title: 'Kelime yok', icon: '📭' });
         return;
     }
     state.testLastArgs = [isErrorMode, useAllWords];
@@ -447,12 +447,14 @@ function checkTestAnswer(selectedId, targetId, btn) {
         state.testCorrect++;
         btn.style.background = 'rgba(78, 232, 160, 0.2)';
         btn.style.borderColor = 'var(--accent-ok)';
+        btn.classList.add('ans-ok');   // hareketler: css/anim.css
         
         gp.testErrors = (gp.testErrors || []).filter(e => (typeof e === 'object' ? e.id : e) !== targetId);
     } else {
         state.testWrong++;
         btn.style.background = 'rgba(245, 124, 110, 0.2)';
         btn.style.borderColor = 'var(--accent-3)';
+        btn.classList.add('ans-bad');
         
     // Highlight correct answer
         allBtns.forEach(b => {
@@ -460,6 +462,7 @@ function checkTestAnswer(selectedId, targetId, btn) {
             if (b.textContent === wordObj.en) {
                 b.style.background = 'rgba(78, 232, 160, 0.2)';
                 b.style.borderColor = 'var(--accent-ok)';
+                b.classList.add('ans-show');
             }
         });
         
@@ -534,15 +537,15 @@ function startWriteMode(isErrorMode = false, useAllWords = false) {
     }
     
     if (pool.length === 0) {
-        if (isErrorMode) alert("Yazı modunda tekrar edilecek hatanız bulunmuyor.");
-        else alert("Bu grupta yazı pratiği yapacak kadar bilinen kelime yok. Önce biraz kelime öğrenin.");
+        if (isErrorMode) showMessage('Yazı modunda tekrar edilecek hatan bulunmuyor.', { title: 'Hatan yok!', icon: '🎉', tone: 'ok' });
+        else showMessage('Önce kartlarla biraz kelime öğren ya da "Bütün Kelimelerden" seçeneğini kullan.', { title: 'Bildiğin kelime az', icon: '🌱' });
         return;
     }
     
     const validIds = new Set(wordsInGroup.map(w => w.id));
     pool = [...new Set(pool)].filter(id => validIds.has(id));
     if (pool.length === 0) {
-        alert(isErrorMode ? "Yazı modunda tekrar edilecek hatanız bulunmuyor." : "Bu grupta yazı pratiği yapacak kelime bulunamadı.");
+        isErrorMode ? showMessage('Yazı modunda tekrar edilecek hatan bulunmuyor.', { title: 'Hatan yok!', icon: '🎉', tone: 'ok' }) : showMessage('Bu grupta yazı pratiği yapacak kelime bulunamadı.', { title: 'Kelime yok', icon: '📭' });
         return;
     }
     state.writeLastArgs = [isErrorMode, useAllWords];
@@ -731,7 +734,7 @@ function startCustomReview(timeframe) {
         if (typeof NotificationManager !== 'undefined') {
             NotificationManager.addNotification('Bilgi', 'Tekrar edilecek kelime bulunamadı.', 'ℹ️');
         } else {
-            alert('Tekrar edilecek kelime bulunamadı.');
+            showMessage('Tekrar edilecek kelime bulunamadı.', { title: 'Kelime yok', icon: '📭' });
         }
         return;
     }

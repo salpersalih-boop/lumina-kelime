@@ -69,7 +69,7 @@ function startSandbox() {
     }
 
     if (errorIndicesWithGroups.length === 0) {
-        alert('Harika! Sistemde hatalı bildiğiniz kelime yok.');
+        showMessage('Hatalı bildiğin kelime yok.', { title: 'Harika!', icon: '🎉', tone: 'ok' });
         return;
     }
 

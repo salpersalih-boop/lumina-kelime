@@ -152,8 +152,8 @@ const TomerExam = (() => {
         const cur = loadSes();
         if (cur && cur.examId === id && cur.lv === lv) ses = cur;
         else {
-            if (cur && cur.examId && !confirm('Yarım kalan başka bir sınavın var. Onu silip bu sınava başlansın mı?')) { showList(); return; }
-            if (!confirm(`${exam.title}\n\nSüre: ${exam.minutes} dakika. Başlayınca süre işlemeye başlar.\nHazır mısın?`)) return;
+            if (cur && cur.examId && !await askConfirm('Yarım kalan başka bir sınavın var. Bu sınava başlarsan onun cevapları silinir.', { title: 'Diğer sınav silinsin mi?', icon: '📝', ok: 'Sil ve başla', danger: true })) { showList(); return; }
+            if (!await askConfirm(`Süren ${exam.minutes} dakika. Başladığın anda işlemeye başlar.`, { title: exam.title, icon: '⏱️', ok: 'Başla', cancel: 'Sonra' })) return;
             ses = { examId: id, lv, startedAt: Date.now(), sec: 0, answers: {}, plays: {}, order: {} };
             // şıkların yeri her denemede karışır
             exam.sections.forEach(s => {
@@ -353,7 +353,8 @@ const TomerExam = (() => {
             case 'x-next': go(ses.sec + 1); break;
             case 'x-finish': finish(); break;
             case 'x-leave':
-                if (confirm('Sınavdan çıkılsın mı? Cevapların saklanır ama süre işlemeye devam eder.')) { stopSpeech(); stopTimer(); showList(); }
+                askConfirm('Cevapların saklanır ama süre işlemeye devam eder.', { title: 'Sınavdan çıkılsın mı?', icon: '🚪', ok: 'Çık', cancel: 'Sınava dön' })
+                    .then(yes => { if (yes) { stopSpeech(); stopTimer(); showList(); } });
                 break;
         }
     }
@@ -412,9 +413,12 @@ const TomerExam = (() => {
         return { raw, total: Math.max(0, raw - run.pen) };
     }
 
-    function finish() {
+    async function finish() {
         const empty = exam.sections.reduce((n, s) => n + (itemCount(s) - answeredCount(s)), 0);
-        if (!confirm(empty ? `${empty} boş soru var. Yine de sınav bitirilsin mi?` : 'Sınav bitirilsin mi?')) return;
+        const current = ses;
+        if (!await askConfirm(empty ? `${empty} soru boş. Bitirirsen o sorulardan puan alamazsın.` : 'Bütün soruları cevapladın. Bitirince puanını göreceksin.',
+            { title: 'Sınav bitirilsin mi?', icon: empty ? '⚠️' : '🏁', ok: 'Bitir', cancel: 'Sınava dön' })) return;
+        if (!ses || ses !== current) return;   // pencere açıkken sınavdan çıkılmış olabilir
         stopSpeech(); stopTimer();
         const dur = elapsed();
         const run = { at: Date.now(), dur, pen: overMinutes(dur, exam.minutes), answers: ses.answers, order: ses.order, grades: {}, essaySelf: [] };
@@ -546,7 +550,9 @@ const TomerExam = (() => {
         if (e.target.closest('[data-act="x-copy"]')) {
             const s = exam.sections.find(x => x.type === 'essay');
             const text = `Kur atlama denemesi (${exam.title}) paragrafım — konu: ${s.prompts.join(' / ')}\n\n${(lastResult.answers[s.id] || {})[0] || ''}`;
-            navigator.clipboard?.writeText(text).then(() => alert('Kopyalandı. Bana yapıştırıp gönderebilirsin.'), () => alert(text));
+            const manual = () => showMessage(text, { title: 'Metni elle kopyala', icon: '📋' });
+            if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => showToast('Paragrafın kopyalandı'), manual);
+            else manual();
         }
     }
 
@@ -557,7 +563,11 @@ const TomerExam = (() => {
         const rv = e.target.closest('[data-xreview]');
         if (rv) { review(rv.dataset.xreview); return; }
         const rs = e.target.closest('[data-xreset]');
-        if (rs && confirm('Yarım kalan sınav silinsin mi? Cevapların gider.')) { clearSes(); showList(); return; }
+        if (rs) {
+            askConfirm('Verdiğin cevaplar silinir.', { title: 'Yarım kalan sınav silinsin mi?', icon: '🗑️', ok: 'Sil', danger: true })
+                .then(yes => { if (yes) { clearSes(); showList(); } });
+            return;
+        }
         if (e.target.closest('[data-act="x-list"]')) showList();
     }
 

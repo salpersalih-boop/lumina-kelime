@@ -73,7 +73,7 @@ body.ds-karma .top-bar-btn, body.ds-karma .user-dropdown-btn, body.ds-karma .btn
 body.ds-karma .top-bar-btn:hover, body.ds-karma .user-dropdown-btn:hover, body.ds-karma .btn-switch-lang-top:hover { background: var(--bg-elevated); border-color: var(--border-hover); color: var(--text-primary); }
 body.ds-karma .user-dropdown-btn, body.ds-karma .btn-switch-lang-top { border-radius: var(--ds-rb); }
 /* Üstte açılanlar saydam olmamalı: altındaki yazı görünmesin */
-body.ds-karma .notif-popover, body.ds-karma .user-dropdown-menu, body.ds-karma .modal-card, body.ds-karma .modal-content,
+body.ds-karma .notif-popover, body.ds-karma .user-dropdown-menu, body.ds-karma .modal-card, body.ds-karma .modal-content, body.ds-karma .ld-card, body.ds-karma .ld-toast,
 body.ds-karma .session-complete .complete-card, body.ds-karma .dr-sticky, body.ds-karma .tx-top { background: var(--ds-solid); border-color: var(--border); }
 body.ds-karma .session-complete { background: color-mix(in srgb, var(--bg-base) 88%, transparent); }
 body.ds-karma .module-tag { display: none; }
@@ -128,11 +128,7 @@ body.ds-karma #flashcardScreen .card-back { border-color: color-mix(in srgb, var
 body.ds-karma .card-lang-tag, body.ds-karma .card-lang-tag.tr { background: var(--bg-elevated); border-color: transparent; color: var(--text-primary); }
 body.ds-karma #flashcardScreen .btn-back, body.ds-karma #flashcardScreen .btn-shuffle { border-radius: var(--ds-ri2, var(--ds-rb)); }
 body.ds-karma .btn-shuffle { background: var(--bg-card); border-color: var(--border); }
-.btn-listen { display: none; }
-body.ds-karma .btn-listen { display: inline-flex; align-self: center; flex: 0 0 auto; align-items: center; gap: 8px; min-height: 42px; padding: 8px 20px; cursor: pointer; font-size: .95rem; font-weight: 600;
-    color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--ds-rb); }
-body.ds-karma .btn-listen:hover { border-color: var(--border-hover); }
-body.ds-karma #btnAudioFront { display: none; }
+body.ds-karma #btnAudioFront { background: var(--bg-elevated); border-color: transparent; border-radius: var(--ds-ri); }
 body.ds-karma #flashcardScreen .answer-btns > button { border-radius: var(--ds-rb); font-weight: 700; color: var(--text-primary); background: var(--ds-gel); border-color: var(--border); }
 body.ds-karma #flashcardScreen .btn-wrong svg { color: #ff5d6c; }
 body.ds-karma #flashcardScreen .answer-btns > .btn-correct { background: var(--ds-ok); color: var(--on-ok); border-color: transparent; }
@@ -142,7 +138,6 @@ body.ds-karma #flashcardScreen .answer-btns > .btn-correct { background: var(--d
     body.ds-karma #flashcardScreen .answer-btns > button { min-height: 50px; font-size: 1rem; gap: 8px; }
     body.ds-karma #flashcardScreen .answer-btns svg { width: 19px; height: 19px; }
 }
-@media (max-height: 460px) { body.ds-karma .btn-listen { min-height: 34px; padding: 4px 16px; font-size: .85rem; } }
 
 /* ── 8. AYARLAR → TASARIM SEÇİMİ ── */
 .ds-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }

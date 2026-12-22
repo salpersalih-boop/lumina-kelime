@@ -138,7 +138,7 @@ const MatchGame = (() => {
     // ── tur başlat ──
     function start(fresh) {
         const pool = wordPool();
-        if (!pool.length) { alert('Eşleştirme oyunu için kelime bulunamadı.'); return; }
+        if (!pool.length) { showMessage('Eşleştirme oyunu için kelime bulunamadı.', { title: 'Kelime yok', icon: '📭' }); return; }
         stopTimer();
         MatchFx.clear();
         if (fresh) g.round = 0;
@@ -178,9 +178,11 @@ const MatchGame = (() => {
         $('mgProgText').textContent = `0 / ${g.words.length || PAIRS}`;
     }
 
-    function setScore(v, bump = true) {
+    // late: skor kutusu, uçan puan ulaşınca zıplar
+    function setScore(v, bump = true, late = false) {
         const el = $('mgScore');
         el.textContent = v;
+        el.classList.toggle('late', late);
         if (bump) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
     }
 
@@ -248,8 +250,8 @@ const MatchGame = (() => {
             const mx = (ra.left + ra.right + rb.left + rb.right) / 4, my = (ra.top + ra.bottom + rb.top + rb.bottom) / 4;
             MatchFx.burst({ x: mx, y: my, count: 22, power: 6, spread: Math.PI * 2, gravity: 0.12, life: 55, size: 8,
                 colors: ['#22c55e', '#4ade80', '#facc15', '#a7f3d0'], shapes: ['star', 'circle', 'glow'] });
-            floatText(mx, my - 10, `+${gain}`, g.combo >= 3 ? 'hot' : 'ok');
-            setScore(g.score);
+            floatText(mx, my - 10, `+${gain}`, g.combo >= 3 ? 'hot' : 'ok', true);
+            setScore(g.score, true, true);
             renderCombo();
             const pct = (g.correct / g.words.length) * 100;
             $('mgProgFill').style.width = pct + '%';
@@ -267,9 +269,16 @@ const MatchGame = (() => {
         }
     }
 
-    function floatText(x, y, text, kind) {
+    // toScore: puan yukarıdaki skor kutusuna uçar (css/anim.css → lxFlyTo)
+    function floatText(x, y, text, kind, toScore = false) {
         const el = document.createElement('div');
         el.className = `mg-float ${kind}`;
+        if (toScore) {
+            const r = $('mgScore').getBoundingClientRect();
+            el.classList.add('fly');
+            el.style.setProperty('--dx', (r.left + r.width / 2 - x) + 'px');
+            el.style.setProperty('--dy', (r.top + r.height / 2 - y) + 'px');
+        }
         el.textContent = text;
         el.style.left = x + 'px'; el.style.top = y + 'px';
         document.body.appendChild(el);
@@ -340,9 +349,20 @@ const MatchGame = (() => {
         perfectTimer = setTimeout(() => { if (!el.classList.contains('hidden')) { el.classList.add('hidden'); showResult(r); } }, 2300);
     }
 
+    // Emoji roketin alevi ters yönde durduğu için roket çizim olarak verilir; alev gövdenin altındadır
+    const ROCKET = `<svg class="lx-rocket" viewBox="0 0 64 96" aria-hidden="true">
+        <g class="lx-fire"><path d="M20 73h24c3 18-6 34-12 48-6-14-15-30-12-48Z" fill="#ff7a2f"/><path d="M25 73h14c2 11-3 20-7 29-4-9-9-18-7-29Z" fill="#ffd45c"/></g>
+        <path d="M14 54 2 76c6 2 9 1 12-2ZM50 54l12 22c-6 2-9 1-12-2Z" fill="#ff4d6d"/>
+        <path d="M22 62h20l-4 12H26Z" fill="#8e97bd"/>
+        <path d="M32 2C44 16 50 32 50 50v14H14V50C14 32 20 16 32 2Z" fill="#eef2ff" stroke="#c7cee8"/>
+        <path d="M32 2c6 7 10 15 13 23H19C22 17 26 9 32 2Z" fill="#ff4d6d"/>
+        <circle cx="32" cy="40" r="9" fill="#2e6bff" stroke="#c7cee8" stroke-width="3"/><circle cx="29" cy="37" r="3" fill="#9cc0ff"/></svg>`;
+    const PEAK = `<svg class="lx-peak" viewBox="0 0 600 130" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 124 90 100 160 108 300 34 430 92 500 80 600 118V130H0Z"/><path pathLength="1" d="M0 124 90 100 160 108 300 34 430 92 500 80 600 118"/></svg>`;
+
     const SCENES = {
         record: { cls: 'record', icon: '🏆', title: 'İNANILMAZ! Yeni Rekor Kırdın! 🏆' },
-        good:   { cls: 'good',   icon: '🚀', title: 'Harika İş!' },
+        good:   { cls: 'good',   icon: ROCKET, title: 'Harika İş!' },
         worse:  { cls: 'worse',  icon: '🔥', title: 'Bir önceki turda daha hızlıydın!' },
         worst:  { cls: 'worst',  icon: '<i class="mg-w-bolt">⚡</i><i class="mg-w-arm">💪</i>', title: 'Bunu ısınma turu sayalım! 😅' }
     };
@@ -371,7 +391,7 @@ const MatchGame = (() => {
         el.className = `mg-result scene-${sc.cls}`;
         el.innerHTML = `
           <div class="mg-result-card">
-            <div class="mg-scene-fx"></div>
+            <div class="mg-scene-fx">${r.kind === 'record' ? PEAK : ''}</div>
             <div class="mg-scene-ic"><span>${sc.icon}</span></div>
             ${r.kind === 'worst' ? '<div class="mg-charge"><div class="mg-charge-bar"></div><span>GÜÇ TOPLANIYOR…</span><b>HAZIRSIN! ⚡</b></div>' : ''}
             <h3 class="mg-scene-title">${sc.title}</h3>

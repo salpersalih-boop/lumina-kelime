@@ -82,8 +82,8 @@ const DerslerModule = (() => {
 
     async function uploadToCloud() {
         const col = cloudCol();
-        if (!col) { alert(`Önce ${OWNER} hesabıyla giriş yapmalısın.`); return; }
-        if (source !== 'local') { alert('Yükleme için uygulamayı kendi bilgisayarında (Baslat.bat) açmalısın.'); return; }
+        if (!col) { showMessage(`Önce ${OWNER} hesabıyla giriş yapmalısın.`, { title: 'Giriş gerekli', icon: '🔑' }); return; }
+        if (source !== 'local') { showMessage('Yükleme için uygulamayı kendi bilgisayarında, Baslat.bat ile açmalısın.', { title: 'Bilgisayarından yükle', icon: '💻' }); return; }
         cloudBusy = true; open();
         try {
             const now = Date.now();
@@ -92,24 +92,24 @@ const DerslerModule = (() => {
                 await col.doc(c.id).set({ json: txt, updatedAt: now });
             }
             await col.doc('index').set({ json: JSON.stringify(index), updatedAt: now });
-            alert('✅ Ders içerikleri hesabına yüklendi. Canlı sitede bu hesapla giriş yapınca "Derslerim" açılacak.');
+            showMessage('Canlı sitede ve telefonda bu hesapla giriş yapınca Derslerim açılır.', { title: 'Dersler hesabına yüklendi', icon: '☁️', tone: 'ok' });
         } catch (e) {
-            alert(e.code === 'permission-denied'
-                ? `⛔ Yetki yok. firestore.rules dosyasındaki "dersler" kuralını Firebase'de yayınladığından ve ${OWNER} ile giriş yaptığından emin ol.`
-                : 'Yükleme başarısız: ' + (e.message || e));
+            showMessage(e.code === 'permission-denied'
+                ? `Yetki yok. firestore.rules dosyasındaki "dersler" kuralını Firebase'de yayınladığından ve ${OWNER} ile giriş yaptığından emin ol.`
+                : String(e.message || e), { title: 'Yüklenemedi', tone: 'error' });
         } finally { cloudBusy = false; open(); }
     }
 
     async function deleteFromCloud() {
         const col = cloudCol();
-        if (!col || !confirm('Ders içerikleri buluttan silinsin mi? (İlerleme kayıtların silinmez.)')) return;
+        if (!col || !await askConfirm('İlerleme kayıtların silinmez.', { title: 'Ders içerikleri buluttan silinsin mi?', icon: '☁️', ok: 'Sil', danger: true })) return;
         cloudBusy = true; open();
         try {
             const ids = ['index', ...(index ? index.courses.map(c => c.id) : [])];
             await Promise.all(ids.map(id => col.doc(id).delete()));
-            alert('Buluttaki ders içerikleri silindi.');
+            showToast('Buluttaki ders içerikleri silindi');
         } catch (e) {
-            alert(e.code === 'permission-denied' ? '⛔ Yetki yok.' : 'Silinemedi: ' + (e.message || e));
+            showMessage(e.code === 'permission-denied' ? 'Bu hesabın silme yetkisi yok.' : String(e.message || e), { title: 'Silinemedi', tone: 'error' });
         } finally {
             cloudBusy = false;
             Object.keys(courseCache).forEach(k => delete courseCache[k]);
@@ -294,7 +294,7 @@ const DerslerModule = (() => {
     // ── ekran 2: konu listesi ──
     async function openCourse(id) {
         try { course = await loadCourse(id); }
-        catch (e) { alert('Ders içeriği yüklenemedi: ' + e.message); return; }
+        catch (e) { showMessage(String(e.message), { title: 'Ders açılamadı', tone: 'error' }); return; }
         showCourse();
     }
 
@@ -372,7 +372,7 @@ const DerslerModule = (() => {
 
     // ── ekran 4: normal sorular (çoktan seçmeli, D/Y, boşluk) ──
     function startQuiz(kind, items) {
-        if (!items.length) { alert('Bu bölümde çözülecek soru yok.'); return; }
+        if (!items.length) { showMessage('Bu bölümde çözülecek soru yok.', { title: 'Soru yok', icon: '📭' }); return; }
         quiz = { kind, items: items.map(x => ({ ...x, opts: x.q.t === 'mc' ? shuffle(x.q.o) : null })), i: 0, answers: [] };
         renderQuizQ();
         showScreen('derslerQuizScreen');
@@ -523,7 +523,7 @@ const DerslerModule = (() => {
 
     // ── ekran 5: klasik sorular (açık uçlu, kod, hesaplama) ──
     function startClassic(kind, items) {
-        if (!items.length) { alert('Bu bölümde klasik soru yok.'); return; }
+        if (!items.length) { showMessage('Bu bölümde klasik soru yok.', { title: 'Soru yok', icon: '📭' }); return; }
         classic = { kind, items, i: 0, shown: [], drafts: [], checks: [] };
         renderClassicQ();
         showScreen('derslerClassicScreen');

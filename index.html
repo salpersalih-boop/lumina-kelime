@@ -32,8 +32,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=53" />
-  <link rel="stylesheet" href="css/designs.css?v=53" />
+  <link rel="stylesheet" href="css/style.css?v=56" />
+  <link rel="stylesheet" href="css/designs.css?v=56" />
+  <link rel="stylesheet" href="css/anim.css?v=56" />
 </head>
 
 <body>
@@ -395,7 +396,7 @@
 
     <!-- TIMELINE SECTION -->
     <div class="timeline-section"
-      style="margin-top: 48px; border-top: 1px dashed rgba(124, 110, 247, 0.2); padding-top: 32px;">
+      style="margin-top: 48px; border-top: 1px dashed var(--border); padding-top: 32px;">
       <h3 class="modules-title">⏱️ Etkinlik Çizelgesi</h3>
       <div class="timeline-grid"
         style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 32px;">
@@ -403,7 +404,7 @@
         <div class="timeline-card">
           <div class="tl-header" style="display: flex; justify-content: space-between; align-items: center;">
             <h4 style="margin: 0;">Dün <span class="tl-count" id="tlCountYesterday">0</span></h4>
-            <button onclick="startCustomReview('yesterday')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: rgba(124, 110, 247, 0.2); color: #7c6ef7; cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
+            <button onclick="startCustomReview('yesterday')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: color-mix(in srgb, var(--accent-1) 22%, transparent); color: var(--text-primary); cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
           </div>
           <div class="tl-list" id="tlListYesterday">
             <div class="tl-empty">Henüz kelime öğrenilmedi.</div>
@@ -413,7 +414,7 @@
         <div class="timeline-card">
           <div class="tl-header" style="display: flex; justify-content: space-between; align-items: center;">
             <h4 style="margin: 0;">Bu Hafta <span class="tl-count" id="tlCountWeek">0</span></h4>
-            <button onclick="startCustomReview('week')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: rgba(124, 110, 247, 0.2); color: #7c6ef7; cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
+            <button onclick="startCustomReview('week')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: color-mix(in srgb, var(--accent-1) 22%, transparent); color: var(--text-primary); cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
           </div>
           <div class="tl-list" id="tlListWeek">
             <div class="tl-empty">Henüz kelime öğrenilmedi.</div>
@@ -423,7 +424,7 @@
         <div class="timeline-card">
           <div class="tl-header" style="display: flex; justify-content: space-between; align-items: center;">
             <h4 style="margin: 0;">Bu Ay <span class="tl-count" id="tlCountMonth">0</span></h4>
-            <button onclick="startCustomReview('month')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: rgba(124, 110, 247, 0.2); color: #7c6ef7; cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
+            <button onclick="startCustomReview('month')" style="padding: 4px 10px; font-size: 0.75rem; border-radius: 4px; border: none; background: color-mix(in srgb, var(--accent-1) 22%, transparent); color: var(--text-primary); cursor: pointer; font-family: Inter, sans-serif; font-weight: 600; transition: all 0.2s ease;">Tekrar Et 🔄</button>
           </div>
           <div class="tl-list" id="tlListMonth">
             <div class="tl-empty">Henüz kelime öğrenilmedi.</div>
@@ -666,9 +667,6 @@
         </div>
       </div>
     </div>
-
-    <!-- Yalnızca Karma tasarımlarda görünür (css/designs.css) -->
-    <button type="button" class="btn-listen" id="btnListen" onclick="document.getElementById('btnAudioFront').click()">🔊 Dinle</button>
 
     <!-- Answer buttons -->
     <div class="answer-btns" id="answerBtns">
@@ -1423,28 +1421,29 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="js/firebase-config.js"></script>
-  <script src="js/utils.js?v=53"></script>
-  <script src="js/auth.js?v=53"></script>
+  <script src="js/utils.js?v=56"></script>
+  <script src="js/auth.js?v=56"></script>
   <!-- Uygulama (sıra önemli: aynı global kapsamı paylaşırlar) -->
-  <script src="js/app/nav.js?v=53"></script>
-  <script src="js/app/state.js?v=53"></script>
-  <script src="js/app/data.js?v=53"></script>
-  <script src="js/app/progress.js?v=53"></script>
-  <script src="js/app/dashboard.js?v=53"></script>
-  <script src="js/app/study.js?v=53"></script>
-  <script src="js/app/lab.js?v=53"></script>
-  <script src="js/app/match.js?v=53"></script>
-  <script src="js/app/ui.js?v=53"></script>
-  <script src="js/app/theme.js?v=53"></script>
-  <script src="js/app/tomer-exam.js?v=53"></script>
-  <script src="js/app/tomer-order.js?v=53"></script>
-  <script src="js/app/tomer.js?v=53"></script>
-  <script src="js/app/dersler.js?v=53"></script>
-  <script src="js/app/router.js?v=53"></script>
-  <script src="js/app/main.js?v=53"></script>
-  <script src="js/app/test-write.js?v=53"></script>
-  <script src="js/app/race.js?v=53"></script>
-  <script src="js/app/account.js?v=53"></script>
+  <script src="js/app/dialog.js?v=56"></script>
+  <script src="js/app/nav.js?v=56"></script>
+  <script src="js/app/state.js?v=56"></script>
+  <script src="js/app/data.js?v=56"></script>
+  <script src="js/app/progress.js?v=56"></script>
+  <script src="js/app/dashboard.js?v=56"></script>
+  <script src="js/app/study.js?v=56"></script>
+  <script src="js/app/lab.js?v=56"></script>
+  <script src="js/app/match.js?v=56"></script>
+  <script src="js/app/ui.js?v=56"></script>
+  <script src="js/app/theme.js?v=56"></script>
+  <script src="js/app/tomer-exam.js?v=56"></script>
+  <script src="js/app/tomer-order.js?v=56"></script>
+  <script src="js/app/tomer.js?v=56"></script>
+  <script src="js/app/dersler.js?v=56"></script>
+  <script src="js/app/router.js?v=56"></script>
+  <script src="js/app/main.js?v=56"></script>
+  <script src="js/app/test-write.js?v=56"></script>
+  <script src="js/app/race.js?v=56"></script>
+  <script src="js/app/account.js?v=56"></script>
 </body>
 
 </html>
