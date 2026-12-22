@@ -1,0 +1,170 @@
+/* ============================================================
+   LUMINA — TASARIMLAR (Ayarlar → Tasarım)
+   Klasik = css/style.css, bu dosyadan etkilenmez.
+   Karma tasarımlar <body class="ds-karma design-…"> ile açılır (js/app/theme.js):
+     design-gece    Gece ve Altın
+     design-okyanus Okyanus
+     design-mor     Mor ve Pembe
+   Yeni tasarım: aşağıya bir değişken bloğu + theme.js → DESIGNS'a bir satır.
+============================================================ */
+
+/* ── 1. RENKLER ── */
+body.ds-karma.design-gece {
+    --bg-base: #060a26; --ds-solid: #10163a;
+    --accent-1: #ffc24d; --accent-2: #ff8f3d; --on-accent: #1d1200;
+    --ds-ok: linear-gradient(100deg, #ffd166, #ffa62e); --on-ok: #1d1200; --ds-prog: linear-gradient(90deg, #ffc24d, #7f8cff);
+    --text-primary: #f6f7ff; --text-dim: #c5ccf5; --text-muted: #a3aee6;
+    --ds-b1: rgba(52, 74, 214, .62); --ds-b2: rgba(176, 124, 0, .55); --ds-b3: rgba(48, 60, 190, .42); --ds-line: rgba(116, 136, 255, .13);
+    --ds-r: 18px; --ds-rb: 14px; --ds-ri: 14px;
+}
+body.ds-karma.design-okyanus {
+    --bg-base: #03161d; --ds-solid: #0a2831;
+    --accent-1: #22d3ee; --accent-2: #3b8bff; --on-accent: #001a24;
+    --ds-ok: linear-gradient(100deg, #63eba7, #22d3ee); --on-ok: #002018; --ds-prog: linear-gradient(90deg, #63eba7, #22d3ee);
+    --text-primary: #f0fdff; --text-dim: #bfe0e6; --text-muted: #94c3cc;
+    --ds-b1: rgba(12, 128, 140, .58); --ds-b2: rgba(24, 92, 200, .52); --ds-b3: rgba(16, 128, 92, .48); --ds-line: rgba(94, 214, 226, .12);
+    --ds-r: 22px; --ds-rb: 999px; --ds-ri: 50%;
+}
+body.ds-karma.design-mor {
+    --bg-base: #0d0622; --ds-solid: #1c1236;
+    --accent-1: #c25cff; --accent-2: #ff4d97; --on-accent: #fff; --ds-fill: linear-gradient(100deg, #a62bf5, #e8247c);
+    --ds-ok: linear-gradient(100deg, #3be8a8, #22c3e6); --on-ok: #001f1c; --ds-prog: linear-gradient(90deg, #22d3c5, #ff4d97);
+    --text-primary: #fbf7ff; --text-dim: #d6c8f3; --text-muted: #b6a3e0;
+    --ds-b1: rgba(112, 40, 214, .6); --ds-b2: rgba(14, 128, 160, .52); --ds-b3: rgba(196, 24, 112, .42); --ds-line: rgba(176, 128, 255, .13);
+    --ds-r: 12px; --ds-rb: 10px; --ds-ri: 10px;
+}
+body.ds-karma {
+    --bg-surface: rgba(255, 255, 255, .055); --bg-card: rgba(255, 255, 255, .085); --bg-elevated: rgba(255, 255, 255, .15);
+    --border: rgba(255, 255, 255, .15); --border-hover: color-mix(in srgb, var(--accent-1) 70%, transparent);
+    --radius-sm: var(--ds-ri2, 12px); --radius-md: var(--ds-r); --radius-lg: var(--ds-r); --radius-xl: calc(var(--ds-r) + 6px);
+    --shadow-glow: 0 6px 26px color-mix(in srgb, var(--accent-1) 24%, transparent);
+    --shadow-md: 0 10px 34px rgba(0, 0, 0, .35);
+    --ds-gel: linear-gradient(140deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .05) 60%);
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+    background: var(--bg-base);
+}
+/* Açık mod: aynı tasarımın aydınlık hâli */
+body.ds-karma.light-theme {
+    --bg-surface: rgba(255, 255, 255, .72); --bg-card: rgba(255, 255, 255, .86); --bg-elevated: rgba(30, 40, 90, .09); --ds-solid: #fff;
+    --text-primary: #161a33; --text-dim: #3f4766; --text-muted: #59617f; --border: rgba(30, 40, 90, .16); --on-accent: #fff;
+    --ds-gel: linear-gradient(140deg, #fff, rgba(255, 255, 255, .72)); --shadow-md: 0 10px 30px rgba(30, 40, 90, .13);
+}
+body.ds-karma.light-theme.design-gece { --bg-base: #f3f4ff; --accent-1: #b45309; --accent-2: #c2410c; --ds-b1: rgba(99, 118, 255, .26); --ds-b2: rgba(255, 190, 70, .34); --ds-b3: rgba(99, 118, 255, .16); --ds-line: rgba(70, 90, 210, .09); }
+body.ds-karma.light-theme.design-okyanus { --bg-base: #eefafb; --accent-1: #0e7490; --accent-2: #1d64d0; --ds-b1: rgba(34, 200, 215, .28); --ds-b2: rgba(70, 140, 255, .24); --ds-b3: rgba(60, 215, 150, .22); --ds-line: rgba(10, 120, 140, .09); }
+body.ds-karma.light-theme.design-mor { --bg-base: #faf5ff; --accent-1: #8b22d9; --accent-2: #d01b6c; --ds-b1: rgba(170, 90, 255, .26); --ds-b2: rgba(50, 200, 225, .24); --ds-b3: rgba(255, 90, 160, .2); --ds-line: rgba(130, 60, 220, .08); }
+
+/* ── 2. ZEMİN: ızgara + renk ışıkları (sayfa kayarken sabit) ── */
+body.ds-karma::before {
+    content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+        linear-gradient(var(--ds-line) 1px, transparent 1px) 0 0 / 34px 34px,
+        linear-gradient(90deg, var(--ds-line) 1px, transparent 1px) 0 0 / 34px 34px,
+        radial-gradient(ellipse 52% 46% at 10% 0%, var(--ds-b1), transparent 72%),
+        radial-gradient(ellipse 42% 52% at 96% 20%, var(--ds-b2), transparent 72%),
+        radial-gradient(ellipse 62% 36% at 55% 104%, var(--ds-b3), transparent 72%);
+}
+body.ds-karma button, body.ds-karma input, body.ds-karma textarea, body.ds-karma h1, body.ds-karma h2, body.ds-karma h3, body.ds-karma h4 { font-family: inherit; }
+body.ds-karma .th-pick input[type="text"] { font-family: ui-monospace, Consolas, monospace; }
+
+/* ── 3. ÜST ÇUBUK VE PENCERELER ── */
+body.ds-karma .global-top-bar { background: color-mix(in srgb, var(--bg-base) 72%, transparent); border-bottom-color: transparent; }
+body.ds-karma .top-bar-btn, body.ds-karma .top-user-avatar { border-radius: var(--ds-ri); }
+body.ds-karma .top-bar-btn, body.ds-karma .user-dropdown-btn, body.ds-karma .btn-switch-lang-top { background: var(--bg-card); border-color: var(--border); color: var(--text-primary); box-shadow: none; }
+body.ds-karma .top-bar-btn:hover, body.ds-karma .user-dropdown-btn:hover, body.ds-karma .btn-switch-lang-top:hover { background: var(--bg-elevated); border-color: var(--border-hover); color: var(--text-primary); }
+body.ds-karma .user-dropdown-btn, body.ds-karma .btn-switch-lang-top { border-radius: var(--ds-rb); }
+/* Üstte açılanlar saydam olmamalı: altındaki yazı görünmesin */
+body.ds-karma .notif-popover, body.ds-karma .user-dropdown-menu, body.ds-karma .modal-card, body.ds-karma .modal-content,
+body.ds-karma .session-complete .complete-card, body.ds-karma .dr-sticky, body.ds-karma .tx-top { background: var(--ds-solid); border-color: var(--border); }
+body.ds-karma .session-complete { background: color-mix(in srgb, var(--bg-base) 88%, transparent); }
+body.ds-karma .module-tag { display: none; }
+
+/* ── 4. DOLU (VURGU) RENKLİ PARÇALAR ── */
+body.ds-karma .btn-primary, body.ds-karma .th-modes button.active, body.ds-karma .top-user-avatar, body.ds-karma .dropdown-avatar, body.ds-karma .profile-avatar-large,
+body.ds-karma .dash-user-avatar, body.ds-karma .tm-mini, body.ds-karma .dr-chip, body.ds-karma .dr-lv.active, body.ds-karma .mg-round, body.ds-karma .mg-stat.now,
+body.ds-karma .vb-actions .vb-main, body.ds-karma .tx-gapno, body.ds-karma .tx-chip.on {
+    background: var(--ds-fill, linear-gradient(100deg, var(--accent-1), var(--accent-2))); color: var(--on-accent);
+}
+body.ds-karma.light-theme { --ds-fill: linear-gradient(100deg, var(--accent-1), var(--accent-2)); }
+body.ds-karma .btn-primary { border-radius: var(--ds-rb); box-shadow: 0 6px 20px color-mix(in srgb, var(--accent-2) 28%, transparent); font-weight: 700; }
+body.ds-karma .btn-primary:hover { box-shadow: 0 8px 26px color-mix(in srgb, var(--accent-2) 42%, transparent); }
+body.ds-karma .btn-secondary, body.ds-karma .btn-back, body.ds-karma .tm-back { border-radius: var(--ds-rb); background: var(--bg-card); border-color: var(--border); color: var(--text-primary); }
+body.ds-karma .fc-progress-fill, body.ds-karma .tm-progress div, body.ds-karma .dr-course-prog i { background: var(--ds-prog); }
+
+/* ── 5. KARTLAR: jel yüzey ── */
+body.ds-karma .group-card, body.ds-karma .mode-btn, body.ds-karma .module-card, body.ds-karma .timeline-card, body.ds-karma .tm-card, body.ds-karma .tm-topic,
+body.ds-karma .tm-option, body.ds-karma .lang-btn[class] {
+    background: var(--ds-gel); border-color: var(--border); box-shadow: none;
+}
+body.ds-karma .group-card::before, body.ds-karma .module-card::before, body.ds-karma .lang-btn[class]::before { background: none; }
+body.ds-karma .group-card:hover, body.ds-karma .mode-btn:hover, body.ds-karma .module-card:hover, body.ds-karma .lang-btn[class]:hover { border-color: var(--border-hover); box-shadow: var(--shadow-glow); }
+body.ds-karma .tm-topic, body.ds-karma .tm-option, body.ds-karma .to-chip { border-radius: var(--ds-r); }
+body.ds-karma .tm-option.correct { border-color: #22c55e; background: rgba(34, 197, 94, .2); }
+body.ds-karma .tm-option.wrong { border-color: #ef4444; background: rgba(239, 68, 68, .2); }
+
+/* ── 6. ANA SAYFA ── */
+body.ds-karma #languageScreen .logo-title { font-weight: 800; letter-spacing: -.02em; }
+body.ds-karma #languageScreen .logo-title::after { content: ' ✨'; }
+body.ds-karma .sub-en { display: none; }
+body.ds-karma .lang-section-title { font-size: .95rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--text-dim); }
+body.ds-karma #langModulesTitle::before { content: '🚀'; margin-right: -5px; }
+body.ds-karma #langGridTitle::before { content: '📚'; margin-right: -5px; }
+body.ds-karma .lang-btn[class] .lang-icon-wrap { background: var(--bg-elevated); border-color: transparent; border-radius: var(--ds-ri); box-shadow: none; }
+body.ds-karma .lang-btn[class] .lang-info h3 { background: none; -webkit-text-fill-color: currentColor; color: var(--text-primary); font-weight: 700; }
+body.ds-karma .lang-btn[class] .lang-info p { color: var(--text-muted); }
+body.ds-karma #langModules .module-btn { min-height: 0; padding: 1rem 1.1rem; border-radius: var(--ds-r); }
+body.ds-karma.design-okyanus #langModules .module-btn { border-radius: 999px; padding-right: 1.4rem; }
+body.ds-karma #langModules .module-btn .lang-icon-wrap { width: 54px; height: 54px; }
+body.ds-karma .module-go, body.ds-karma #langModules .module-btn:hover .module-go { background: none; border: 0; font-size: 1.25rem; color: inherit; }
+body.ds-karma #langModules .module-btn:first-child { background: var(--ds-fill, linear-gradient(100deg, var(--accent-1), var(--accent-2))); border-color: transparent; color: var(--on-accent); }
+body.ds-karma #langModules .module-btn:first-child .lang-info :is(h3, p) { color: var(--on-accent); }
+body.ds-karma #langModules .module-btn:first-child .lang-icon-wrap { background: rgba(255, 255, 255, .3); }
+html.no-flag-emoji body.ds-karma #langModules .module-btn:first-child .flag-code, body.ds-karma #langModules .module-btn:first-child .flag-code { color: var(--on-accent); }
+body.ds-karma #langGrid .lang-btn { flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: .7rem; padding: 1.35rem .75rem; max-width: none; border-radius: var(--ds-r); }
+body.ds-karma #langGrid .lang-info { align-items: center; text-align: center; }
+
+/* ── 7. KELİME KARTI ── */
+body.ds-karma #flashcardScreen .card-front, body.ds-karma #flashcardScreen .card-back { background: var(--ds-gel); border-color: var(--border); border-radius: calc(var(--ds-r) + 6px); box-shadow: none; }
+body.ds-karma #flashcardScreen .card-back { border-color: color-mix(in srgb, var(--accent-1) 50%, transparent); }
+body.ds-karma .card-lang-tag, body.ds-karma .card-lang-tag.tr { background: var(--bg-elevated); border-color: transparent; color: var(--text-primary); }
+body.ds-karma #flashcardScreen .btn-back, body.ds-karma #flashcardScreen .btn-shuffle { border-radius: var(--ds-ri2, var(--ds-rb)); }
+body.ds-karma .btn-shuffle { background: var(--bg-card); border-color: var(--border); }
+.btn-listen { display: none; }
+body.ds-karma .btn-listen { display: inline-flex; align-self: center; flex: 0 0 auto; align-items: center; gap: 8px; min-height: 42px; padding: 8px 20px; cursor: pointer; font-size: .95rem; font-weight: 600;
+    color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--ds-rb); }
+body.ds-karma .btn-listen:hover { border-color: var(--border-hover); }
+body.ds-karma #btnAudioFront { display: none; }
+body.ds-karma #flashcardScreen .answer-btns > button { border-radius: var(--ds-rb); font-weight: 700; color: var(--text-primary); background: var(--ds-gel); border-color: var(--border); }
+body.ds-karma #flashcardScreen .btn-wrong svg { color: #ff5d6c; }
+body.ds-karma #flashcardScreen .answer-btns > .btn-correct { background: var(--ds-ok); color: var(--on-ok); border-color: transparent; }
+/* Dik telefon: tasarımdaki gibi alt alta. Alçak ekranda yan yana kalır, böylece hep sığar */
+@media (max-width: 600px) and (min-height: 620px) {
+    body.ds-karma #flashcardScreen .answer-btns { grid-template-columns: 1fr; gap: 9px; }
+    body.ds-karma #flashcardScreen .answer-btns > button { min-height: 50px; font-size: 1rem; gap: 8px; }
+    body.ds-karma #flashcardScreen .answer-btns svg { width: 19px; height: 19px; }
+}
+@media (max-height: 460px) { body.ds-karma .btn-listen { min-height: 34px; padding: 4px 16px; font-size: .85rem; } }
+
+/* ── 8. AYARLAR → TASARIM SEÇİMİ ── */
+.ds-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 620px) { .ds-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ds-opt { position: relative; display: flex; flex-direction: column; gap: 9px; padding: 8px 8px 11px; cursor: pointer; font: inherit; text-align: center; color: var(--text-primary);
+    background: var(--bg-surface); border: 2px solid var(--border); border-radius: 16px; transition: border-color .2s; }
+.ds-opt:hover { border-color: var(--border-hover); }
+.ds-opt:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
+.ds-opt.active { border-color: var(--accent-1); }
+.ds-opt.active::after { content: '✓'; position: absolute; top: 14px; right: 14px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; font-size: .8rem; font-weight: 800; color: #0b2b16; background: #4ade80; }
+.ds-opt b { font-size: .92rem; } .ds-opt small { font-size: .76rem; color: var(--text-muted); }
+.ds-mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; align-content: end; height: 112px; padding: 10px; border-radius: 10px; background: var(--m-bg); }
+.ds-mini i { height: 21px; border-radius: var(--m-r); background: rgba(255, 255, 255, .17); }
+.ds-mini i:nth-child(1) { grid-column: 1 / -1; justify-self: center; width: 46%; height: 9px; margin-bottom: 5px; border-radius: 9px; background: #fff; }
+.ds-mini i:nth-child(2) { background: var(--m-ac); }
+.ds-mini.klasik { --m-bg: radial-gradient(ellipse at 50% 0, #39409a, #161c42 70%); --m-ac: #33407f; --m-r: 7px; } .ds-mini.klasik i:nth-child(n+2) { background: #2b3672; box-shadow: inset 0 0 0 1px #5964b8; }
+.ds-mini.gece { --m-bg: radial-gradient(circle at 95% 15%, #7a5700, transparent 45%), radial-gradient(circle at 5% 0, #2b3cb0, transparent 55%), #060a26; --m-ac: linear-gradient(90deg, #ffc24d, #ff8f3d); --m-r: 6px; }
+.ds-mini.okyanus { --m-bg: radial-gradient(circle at 95% 25%, #14489a, transparent 50%), radial-gradient(circle at 5% 0, #0b6f7a, transparent 55%), #03161d; --m-ac: linear-gradient(90deg, #22d3ee, #3b8bff); --m-r: 99px; }
+.ds-mini.mor { --m-bg: radial-gradient(circle at 95% 25%, #0c6a84, transparent 48%), radial-gradient(circle at 5% 0, #5b22b0, transparent 55%), #0d0622; --m-ac: linear-gradient(90deg, #b735ff, #ff3d8b); --m-r: 4px; }
+body.ds-karma .only-klasik { display: none !important; }
+body:not(.ds-karma) .only-karma { display: none; }
+
+/* ── 9. KÜÇÜK AYARLAR ── */
+body.ds-karma .timeline-card .tl-header button { background: var(--bg-elevated) !important; color: var(--text-primary) !important; font-family: inherit !important; border-radius: 8px !important; }
+body.ds-karma #authScreen .legal-note, body.ds-karma #authScreen .legal-note a { color: #56607a; }

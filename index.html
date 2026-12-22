@@ -30,12 +30,20 @@
   <meta name="color-scheme" content="dark light" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=52" />
+  <link rel="stylesheet" href="css/style.css?v=53" />
+  <link rel="stylesheet" href="css/designs.css?v=53" />
 </head>
 
 <body>
+  <!-- Seçili tasarım ilk çizimden önce uygulanır (js/app/theme.js → DESIGNS); yoksa açılışta Klasik görünüp değişir -->
+  <script>
+    try {
+      var ds = localStorage.getItem('lumina_design');
+      if (/^(gece|okyanus|mor)$/.test(ds)) document.body.classList.add('ds-karma', 'design-' + ds);
+    } catch (e) { /* depolama kapalı: Klasik */ }
+  </script>
 
   <!-- ══════════════ GLOBAL TOP USER BAR ══════════════ -->
   <header id="globalTopBar" class="global-top-bar hidden">
@@ -110,8 +118,8 @@
               <span>Hesabı Yönet</span>
             </button>
             <button id="btnOpenTheme" class="dropdown-item" onclick="ThemeManager.open()">
-              <span style="font-size:18px;line-height:1;">🎨</span>
-              <span>Görünüm &amp; Renk Teması</span>
+              <span style="font-size:18px;line-height:1;">⚙️</span>
+              <span>Ayarlar · Tasarım ve Renk</span>
             </button>
             <button id="btnOpenChangePassword" class="dropdown-item change-password-item" onclick="openChangePasswordModal()">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -324,7 +332,7 @@
   <div id="languageScreen" class="screen" style="justify-content: center; align-items: center; min-height: 100dvh; padding: 24px 16px;">
     <div style="text-align: center; margin-bottom: 2rem; max-width: 100%;">
       <h1 class="logo-title" style="font-size: clamp(1.8rem, 6vw, 4rem); margin-bottom: 1rem;">Lumina</h1>
-      <p class="logo-sub" style="font-size: clamp(0.85rem, 2.5vw, 1.1rem); color: var(--text-muted);">Choose Your Journey / Yolculuğunu Seç</p>
+      <p class="logo-sub" style="font-size: clamp(0.85rem, 2.5vw, 1.1rem); color: var(--text-muted);"><span class="sub-en">Choose Your Journey / </span>Yolculuğunu Seç</p>
     </div>
     <!-- Kartlar js/app/dashboard.js → renderLanguageCards() ile LANGUAGES listesinden üretilir -->
     <section class="lang-section" id="langModulesSection" aria-labelledby="langModulesTitle">
@@ -659,6 +667,9 @@
       </div>
     </div>
 
+    <!-- Yalnızca Karma tasarımlarda görünür (css/designs.css) -->
+    <button type="button" class="btn-listen" id="btnListen" onclick="document.getElementById('btnAudioFront').click()">🔊 Dinle</button>
+
     <!-- Answer buttons -->
     <div class="answer-btns" id="answerBtns">
       <button class="btn-wrong" id="btnWrong" disabled>
@@ -868,20 +879,25 @@
   <div id="themeModal" class="modal-overlay hidden">
     <div class="modal-card th-card-wide">
       <div class="modal-header">
-        <h3>🎨 Görünüm &amp; Renk Teması</h3>
+        <h3>⚙️ Ayarlar · Tasarım ve Renk</h3>
         <button class="modal-close-btn" onclick="closeModal('themeModal')">✕</button>
       </div>
       <div class="modal-body th-body">
-        <p class="th-lead">Uygulamanın açık/koyu modunu ve renklerini dilediğin gibi özelleştir. Ayarlar bu cihazda saklanır.</p>
+        <p class="th-lead">Tasarımını seç, hemen uygulanır. Ayarlar bu cihazda saklanır.</p>
+
+        <h4 class="th-title" id="designTitle">🖼️ Tasarım</h4>
+        <div id="designList" class="ds-list" role="radiogroup" aria-labelledby="designTitle"></div>
 
         <h4 class="th-title">🌗 Tema Modu</h4>
         <div id="themeModeRow" class="th-modes">
           <button type="button" data-mode="light">☀️ Açık Mod</button>
           <button type="button" data-mode="dark">🌙 Koyu Mod</button>
-          <button type="button" data-mode="classic">⚫ Klasik Siyah</button>
+          <button type="button" data-mode="classic" class="only-klasik">⚫ Klasik Siyah</button>
           <button type="button" data-mode="system">💻 Sistem</button>
         </div>
 
+        <p class="th-hint only-karma">Bu tasarımın kendi renkleri var. Hazır paletler ve kendi renklerin Klasik tasarımda kullanılır.</p>
+        <div class="only-klasik th-klasik">
         <h4 class="th-title">✨ Hazır Renk Paletleri</h4>
         <div id="themePresets" class="th-presets"></div>
 
@@ -903,6 +919,7 @@
           <button type="button" id="themeAddBtn" class="btn-primary">+ Renk Ekle</button>
         </div>
         <div id="themeCollection" class="th-collection"></div>
+        </div>
       </div>
       <div class="modal-footer">
         <button class="btn-primary" onclick="closeModal('themeModal')">Tamam</button>
@@ -1406,28 +1423,28 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="js/firebase-config.js"></script>
-  <script src="js/utils.js?v=52"></script>
-  <script src="js/auth.js?v=52"></script>
+  <script src="js/utils.js?v=53"></script>
+  <script src="js/auth.js?v=53"></script>
   <!-- Uygulama (sıra önemli: aynı global kapsamı paylaşırlar) -->
-  <script src="js/app/nav.js?v=52"></script>
-  <script src="js/app/state.js?v=52"></script>
-  <script src="js/app/data.js?v=52"></script>
-  <script src="js/app/progress.js?v=52"></script>
-  <script src="js/app/dashboard.js?v=52"></script>
-  <script src="js/app/study.js?v=52"></script>
-  <script src="js/app/lab.js?v=52"></script>
-  <script src="js/app/match.js?v=52"></script>
-  <script src="js/app/ui.js?v=52"></script>
-  <script src="js/app/theme.js?v=52"></script>
-  <script src="js/app/tomer-exam.js?v=52"></script>
-  <script src="js/app/tomer-order.js?v=52"></script>
-  <script src="js/app/tomer.js?v=52"></script>
-  <script src="js/app/dersler.js?v=52"></script>
-  <script src="js/app/router.js?v=52"></script>
-  <script src="js/app/main.js?v=52"></script>
-  <script src="js/app/test-write.js?v=52"></script>
-  <script src="js/app/race.js?v=52"></script>
-  <script src="js/app/account.js?v=52"></script>
+  <script src="js/app/nav.js?v=53"></script>
+  <script src="js/app/state.js?v=53"></script>
+  <script src="js/app/data.js?v=53"></script>
+  <script src="js/app/progress.js?v=53"></script>
+  <script src="js/app/dashboard.js?v=53"></script>
+  <script src="js/app/study.js?v=53"></script>
+  <script src="js/app/lab.js?v=53"></script>
+  <script src="js/app/match.js?v=53"></script>
+  <script src="js/app/ui.js?v=53"></script>
+  <script src="js/app/theme.js?v=53"></script>
+  <script src="js/app/tomer-exam.js?v=53"></script>
+  <script src="js/app/tomer-order.js?v=53"></script>
+  <script src="js/app/tomer.js?v=53"></script>
+  <script src="js/app/dersler.js?v=53"></script>
+  <script src="js/app/router.js?v=53"></script>
+  <script src="js/app/main.js?v=53"></script>
+  <script src="js/app/test-write.js?v=53"></script>
+  <script src="js/app/race.js?v=53"></script>
+  <script src="js/app/account.js?v=53"></script>
 </body>
 
 </html>
