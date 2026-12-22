@@ -17,14 +17,39 @@ if ('ResizeObserver' in window) {
 window.addEventListener('resize', updateChromeHeight);
 
 // ── SCREENS MANAGER ──
+const screenScroll = {};   // ekran id'si → en son kaydırma yeri
+
+// Ekran geçişi "Sırayla": görünen kutular yukarıdan aşağı teker teker belirir.
+// Kutusuz sarmalayıcılar (liste, ızgara) içindekilere açılır; kendi hareketi olan ve sabit duran parçalara dokunulmaz.
+function revealScreen(screen) {
+    if (!screen.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const items = [];
+    const walk = (parent, depth) => {
+        for (const el of parent.children) {
+            const cs = getComputedStyle(el), r = el.getBoundingClientRect();
+            if (cs.position === 'fixed' || !r.height || r.bottom < 0 || r.top > innerHeight) continue;
+            const isBox = cs.backgroundImage !== 'none' || cs.borderTopWidth !== '0px' || !/^(rgba\(0, 0, 0, 0\)|transparent)$/.test(cs.backgroundColor);
+            const isWrap = !isBox && depth < 4 && /^(DIV|SECTION|MAIN|UL|OL)$/.test(el.tagName) && el.children.length > 0
+                && !el.matches('.card-scene') && (r.height > 130 || el.children.length > 3);
+            if (isWrap) walk(el, depth + 1);
+            else if (cs.animationName === 'none' || el.matches('.card-scene')) items.push(el);
+        }
+    };
+    walk(screen, 0);
+    items.forEach((el, i) => el.animate(
+        [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: cssOpacity(el), transform: 'none' }],
+        { duration: 260, delay: Math.min(i, 14) * 34, easing: 'cubic-bezier(.2, .8, .2, 1)', fill: 'backwards' }));
+}
+const cssOpacity = el => getComputedStyle(el).opacity;
+
 function showScreen(id) {
+    const prevId = document.querySelector('.screen.active')?.id;
+    if (prevId) screenScroll[prevId] = window.scrollY;
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
     const el = document.getElementById(id);
     if (!el) return;
-    Nav.recordScreen(id);   // geri hareketi / fare geri tuşu için (js/app/nav.js)
+    const isBack = Nav.recordScreen(id);   // geri hareketi / fare geri tuşu için (js/app/nav.js)
     el.classList.add('active');
-    el.style.animation = 'none';
-    requestAnimationFrame(() => { el.style.animation = ''; });
 
     const topBar = document.getElementById('globalTopBar');
     const switchLangBtn = document.getElementById('btnSwitchLang');
@@ -46,6 +71,18 @@ function showScreen(id) {
         } else {
             switchLangBtn.classList.remove('hidden');
         }
+    }
+
+    // Geri dönülen ekran bırakıldığı yerden, yeni açılan ekran en üstten başlar; sayfa göz önünde kaymaz
+    if (prevId !== id) {
+        const y = isBack ? screenScroll[id] || 0 : 0;
+        const place = () => window.scrollTo({ top: y, behavior: 'instant' });
+        place();
+        requestAnimationFrame(() => {
+            if (!el.classList.contains('active')) return;
+            place();
+            revealScreen(el);
+        });
     }
 
     // Dil seçim ekranı açılınca kelime sayılarını güncelle
