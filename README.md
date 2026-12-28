@@ -110,6 +110,17 @@ data/tomer/a1/words.csv       kelimeler: Ünite;Kelime;Tür;Türkçe Anlamı
 Yeni seviye eklemek: `data/tomer/a2/` klasörünü aynı düzenle oluşturup `index.json`'da `available: true` yapmak yeterli.
 İlerleme (doğruluk, konu/beceri hataları, test geçmişi) `progress/tomergr` olarak hesaba senkronlanır; bunun için güncel `firestore.rules` dosyasının yayınlanmış olması gerekir.
 
+## Uygulamayı Kur
+`manifest.webmanifest` (ad, simge, renk), `js/app/install.js` (tuş), `service-worker.js` (internetsiz açılış). Simgeler: `img/icon-192.png`, `img/logo.png`, `img/icon-maskable-512.png`, `img/apple-touch-icon.png`.
+
+## Listelerim (kullanıcının kendi kelimeleri)
+Kod: `js/app/my-lists.js` (liste, düzenleyici, senkron), `js/app/list-import.js` (Excel/CSV/yapıştırma okuyucu), `css/my-lists.css`.
+Kişi başı en çok 2 liste, toplam 200 kelime; 100'erli gruplara bölünür. Kayıt: `users/{uid}/lists/mine`.
+Sınırı artırmak: `my-lists.js` → `MAX_WORDS` ile `firestore.rules` → `lists` bölümündeki 200 **birlikte** değişir, sonra kurallar yeniden yayınlanır.
+Daha fazla kelime isteyenler: Firestore → `users` → `wantsMoreWords` alanı olan belgeler.
+
+Futbol yalnızca sahibin hesabında görünür (`data.js` → `ownerOnly`).
+
 ## Derslerim (kişiye özel ders çalışma)
 Yalnızca `salpersalih@gmail.com` hesabında görünür; başka hesaplarda ve misafir modunda kart hiç çizilmez. Asıl koruma `firestore.rules` içindeki `dersler/{docId}` kuralıdır (yalnızca bu e-posta okuyup yazabilir).
 İçerik ders PDF'lerinden hazırlanmıştır ve `data/dersler/` klasöründedir; **.gitignore ile GitHub'a gönderilmez**. Canlı sitede kullanmak için Derslerim ekranındaki **☁️ Hesabıma Yükle** düğmesiyle Firestore'a (`dersler` koleksiyonu) yüklenir; **🗑 Buluttan Sil** ile kaldırılır.

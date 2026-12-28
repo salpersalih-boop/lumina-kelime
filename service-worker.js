@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lumina-cache-v62';
+const CACHE_NAME = 'lumina-cache-v64';
 // index.html'deki ?v= sürümü değiştiğinde CACHE_NAME'i de artırın
 const STATIC_ASSETS = [
   './',
@@ -8,12 +8,16 @@ const STATIC_ASSETS = [
   './css/designs.css',
   './css/anim.css',
   './css/phone.css',
+  './css/my-lists.css',
   './img/logo.png',
   './img/favicon.png',
+  './img/icon-192.png',
+  './manifest.webmanifest',
   './js/firebase-config.js',
   './js/utils.js',
   './js/auth.js',
   './js/app/dialog.js',
+  './js/app/install.js',
   './js/app/nav.js',
   './js/app/state.js',
   './js/app/data.js',
@@ -29,10 +33,16 @@ const STATIC_ASSETS = [
   './js/app/tomer.js',
   './js/app/dersler.js',
   './js/app/router.js',
+  './js/app/list-import.js',
+  './js/app/my-lists.js',
   './js/app/main.js',
   './js/app/test-write.js',
   './js/app/race.js',
-  './js/app/account.js'
+  './js/app/account.js',
+  // Kurulu uygulama ilk günden internetsiz de açılsın (sürüm index.html ile aynı olmalı)
+  'https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js',
+  'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js',
+  'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js'
 ];
 
 // Install: tek bir dosya hata verse bile kurulum bozulmasın
@@ -47,11 +57,11 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Activate: eski önbellekleri sil
+// Activate: Lumina'nın eski önbelleklerini sil. Aynı adresteki (github.io) başka uygulamalarınkine dokunma
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) =>
-      Promise.all(names.filter((n) => n !== CACHE_NAME).map((n) => caches.delete(n)))
+      Promise.all(names.filter((n) => n.startsWith('lumina-cache-') && n !== CACHE_NAME).map((n) => caches.delete(n)))
     )
   );
   self.clients.claim();
@@ -107,6 +117,6 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Kod ve veri dosyaları: önce ağ (güncel kalsın), ağ yoksa önbellek
-  const isFresh = /\.(html|js|css|csv|json)$/i.test(decodeURIComponent(url.pathname)) || url.pathname.endsWith('/');
+  const isFresh = /\.(html|js|css|csv|json|webmanifest)$/i.test(decodeURIComponent(url.pathname)) || url.pathname.endsWith('/');
   event.respondWith(isFresh ? networkFirst(request) : cacheFirst(request));
 });

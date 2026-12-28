@@ -1,0 +1,103 @@
+/* ============================================================
+   LUMINA — LİSTELERİM (js/app/my-lists.js)
+   Renkler ortak değişkenlerden gelir; 4 tasarıma ve açık moda kendiliğinden uyar.
+============================================================ */
+/* ── ana sayfa ── */
+.ml-top { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 14px; }
+.ml-top .lang-section-title { margin: 0; flex: 1 1 auto; }
+.ml-count { position: relative; padding: 0 0 8px; font-size: .85rem; font-weight: 700; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.ml-count::after, .ml-count i { content: ''; position: absolute; left: 0; bottom: 0; height: 4px; border-radius: 4px; }
+.ml-count::after { width: 100%; background: var(--bg-elevated); }
+.ml-count i { z-index: 1; width: var(--p); background: linear-gradient(90deg, var(--accent-1), var(--accent-2)); }
+.ml-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 14px; }
+.ml-card, .ml-add { min-width: 0; border-radius: var(--radius-lg); background: var(--bg-card); border: 1px solid var(--border); transition: var(--transition); }
+.ml-card { display: flex; align-items: stretch; overflow: hidden; }
+.ml-card:hover, .ml-add:hover { border-color: var(--accent-1); }
+.ml-open, .ml-add { display: flex; align-items: center; gap: 14px; padding: 16px; font: inherit; color: var(--text-primary); text-align: left; cursor: pointer; }
+.ml-open { flex: 1; min-width: 0; background: none; border: 0; }
+.ml-add { width: 100%; border: 2px dashed color-mix(in srgb, var(--accent-1) 55%, transparent); background: color-mix(in srgb, var(--accent-1) 9%, transparent); }
+.ml-flag, .ml-plus { flex: none; width: 52px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 16px; background: var(--bg-elevated); line-height: 1; }
+.ml-plus { font-size: 1.6rem; font-weight: 700; color: var(--on-accent, #fff); background: linear-gradient(135deg, var(--accent-1), var(--accent-2)); }
+.ml-info { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.ml-info b { font-size: 1.08rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ml-info small { font-size: .84rem; line-height: 1.35; color: var(--text-dim); }
+.ml-edit { flex: none; width: 54px; font-size: 1.1rem; cursor: pointer; background: none; border: 0; border-left: 1px solid var(--border); }
+.ml-edit:hover { background: var(--bg-elevated); }
+.ml-more { margin-top: 12px; font-size: .88rem; line-height: 1.5; color: var(--text-dim); }
+.ml-more button { padding: 6px 2px; font: inherit; font-weight: 700; color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; cursor: pointer; }
+.ml-edit-cur { margin-top: 10px; padding: 9px 16px; font: inherit; font-size: .9rem; font-weight: 600; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+.ml-edit-cur.hidden { display: none; }
+.ml-edit-cur:hover { border-color: var(--accent-1); }
+
+/* ── düzenleyici ── */
+.ml-screen .tm-wrap { max-width: 760px; }
+.ml-box { padding: 16px; border-radius: var(--radius-lg); background: var(--bg-surface); border: 1px solid var(--border); }
+.ml-screen input[type="text"], .ml-screen textarea, .ml-screen select { width: 100%; min-width: 0; min-height: 46px; padding: 10px 12px; font: inherit; font-size: 1rem; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; }
+.ml-screen select option { color: #111; background: #fff; }
+.ml-screen textarea { display: block; min-height: 150px; line-height: 1.6; resize: vertical; margin-bottom: 12px; }
+.ml-screen :is(input, textarea, select)::placeholder { color: var(--text-muted); }
+.ml-screen :is(input, textarea, select, button):focus-visible { outline: 2px solid var(--accent-1); outline-offset: 1px; }
+.ml-fields { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; }
+.ml-fields label { min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: .86rem; font-weight: 600; color: var(--text-dim); }
+.ml-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 5px; margin-bottom: 14px; border-radius: 14px; background: var(--bg-card); }
+.ml-tab { min-width: 0; min-height: 44px; padding: 8px 4px; font: inherit; font-size: .92rem; font-weight: 700; color: var(--text-dim); background: none; border: 0; border-radius: 10px; cursor: pointer; }
+.ml-tab[aria-selected="true"] { color: var(--on-accent, #fff); background: linear-gradient(135deg, var(--accent-1), var(--accent-2)); }
+.ml-drop { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 26px 16px; text-align: center; border: 2px dashed var(--border); border-radius: 14px; cursor: pointer; transition: var(--transition); }
+.ml-drop:hover, .ml-drop.over, .ml-drop:focus-within { border-color: var(--accent-1); background: color-mix(in srgb, var(--accent-1) 8%, transparent); }
+.ml-drop.busy { opacity: .5; pointer-events: none; }
+.ml-drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.ml-drop-ic { font-size: 2rem; }
+.ml-drop b { color: var(--text-primary); }
+.ml-drop small, .ml-hint, .ml-empty { font-size: .88rem; line-height: 1.5; color: var(--text-dim); }
+.ml-one { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; }
+.ml-one + .ml-hint { margin-top: 10px; }
+.ml-empty { text-align: center; padding: 10px 6px; }
+.ml-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.ml-chip { min-height: 38px; padding: 6px 14px; font: inherit; font-size: .88rem; font-weight: 700; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+.ml-chip[aria-pressed="true"] { border-color: var(--accent-1); box-shadow: inset 0 0 0 1px var(--accent-1); }
+.ml-map { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-bottom: 12px; font-size: .84rem; font-weight: 600; color: var(--text-dim); }
+.ml-map span { flex: 1 1 200px; min-width: 0; }
+.ml-map .btn-secondary { flex: 1 1 100%; min-height: 42px; }
+.ml-warn { padding: 12px 14px; margin-bottom: 12px; font-size: .92rem; line-height: 1.5; color: var(--text-primary); background: color-mix(in srgb, #f59e0b 16%, transparent); border: 1px solid color-mix(in srgb, #f59e0b 45%, transparent); border-radius: 12px; }
+.ml-rows { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ml-row { position: relative; display: grid; grid-template-columns: 30px 1fr 1fr 40px; gap: 8px; align-items: center; content-visibility: auto; contain-intrinsic-size: auto 46px; }
+.ml-no { font-size: .8rem; text-align: center; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.ml-row input[type="checkbox"] { justify-self: center; width: 20px; height: 20px; accent-color: var(--accent-1); }
+.ml-row [data-ml="rm"] { width: 40px; height: 44px; font-size: .95rem; color: var(--text-muted); background: none; border: 0; border-radius: 10px; cursor: pointer; }
+.ml-row [data-ml="rm"]:hover { color: #ef4444; background: color-mix(in srgb, #ef4444 14%, transparent); }
+.ml-row.miss input[type="text"]:placeholder-shown { border-color: #f59e0b; }
+.ml-row.dup input[type="text"], .ml-row.off input[type="text"] { opacity: .5; }
+.ml-tag { grid-column: 2 / -1; margin-top: -4px; font-size: .78rem; font-style: normal; font-weight: 700; color: var(--text-dim); }
+.ml-del { align-self: center; padding: 10px 16px; font: inherit; font-size: .9rem; font-weight: 600; color: var(--text-dim); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* sticky değil fixed: body kendi kaydırma alanı olduğu için sticky tutmuyor */
+.ml-screen .tm-wrap { padding-bottom: 90px; }
+.ml-save { position: fixed; left: 50%; transform: translateX(-50%); width: min(760px, calc(100% - 20px)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 18px; font-size: .92rem; color: var(--text-dim); background: color-mix(in srgb, var(--accent-1) 14%, var(--ds-solid, var(--bg-base))); border: 1px solid var(--border-hover); border-radius: 18px; box-shadow: var(--shadow-md); }
+.ml-save b { font-size: 1.1rem; color: var(--text-primary); }
+.ml-save .btn-primary { flex: 0 0 auto; width: auto; min-height: 46px; padding: 10px 26px; }
+.ml-save .btn-primary:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+@media (max-width: 520px) {
+    .ml-box { padding: 12px; }
+    .ml-fields { grid-template-columns: 1fr; gap: 12px; }
+    .ml-one { grid-template-columns: 1fr 1fr; }
+    .ml-one .btn-primary { grid-column: 1 / -1; min-height: 46px; }
+    .ml-row { grid-template-columns: 22px 1fr 1fr 34px; gap: 6px; }
+    .ml-row [data-ml="rm"] { width: 34px; }
+    .ml-screen .ml-row input[type="text"] { padding: 10px 8px; }
+    .ml-tab { font-size: .84rem; }
+}
+
+/* Kısa bilgi yazısı tek satıra sığıyorsa bölünmesin */
+.ld-toast { width: max-content; }
+
+/* ── "Uygulamayı Kur" şeridi (js/app/install.js) ── */
+.install-strip { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 6px 10px 14px; margin-bottom: 26px; border-radius: var(--radius-lg); background: var(--bg-card); border: 1px solid var(--border); }
+.install-strip.hidden { display: none; }
+.install-strip img { flex: none; border-radius: 11px; }
+.install-strip div { flex: 1; min-width: 0; text-align: left; }
+.install-strip b { display: block; font-size: .98rem; color: var(--text-primary); }
+.install-strip small { display: block; font-size: .82rem; line-height: 1.35; color: var(--text-dim); }
+.install-strip .btn-primary { flex: 0 0 auto; width: auto; min-height: 44px; padding: 8px 20px; }
+.install-strip [data-install="hide"] { flex: none; width: 40px; height: 44px; font-size: .95rem; color: var(--text-dim); background: none; border: 0; cursor: pointer; }
+#languageScreen .install-strip { width: calc(100% - 32px); max-width: 1208px; margin-bottom: 6px; }
+@media (max-width: 520px) { #languageScreen .install-strip { width: calc(100% - 20px); } }
+@media (max-width: 360px) { .install-strip small { display: none; } .install-strip { gap: 8px; padding-left: 10px; } .install-strip .btn-primary { padding: 8px 14px; } }

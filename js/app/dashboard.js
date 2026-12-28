@@ -88,6 +88,7 @@ function showScreen(id) {
     // Dil seçim ekranı açılınca kelime sayılarını güncelle
     if (id === 'languageScreen') {
         fetchAndShowLangCounts();
+        if (typeof MyLists !== 'undefined') { MyLists.renderHome(); setTimeout(() => MyLists.maybeWelcome(), 400); }
     }
 }
 
@@ -118,6 +119,7 @@ async function fetchAndShowLangCounts() {
 //   #langGrid    → kelime dilleri
 // TÖMER ve Derslerim yalnızca içeriği açık olan hesapta (yerel klasör ya da hesaba özel bulut) görünür.
 const MODULE_INFO = {
+    futbol:    { desc: 'Futbol terimleri · Kart, test, yazı ve yarış', tag: 'Kişisel' },
     tomer:     { desc: 'Kelime · Gramer · Testler · Dinleme', tag: 'Kişisel' },
     dersler:   { desc: 'Ders notları · normal ve klasik sorular', tag: 'Kişisel' },
     listening: { desc: 'İspanyolca · Portekizce · Kolay, Orta, Zor metinler', tag: 'Yeni' },
@@ -170,7 +172,7 @@ function renderLanguageCards() {
         tomer: typeof TomerModule !== 'undefined' && TomerModule.isAvailable(),
         dersler: typeof DerslerModule !== 'undefined' && DerslerModule.isAvailable(),
     };
-    const visible = LANGUAGES.filter(l => !l.hidden && ready[l.code] !== false);
+    const visible = LANGUAGES.filter(l => !l.hidden && ready[l.code] !== false && (!l.ownerOnly || AuthManager.isOwner()));
     const mods = visible.filter(l => l.module);
     modules.innerHTML = mods.map(langCard).join('');
     modules.dataset.count = String(mods.length);
@@ -190,12 +192,13 @@ function renderLanguageCards() {
 
 async function selectLanguage(code) {
     const lang = LANGUAGE_BY_CODE[code];
-    if (!lang || lang.soon) return;
+    if (!lang || lang.soon || (lang.ownerOnly && !AuthManager.isOwner())) return false;
     state.lang = code;
     document.body.classList.remove(...LANGUAGES.filter(l => l.theme).map(l => `theme-${l.theme}`));
     if (lang.theme) document.body.classList.add(`theme-${lang.theme}`);
     await loadLanguageData(lang.key);
     renderDashboard();
+    return true;
 }
 
 renderLanguageCards();
@@ -325,6 +328,8 @@ function renderDashboard() {
         const sub = (LANGUAGE_BY_CODE[state.lang] || LANGUAGE_BY_CODE.en).sub;
         dashLogoSub.textContent = `${sub} · ${totalGrp} Grup · ${totalWords} Kelime`;
     }
+
+    document.getElementById('btnEditList')?.classList.toggle('hidden', !LANGUAGE_BY_CODE[state.lang]?.userList);
 
     const modulesSection = document.querySelector('.modules-section');
     if (modulesSection) modulesSection.style.display = '';

@@ -216,5 +216,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Adresteki ekran açılır (#/football/groups/3); oturum yoksa girişten sonra oraya gidilir.
     const session = await AuthManager.ready;
     if (session) { updateUserUI(session); if (typeof authUpdateVerifyBanner === 'function') authUpdateVerifyBanner(session); }
+    renderLanguageCards();   // yalnızca sahibine görünen kartlar oturum belli olunca çizilir
     Router.start(session);
 });

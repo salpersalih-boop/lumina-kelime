@@ -44,8 +44,13 @@ const PROGRESS_BASE_KEYS = {
     tomerb1: 'lumina_progress_tomerb1',
     tomerb2: 'lumina_progress_tomerb2',
     dersgr: 'lumina_progress_dersgr',
-    futbol: 'lumina_progress_futbol'
+    futbol: 'lumina_progress_futbol',
+    liste1: 'lumina_progress_liste1',
+    liste2: 'lumina_progress_liste2'
 };
+
+// Kişisel bölümleri (TÖMER, Derslerim, Futbol) gören tek hesap
+const OWNER_EMAIL = 'salpersalih@gmail.com';
 
 const AuthManager = (() => {
     const GUEST_FLAG = 'lumina_guest';
@@ -339,6 +344,8 @@ const AuthManager = (() => {
                 const snap = await db.collection('users').doc(uid).collection('progress').get();
                 await Promise.all(snap.docs.map(d => d.ref.delete()));
             } catch (e) { cloudLeft = true; console.warn('İlerleme silinemedi:', e.code || e); }
+            try { if (typeof MyLists !== 'undefined') await MyLists.clearCloud(uid); }
+            catch (e) { cloudLeft = true; console.warn('Listeler silinemedi:', e.code || e); }
             try { await db.collection('users').doc(uid).delete(); }
             catch (e) { cloudLeft = true; console.warn('Profil silinemedi:', e.code || e); }
         }
@@ -377,6 +384,7 @@ const AuthManager = (() => {
         isConfigured: () => configured,
         getSession: () => session,
         isLoggedIn: () => session !== null,
+        isOwner() { const s = AuthManager.getSession(); return !!(s && !s.guest && (s.email || '').toLowerCase() === OWNER_EMAIL); },
         onChange: fn => changeListeners.push(fn),
         getDb: () => db,
         signUp, signIn, signInWithGoogle, sendPasswordReset,
@@ -437,6 +445,7 @@ const SyncManager = (() => {
     // Girişten sonra: sunucudaki ile yereli karşılaştır, yeni olan kazanır
     async function pullAll(session) {
         if (!session || session.guest) return;
+        if (typeof MyLists !== 'undefined') { await MyLists.start(session.uid); }   // önce kendi listeleri, sonra ilerleme
         let changedLocal = false;
         for (const lang of Object.keys(PROGRESS_BASE_KEYS)) {
             const ref = docRef(session.uid, lang);
@@ -460,6 +469,7 @@ const SyncManager = (() => {
                 schedulePush(lang);
             }
         }
+        if (typeof MyLists !== 'undefined') MyLists.maybeWelcome(session.uid);   // yeni kullanıcı mı, artık belli
         if (changedLocal && document.getElementById('dashboard')?.classList.contains('active')
             && typeof renderDashboard === 'function') {
             renderDashboard();

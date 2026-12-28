@@ -177,7 +177,8 @@ const CSV_DIR = './data/';
 //   soon  : true ise kart "Yakında" olarak görünür ve tıklanmaz
 const LANGUAGES = [
     { code: 'en',     key: 'English',    label: 'İngilizce',  upper: 'İNGİLİZCE',  flag: '🇬🇧', short: 'EN',  tts: 'en-US', theme: '',       csv: 'english.csv',    api: 'words',           parse: parseCsvText,       defaultGroups: 30,  sub: 'Kişisel İngilizce Kelime Sistemi' },
-    { code: 'futbol', key: 'Futbol',     label: 'Futbol',     upper: 'FUTBOL',     flag: '⚽',  short: 'FUT', tts: 'en-US', theme: 'futbol', csv: 'futbol.csv',     api: null,              parse: parseFutbolCsv,     defaultGroups: 5,   sub: 'Futbol Kelimeleri' },
+    // Futbol: dil değil, kişisel çalışma alanı. ownerOnly → yalnızca sahibinin hesabında görünür ve açılır.
+    { code: 'futbol', module: true, ownerOnly: true, key: 'Futbol',     label: 'Futbol',     upper: 'FUTBOL',     flag: '⚽',  short: 'FUT', tts: 'en-US', theme: 'futbol', csv: 'futbol.csv',     api: null,              parse: parseFutbolCsv,     defaultGroups: 5,   sub: 'Futbol Kelimeleri' },
     // TÖMER: kişisel çalışma alanı (js/app/tomer.js). data/tomer/ yoksa "Yakında" görünür.
     { code: 'tomer',  key: 'Tomer',      label: 'TÖMER',      upper: 'TÖMER',      flag: '🇹🇷', short: 'TR',  tts: 'en-US', theme: 'tomer',  csv: null,             api: null,              parse: null,               defaultGroups: 1,   sub: 'TÖMER', module: true },
     // Derslerim: kişiye özel ders çalışma (js/app/dersler.js). Yalnızca yetkili hesapta ve içerik varsa görünür.
