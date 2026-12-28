@@ -173,7 +173,7 @@ function renderTestHubKnown() {
     if (!gp.known || gp.known.length === 0) {
         listEl.innerHTML = '<div class="hub-empty">Henüz bilinen kelime bulunmuyor.</div>';
     } else {
-        listEl.innerHTML = gp.known.map(wordId => {
+        listEl.innerHTML = knownWordIds(gp, wordsInGroup).map(wordId => {
             const wObj = wordsInGroup.find(w => w.id === wordId);
             if (!wObj) return '';
             return `<div class="hub-list-item">
@@ -273,7 +273,7 @@ function renderWriteHubKnown() {
     if (!gp.known || gp.known.length === 0) {
         listEl.innerHTML = '<div class="hub-empty">Henüz bilinen kelime bulunmuyor.</div>';
     } else {
-        listEl.innerHTML = gp.known.map(wordId => {
+        listEl.innerHTML = knownWordIds(gp, wordsInGroup).map(wordId => {
             const wObj = wordsInGroup.find(w => w.id === wordId);
             if (!wObj) return '';
             return `<div class="hub-list-item">
@@ -338,7 +338,7 @@ function startTestMode(isErrorMode = false, useAllWords = false) {
     } else {
         // Bildiklerimden
         if (gp.known && gp.known.length > 0) {
-            pool = [...gp.known];
+            pool = knownWordIds(gp, wordsInGroup);
         }
     }
     
@@ -532,7 +532,7 @@ function startWriteMode(isErrorMode = false, useAllWords = false) {
         pool = wordsInGroup.map(w => w.id);
     } else {
         if (gp.known && gp.known.length > 0) {
-            pool = [...gp.known];
+            pool = knownWordIds(gp, wordsInGroup);
         }
     }
     

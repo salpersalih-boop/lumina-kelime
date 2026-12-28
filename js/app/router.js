@@ -5,7 +5,8 @@
      /                                    dil seçimi (ana sayfa)
      /login                              giriş
      /english                            İngilizce · gruplar
-     /football/groups/3                  Futbol · 3. grup
+     /football/groups/3                  Futbol · 3. grup (yalnızca sahibinin hesabında)
+     /my-lists/1[/groups/2/…]            Listelerim · 1. liste   (/my-lists/new, /my-lists/1/edit)
      /football/groups/3/flashcards       kartlar
      /football/groups/3/test             test (oturum: …/test/session)
      /football/groups/3/write            yazma (oturum: …/write/session)
@@ -45,6 +46,7 @@ const Router = (() => {
         if (tomer) return ['tomer', tomer[1], 'words'];
         const lang = LANGUAGE_BY_CODE[code];
         if (!lang) return [];
+        if (lang.userList) return MyLists.segments(code);
         return [SLUG_OVERRIDES[code] || lang.key.toLowerCase()];
     }
     function codeOfSlug(slug) {
@@ -76,6 +78,8 @@ const Router = (() => {
         if (screenId === 'authScreen') return ['login'];
         if (screenId.startsWith('tomer')) return (typeof TomerModule !== 'undefined' && TomerModule.route(screenId)) || ['tomer'];
         if (screenId.startsWith('dersler')) return (typeof DerslerModule !== 'undefined' && DerslerModule.route(screenId)) || ['courses'];
+
+        if (screenId === 'myListEditScreen') return MyLists.route();
 
         const L = langSegments(state.lang);
         const group = state.currentGroup ? [...L, 'groups', state.currentGroup] : L;
@@ -112,7 +116,7 @@ const Router = (() => {
     }
 
     async function restoreVocab(code, rest) {
-        await selectLanguage(code);                       // → gruplar (dashboard)
+        if (!await selectLanguage(code)) return;           // → gruplar (dashboard); izin yoksa ana sayfada kalır
         if (rest[0] === 'groups') {
             const n = parseInt(rest[1], 10);
             if (!(n >= 1 && n <= activeTotalGroups())) return;
@@ -148,6 +152,11 @@ const Router = (() => {
             if (typeof TomerModule !== 'undefined') await TomerModule.restore(rest);
             return;
         }
+        if (head === 'my-lists') {
+            const list = await MyLists.restore(rest);
+            if (list) await restoreVocab(list, rest.slice(1));
+            return;
+        }
         const code = codeOfSlug(head);
         if (code) await restoreVocab(code, rest);
     }
@@ -158,7 +167,7 @@ const Router = (() => {
         restoring = true;
         try { await apply(parse(path)); }
         catch (e) { console.warn('Adres açılamadı:', path, e); showScreen('languageScreen'); }
-        finally { restoring = false; }
+        finally { restoring = false; if (typeof MyLists !== 'undefined') setTimeout(() => MyLists.maybeWelcome(), 400); }
     }
 
     // Açılış: oturum varsa adresteki ekranı aç, yoksa adresi girişten sonrası için sakla

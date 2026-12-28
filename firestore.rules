@@ -23,6 +23,26 @@ service cloud.firestore {
                               && request.resource.data.json.size() < 900000
                               && request.resource.data.updatedAt is number;
       }
+
+      // Listelerim: kullanıcının kendi kelimeleri. Tek belge, iki liste, TOPLAM 200 kelime.
+      // Sınırı artırmak için buradaki 200 ile js/app/my-lists.js → MAX_WORDS birlikte değişir.
+      match /lists/{docId} {
+        function listOk(l) {
+          return l.keys().hasOnly(['id', 'name', 'lang', 'next', 'at', 'words'])
+              && l.id is string && l.id.size() <= 20
+              && l.name is string && l.name.size() <= 40
+              && l.lang is string && l.lang.size() <= 12
+              && l.words is list;
+        }
+        allow read, delete: if request.auth != null && request.auth.uid == uid;
+        allow create, update: if request.auth != null && request.auth.uid == uid
+                              && docId == 'mine'
+                              && request.resource.data.keys().hasOnly(['l1', 'l2', 'updatedAt'])
+                              && listOk(request.resource.data.l1)
+                              && listOk(request.resource.data.l2)
+                              && request.resource.data.l1.words.size() + request.resource.data.l2.words.size() <= 200
+                              && request.resource.data.updatedAt is number;
+      }
     }
 
     // TÖMER kişisel çalışma içeriği (telifli kitap içeriği): yalnızca sahibinin hesabı okur/yazar.

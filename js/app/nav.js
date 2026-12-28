@@ -15,6 +15,8 @@ const Nav = (() => {
     let ignorePops = 0;    // kendi tetiklediğimiz history.back()/go() sayısı
     let applying = false;  // geçmişten bir ekran uygulanırken yeni kayıt yazılmasın
 
+    let dropTop = null;    // sıradaki ekran geçişinde geçmişten çıkarılacak ekran
+
     const top = () => stack[stack.length - 1];
     // Pencere girdileri adresi değiştirmez; ekran girdileri o ekranın adresini yazar
     const urlOf = entry => entry.startsWith('modal:') || typeof Router === 'undefined' ? undefined : Router.urlFor(entry);
@@ -60,6 +62,15 @@ const Nav = (() => {
                 return false;
             }
         }
+
+        // Biten form (ör. kaydedilen liste düzenleyicisi) geçmişte kalmaz: yerine yeni ekran yazılır
+        if (dropTop === top() && stack.lastIndexOf(id) === -1) {
+            dropTop = null;
+            stack[stack.length - 1] = id;
+            write('replaceState', id);
+            return false;
+        }
+        dropTop = null;
 
         // Uygulama içi "geri" tuşu: hedef ekran zaten geçmişte → oraya geri dön
         const earlier = stack.lastIndexOf(id);
@@ -111,6 +122,7 @@ const Nav = (() => {
             case 'typingRaceScreen': case 'quickQuizScreen': case 'speedMatchScreen': openRaceHub(); break;
             case 'matchScreen':    startMatch(); break;
             default:
+                if (typeof MyLists !== 'undefined' && MyLists.refresh(id)) break;
                 if (typeof TomerModule !== 'undefined' && TomerModule.refresh(id)) break;
                 if (typeof DerslerModule !== 'undefined' && DerslerModule.refresh(id)) break;
                 showScreen(id);
@@ -166,5 +178,5 @@ const Nav = (() => {
     if (supported && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
     if (supported) window.addEventListener('popstate', onPopState);
 
-    return { recordScreen, recordModalOpen, recordModalClose };
+    return { dropCurrent: () => { dropTop = top() || null; }, has: id => stack.includes(id), recordScreen, recordModalOpen, recordModalClose };
 })();

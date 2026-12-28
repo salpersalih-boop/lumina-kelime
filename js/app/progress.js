@@ -42,6 +42,8 @@ function loadProgress() {
         const lang = LANGUAGE_BY_CODE[state.lang];
         if (lang && lang.wordsVersion && p.wv !== lang.wordsVersion) return buildEmptyProgress();
         if (!p.timeLogs) p.timeLogs = [];
+        // Kendi listeleri: kelime eklenip silindiyse ilerleme yeni sıraya taşınır (js/app/my-lists.js)
+        if (lang && lang.userList) return MyLists.remap(state.lang, p) || buildEmptyProgress();
         return p;
     } catch {
         return buildEmptyProgress();
@@ -60,6 +62,7 @@ function buildEmptyProgress() {
 
 function saveProgress(progress) {
     const key = activeLSKey();
+    if (LANGUAGE_BY_CODE[state.lang]?.userList) MyLists.stampProgress(state.lang, progress);
     localStorage.setItem(key, JSON.stringify(progress));
     SyncManager.touch(key);
     SyncManager.schedulePush(state.lang);
@@ -70,6 +73,11 @@ function resetActiveProgress() {
     localStorage.removeItem(key);
     localStorage.removeItem('lumina_ts_' + key);
     SyncManager.remove(state.lang);
+}
+
+// Kartlar "biliyorum" kelimesini gruptaki SIRASIYLA (0, 1, 2 …) kaydeder; test ve yazı ise kelime KİMLİĞİ ister
+function knownWordIds(gp, wordsInGroup) {
+    return (gp.known || []).map(i => wordsInGroup[i]?.id).filter(id => id !== undefined);
 }
 
 function getGroupProgress(progress, groupNum) {
