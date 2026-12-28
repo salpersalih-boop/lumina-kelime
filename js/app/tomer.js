@@ -3,7 +3,8 @@
    İçerik iki yerden okunur:
    1) data/tomer/ (yerel; GitHub'a gönderilmez — .gitignore)
    2) Firestore "tomer" koleksiyonu (yalnızca sahibinin hesabı okuyabilir — firestore.rules)
-   İkisi de yoksa TÖMER kartı "Yakında" görünür.
+   Yalnızca sahibin hesabında (js/auth.js → OWNER_EMAIL) görünür; bilgisayardaki yerel klasör de
+   başka hesaplara açılmaz.
    Akış: TÖMER → seviye (A1–B2) → Kelime | Gramer | Testler | Dinleme
    Dinleme: tomer-listening/listening/ (ayrı sayfa, GitHub'da; içeriği olan seviyelerde kart çıkar)
    Gramer: konu → özet/notlar → test → sonuç; analiz, akıllı geri bildirim, grafikler.
@@ -42,7 +43,7 @@ const TomerModule = (() => {
     function cloudCol() {
         const s = AuthManager.getSession();
         const db = AuthManager.getDb();
-        return s && !s.guest && db ? db.collection('tomer') : null;
+        return s && AuthManager.isOwner() && db ? db.collection('tomer') : null;
     }
     async function cloudGet(id) {
         const col = cloudCol();
@@ -54,6 +55,10 @@ const TomerModule = (() => {
 
     async function checkAvailability() {
         const valid = ix => ix && Array.isArray(ix.levels) && ix.levels.some(l => l.available);
+        if (!AuthManager.isOwner()) {            // başka hiçbir hesap bu bölümü görmez
+            index = null; source = null; level = null; grammar = null; topicId = null; test = null;
+            return (available = false);
+        }
         // 1) yerel klasör
         try {
             const r = await fetch(BASE + 'index.json', { cache: 'no-store' });
@@ -904,8 +909,11 @@ const TomerModule = (() => {
 // İçerik var mı? (yerel klasör ya da hesaba özel bulut) Varsa TÖMER kartını aktif et.
 // Oturum değişince (giriş/çıkış) yeniden kontrol edilir.
 function tomerRefreshCard() {
-    TomerModule.checkAvailability().then(() => {
+    TomerModule.checkAvailability().then(ok => {
         renderLanguageCards();
+        // Hesap değişti: açık kalan TÖMER ekranından (kelime grupları dahil) çık
+        const scr = document.querySelector('.screen.active')?.id;
+        if (!ok && AuthManager.getSession() && scr && scr !== 'authScreen' && (scr.startsWith('tomer') || LANGUAGE_BY_CODE[state.lang]?.theme === 'tomer' && scr !== 'languageScreen' && !scr.startsWith('dersler') && scr !== 'myListEditScreen')) showScreen('languageScreen');
         if (document.getElementById('languageScreen')?.classList.contains('active')) fetchAndShowLangCounts();
     }).catch(() => {});
 }

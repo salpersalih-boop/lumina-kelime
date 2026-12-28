@@ -1,0 +1,100 @@
+/* ============================================================
+   LUMINA — ANA SAYFA (sade düzen). style.css, designs.css ve my-lists.css'ten SONRA yüklenir.
+   (#languageScreen iki kez yazılı: tasarımların kendi kart kurallarından baskın gelsin diye.)
+   Kural: sayfada tek vurgu başlıktaki "Liste ekle" düğmesidir; diğer her şey aynı sakin kutu.
+   Çalışma alanları ve diller: simge + ad (dilde kelime sayısı). İlk bakışta 8 dil (dashboard.js → HOME_LANGS).
+============================================================ */
+#languageScreen.screen { justify-content: flex-start !important; padding-top: clamp(18px, 5vh, 52px) !important; }
+#languageScreen .lang-section { max-width: 1000px; }
+#languageScreen .lang-section + .lang-section { margin-top: 30px; }
+#languageScreen .lang-section-title { margin-bottom: 12px; font-size: .95rem; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--text-dim); }
+#languageScreen .lang-section-title::after, body.ds-karma #languageScreen .lang-section-title::before { content: none; }
+
+/* ── başlık ── */
+.home-head { width: 100%; max-width: 1000px; margin: 0 auto 26px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#languageScreen .home-head .logo-title { margin: 0; font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; white-space: nowrap; }
+#languageScreen .install-strip { flex: none; width: auto; max-width: none; margin: 0; padding: 0 2px 0 0; gap: 0; border-radius: 999px; }
+#languageScreen .install-strip button { min-height: 42px; font: inherit; font-size: .88rem; font-weight: 600; color: var(--text-primary); background: none; border: 0; cursor: pointer; }
+#languageScreen .install-strip [data-install="run"] { padding: 6px 2px 6px 14px; }
+#languageScreen .install-strip [data-install="hide"] { width: 36px; font-size: .8rem; color: var(--text-dim); }
+
+.home-actions { display: flex; align-items: center; gap: 10px; }
+.home-add { min-height: 44px; padding: 8px 18px; font: inherit; font-size: .92rem; font-weight: 700; white-space: nowrap; color: var(--on-accent, #fff); background: var(--ds-fill, linear-gradient(135deg, var(--accent-1), var(--accent-2))); border: 0; border-radius: 999px; cursor: pointer; }
+.home-add:hover { filter: brightness(1.08); }
+.home-add:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+.home-add.hidden { display: none; }
+#languageScreen .install-strip [data-install="run"] { white-space: nowrap; }
+
+/* ── Listelerim (liste yokken görünmez) ── */
+#myLists:empty { display: none; }
+#languageScreen #myLists:empty + .lang-section { margin-top: 0; }
+#languageScreen .ml-grid { gap: 12px; }
+#languageScreen .ml-top { margin-bottom: 12px; }
+#languageScreen .ml-top .lang-section-title { margin: 0; }
+#languageScreen :is(.ml-card, .ml-add) { border-radius: 16px; }
+#languageScreen :is(.ml-open, .ml-add) { padding: 12px 14px; gap: 12px; }
+#languageScreen :is(.ml-flag, .ml-plus) { width: 42px; height: 42px; border-radius: 12px; }
+#languageScreen .ml-info b { font-size: 1rem; }
+
+/* ── çalışma alanları + diller: aynı kutu ── */
+#languageScreen #langModules, #languageScreen #langGrid { display: grid; width: 100%; max-width: none; margin: 0; padding: 0; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#languageScreen#languageScreen .lang-btn[class] {
+    font-family: inherit; width: 100%; max-width: none; min-height: 66px; padding: 10px 12px; gap: 12px;
+    flex-direction: row; align-items: center; justify-content: flex-start; text-align: left;
+    color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; box-shadow: none; transition: border-color .15s, background .15s;
+}
+#languageScreen#languageScreen .lang-btn[class]::before { content: none; }
+#languageScreen#languageScreen .lang-btn[class]:hover { transform: none; border-color: var(--accent-1); box-shadow: none; background: color-mix(in srgb, var(--accent-1) 9%, var(--bg-card)); }
+#languageScreen#languageScreen .lang-btn[class]:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+#languageScreen#languageScreen .lang-btn[class] .lang-icon-wrap { flex: none; width: 42px; height: 42px; border: 0; border-radius: 12px; background: var(--bg-elevated); box-shadow: none; transform: none; }
+#languageScreen#languageScreen .lang-btn[class] .flag-emoji { font-size: 1.4rem; filter: none; }
+#languageScreen#languageScreen .lang-btn .flag-code, #languageScreen .ml-flag .flag-code { display: none; }
+html.no-flag-emoji #languageScreen#languageScreen :is(.lang-icon-wrap, .ml-flag):has(.is-flag) .flag-code { display: block; margin: 0; font-size: .9rem; font-weight: 700; letter-spacing: .02em; color: var(--text-primary) !important; }
+#languageScreen#languageScreen .lang-btn[class] .lang-info { flex: 1; min-width: 0; align-items: flex-start; text-align: left; }
+#languageScreen#languageScreen .lang-btn[class] .lang-info h3 { max-width: 100%; margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.3; letter-spacing: 0; color: var(--text-primary) !important; background: none; -webkit-text-fill-color: currentColor; overflow-wrap: break-word; }
+#languageScreen#languageScreen .lang-btn[class] .lang-info p { margin: 0; font-size: .8rem; line-height: 1.35; color: var(--text-dim) !important; }
+#languageScreen#languageScreen .module-btn .lang-info p, #languageScreen#languageScreen .module-tag, #languageScreen#languageScreen .module-go { display: none; }
+
+.lang-more { display: block; min-height: 44px; margin: 14px auto 0; padding: 8px 22px; font: inherit; font-size: .92rem; font-weight: 600; color: var(--text-primary); background: none; border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+.lang-more:hover { border-color: var(--accent-1); }
+.lang-more.hidden { display: none; }
+
+@media (max-width: 900px) {
+    #languageScreen#languageScreen .lang-btn[class] { padding: 9px; gap: 9px; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-icon-wrap { width: 36px; height: 36px; border-radius: 10px; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-info h3 { font-size: .94rem; }
+}
+@media (max-width: 760px) {
+    #languageScreen #langModules, #languageScreen #langGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    #languageScreen#languageScreen .lang-btn[class] { padding: 9px; gap: 9px; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-icon-wrap { width: 36px; height: 36px; border-radius: 10px; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-info h3 { font-size: .94rem; }
+    #languageScreen .lang-section + .lang-section { margin-top: 26px; }
+    .home-head { padding: 0 10px; margin-bottom: 20px; }
+}
+@media (max-width: 520px) {
+    .home-head { flex-direction: column; align-items: stretch; gap: 14px; }
+    .home-add, #languageScreen .install-strip { flex: 1 1 auto; }
+    #languageScreen .install-strip { justify-content: center; }
+}
+@media (max-width: 360px) {
+    #languageScreen#languageScreen .lang-btn[class] .lang-icon-wrap { width: 30px; height: 30px; border-radius: 9px; }
+    #languageScreen#languageScreen .lang-btn[class] .flag-emoji { font-size: 1.15rem; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-info h3 { font-size: .8rem; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-info p { font-size: .74rem; }
+    #languageScreen#languageScreen .lang-btn[class] { gap: 8px; padding: 8px; }
+    #languageScreen .install-strip button { font-size: .8rem; }
+    #languageScreen .install-strip [data-install="hide"] { width: 28px; }
+}
+@media (max-width: 335px) {
+    #languageScreen#languageScreen .lang-btn[class] { gap: 6px; padding: 7px 5px; }
+    #languageScreen#languageScreen .lang-btn[class] .lang-icon-wrap { width: 27px; height: 27px; }
+    #languageScreen #langModules, #languageScreen #langGrid { gap: 7px; }
+}
+@media (max-width: 375px) {
+    .home-actions { gap: 7px; }
+    .home-add { padding: 8px 10px; font-size: .84rem; }
+    #languageScreen .install-strip button { font-size: .8rem; }
+    #languageScreen .install-strip [data-install="run"] { padding: 6px 0 6px 9px; }
+    #languageScreen .install-strip [data-install="hide"] { width: 26px; padding: 0; }
+}

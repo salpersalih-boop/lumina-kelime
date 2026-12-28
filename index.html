@@ -38,11 +38,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=60" />
-  <link rel="stylesheet" href="css/designs.css?v=60" />
-  <link rel="stylesheet" href="css/anim.css?v=60" />
-  <link rel="stylesheet" href="css/phone.css?v=60" />
-  <link rel="stylesheet" href="css/my-lists.css?v=60" />
+  <link rel="stylesheet" href="css/style.css?v=64" />
+  <link rel="stylesheet" href="css/designs.css?v=64" />
+  <link rel="stylesheet" href="css/anim.css?v=64" />
+  <link rel="stylesheet" href="css/phone.css?v=64" />
+  <link rel="stylesheet" href="css/my-lists.css?v=64" />
+  <link rel="stylesheet" href="css/home.css?v=64" />
 </head>
 
 <body>
@@ -343,15 +344,16 @@
 
   <!-- ══════════════ LANGUAGE SCREEN ══════════════ -->
   <div id="languageScreen" class="screen" style="justify-content: center; align-items: center; min-height: 100dvh; padding: 24px 16px;">
-    <div style="text-align: center; margin-bottom: 2rem; max-width: 100%;">
-      <h1 class="logo-title" style="font-size: clamp(1.8rem, 6vw, 4rem); margin-bottom: 1rem;">Lumina</h1>
-      <p class="logo-sub" style="font-size: clamp(0.85rem, 2.5vw, 1.1rem); color: var(--text-muted);"><span class="sub-en">Choose Your Journey / </span>Yolculuğunu Seç</p>
-    </div>
-    <div class="lang-section install-strip hidden" id="installStrip">
-      <img src="img/icon-192.png" width="44" height="44" alt="" />
-      <div><b>Uygulamayı Kur</b><small>Lumina ana ekranından tek dokunuşla açılsın</small></div>
-      <button type="button" class="btn-primary" data-install="run">Kur</button>
-      <button type="button" data-install="hide" aria-label="Bu öneriyi gizle" title="Gizle">✕</button>
+    <!-- Görünüm: css/home.css -->
+    <div class="home-head">
+      <h1 class="logo-title">Lumina</h1>
+      <div class="home-actions">
+      <div class="install-strip hidden" id="installStrip">
+        <button type="button" data-install="run">📲 Uygulamayı Kur</button>
+        <button type="button" data-install="hide" aria-label="Bu öneriyi gizle" title="Gizle">✕</button>
+      </div>
+      <button type="button" class="home-add" id="btnAddList" data-ml="new"><span aria-hidden="true">＋</span> Liste ekle</button>
+      </div>
     </div>
     <!-- Kartlar js/app/dashboard.js → renderLanguageCards() ile LANGUAGES listesinden üretilir -->
     <!-- Kullanıcının kendi listeleri: js/app/my-lists.js -->
@@ -361,8 +363,9 @@
       <div id="langModules"></div>
     </section>
     <section class="lang-section" aria-labelledby="langGridTitle">
-      <h2 class="lang-section-title" id="langGridTitle">Kelime · Diller</h2>
+      <h2 class="lang-section-title" id="langGridTitle">Diller</h2>
       <div id="langGrid"></div>
+      <button type="button" class="lang-more hidden" id="btnAllLangs" aria-controls="langGrid" aria-expanded="false"></button>
     </section>
     <footer class="legal-footer">
       <a href="legal/kvkk.html" data-legal="kvkk">KVKK Aydınlatma Metni</a> · <a href="legal/terms.html" data-legal="terms">Kullanım Koşulları ve Gizlilik</a>
@@ -1445,32 +1448,32 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="js/firebase-config.js"></script>
-  <script src="js/utils.js?v=60"></script>
-  <script src="js/auth.js?v=60"></script>
+  <script src="js/utils.js?v=64"></script>
+  <script src="js/auth.js?v=64"></script>
   <!-- Uygulama (sıra önemli: aynı global kapsamı paylaşırlar) -->
-  <script src="js/app/dialog.js?v=60"></script>
-  <script src="js/app/install.js?v=60"></script>
-  <script src="js/app/nav.js?v=60"></script>
-  <script src="js/app/state.js?v=60"></script>
-  <script src="js/app/data.js?v=60"></script>
-  <script src="js/app/progress.js?v=60"></script>
-  <script src="js/app/dashboard.js?v=60"></script>
-  <script src="js/app/study.js?v=60"></script>
-  <script src="js/app/lab.js?v=60"></script>
-  <script src="js/app/match.js?v=60"></script>
-  <script src="js/app/ui.js?v=60"></script>
-  <script src="js/app/theme.js?v=60"></script>
-  <script src="js/app/tomer-exam.js?v=60"></script>
-  <script src="js/app/tomer-order.js?v=60"></script>
-  <script src="js/app/tomer.js?v=60"></script>
-  <script src="js/app/dersler.js?v=60"></script>
-  <script src="js/app/router.js?v=60"></script>
-  <script src="js/app/list-import.js?v=60"></script>
-  <script src="js/app/my-lists.js?v=60"></script>
-  <script src="js/app/main.js?v=60"></script>
-  <script src="js/app/test-write.js?v=60"></script>
-  <script src="js/app/race.js?v=60"></script>
-  <script src="js/app/account.js?v=60"></script>
+  <script src="js/app/dialog.js?v=64"></script>
+  <script src="js/app/install.js?v=64"></script>
+  <script src="js/app/nav.js?v=64"></script>
+  <script src="js/app/state.js?v=64"></script>
+  <script src="js/app/data.js?v=64"></script>
+  <script src="js/app/progress.js?v=64"></script>
+  <script src="js/app/dashboard.js?v=64"></script>
+  <script src="js/app/study.js?v=64"></script>
+  <script src="js/app/lab.js?v=64"></script>
+  <script src="js/app/match.js?v=64"></script>
+  <script src="js/app/ui.js?v=64"></script>
+  <script src="js/app/theme.js?v=64"></script>
+  <script src="js/app/tomer-exam.js?v=64"></script>
+  <script src="js/app/tomer-order.js?v=64"></script>
+  <script src="js/app/tomer.js?v=64"></script>
+  <script src="js/app/dersler.js?v=64"></script>
+  <script src="js/app/router.js?v=64"></script>
+  <script src="js/app/list-import.js?v=64"></script>
+  <script src="js/app/my-lists.js?v=64"></script>
+  <script src="js/app/main.js?v=64"></script>
+  <script src="js/app/test-write.js?v=64"></script>
+  <script src="js/app/race.js?v=64"></script>
+  <script src="js/app/account.js?v=64"></script>
 </body>
 
 </html>

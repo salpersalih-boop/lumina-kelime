@@ -142,6 +142,7 @@ const Router = (() => {
             return;
         }
         if (head === 'tomer') {
+            if (!AuthManager.isOwner()) return;           // yalnızca sahibinin hesabında
             if (rest[1] === 'listening') return openListening('index.html', [rest[0]]);
             if (rest[1] === 'words') {
                 if (typeof TomerModule !== 'undefined') await TomerModule.restore([rest[0]]);

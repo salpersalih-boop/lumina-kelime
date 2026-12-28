@@ -180,7 +180,7 @@ const LANGUAGES = [
     // Futbol: dil değil, kişisel çalışma alanı. ownerOnly → yalnızca sahibinin hesabında görünür ve açılır.
     { code: 'futbol', module: true, ownerOnly: true, key: 'Futbol',     label: 'Futbol',     upper: 'FUTBOL',     flag: '⚽',  short: 'FUT', tts: 'en-US', theme: 'futbol', csv: 'futbol.csv',     api: null,              parse: parseFutbolCsv,     defaultGroups: 5,   sub: 'Futbol Kelimeleri' },
     // TÖMER: kişisel çalışma alanı (js/app/tomer.js). data/tomer/ yoksa "Yakında" görünür.
-    { code: 'tomer',  key: 'Tomer',      label: 'TÖMER',      upper: 'TÖMER',      flag: '🇹🇷', short: 'TR',  tts: 'en-US', theme: 'tomer',  csv: null,             api: null,              parse: null,               defaultGroups: 1,   sub: 'TÖMER', module: true },
+    { code: 'tomer', ownerOnly: true, key: 'Tomer',      label: 'TÖMER',      upper: 'TÖMER',      flag: '🇹🇷', short: 'TR',  tts: 'en-US', theme: 'tomer',  csv: null,             api: null,              parse: null,               defaultGroups: 1,   sub: 'TÖMER', module: true },
     // Derslerim: kişiye özel ders çalışma (js/app/dersler.js). Yalnızca yetkili hesapta ve içerik varsa görünür.
     { code: 'dersler', key: 'Dersler',   label: 'Derslerim',  upper: 'DERSLERİM',  flag: '🎓', short: 'DRS', tts: 'tr-TR', theme: 'dersler', csv: null,            api: null,              parse: null,               defaultGroups: 1,   sub: 'Derslerim', module: true, ownerOnly: true },
     { code: 'listening', key: 'Listening', label: 'Dinleyerek Öğren', upper: 'DİNLEYEREK ÖĞREN', flag: '🎧', short: 'DİN', tts: 'es-ES', theme: '', csv: null,       api: null,              parse: null,               defaultGroups: 1,   sub: 'Dinleyerek Öğren', module: true, link: true },
@@ -216,7 +216,7 @@ const LANGUAGES = [
 ];
 // TÖMER seviyelerinin kelime kartları (dil ekranında görünmez, TÖMER → seviye → Kelime ile açılır)
 ['a1', 'a2', 'b1', 'b2'].forEach(lv => LANGUAGES.push({
-    code: 'tomer' + lv, key: 'Tomer' + lv.toUpperCase(), label: `TÖMER ${lv.toUpperCase()}`, upper: `TÖMER ${lv.toUpperCase()}`,
+    code: 'tomer' + lv, ownerOnly: true, key: 'Tomer' + lv.toUpperCase(), label: `TÖMER ${lv.toUpperCase()}`, upper: `TÖMER ${lv.toUpperCase()}`,
     flag: '🇬🇧', short: lv.toUpperCase(), tts: 'en-US', theme: 'tomer', csv: `tomer/${lv}/words.csv`, api: null,
     parse: parseUnitCsv, defaultGroups: 14, sub: `TÖMER ${lv.toUpperCase()} · Kelimeler`, groupLabel: 'Ünite', hidden: true,
     groupNames: { 13: 'Ünite 13 · Düzensiz Fiiller', 14: 'Ünite 13 · Düzenli Fiiller' },

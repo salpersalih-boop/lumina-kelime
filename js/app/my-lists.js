@@ -184,24 +184,22 @@ const MyLists = (() => {
             <div class="ml-card">
               <button type="button" class="ml-open" data-ml="open" data-slot="${s}">
                 <span class="ml-flag"><span class="flag-emoji${isFlagEmoji(b.flag) ? ' is-flag' : ''}">${b.flag}</span><span class="flag-code">${escapeHtml(b.short)}</span></span>
-                <span class="ml-info"><b>${escapeHtml(l.name)}</b><small>${l.words.length} kelime · ${groups} grup · %${knownPct(s, d)} biliniyor</small></span>
+                <span class="ml-info"><b>${escapeHtml(l.name)}</b><small>${l.words.length} kelime · ${groups} grup${knownPct(s, d) ? ` · %${knownPct(s, d)} biliniyor` : ''}</small></span>
               </button>
               <button type="button" class="ml-edit" data-ml="edit" data-slot="${s}" aria-label="${escapeHtml(l.name)} listesini düzenle" title="Düzenle">✏️</button>
             </div>`;
         }).join('');
         const canAdd = slots.length < MAX_LISTS && left > 0;
-        const add = canAdd ? `
-            <button type="button" class="ml-add" data-ml="new">
-              <span class="ml-plus" aria-hidden="true">＋</span>
-              <span class="ml-info"><b>${slots.length ? 'Yeni liste ekle' : 'Kendi listeni ekle'}</b><small>${slots.length ? `${left} kelimelik yerin var` : 'Excel yükle, yapıştır ya da tek tek yaz'}</small></span>
-            </button>` : '';
+        // Ekleme düğmesi başlıkta, "Uygulamayı Kur"un yanında (index.html → btnAddList)
+        $('btnAddList')?.classList.toggle('hidden', !canAdd);
+        if (!slots.length) { box.innerHTML = ''; return; }        // liste yokken bölüm hiç görünmez
         const more = !canAdd ? (flag('wantmore')
             ? '<p class="ml-more">✅ İsteğini aldık. Sınır artınca burada göreceksin.</p>'
             : `<p class="ml-more">${left > 0 ? `En çok ${MAX_LISTS} liste açılıyor` : `Şimdilik ${MAX_WORDS} kelime`}, yakında artacak. <button type="button" data-ml="want">Daha fazla istiyorum</button></p>`) : '';
         box.innerHTML = `
             <div class="ml-top"><h2 class="lang-section-title" id="myListsTitle">Listelerim</h2>
-              <span class="ml-count"><i style="--p:${Math.min(100, used / MAX_WORDS * 100)}%"></i>${used} / ${MAX_WORDS} kelime</span></div>
-            <div class="ml-grid" data-count="${slots.length + (canAdd ? 1 : 0)}">${cards}${add}</div>${more}
+              ${used ? `<span class="ml-count"><i style="--p:${Math.min(100, used / MAX_WORDS * 100)}%"></i>${used} / ${MAX_WORDS} kelime</span>` : ''}</div>
+            <div class="ml-grid" data-count="${slots.length}">${cards}</div>${more}
             ${syncProblem ? '<p class="ml-more">⚠️ Listelerin şimdilik yalnızca bu cihazda kayıtlı, hesabına gönderilemedi. İnternetini kontrol edip sayfayı yenile.</p>' : ''}`;
     }
 
