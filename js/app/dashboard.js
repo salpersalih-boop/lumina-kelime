@@ -87,6 +87,7 @@ function showScreen(id) {
 
     // Dil seçim ekranı açılınca kelime sayılarını güncelle
     if (id === 'languageScreen') {
+        renderLanguageCards();
         fetchAndShowLangCounts();
         if (typeof MyLists !== 'undefined') { MyLists.renderHome(); setTimeout(() => MyLists.maybeWelcome(), 400); }
     }
@@ -105,7 +106,7 @@ async function fetchAndShowLangCounts() {
             const groups = groupCountFor(words.length);
             if (cfg && words.length > 0) groupCounts[cfg.code] = groups;
             p.textContent = words.length > 0
-                ? `${words.length.toLocaleString('tr-TR')} Kelime • ${groups} Grup`
+                ? `${words.length.toLocaleString('tr-TR')} kelime`
                 : 'Veri yüklenemedi';
         } catch (e) {
             p.textContent = 'Veri yüklenemedi';
@@ -164,6 +165,9 @@ function langCard(l) {
       </button>`;
 }
 
+const HOME_LANGS = 8;       // ana sayfada ilk bakışta görünen dil sayısı
+let showAllLangs = false;
+
 function renderLanguageCards() {
     const grid = document.getElementById('langGrid');
     const modules = document.getElementById('langModules');
@@ -176,7 +180,19 @@ function renderLanguageCards() {
     const mods = visible.filter(l => l.module);
     modules.innerHTML = mods.map(langCard).join('');
     modules.dataset.count = String(mods.length);
-    grid.innerHTML = visible.filter(l => !l.module).map(langCard).join('');
+    const all = visible.filter(l => !l.module);
+    // Çalışılan diller öne gelir; geri kalanı "Tüm diller" ile açılır
+    const studied = l => { try { return localStorage.getItem(AuthManager.progressKey(l.code)) !== null; } catch { return false; } };
+    const langs = [...all.filter(studied), ...all.filter(l => !studied(l))];
+    const shown = showAllLangs ? langs : langs.slice(0, Math.max(HOME_LANGS, all.filter(studied).length));
+    grid.innerHTML = shown.map(langCard).join('');
+    const more = document.getElementById('btnAllLangs');
+    if (more) {
+        more.classList.toggle('hidden', !showAllLangs && shown.length === langs.length);
+        more.setAttribute('aria-expanded', String(showAllLangs));
+        more.textContent = showAllLangs ? 'Daha az göster' : `Tüm diller (${langs.length})`;
+        more.onclick = () => { showAllLangs = !showAllLangs; renderLanguageCards(); fetchAndShowLangCounts(); };
+    }
 
     document.querySelectorAll('#langModules .lang-btn, #langGrid .lang-btn').forEach(btn => {
         btn.addEventListener('click', () => {
