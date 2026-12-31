@@ -1,0 +1,141 @@
+{
+  "id": "ru-zor-04",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Экскурсия по старой фабрике",
+  "titleLatin": "Ekskursiya po staroy fabrike",
+  "topic": "Rehberli gezi",
+  "instructions": "Eski bir porselen fabrikasında tur. Tarihlere ve ayrıntılara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Rehber",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Добро пожаловать на фарфоровую фабрику! Меня зовут Виктор, экскурсия длится час.",
+      "latin": "Dobro pojalovat na farforovuyu fabriku! Menya zovut Viktor, ekskursiya dlitsa ças."
+    },
+    {
+      "speaker": "g",
+      "text": "Фабрику построили в тысяча восемьсот сороковом году. Сначала здесь делали не чашки, а кирпичи для домов.",
+      "latin": "Fabriku postroili v tısyaça vosemsot sorokovom godu. Snaçala zdes delali ne çaşki, a kirpiçi dlya domov."
+    },
+    {
+      "speaker": "g",
+      "text": "Только через двадцать лет новый хозяин привёз мастеров из Германии, и началось производство посуды.",
+      "latin": "Tolko çerez dvadtsat let novıy hozyain privyoz masterov iz Germanii, i naçalos proizvodstvo posudı."
+    },
+    {
+      "speaker": "g",
+      "text": "Посмотрите на эту синюю чашку. Все думают, что она самая дорогая, потому что она из дворца. На самом деле самая дорогая вот эта, маленькая белая. В мире осталось только две такие.",
+      "latin": "Posmotrite na etu sinyuyu çaşku. Vse dumayut, şto ona samaya dorogaya, potomu şto ona iz dvortsa. Na samom dele samaya dorogaya vot eta, malenkaya belaya. V mire ostalos tolko dve takiye."
+    },
+    {
+      "speaker": "g",
+      "text": "Сейчас на фабрике работает сто двадцать человек. Рисунок до сих пор делают вручную, и на одну тарелку уходит целый день.",
+      "latin": "Seyças na fabrike rabotayet sto dvadtsat çelovek. Risunok do sih por delayut vruçnuyu, i na odnu tarelku uhodit tselıy den."
+    },
+    {
+      "speaker": "g",
+      "text": "В соседнем зале очень жарко, потому что там стоят печи. Близко к ним не подходите.",
+      "latin": "V sosednem zale oçen jarko, potomu şto tam stoyat peçi. Blizko k nim ne podhodite."
+    },
+    {
+      "speaker": "g",
+      "text": "Фотографировать можно везде. Трогать, пожалуйста, ничего не нужно!",
+      "latin": "Fotografirovat mojno vezde. Trogat, pojaluysta, niçevo ne nujno!"
+    },
+    {
+      "speaker": "g",
+      "text": "В конце вы сможете сами разрисовать чашку. Мы отправим её вам по почте через неделю, потому что ей нужно время в печи.",
+      "latin": "V kontse vı smojete sami razrisovat çaşku. Mı otpravim yeyo vam po poçte çerez nedelyu, potomu şto yey nujno vremya v peçi."
+    },
+    {
+      "speaker": "g",
+      "text": "Кстати, разбитую посуду мы не выбрасываем. Из неё сделана стена в нашем саду.",
+      "latin": "Kstati, razbituyu posudu mı ne vıbrasıvayem. İz neyo sdelana stena v naşem sadu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fabrikada başta ne üretiliyordu?",
+      "options": [
+        "Fincan",
+        "Cam",
+        "Kumaş",
+        "Tuğla"
+      ],
+      "answer": 3,
+      "feedback": "Porselen yirmi yıl sonra başlamış.",
+      "evidence": "Сначала здесь делали не чашки, а кирпичи для домов.",
+      "evidenceLatin": "Snaçala zdes delali ne çaşki, a kirpiçi dlya domov."
+    },
+    {
+      "id": "q2",
+      "prompt": "En değerli fincan hangisi?",
+      "options": [
+        "Saraydan gelen mavi",
+        "Alman yapımı",
+        "En büyük olan",
+        "Küçük beyaz"
+      ],
+      "answer": 3,
+      "feedback": "Herkes maviyi sanıyor ama beyazdan dünyada iki tane kalmış.",
+      "evidence": "На самом деле самая дорогая вот эта, маленькая белая.",
+      "evidenceLatin": "Na samom dele samaya dorogaya vot eta, malenkaya belaya."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bir tabağın deseni ne kadar sürüyor?",
+      "options": [
+        "20 dakika",
+        "Bir hafta",
+        "Bir gün",
+        "Bir saat"
+      ],
+      "answer": 2,
+      "feedback": "Desen hâlâ elle çiziliyor.",
+      "evidence": "на одну тарелку уходит целый день.",
+      "evidenceLatin": "na odnu tarelku uhodit tselıy den."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ziyaretçinin boyadığı fincan ne oluyor?",
+      "options": [
+        "Fabrikada kalıyor",
+        "Hemen veriliyor",
+        "Satılıyor",
+        "Bir hafta sonra postayla geliyor"
+      ],
+      "answer": 3,
+      "feedback": "Fırında zamana ihtiyacı var.",
+      "evidence": "Мы отправим её вам по почте через неделю",
+      "evidenceLatin": "Mı otpravim yeyo vam po poçte çerez nedelyu"
+    },
+    {
+      "id": "q5",
+      "prompt": "Kırık porselenlerle ne yapmışlar?",
+      "options": [
+        "Hiçbir şey, atmışlar",
+        "Bahçede duvar",
+        "Yol",
+        "Yeni fincan"
+      ],
+      "answer": 1,
+      "feedback": "Atmıyorlar; bahçedeki duvar onlardan.",
+      "evidence": "Из неё сделана стена в нашем саду.",
+      "evidenceLatin": "İz neyo sdelana stena v naşem sadu."
+    }
+  ]
+}

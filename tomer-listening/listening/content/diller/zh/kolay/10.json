@@ -1,0 +1,128 @@
+{
+  "id": "zh-kolay-10",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "我的邻居王奶奶",
+  "titleLatin": "Wǒ de lín jū Wáng nǎi nai",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "z": {
+      "name": "Zhou Tao",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "z",
+      "text": "我的邻居姓王，大家都叫她王奶奶。",
+      "latin": "Wǒ de lín jū xìng Wáng, dà jiā dōu jiào tā Wáng nǎi nai."
+    },
+    {
+      "speaker": "z",
+      "text": "她今年七十八岁，头发都白了，但是身体非常好。",
+      "latin": "Tā jīn nián qī shí bā suì, tóu fa dōu bái le, dàn shì shēn tǐ fēi cháng hǎo."
+    },
+    {
+      "speaker": "z",
+      "text": "她以前是跳舞老师，教了四十年。",
+      "latin": "Tā yǐ qián shì tiào wǔ lǎo shī, jiāo le sì shí nián."
+    },
+    {
+      "speaker": "z",
+      "text": "现在她每天早上在公园里跳舞，很多人跟她一起跳。",
+      "latin": "Xiàn zài tā měi tiān zǎo shang zài gōng yuán lǐ tiào wǔ, hěn duō rén gēn tā yī qǐ tiào."
+    },
+    {
+      "speaker": "z",
+      "text": "王奶奶有一辆黄色的自行车，她骑车去买菜。",
+      "latin": "Wáng nǎi nai yǒu yī liàng huáng sè de zì xíng chē, tā qí chē qù mǎi cài."
+    },
+    {
+      "speaker": "z",
+      "text": "她做的面条特别好吃，常常给我送一碗。",
+      "latin": "Tā zuò de miàn tiáo tè bié hǎo chī, cháng cháng gěi wǒ sòng yī wǎn."
+    },
+    {
+      "speaker": "z",
+      "text": "她不会用电脑，所以我帮她给儿子发照片。",
+      "latin": "Tā bù huì yòng diàn nǎo, suǒ yǐ wǒ bāng tā gěi ér zi fā zhào piān."
+    },
+    {
+      "speaker": "z",
+      "text": "她的儿子住在加拿大，两年回来一次。",
+      "latin": "Tā de ér zi zhù zài Jiā ná dà, liǎng nián huí lái yī cì."
+    },
+    {
+      "speaker": "z",
+      "text": "王奶奶养了六只鸟，她说它们是她的学生。",
+      "latin": "Wáng nǎi nai yǎng le liù zhī niǎo, tā shuō tā men shì tā de xué sheng."
+    },
+    {
+      "speaker": "z",
+      "text": "下雨的时候，她在家里写毛笔字。",
+      "latin": "Xià yǔ de shí hou, tā zài jiā lǐ xiě máo bǐ zì."
+    },
+    {
+      "speaker": "z",
+      "text": "上个月她送给我一张大大的“福”字，我把它贴在门上了。",
+      "latin": "Shàng gè yuè tā sòng gěi wǒ yī zhāng dà dà de “Fú” zì, wǒ bǎ tā tiē zài mén shàng le."
+    },
+    {
+      "speaker": "z",
+      "text": "我觉得跟她聊天很有意思，时间过得很快。",
+      "latin": "Wǒ jué de gēn tā liáo tiān hěn yǒu yì si, shí jiān guò de hěn kuài."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Wang nine eskiden ne iş yapıyordu?",
+      "options": [
+        "Hemşire",
+        "Aşçı",
+        "Dans öğretmeni",
+        "Ressam"
+      ],
+      "answer": 2,
+      "feedback": "\"跳舞老师\" dans öğretmeni.",
+      "evidence": "她以前是跳舞老师，教了四十年。",
+      "evidenceLatin": "Tā yǐ qián shì tiào wǔ lǎo shī, jiāo le sì shí nián."
+    },
+    {
+      "id": "q2",
+      "prompt": "Zhou Tao ona ne için yardım ediyor?",
+      "options": [
+        "Yemek pişirmek",
+        "Alışveriş yapmak",
+        "Kuşlara bakmak",
+        "Oğluna fotoğraf göndermek"
+      ],
+      "answer": 3,
+      "feedback": "Bilgisayar kullanamadığı için.",
+      "evidence": "所以我帮她给儿子发照片。",
+      "evidenceLatin": "Suǒ yǐ wǒ bāng tā gěi ér zi fā zhào piān."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yağmur yağınca ne yapıyor?",
+      "options": [
+        "Erişte yapıyor",
+        "Dans ediyor",
+        "Fırçayla yazı yazıyor",
+        "Bisiklete biniyor"
+      ],
+      "answer": 2,
+      "feedback": "\"毛笔字\" fırçayla yazılan güzel yazı.",
+      "evidence": "下雨的时候，她在家里写毛笔字。",
+      "evidenceLatin": "Xià yǔ de shí hou, tā zài jiā lǐ xiě máo bǐ zì."
+    }
+  ]
+}

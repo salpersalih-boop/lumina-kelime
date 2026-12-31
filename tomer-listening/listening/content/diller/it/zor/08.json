@@ -1,0 +1,150 @@
+{
+  "id": "it-zor-08",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Telefonata dal veterinario",
+  "topic": "Telefon",
+  "instructions": "Veterinerden telefon. Tedaviye, saate ve ücrete dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Veteriner",
+      "voice": "female"
+    },
+    "g": {
+      "name": "Bay Greco",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Pronto, signor Greco? Sono la dottoressa Villa, la veterinaria."
+    },
+    {
+      "speaker": "g",
+      "text": "Buongiorno! Come sta Birillo?"
+    },
+    {
+      "speaker": "v",
+      "text": "Bene, stia tranquillo. L'operazione è andata bene e si è già svegliato."
+    },
+    {
+      "speaker": "g",
+      "text": "Che sollievo! Allora, che cosa aveva mangiato?"
+    },
+    {
+      "speaker": "v",
+      "text": "Pensavamo a un osso, invece era un calzino. Un calzino da bambino, blu."
+    },
+    {
+      "speaker": "g",
+      "text": "Non ci credo! Ecco dov'era finito!"
+    },
+    {
+      "speaker": "v",
+      "text": "Stanotte resta qui da noi, per sicurezza. Può venire a prenderlo domani dopo le quattro."
+    },
+    {
+      "speaker": "g",
+      "text": "Io lavoro fino alle sei. Può venire mia figlia?"
+    },
+    {
+      "speaker": "v",
+      "text": "Se è maggiorenne, sì. Deve firmare un documento."
+    },
+    {
+      "speaker": "g",
+      "text": "Ha vent'anni, nessun problema. Che cosa può mangiare?"
+    },
+    {
+      "speaker": "v",
+      "text": "Per due giorni solo cibo morbido, poco e spesso. E niente corse per una settimana."
+    },
+    {
+      "speaker": "g",
+      "text": "Sarà difficile, è un cucciolo! E quanto Le devo?"
+    },
+    {
+      "speaker": "v",
+      "text": "Trecentodieci euro, compreso il controllo di venerdì prossimo."
+    },
+    {
+      "speaker": "g",
+      "text": "Va bene. Grazie di cuore, dottoressa. Da oggi, armadi chiusi!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Köpek ne yutmuş?",
+      "options": [
+        "Top",
+        "Kemik",
+        "Çorap",
+        "Oyuncak"
+      ],
+      "answer": 2,
+      "feedback": "Kemik sanmışlar ama bir çocuk çorabıymış.",
+      "evidence": "Pensavamo a un osso, invece era un calzino."
+    },
+    {
+      "id": "q2",
+      "prompt": "Köpek ne zaman alınabilir?",
+      "options": [
+        "Cuma günü",
+        "Yarın 16.00'dan sonra",
+        "Yarın 18.00'den sonra",
+        "Bugün akşam"
+      ],
+      "answer": 1,
+      "feedback": "18.00 Bay Greco'nun iş çıkışı.",
+      "evidence": "Può venire a prenderlo domani dopo le quattro."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kızı neden gelebiliyor?",
+      "options": [
+        "Reşit olduğu için",
+        "Araba kullandığı için",
+        "Evde olduğu için",
+        "Veteriner olduğu için"
+      ],
+      "answer": 0,
+      "feedback": "\"Maggiorenne\" reşit; yirmi yaşında, belge imzalayabilir.",
+      "evidence": "Se è maggiorenne, sì."
+    },
+    {
+      "id": "q4",
+      "prompt": "Köpek bir hafta ne yapmamalı?",
+      "options": [
+        "Yemek yememeli",
+        "Uyumamalı",
+        "Koşmamalı",
+        "Su içmemeli"
+      ],
+      "answer": 2,
+      "feedback": "Koşu yok; yumuşak mama ise iki gün.",
+      "evidence": "E niente corse per una settimana."
+    },
+    {
+      "id": "q5",
+      "prompt": "310 euroya ne dahil?",
+      "options": [
+        "Cuma günkü kontrol",
+        "İlaçlar",
+        "Yeni tasma",
+        "Mama"
+      ],
+      "answer": 0,
+      "feedback": "\"Compreso il controllo\": kontrol dahil.",
+      "evidence": "Trecentodieci euro, compreso il controllo di venerdì prossimo."
+    }
+  ]
+}

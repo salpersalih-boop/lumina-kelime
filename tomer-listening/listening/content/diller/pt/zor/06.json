@@ -91,11 +91,11 @@
       "prompt": "İlk sorun ne?",
       "options": [
         "Wifi yavaş",
-        "Klima çalışmıyor",
         "Oda kirli",
+        "Klima çalışmıyor",
         "Gürültü var"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Klima çalışmıyor ve çok sıcak.",
       "evidence": "o ar-condicionado não funciona e está muito quente."
     },
@@ -105,10 +105,10 @@
       "options": [
         "Denize",
         "Havuza",
-        "Otoparka",
-        "Bahçeye"
+        "Bahçeye",
+        "Otoparka"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Deniz manzarası yerine otoparka bakıyor.",
       "evidence": "o meu dá para o estacionamento."
     },
@@ -116,12 +116,12 @@
       "id": "q4",
       "prompt": "Otel ek olarak ne sunuyor?",
       "options": [
-        "İndirim",
         "Ücretsiz kahvaltı",
+        "İndirim",
         "Ücretsiz taksi",
         "Masaj"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yarınki kahvaltı otelden.",
       "evidence": "o café da manhã de amanhã é por conta do hotel."
     },
@@ -130,11 +130,11 @@
       "prompt": "Kahvaltı saat kaça kadar?",
       "options": [
         "Dokuz",
-        "On",
         "On buçuk",
+        "On",
         "On bir"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Yediden on buçuğa kadar.",
       "evidence": "Das sete às dez e meia, no restaurante do térreo."
     }

@@ -1,0 +1,146 @@
+{
+  "id": "ar-orta-01",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "حَجْز طَاوِلَة",
+  "titleLatin": "Ḥacz ṭâwila",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "z": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "مَطْعَم النِّيل، مَسَاء الْخَيْر!",
+      "latin": "Maṭʿam an-nîl, masâ' al-khayr!"
+    },
+    {
+      "speaker": "z",
+      "text": "مَسَاء النُّور! أُرِيد أَنْ أَحْجِزَ طَاوِلَة لِيَوْم الْخَمِيس.",
+      "latin": "Masâ' an-nûr! Urîd an aḥciza ṭâwila liyawm al-khamîs."
+    },
+    {
+      "speaker": "m",
+      "text": "لِكَمْ شَخْص؟",
+      "latin": "Likam şakhṣ?"
+    },
+    {
+      "speaker": "z",
+      "text": "لِأَرْبَعَةِ أَشْخَاص. لَا، عَفْوًا، لِخَمْسَة. أُخْتِي سَتَأْتِي أَيْضًا.",
+      "latin": "Li'arbaʿati aşkhâṣ. Lâ, ʿafwan, likhamsa. Ukhtî sata'tî ayḍan."
+    },
+    {
+      "speaker": "m",
+      "text": "فِي أَيّ سَاعَة؟",
+      "latin": "Fî ayy sâʿa?"
+    },
+    {
+      "speaker": "z",
+      "text": "فِي السَّاعَة الثَّامِنَة.",
+      "latin": "Fî as-sâʿa ath-thâmina."
+    },
+    {
+      "speaker": "m",
+      "text": "آسِفَة، فِي الثَّامِنَة لَا تُوجَد طَاوِلَة. هَلِ التَّاسِعَة مُنَاسِبَة؟",
+      "latin": "Âsifa, fî ath-thâmina lâ tûcad ṭâwila. Hali at-tâsiʿa munâsiba?"
+    },
+    {
+      "speaker": "z",
+      "text": "نَعَمْ، التَّاسِعَة مُنَاسِبَة.",
+      "latin": "Naʿam, at-tâsiʿa munâsiba."
+    },
+    {
+      "speaker": "m",
+      "text": "هَلْ تُرِيد طَاوِلَة فِي الدَّاخِل أَوْ فِي الْحَدِيقَة؟",
+      "latin": "Hal turîd ṭâwila fî ad-dâkhil aw fî al-ḥadîqa?"
+    },
+    {
+      "speaker": "z",
+      "text": "فِي الْحَدِيقَة، الْجَوّ جَمِيل. وَهَلْ عِنْدَكُمْ طَعَام بِدُون لَحْم؟ زَوْجَتِي نَبَاتِيَّة.",
+      "latin": "Fî al-ḥadîqa, al-caww camîl. Wahal ʿindakum ṭaʿâm bidûn laḥm? Zawcatî nabâtiyya."
+    },
+    {
+      "speaker": "m",
+      "text": "طَبْعًا، عِنْدَنَا أَطْبَاق كَثِيرَة. مَا اسْمُكَ؟",
+      "latin": "Ṭabʿan, ʿindanâ aṭbâq kathîra. Mâ asmuka?"
+    },
+    {
+      "speaker": "z",
+      "text": "اِسْمِي كَرِيم. شُكْرًا!",
+      "latin": "İsmî karîm. Şukran!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "4",
+        "9",
+        "8",
+        "5"
+      ],
+      "answer": 3,
+      "feedback": "Önce dört diyor, kız kardeşiyle beş oluyor.",
+      "evidence": "لَا، عَفْوًا، لِخَمْسَة.",
+      "evidenceLatin": "Lâ, ʿafwan, likhamsa."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "21.00",
+        "19.00",
+        "20.00",
+        "22.00"
+      ],
+      "answer": 0,
+      "feedback": "Sekiz dolu; dokuzda (at-tâsiʿa) anlaşıyorlar.",
+      "evidence": "نَعَمْ، التَّاسِعَة مُنَاسِبَة.",
+      "evidenceLatin": "Naʿam, at-tâsiʿa munâsiba."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede oturmak istiyorlar?",
+      "options": [
+        "Pencere kenarında",
+        "Bahçede",
+        "Balkonda",
+        "İçeride"
+      ],
+      "answer": 1,
+      "feedback": "\"Ḥadîqa\" bahçe.",
+      "evidence": "فِي الْحَدِيقَة، الْجَوّ جَمِيل.",
+      "evidenceLatin": "Fî al-ḥadîqa, al-caww camîl."
+    },
+    {
+      "id": "q4",
+      "prompt": "Eşi ne yemiyor?",
+      "options": [
+        "Süt",
+        "Balık",
+        "Tatlı",
+        "Et"
+      ],
+      "answer": 3,
+      "feedback": "\"Nabâtiyya\" vejetaryen (kadın).",
+      "evidence": "زَوْجَتِي نَبَاتِيَّة.",
+      "evidenceLatin": "Zawcatî nabâtiyya."
+    }
+  ]
+}

@@ -54,11 +54,11 @@
       "prompt": "Neden ilk restorana gitmiyorlar?",
       "options": [
         "Çok pahalı",
-        "Tadilat için kapalı",
         "Yer yok",
-        "Uzak"
+        "Uzak",
+        "Tadilat için kapalı"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Luna sokağındaki restoran tadilat nedeniyle kapalı.",
       "evidence": "está cerrado por reforma"
     },
@@ -80,11 +80,11 @@
       "prompt": "Kaç kişi olacaklar?",
       "options": [
         "Dört",
-        "Beş",
         "Altı",
+        "Beş",
         "Yedi"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Beş kişi; Marina gelmiyor.",
       "evidence": "Somos cinco, no seis"
     },
@@ -93,11 +93,11 @@
       "prompt": "Marina neden gelmiyor?",
       "options": [
         "Hasta",
-        "Cuma günü sınavı var",
         "Çalışıyor",
-        "Seyahatte"
+        "Seyahatte",
+        "Cuma günü sınavı var"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Cuma günü sınavı var.",
       "evidence": "tiene examen el viernes."
     },
@@ -105,12 +105,12 @@
       "id": "q5",
       "prompt": "Hediye kimde?",
       "options": [
+        "Alba’nın erkek kardeşinde",
         "Alba’da",
         "Pedro’da",
-        "Alba’nın erkek kardeşinde",
         "Marina’da"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Hediye Alba’nın erkek kardeşinde.",
       "evidence": "Lo tiene mi hermano."
     }

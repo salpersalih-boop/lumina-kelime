@@ -1,0 +1,112 @@
+{
+  "id": "el-kolay-03",
+  "level": "EL",
+  "sublevel": "kolay",
+  "title": "Στο περίπτερο",
+  "titleLatin": "Sto períptero",
+  "topic": "Alışveriş",
+  "instructions": "Büfede kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Büfeci",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Καλημέρα! Τι θέλετε;",
+      "latin": "Kaliméra! Ti thélete?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ένα νερό, παρακαλώ.",
+      "latin": "Éna neró, parakaló."
+    },
+    {
+      "speaker": "p",
+      "text": "Μικρό ή μεγάλο;",
+      "latin": "Mikró í megálo?"
+    },
+    {
+      "speaker": "k",
+      "text": "Μεγάλο. Και μία εφημερίδα.",
+      "latin": "Megálo. Ke mía efimerídha."
+    },
+    {
+      "speaker": "p",
+      "text": "Κάτι άλλο;",
+      "latin": "Káti álo?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ναι, ένα εισιτήριο για το λεωφορείο.",
+      "latin": "Ne, éna isitírio ya to leoforío."
+    },
+    {
+      "speaker": "p",
+      "text": "Τέσσερα ευρώ.",
+      "latin": "Tésera evró."
+    },
+    {
+      "speaker": "k",
+      "text": "Ορίστε. Ευχαριστώ!",
+      "latin": "Oríste. Efharistó!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri nasıl su alıyor?",
+      "options": [
+        "Büyük",
+        "Küçük",
+        "Soğuk",
+        "Gazlı"
+      ],
+      "answer": 0,
+      "feedback": "\"Megálo\" büyük, \"mikró\" küçük.",
+      "evidence": "Μεγάλο. Και μία εφημερίδα.",
+      "evidenceLatin": "Megálo. Ke mía efimerídha."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi bileti istiyor?",
+      "options": [
+        "Otobüs",
+        "Metro",
+        "Sinema",
+        "Gemi"
+      ],
+      "answer": 0,
+      "feedback": "\"Leoforío\" otobüs.",
+      "evidence": "Ναι, ένα εισιτήριο για το λεωφορείο.",
+      "evidenceLatin": "Ne, éna isitírio ya to leoforío."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "3 euro",
+        "40 euro",
+        "4 euro",
+        "14 euro"
+      ],
+      "answer": 2,
+      "feedback": "\"Tésera\" dört.",
+      "evidence": "Τέσσερα ευρώ.",
+      "evidenceLatin": "Tésera evró."
+    }
+  ]
+}

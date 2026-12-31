@@ -54,11 +54,11 @@
       "prompt": "Iván cumartesi sabahı ne yapıyor?",
       "options": [
         "Çalışıyor",
-        "Basketbol maçı var",
         "Büyükannesini ziyaret ediyor",
-        "Uyuyor"
+        "Uyuyor",
+        "Basketbol maçı var"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Cumartesi sabahı basketbol maçı var.",
       "evidence": "Por la mañana tengo partido de baloncesto."
     },
@@ -66,12 +66,12 @@
       "id": "q2",
       "prompt": "Konser nerede ve saat kaçta?",
       "options": [
-        "Stadyumda, altıda",
         "Parkta, yedide",
+        "Stadyumda, altıda",
         "Tiyatroda, sekizde",
         "Okulda, dokuzda"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Parkta, saat yedide ücretsiz konser.",
       "evidence": "Hay un concierto gratis en el parque, a las siete."
     },
@@ -92,12 +92,12 @@
       "id": "q4",
       "prompt": "Nerede buluşacaklar?",
       "options": [
-        "Parkın girişinde",
         "Iván’ın evinde",
+        "Parkın girişinde",
         "Stadyumda",
         "Kafede"
       ],
-      "answer": 0,
+      "answer": 1,
       "feedback": "Cumartesi altıda parkın girişinde.",
       "evidence": "quedamos el sábado a las seis en la entrada del parque."
     }

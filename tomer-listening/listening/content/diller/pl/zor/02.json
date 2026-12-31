@@ -1,0 +1,118 @@
+{
+  "id": "pl-zor-02",
+  "level": "PL",
+  "sublevel": "zor",
+  "title": "Wiadomości lokalne",
+  "topic": "Haberler",
+  "instructions": "Yerel haberler. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Spiker",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Dobry wieczór, oto wiadomości lokalne."
+    },
+    {
+      "speaker": "d",
+      "text": "W Łodzi otwarto dziś muzeum guzików. Ma ono ponad dwadzieścia tysięcy eksponatów, a najstarszy guzik pochodzi z szesnastego wieku."
+    },
+    {
+      "speaker": "d",
+      "text": "Od pierwszego maja uczniowie będą jeździć autobusami za darmo. Studenci nadal płacą połowę ceny."
+    },
+    {
+      "speaker": "d",
+      "text": "W lesie pod Olsztynem zgubił się siedmioletni chłopiec. Znalazł go pies sąsiadów, który usiadł obok i głośno szczekał. Chłopiec jest zdrowy."
+    },
+    {
+      "speaker": "d",
+      "text": "Zima była łagodna, dlatego truskawki będą w tym roku wcześniej, ale rolnicy boją się majowych przymrozków."
+    },
+    {
+      "speaker": "d",
+      "text": "Siatkarki z Rzeszowa przegrały pierwszy mecz, ale wygrały drugi. O wszystkim zdecyduje mecz w niedzielę."
+    },
+    {
+      "speaker": "d",
+      "text": "Na koniec pogoda: w nocy burze, rano słońce, w górach nadal śnieg."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müzede ne sergileniyor?",
+      "options": [
+        "Düğmeler",
+        "Saatler",
+        "Trenler",
+        "Bebekler"
+      ],
+      "answer": 0,
+      "feedback": "\"Guzik\" düğme.",
+      "evidence": "W Łodzi otwarto dziś muzeum guzików."
+    },
+    {
+      "id": "q2",
+      "prompt": "Otobüsler kime ücretsiz olacak?",
+      "options": [
+        "Öğrencilere (okul)",
+        "Emeklilere",
+        "Üniversitelilere",
+        "Herkese"
+      ],
+      "answer": 0,
+      "feedback": "\"Uczniowie\" okul öğrencileri; \"studenci\" (üniversite) yarısını ödüyor.",
+      "evidence": "Od pierwszego maja uczniowie będą jeździć autobusami za darmo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaybolan çocuğu kim buldu?",
+      "options": [
+        "Polis",
+        "Bir ormancı",
+        "Babası",
+        "Komşunun köpeği"
+      ],
+      "answer": 3,
+      "feedback": "Köpek yanına oturup havlamış.",
+      "evidence": "Znalazł go pies sąsiadów"
+    },
+    {
+      "id": "q4",
+      "prompt": "Çiftçiler neden korkuyor?",
+      "options": [
+        "Kuraklıktan",
+        "Fırtınadan",
+        "Mayıs donundan",
+        "Düşük fiyattan"
+      ],
+      "answer": 2,
+      "feedback": "\"Przymrozki\" hafif don.",
+      "evidence": "ale rolnicy boją się majowych przymrozków."
+    },
+    {
+      "id": "q5",
+      "prompt": "Voleybol takımının durumu ne?",
+      "options": [
+        "Hiç oynamadı",
+        "Elendi",
+        "Şampiyon oldu",
+        "1-1, pazar belli olacak"
+      ],
+      "answer": 3,
+      "feedback": "İlkini kaybetti, ikincisini kazandı.",
+      "evidence": "O wszystkim zdecyduje mecz w niedzielę."
+    }
+  ]
+}

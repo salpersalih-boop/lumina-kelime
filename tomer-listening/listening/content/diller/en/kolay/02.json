@@ -1,0 +1,96 @@
+{
+  "id": "en-kolay-02",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "My little flat",
+  "topic": "Ev",
+  "instructions": "Bir daire anlatılıyor. Kata, odalara ve eşyalara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Ben",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "I live in a small flat near the park."
+    },
+    {
+      "speaker": "b",
+      "text": "It's on the third floor and there is no lift."
+    },
+    {
+      "speaker": "b",
+      "text": "The flat has one bedroom, a kitchen and a living room."
+    },
+    {
+      "speaker": "b",
+      "text": "The walls are white, but my sofa is green."
+    },
+    {
+      "speaker": "b",
+      "text": "There is a big window in the living room."
+    },
+    {
+      "speaker": "b",
+      "text": "In the morning, I drink my coffee there and look at the trees."
+    },
+    {
+      "speaker": "b",
+      "text": "I don't have a television, but I have a lot of books."
+    },
+    {
+      "speaker": "b",
+      "text": "I love my little flat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Daire kaçıncı katta?",
+      "options": [
+        "Üçüncü",
+        "İkinci",
+        "Dördüncü",
+        "Birinci"
+      ],
+      "answer": 0,
+      "feedback": "\"Third floor\": üçüncü kat. Asansör de yok.",
+      "evidence": "It's on the third floor and there is no lift."
+    },
+    {
+      "id": "q2",
+      "prompt": "Koltuk ne renk?",
+      "options": [
+        "Yeşil",
+        "Mavi",
+        "Beyaz",
+        "Gri"
+      ],
+      "answer": 0,
+      "feedback": "Duvarlar beyaz, koltuk yeşil.",
+      "evidence": "The walls are white, but my sofa is green."
+    },
+    {
+      "id": "q3",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Kitap",
+        "Televizyon",
+        "Mutfak",
+        "Büyük pencere"
+      ],
+      "answer": 1,
+      "feedback": "Televizyonu yok ama çok kitabı var.",
+      "evidence": "I don't have a television, but I have a lot of books."
+    }
+  ]
+}

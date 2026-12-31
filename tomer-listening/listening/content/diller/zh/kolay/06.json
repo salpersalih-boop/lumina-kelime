@@ -1,0 +1,93 @@
+{
+  "id": "zh-kolay-06",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "今天的天气",
+  "titleLatin": "Jīn tiān de tiān qì",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Şehirleri ve günleri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Sunucu",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "大家早上好！现在是天气预报。",
+      "latin": "Dà jiā zǎo shang hǎo! Xiàn zài shì tiān qì yù bào."
+    },
+    {
+      "speaker": "b",
+      "text": "今天北京是晴天，但是很冷，只有三度。",
+      "latin": "Jīn tiān Běi jīng shì qíng tiān, dàn shì hěn lěng, zhǐ yǒu sān dù."
+    },
+    {
+      "speaker": "b",
+      "text": "上海下雨，十二度。",
+      "latin": "Shàng hǎi xià yǔ, shí èr dù."
+    },
+    {
+      "speaker": "b",
+      "text": "广州很热，二十八度。",
+      "latin": "Guǎng zhōu hěn rè, èr shí bā dù."
+    },
+    {
+      "speaker": "b",
+      "text": "明天北京会下雪，请大家多穿衣服！",
+      "latin": "Míng tiān Běi jīng huì xià xuě, qǐng dà jiā duō chuān yī fu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün Pekin'de hava nasıl?",
+      "options": [
+        "Yağmurlu",
+        "Karlı",
+        "Güneşli ama soğuk",
+        "Sıcak"
+      ],
+      "answer": 2,
+      "feedback": "\"晴天\" açık hava; ama yalnızca üç derece.",
+      "evidence": "今天北京是晴天，但是很冷，只有三度。",
+      "evidenceLatin": "Jīn tiān Běi jīng shì qíng tiān, dàn shì hěn lěng, zhǐ yǒu sān dù."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi şehirde yağmur var?",
+      "options": [
+        "Hiçbiri",
+        "Şanghay",
+        "Pekin",
+        "Kanton"
+      ],
+      "answer": 1,
+      "feedback": "\"上海下雨\": Şanghay yağmurlu.",
+      "evidence": "上海下雨，十二度。",
+      "evidenceLatin": "Shàng hǎi xià yǔ, shí èr dù."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın Pekin'de ne olacak?",
+      "options": [
+        "Rüzgâr esecek",
+        "Kar yağacak",
+        "Hava ısınacak",
+        "Yağmur yağacak"
+      ],
+      "answer": 1,
+      "feedback": "\"下雪\" kar yağmak.",
+      "evidence": "明天北京会下雪",
+      "evidenceLatin": "Míng tiān Běi jīng huì xià xuě"
+    }
+  ]
+}

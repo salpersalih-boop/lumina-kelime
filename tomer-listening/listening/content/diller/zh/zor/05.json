@@ -1,0 +1,151 @@
+{
+  "id": "zh-zor-05",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "播客：一个月不买东西",
+  "titleLatin": "Bō kè: yī gè yuè bù mǎi dōng xi",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "y": {
+      "name": "Yang Yang",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "大家好，欢迎收听《小小的改变》，我是杨洋。",
+      "latin": "Dà jiā hǎo, huān yíng shōu tīng “Xiǎo xiǎo de gǎi biàn”, wǒ shì Yáng Yáng."
+    },
+    {
+      "speaker": "y",
+      "text": "今天我想聊聊我上个月做的一件事：整整一个月，除了吃的和坐车，我什么都没买。",
+      "latin": "Jīn tiān wǒ xiǎng liáo liáo wǒ shàng gè yuè zuò de yī jiàn shì: zhěng zhěng yī gè yuè, chú le chī de hé zuò chē, wǒ shén me dōu méi mǎi."
+    },
+    {
+      "speaker": "y",
+      "text": "为什么呢？不是因为我没有钱。是因为搬家的时候，我发现我有十九条一样的黑裤子！我自己都吓了一跳。",
+      "latin": "Wèi shén me ne? Bù shì yīn wèi wǒ méi yǒu qián. Shì yīn wèi bān jiā de shí hou, wǒ fā xiàn wǒ yǒu shí jiǔ tiáo yī yàng de hēi kù zi! Wǒ zì jǐ dōu xià le yī tiào."
+    },
+    {
+      "speaker": "y",
+      "text": "第一个星期最难。每天晚上睡觉以前，我都想打开手机买东西。这已经是我的习惯了。",
+      "latin": "Dì yī gè xīng qī zuì nán. Měi tiān wǎn shang shuì jiào yǐ qián, wǒ dōu xiǎng dǎ kāi shǒu jī mǎi dōng xi. Zhè yǐ jīng shì wǒ de xí guàn le."
+    },
+    {
+      "speaker": "y",
+      "text": "后来我想了一个办法：想买什么，就写在本子上，等一个月再说。",
+      "latin": "Hòu lái wǒ xiǎng le yī gè bàn fǎ: xiǎng mǎi shén me, jiù xiě zài běn zi shàng, děng yī gè yuè zài shuō."
+    },
+    {
+      "speaker": "y",
+      "text": "猜猜怎么样？一个月以后，本子上有三十二样东西，可是我真正想要的只有两样！",
+      "latin": "Cāi cāi zěn me yàng? Yī gè yuè yǐ hòu, běn zi shàng yǒu sān shí èr yàng dōng xi, kě shì wǒ zhēn zhèng xiǎng yào de zhǐ yǒu liǎng yàng!"
+    },
+    {
+      "speaker": "y",
+      "text": "我本来以为我会不开心。其实正好相反，我多了很多时间。我开始学画画，还常常给爸妈打电话。",
+      "latin": "Wǒ běn lái yǐ wéi wǒ huì bù kāi xīn. Qí shí zhèng hǎo xiāng fǎn, wǒ duō le hěn duō shí jiān. Wǒ kāi shǐ xué huà huà, hái cháng cháng gěi bà mā dǎ diàn huà."
+    },
+    {
+      "speaker": "y",
+      "text": "当然也有不方便的时候。我的雨伞坏了，我只好跟邻居借了一把，就这样我们成了好朋友。",
+      "latin": "Dāng rán yě yǒu bù fāng biàn de shí hou. Wǒ de yǔ sǎn huài le, wǒ zhǐ hǎo gēn lín jū jiè le yī bǎ, jiù zhè yàng wǒ men chéng le hǎo péng you."
+    },
+    {
+      "speaker": "y",
+      "text": "我省了多少钱呢？差不多两千块。我用这些钱带爸妈去吃了一顿好饭。",
+      "latin": "Wǒ shěng le duō shǎo qián ne? Chà bù duō liǎng qiān kuài. Wǒ yòng zhè xiē qián dài bà mā qù chī le yī dùn hǎo fàn."
+    },
+    {
+      "speaker": "y",
+      "text": "如果你也想试试，我建议你先把购物软件删了。看不见，就不想了。",
+      "latin": "Rú guǒ nǐ yě xiǎng shì shì, wǒ jiàn yì nǐ xiān bǎ gòu wù ruǎn jiàn shān le. Kàn bù jiàn, jiù bù xiǎng le."
+    },
+    {
+      "speaker": "y",
+      "text": "下个星期，我们聊聊怎么早睡。再见！",
+      "latin": "Xià gè xīng qī, wǒ men liáo liáo zěn me zǎo shuì. Zài jiàn!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bu kararı neden aldı?",
+      "options": [
+        "Parası bitti",
+        "Ailesi istedi",
+        "Aynı pantolondan çok olduğunu gördü",
+        "Arkadaşıyla iddiaya girdi"
+      ],
+      "answer": 2,
+      "feedback": "Taşınırken on dokuz siyah pantolon bulmuş.",
+      "evidence": "我发现我有十九条一样的黑裤子！",
+      "evidenceLatin": "Wǒ fā xiàn wǒ yǒu shí jiǔ tiáo yī yàng de hēi kù zi!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Almak istediği şeyleri ne yapıyordu?",
+      "options": [
+        "Fotoğrafını çekiyordu",
+        "Deftere yazıyordu",
+        "Sepete ekliyordu",
+        "Arkadaşına soruyordu"
+      ],
+      "answer": 1,
+      "feedback": "Deftere yazıp bir ay bekliyormuş.",
+      "evidence": "想买什么，就写在本子上，等一个月再说。",
+      "evidenceLatin": "Xiǎng mǎi shén me, jiù xiě zài běn zi shàng, děng yī gè yuè zài shuō."
+    },
+    {
+      "id": "q3",
+      "prompt": "Listedeki kaç şeyi gerçekten istiyordu?",
+      "options": [
+        "2",
+        "32",
+        "19",
+        "3"
+      ],
+      "answer": 0,
+      "feedback": "32 şey yazmış, yalnızca ikisini gerçekten istemiş.",
+      "evidence": "可是我真正想要的只有两样！",
+      "evidenceLatin": "Kě shì wǒ zhēn zhèng xiǎng yào de zhǐ yǒu liǎng yàng!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Komşusuyla nasıl arkadaş oldu?",
+      "options": [
+        "Şemsiye ödünç alınca",
+        "Yemek götürünce",
+        "Taşınırken",
+        "Birlikte resim yapınca"
+      ],
+      "answer": 0,
+      "feedback": "Şemsiyesi bozulunca komşusundan istemiş.",
+      "evidence": "我只好跟邻居借了一把，就这样我们成了好朋友。",
+      "evidenceLatin": "Wǒ zhǐ hǎo gēn lín jū jiè le yī bǎ, jiù zhè yàng wǒ men chéng le hǎo péng you."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Ucuz mağazaları",
+        "Alışveriş uygulamalarını silmeyi",
+        "Telefonu satmayı",
+        "Çok çalışmayı"
+      ],
+      "answer": 1,
+      "feedback": "\"看不见，就不想了\": görmezsen istemezsin.",
+      "evidence": "我建议你先把购物软件删了。",
+      "evidenceLatin": "Wǒ jiàn yì nǐ xiān bǎ gòu wù ruǎn jiàn shān le."
+    }
+  ]
+}

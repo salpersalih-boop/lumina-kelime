@@ -1,0 +1,151 @@
+{
+  "id": "ru-orta-07",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Сломанный телефон",
+  "titleLatin": "Slomannıy telefon",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Yeni alınan telefon bozuk. Sorun ve çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Здравствуйте! Я купила у вас этот телефон десять дней назад, и он уже не работает.",
+      "latin": "Zdravstvuyte! Ya kupila u vas etot telefon desyat dney nazad, i on uje ne rabotayet."
+    },
+    {
+      "speaker": "m",
+      "text": "Что именно не работает?",
+      "latin": "Şto imenno ne rabotayet?"
+    },
+    {
+      "speaker": "k",
+      "text": "Он не заряжается. Экран чёрный.",
+      "latin": "On ne zaryajayetsa. Ekran çornıy."
+    },
+    {
+      "speaker": "m",
+      "text": "Вы его не роняли? Вода не попадала?",
+      "latin": "Vı yevo ne ronyali? Voda ne popadala?"
+    },
+    {
+      "speaker": "k",
+      "text": "Нет, ничего такого не было.",
+      "latin": "Net, niçevo takovo ne bılo."
+    },
+    {
+      "speaker": "m",
+      "text": "Давайте попробуем другой кабель... Да, телефон не заряжается. Чек у вас с собой?",
+      "latin": "Davayte poprobuyem drugoy kabel... Da, telefon ne zaryajayetsa. Çek u vas s soboy?"
+    },
+    {
+      "speaker": "k",
+      "text": "Чек дома, но у меня есть фото.",
+      "latin": "Çek doma, no u menya yest foto."
+    },
+    {
+      "speaker": "m",
+      "text": "Фото подойдёт. Мы можем отремонтировать телефон за неделю или вернуть вам деньги.",
+      "latin": "Foto podoydyot. Mı mojem otremontirovat telefon za nedelyu ili vernut vam dengi."
+    },
+    {
+      "speaker": "k",
+      "text": "А поменять на новый нельзя?",
+      "latin": "A pomenyat na novıy nelzya?"
+    },
+    {
+      "speaker": "m",
+      "text": "Такая модель будет только в понедельник.",
+      "latin": "Takaya model budet tolko v ponedelnik."
+    },
+    {
+      "speaker": "k",
+      "text": "Я подожду до понедельника. Ремонт я не хочу.",
+      "latin": "Ya podojdu do ponedelnika. Remont ya ne hoçu."
+    },
+    {
+      "speaker": "m",
+      "text": "Хорошо. Мы вам позвоним. А пока могу дать вам простой телефон, бесплатно.",
+      "latin": "Horoşo. Mı vam pozvonim. A poka mogu dat vam prostoy telefon, besplatno."
+    },
+    {
+      "speaker": "k",
+      "text": "Ой, спасибо, это очень любезно!",
+      "latin": "Oy, spasibo, eto oçen lyubezno!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Telefonun sorunu ne?",
+      "options": [
+        "Şarj olmuyor",
+        "Suya düştü",
+        "Ekranı kırık",
+        "Ses gelmiyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Не заряжается\": şarj olmuyor.",
+      "evidence": "Он не заряжается. Экран чёрный.",
+      "evidenceLatin": "On ne zaryajayetsa. Ekran çornıy."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fiş nerede?",
+      "options": [
+        "Yanında",
+        "Kaybolmuş",
+        "Evde, ama fotoğrafı var",
+        "Mağazada"
+      ],
+      "answer": 2,
+      "feedback": "Fotoğraf yeterli oluyor.",
+      "evidence": "Чек дома, но у меня есть фото.",
+      "evidenceLatin": "Çek doma, no u menya yest foto."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müşteri ne istiyor?",
+      "options": [
+        "Yenisiyle değişim",
+        "Tamir",
+        "Başka model",
+        "Para iadesi"
+      ],
+      "answer": 0,
+      "feedback": "Aynı modelin gelmesini pazartesiye kadar bekleyecek.",
+      "evidence": "Я подожду до понедельника. Ремонт я не хочу.",
+      "evidenceLatin": "Ya podojdu do ponedelnika. Remont ya ne hoçu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Görevli o zamana kadar ne veriyor?",
+      "options": [
+        "Yeni kablo",
+        "İndirim kuponu",
+        "Ücretsiz basit bir telefon",
+        "Hiçbir şey"
+      ],
+      "answer": 2,
+      "feedback": "Beklerken kullanması için basit bir telefon.",
+      "evidence": "А пока могу дать вам простой телефон, бесплатно.",
+      "evidenceLatin": "A poka mogu dat vam prostoy telefon, besplatno."
+    }
+  ]
+}

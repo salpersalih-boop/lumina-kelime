@@ -1,0 +1,145 @@
+{
+  "id": "it-orta-05",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "L'appartamento in centro",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Emlakçı",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Matteo",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Prego, entri. L'appartamento è di cinquantacinque metri quadrati."
+    },
+    {
+      "speaker": "m",
+      "text": "È luminoso! Quante camere ci sono?"
+    },
+    {
+      "speaker": "a",
+      "text": "Una camera da letto e un salotto con divano letto. La cucina è nuova."
+    },
+    {
+      "speaker": "m",
+      "text": "C'è la lavatrice?"
+    },
+    {
+      "speaker": "a",
+      "text": "La lavatrice sì, ma la lavastoviglie no."
+    },
+    {
+      "speaker": "m",
+      "text": "Va bene, tanto cucino poco. E l'affitto?"
+    },
+    {
+      "speaker": "a",
+      "text": "Seicentocinquanta euro al mese, più ottanta di spese condominiali."
+    },
+    {
+      "speaker": "m",
+      "text": "Il riscaldamento è compreso?"
+    },
+    {
+      "speaker": "a",
+      "text": "Sì, è compreso nelle spese. La luce e il gas invece li paga Lei."
+    },
+    {
+      "speaker": "m",
+      "text": "Il quartiere è rumoroso la sera?"
+    },
+    {
+      "speaker": "a",
+      "text": "Un po' il venerdì, perché sotto c'è un locale con musica dal vivo. Ma le finestre sono doppie."
+    },
+    {
+      "speaker": "m",
+      "text": "Io suono la batteria, quindi non posso proprio lamentarmi!"
+    },
+    {
+      "speaker": "a",
+      "text": "La batteria? Ecco, quella purtroppo è vietata dal regolamento."
+    },
+    {
+      "speaker": "m",
+      "text": "Non si preoccupi, la tengo a casa di un amico."
+    },
+    {
+      "speaker": "a",
+      "text": "Allora benissimo. Il contratto è di quattro anni, ma può andare via con tre mesi di preavviso."
+    },
+    {
+      "speaker": "m",
+      "text": "Mi piace. Posso tornare domani con la mia ragazza?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dairede ne yok?",
+      "options": [
+        "Çamaşır makinesi",
+        "Bulaşık makinesi",
+        "Çekyat",
+        "Yeni mutfak"
+      ],
+      "answer": 1,
+      "feedback": "\"Lavatrice\" çamaşır, \"lavastoviglie\" bulaşık makinesi.",
+      "evidence": "La lavatrice sì, ma la lavastoviglie no."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kira ve aidat toplamı ne kadar?",
+      "options": [
+        "650 €",
+        "680 €",
+        "720 €",
+        "730 €"
+      ],
+      "answer": 3,
+      "feedback": "650 artı 80: 730.",
+      "evidence": "Seicentocinquanta euro al mese, più ottanta di spese condominiali."
+    },
+    {
+      "id": "q3",
+      "prompt": "Apartmanda ne yasak?",
+      "options": [
+        "Hayvan beslemek",
+        "Misafir kabul etmek",
+        "Sigara içmek",
+        "Bateri çalmak"
+      ],
+      "answer": 3,
+      "feedback": "Kurallar bateriye izin vermiyor; Matteo arkadaşında tutuyor.",
+      "evidence": "quella purtroppo è vietata dal regolamento."
+    },
+    {
+      "id": "q4",
+      "prompt": "Matteo yarın ne yapmak istiyor?",
+      "options": [
+        "Taşınmak",
+        "Sözleşme imzalamak",
+        "Kız arkadaşıyla tekrar gelmek",
+        "Başka daireye bakmak"
+      ],
+      "answer": 2,
+      "feedback": "Karar vermeden önce kız arkadaşına göstermek istiyor.",
+      "evidence": "Posso tornare domani con la mia ragazza?"
+    }
+  ]
+}

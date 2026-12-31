@@ -1,0 +1,112 @@
+{
+  "id": "en-kolay-10",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "My funny neighbour",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Görünüşüne ve alışkanlıklarına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Emily",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "My neighbour's name is George. He lives next door to me."
+    },
+    {
+      "speaker": "e",
+      "text": "He's seventy-two years old, but he feels very young."
+    },
+    {
+      "speaker": "e",
+      "text": "George is short and he has a long white beard."
+    },
+    {
+      "speaker": "e",
+      "text": "He always wears a yellow hat, even in the house!"
+    },
+    {
+      "speaker": "e",
+      "text": "In the past, he was a train driver. Now he doesn't work, but he is never bored."
+    },
+    {
+      "speaker": "e",
+      "text": "On Mondays, he plays the guitar with his friends."
+    },
+    {
+      "speaker": "e",
+      "text": "On Thursdays, he makes bread and gives some to all the neighbours."
+    },
+    {
+      "speaker": "e",
+      "text": "I like his bread very much, but his guitar is very loud!"
+    },
+    {
+      "speaker": "e",
+      "text": "He has three grandchildren. They visit him every Sunday and play in the garden."
+    },
+    {
+      "speaker": "e",
+      "text": "George tells them funny stories about old trains."
+    },
+    {
+      "speaker": "e",
+      "text": "He isn't rich, but he says he has everything he needs."
+    },
+    {
+      "speaker": "e",
+      "text": "I think he is the happiest man in our street."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "George'un sarı olan nesi var?",
+      "options": [
+        "Evi",
+        "Şapkası",
+        "Sakalı",
+        "Gitarı"
+      ],
+      "answer": 1,
+      "feedback": "Sakalı beyaz, şapkası sarı.",
+      "evidence": "He always wears a yellow hat, even in the house!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Eskiden ne iş yapıyordu?",
+      "options": [
+        "Makinist",
+        "Müzisyen",
+        "Fırıncı",
+        "Bahçıvan"
+      ],
+      "answer": 0,
+      "feedback": "Tren sürücüsüydü. Ekmek ve gitar şimdiki hobileri.",
+      "evidence": "In the past, he was a train driver."
+    },
+    {
+      "id": "q3",
+      "prompt": "Perşembe günleri ne yapıyor?",
+      "options": [
+        "Gitar çalıyor",
+        "Ekmek yapıyor",
+        "Torunlarıyla oynuyor",
+        "Trenle geziyor"
+      ],
+      "answer": 1,
+      "feedback": "Perşembe ekmek, pazartesi gitar, pazar torunlar.",
+      "evidence": "On Thursdays, he makes bread and gives some to all the neighbours."
+    }
+  ]
+}

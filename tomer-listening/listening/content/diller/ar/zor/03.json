@@ -1,0 +1,136 @@
+{
+  "id": "ar-zor-03",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "رِسَالَة صَوْتِيَّة: تَغْيِير الْمَوْعِد",
+  "titleLatin": "Risâla ṣawtiyya: taghyîr al-mawʿid",
+  "topic": "Sesli mesaj",
+  "instructions": "Buluşma planı değişiyor. Eski ve yeni bilgiyi karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "h": {
+      "name": "Hanan",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "مَرْحَبًا يَا بِلَال، أَنَا حَنَان. أَتَّصِل بِكَ بِخُصُوص رِحْلَةِ يَوْم السَّبْت.",
+      "latin": "Marḥaban yâ bilâl, anâ ḥanân. Attaṣil bika bikhuṣûṣ riḥlati yawm as-sabt."
+    },
+    {
+      "speaker": "h",
+      "text": "قُلْنَا إِنَّنَا سَنَذْهَب إِلَى الصَّحْرَاء، وَلٰكِنَّ الدَّلِيل مَرِيض، وَلَا يُمْكِن أَنْ نَذْهَبَ بِدُون دَلِيل.",
+      "latin": "Qulnâ innanâ sanadhhab ilâ aṣ-ṣaḥrâ', walâkinna ad-dalîl marîḍ, walâ yumkin an nadhhaba bidûn dalîl."
+    },
+    {
+      "speaker": "h",
+      "text": "لِذٰلِكَ أَقْتَرِح أَنْ نَذْهَبَ إِلَى الْجَبَل. الطَّرِيق أَسْهَل، وَهُنَاكَ نَهْر جَمِيل.",
+      "latin": "Lidhâlika aqtariḥ an nadhhaba ilâ al-cabal. Aṭ-ṭarîq as·hal, wahunâka nahr camîl."
+    },
+    {
+      "speaker": "h",
+      "text": "لَا نَلْتَقِي فِي الْمَحَطَّة، بَلْ أَمَامَ بَيْت سَمِير، لِأَنَّ سَيَّارَتَهُ كَبِيرَة وَفِيهَا مَكَان لَنَا جَمِيعًا.",
+      "latin": "Lâ naltaqî fî al-maḥaṭṭa, bal amâma bayt samîr, li'anna sayyâratahu kabîra wafîhâ makân lanâ camîʿan."
+    },
+    {
+      "speaker": "h",
+      "text": "الْمَوْعِد فِي السَّابِعَة إِلَّا رُبْعًا. أَعْرِف أَنَّ هٰذَا مُبَكِّر، وَلٰكِنَّ الْجَوّ سَيَكُون حَارًّا بَعْدَ الظُّهْر.",
+      "latin": "Al-mawʿid fî as-sâbiʿa illâ rubʿan. Aʿrif anna hâdhâ mubakkir, walâkinna al-caww sayakûn ḥârran baʿda aẓ-ẓuhr."
+    },
+    {
+      "speaker": "h",
+      "text": "أَنَا سَأُحْضِر الْخُبْز وَالْجُبْن. أَنْتَ أَحْضِرِ الْفَاكِهَة مِنْ فَضْلِكَ، وَلَا تُحْضِرِ الْمَاء، سَمِير اِشْتَرَى كَثِيرًا.",
+      "latin": "Anâ sa'uḥḍir al-khubz wal-cubn. Anta aḥḍiri al-fâkiha min faḍlika, walâ tuḥḍiri al-mâ', samîr iştarâ kathîran."
+    },
+    {
+      "speaker": "h",
+      "text": "وَلَا تَنْسَ حِذَاءَكَ الرِّيَاضِيّ! فِي الْمَرَّة الْمَاضِيَة جِئْتَ بِالصَّنْدَل!",
+      "latin": "Walâ tansa ḥidhâ'aka ar-riyâḍiyy! Fî al-marra al-mâḍiya ci'ta biṣ-ṣandal!"
+    },
+    {
+      "speaker": "h",
+      "text": "إِذَا كُنْتَ مُوَافِقًا، اُكْتُبْ لِي قَبْلَ الْعِشَاء. مَعَ السَّلَامَة!",
+      "latin": "İdhâ kunta muwâfiqan, uktub lî qabla al-ʿişâ'. Maʿa as-salâma!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Çöl gezisi neden iptal?",
+      "options": [
+        "Hava çok sıcak",
+        "Yol kapalı",
+        "Rehber hasta",
+        "Araba bozuk"
+      ],
+      "answer": 2,
+      "feedback": "\"Ad-dalîl marîḍ\": rehber hasta.",
+      "evidence": "وَلٰكِنَّ الدَّلِيل مَرِيض",
+      "evidenceLatin": "Walâkinna ad-dalîl marîḍ"
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "İstasyonda",
+        "Dağda",
+        "Hanan'ın evinde",
+        "Semir'in evinin önünde"
+      ],
+      "answer": 3,
+      "feedback": "Arabası büyük olduğu için Semir'in evi.",
+      "evidence": "لَا نَلْتَقِي فِي الْمَحَطَّة، بَلْ أَمَامَ بَيْت سَمِير",
+      "evidenceLatin": "Lâ naltaqî fî al-maḥaṭṭa, bal amâma bayt samîr"
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat kaçta?",
+      "options": [
+        "07.15",
+        "06.45",
+        "07.45",
+        "07.00"
+      ],
+      "answer": 1,
+      "feedback": "\"As-sâbiʿa illâ rubʿan\": yediye çeyrek kala.",
+      "evidence": "الْمَوْعِد فِي السَّابِعَة إِلَّا رُبْعًا.",
+      "evidenceLatin": "Al-mawʿid fî as-sâbiʿa illâ rubʿan."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bilal ne getirecek?",
+      "options": [
+        "Meyve",
+        "Su",
+        "Peynir",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "Suyu Semir almış, ekmek ve peynir Hanan'dan.",
+      "evidence": "أَنْتَ أَحْضِرِ الْفَاكِهَة مِنْ فَضْلِكَ",
+      "evidenceLatin": "Anta aḥḍiri al-fâkiha min faḍlika"
+    },
+    {
+      "id": "q5",
+      "prompt": "Hanan neyi hatırlatıyor?",
+      "options": [
+        "Spor ayakkabısını",
+        "Şapkasını",
+        "Sandaletini",
+        "Telefonunu"
+      ],
+      "answer": 0,
+      "feedback": "Geçen sefer sandaletle gelmiş.",
+      "evidence": "وَلَا تَنْسَ حِذَاءَكَ الرِّيَاضِيّ!",
+      "evidenceLatin": "Walâ tansa ḥidhâ'aka ar-riyâḍiyy!"
+    }
+  ]
+}

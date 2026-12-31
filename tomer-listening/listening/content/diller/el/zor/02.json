@@ -1,0 +1,131 @@
+{
+  "id": "el-zor-02",
+  "level": "EL",
+  "sublevel": "zor",
+  "title": "Οι ειδήσεις των εννιά",
+  "titleLatin": "İ idhísis ton enyá",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Καλησπέρα σας, αυτές είναι οι κυριότερες ειδήσεις.",
+      "latin": "Kalispéra sas, aftés íne i kirióteres idhísis."
+    },
+    {
+      "speaker": "p",
+      "text": "Στη Θεσσαλονίκη ξεκίνησε χτες το πρώτο λεωφορείο χωρίς οδηγό. Για τρεις μήνες θα υπάρχει μέσα ένας υπάλληλος, για ασφάλεια.",
+      "latin": "Sti Thesaloníki ksekínise htes to próto leoforío horís odhigó. Ya tris mínes tha ipárhi mésa énas ipálilos, ya asfália."
+    },
+    {
+      "speaker": "p",
+      "text": "Ψαράδες κοντά στη Ρόδο βρήκαν ένα αρχαίο άγαλμα μέσα στα δίχτυα τους. Θα το δούμε στο μουσείο σε δύο χρόνια, μετά τον καθαρισμό.",
+      "latin": "Psarádhes kondá sti Ródho vríkan éna arhéo ágalma mésa sta dhíhtia tus. Tha to dhúme sto musío se dhío hrónya, metá ton katharizmó."
+    },
+    {
+      "speaker": "p",
+      "text": "Μία μαθήτρια από τα Χανιά έγραψε μία εφαρμογή που βοηθάει τους τυφλούς να βρίσκουν τη στάση του λεωφορείου.",
+      "latin": "Mía mathítria apó ta Hanyá égrapse mía efarmoyí pu voithái tus tiflús na vrískun ti stási tu leoforíu."
+    },
+    {
+      "speaker": "p",
+      "text": "Το λάδι έγινε φτηνότερο, αλλά το ψωμί ακρίβυνε.",
+      "latin": "To ládhi éyine ftinótero, alá to psomí akrívine."
+    },
+    {
+      "speaker": "p",
+      "text": "Στο μπάσκετ, η εθνική ομάδα κέρδισε την Ισπανία με έναν πόντο, στο τελευταίο δευτερόλεπτο.",
+      "latin": "Sto básket, i ethnikí omádha kérdhise tin İspanía me énan póndo, sto teleftéo dhefterólepto."
+    },
+    {
+      "speaker": "p",
+      "text": "Και ο καιρός: αύριο δυνατοί άνεμοι στο Αιγαίο, τα μικρά πλοία δεν θα ταξιδέψουν.",
+      "latin": "Ke o kerós: ávrio dhinatí ánemi sto Eyéo, ta mikrá plía dhen tha taksidhépsun."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Selanik otobüsünün özelliği ne?",
+      "options": [
+        "Sürücüsüz",
+        "İki katlı",
+        "Ücretsiz",
+        "Elektrikli"
+      ],
+      "answer": 0,
+      "feedback": "\"Horís odhigó\" sürücüsüz.",
+      "evidence": "Στη Θεσσαλονίκη ξεκίνησε χτες το πρώτο λεωφορείο χωρίς οδηγό.",
+      "evidenceLatin": "Sti Thesaloníki ksekínise htes to próto leoforío horís odhigó."
+    },
+    {
+      "id": "q2",
+      "prompt": "Balıkçılar ne buldu?",
+      "options": [
+        "Altın",
+        "Dev bir balık",
+        "Bir gemi",
+        "Antik bir heykel"
+      ],
+      "answer": 3,
+      "feedback": "\"Ágalma\" heykel.",
+      "evidence": "βρήκαν ένα αρχαίο άγαλμα μέσα στα δίχτυα τους.",
+      "evidenceLatin": "vríkan éna arhéo ágalma mésa sta dhíhtia tus."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğrencinin uygulaması kime yardım ediyor?",
+      "options": [
+        "Turistlere",
+        "Görme engellilere",
+        "Şoförlere",
+        "Çocuklara"
+      ],
+      "answer": 1,
+      "feedback": "\"Tiflús\" görme engelliler.",
+      "evidence": "που βοηθάει τους τυφλούς να βρίσκουν τη στάση του λεωφορείου.",
+      "evidenceLatin": "pu voithái tus tiflús na vrískun ti stási tu leoforíu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Süt",
+        "Ekmek",
+        "Balık",
+        "Zeytinyağı"
+      ],
+      "answer": 1,
+      "feedback": "Yağ ucuzladı, ekmek pahalandı.",
+      "evidence": "αλλά το ψωμί ακρίβυνε.",
+      "evidenceLatin": "alá to psomí akrívine."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın küçük gemiler neden sefer yapmayacak?",
+      "options": [
+        "Grev",
+        "Kuvvetli rüzgâr",
+        "Sis",
+        "Bakım"
+      ],
+      "answer": 1,
+      "feedback": "\"Dhinatí ánemi\" kuvvetli rüzgârlar.",
+      "evidence": "αύριο δυνατοί άνεμοι στο Αιγαίο",
+      "evidenceLatin": "ávrio dhinatí ánemi sto Eyéo"
+    }
+  ]
+}

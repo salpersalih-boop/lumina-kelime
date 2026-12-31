@@ -1,0 +1,122 @@
+{
+  "id": "de-zor-04",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Führung durch die Schokoladenfabrik",
+  "topic": "Rehberli gezi",
+  "instructions": "Çikolata fabrikasında tur. Sayılara ve kurallara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "f": {
+      "name": "Rehber",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Herzlich willkommen in unserer Schokoladenfabrik! Ich heiße Petra und zeige Ihnen heute, wie Schokolade entsteht."
+    },
+    {
+      "speaker": "f",
+      "text": "Die Fabrik gibt es seit achtzehnhundertachtundneunzig. Am Anfang hat die Familie hier übrigens keine Schokolade gemacht, sondern Bonbons."
+    },
+    {
+      "speaker": "f",
+      "text": "Erst der Enkel des Gründers hatte die Idee mit der Schokolade. Heute produzieren wir jeden Tag vierzigtausend Tafeln."
+    },
+    {
+      "speaker": "f",
+      "text": "Unser Kakao kommt nicht aus Südamerika, wie viele glauben, sondern aus Ghana."
+    },
+    {
+      "speaker": "f",
+      "text": "Gleich gehen wir in die Halle. Dort ist es laut und ziemlich warm. Bitte ziehen Sie die weißen Mäntel an und nehmen Sie Ihren Schmuck ab."
+    },
+    {
+      "speaker": "f",
+      "text": "Fotos dürfen Sie überall machen, nur nicht im Labor. Dort entwickeln wir neue Sorten, und die sind noch geheim."
+    },
+    {
+      "speaker": "f",
+      "text": "Am Ende dürfen Sie selbst eine Tafel gestalten und mit nach Hause nehmen. Das ist im Preis inbegriffen."
+    },
+    {
+      "speaker": "f",
+      "text": "Und noch ein Tipp: Die beliebteste Sorte ist Nuss, aber probieren Sie unbedingt auch die mit Salz!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fabrika başta ne üretiyordu?",
+      "options": [
+        "Kek",
+        "Kakao",
+        "Şeker",
+        "Çikolata"
+      ],
+      "answer": 2,
+      "feedback": "\"Bonbons\" şeker; çikolata fikri torundan gelmiş.",
+      "evidence": "hat die Familie hier übrigens keine Schokolade gemacht, sondern Bonbons."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kakao nereden geliyor?",
+      "options": [
+        "Hindistan'dan",
+        "Belçika'dan",
+        "Gana'dan",
+        "Güney Amerika'dan"
+      ],
+      "answer": 2,
+      "feedback": "Çoğu kişi Güney Amerika sanıyor ama Gana.",
+      "evidence": "nicht aus Südamerika, wie viele glauben, sondern aus Ghana."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ziyaretçiler neyi çıkarmalı?",
+      "options": [
+        "Beyaz önlüklerini",
+        "Şapkalarını",
+        "Ayakkabılarını",
+        "Takılarını"
+      ],
+      "answer": 3,
+      "feedback": "\"Schmuck\" takı. Beyaz önlüğü ise giyecekler.",
+      "evidence": "nehmen Sie Ihren Schmuck ab."
+    },
+    {
+      "id": "q4",
+      "prompt": "Laboratuvarda neden fotoğraf yasak?",
+      "options": [
+        "Işık zararlı",
+        "Çok dar",
+        "Yeni çeşitler gizli",
+        "Çok tehlikeli"
+      ],
+      "answer": 2,
+      "feedback": "Geliştirilen çeşitler henüz gizli.",
+      "evidence": "Dort entwickeln wir neue Sorten, und die sind noch geheim."
+    },
+    {
+      "id": "q5",
+      "prompt": "Turun sonunda ne var?",
+      "options": [
+        "Kendi çikolatanı tasarlamak",
+        "Film gösterimi",
+        "Çekiliş",
+        "Ücretli tadım"
+      ],
+      "answer": 0,
+      "feedback": "Fiyata dahil: kendi tabletini yapıp eve götürüyorsun.",
+      "evidence": "Am Ende dürfen Sie selbst eine Tafel gestalten und mit nach Hause nehmen."
+    }
+  ]
+}

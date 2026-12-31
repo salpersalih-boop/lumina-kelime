@@ -1,0 +1,122 @@
+{
+  "id": "fr-zor-01",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Annonce à la gare",
+  "topic": "Duyuru",
+  "instructions": "Gar duyurusu. Yeni saat, peron ve otobüs bilgisine dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Mesdames et messieurs, votre attention, s’il vous plaît."
+    },
+    {
+      "speaker": "a",
+      "text": "Le train de seize heures vingt à destination de Bordeaux partira avec un retard d’environ cinquante minutes, à cause d’un arbre tombé sur la voie."
+    },
+    {
+      "speaker": "a",
+      "text": "Il ne partira pas de la voie trois, mais de la voie treize."
+    },
+    {
+      "speaker": "a",
+      "text": "Les voyageurs pour Poitiers peuvent prendre le train de seize heures quarante-cinq, voie cinq, sans payer de supplément."
+    },
+    {
+      "speaker": "a",
+      "text": "Attention, ce train ne va pas jusqu’à Bordeaux."
+    },
+    {
+      "speaker": "a",
+      "text": "Des bouteilles d’eau sont distribuées gratuitement près de l’accueil."
+    },
+    {
+      "speaker": "a",
+      "text": "Si vous préférez annuler votre voyage, vous pouvez demander un remboursement sur notre site, mais pas aux guichets."
+    },
+    {
+      "speaker": "a",
+      "text": "Merci de votre compréhension."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tren neden gecikiyor?",
+      "options": [
+        "Hava karlı",
+        "Lokomotif arızalı",
+        "Raya ağaç düşmüş",
+        "Grev var"
+      ],
+      "answer": 2,
+      "feedback": "\"Un arbre tombé sur la voie\": raya düşen bir ağaç.",
+      "evidence": "à cause d’un arbre tombé sur la voie."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bordeaux treni yaklaşık saat kaçta kalkacak?",
+      "options": [
+        "17.50",
+        "16.20",
+        "16.45",
+        "17.10"
+      ],
+      "answer": 3,
+      "feedback": "16.20 artı elli dakika: 17.10.",
+      "evidence": "partira avec un retard d’environ cinquante minutes"
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi perondan kalkacak?",
+      "options": [
+        "30",
+        "13",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "feedback": "\"Treize\" on üç, \"trois\" üç. 5. peron Poitiers treninin.",
+      "evidence": "Il ne partira pas de la voie trois, mais de la voie treize."
+    },
+    {
+      "id": "q4",
+      "prompt": "16.45 treni kimlere uygun?",
+      "options": [
+        "Herkese",
+        "Yalnızca birinci sınıfa",
+        "Bordeaux yolcularına",
+        "Poitiers yolcularına"
+      ],
+      "answer": 3,
+      "feedback": "O tren Bordeaux'ya kadar gitmiyor.",
+      "evidence": "Les voyageurs pour Poitiers peuvent prendre le train de seize heures quarante-cinq"
+    },
+    {
+      "id": "q5",
+      "prompt": "Para iadesi nereden isteniyor?",
+      "options": [
+        "Gişeden",
+        "Danışmadan",
+        "İnternet sitesinden",
+        "Trendeki görevliden"
+      ],
+      "answer": 2,
+      "feedback": "Sitede yapılıyor, gişelerde değil.",
+      "evidence": "vous pouvez demander un remboursement sur notre site, mais pas aux guichets."
+    }
+  ]
+}

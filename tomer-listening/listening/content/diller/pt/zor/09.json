@@ -46,11 +46,11 @@
       "prompt": "Kütüphane hangi tarihlerde kapalı?",
       "options": [
         "1–14 Ağustos",
-        "15–28 Ağustos",
         "15–28 Eylül",
+        "15–28 Ağustos",
         "Bütün ağustos"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "On beş–yirmi sekiz ağustos arası.",
       "evidence": "de quinze a vinte e oito de agosto."
     },
@@ -59,11 +59,11 @@
       "prompt": "Ödünç alınan kitaplar için ne yapmak gerekiyor?",
       "options": [
         "Hemen iade etmek",
-        "Hiçbir şey, süre otomatik uzuyor",
         "Telefonla yenilemek",
+        "Hiçbir şey, süre otomatik uzuyor",
         "Ceza ödemek"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Süreler otomatik yenileniyor.",
       "evidence": "Os empréstimos são renovados automaticamente."
     },
@@ -73,10 +73,10 @@
       "options": [
         "Her gün",
         "Sadece hafta sonu",
-        "Pazartesi–cuma",
-        "Kapalı"
+        "Kapalı",
+        "Pazartesi–cuma"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Yalnızca pazartesiden cumaya.",
       "evidence": "abre só de segunda a sexta."
     },
@@ -98,11 +98,11 @@
       "prompt": "29 Ağustos’tan sonra cumartesileri nasıl?",
       "options": [
         "Tamamen kapalı",
+        "Sadece sabah açık",
         "Sadece öğleden sonra açık",
-        "Normal saatlerde",
-        "Sadece sabah açık"
+        "Normal saatlerde"
       ],
-      "answer": 3,
+      "answer": 1,
       "feedback": "Cumartesileri yalnızca sabah açık.",
       "evidence": "exceto aos sábados: só de manhã."
     }

@@ -1,0 +1,133 @@
+{
+  "id": "it-orta-04",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Dal medico",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Buongiorno, si accomodi. Che cosa succede?"
+    },
+    {
+      "speaker": "p",
+      "text": "Mi fa male lo stomaco da due giorni."
+    },
+    {
+      "speaker": "d",
+      "text": "Ha mangiato qualcosa di strano?"
+    },
+    {
+      "speaker": "p",
+      "text": "Domenica ho mangiato le cozze al ristorante, ma anche mio marito, e lui sta bene."
+    },
+    {
+      "speaker": "d",
+      "text": "Ha la febbre?"
+    },
+    {
+      "speaker": "p",
+      "text": "No, ma sono molto stanca."
+    },
+    {
+      "speaker": "d",
+      "text": "Prende delle medicine?"
+    },
+    {
+      "speaker": "p",
+      "text": "Sì, qualcosa per il mal di testa, quasi ogni giorno."
+    },
+    {
+      "speaker": "d",
+      "text": "Ecco, forse è quello il problema. Lo prende a stomaco vuoto?"
+    },
+    {
+      "speaker": "p",
+      "text": "Sì, la mattina, prima di colazione."
+    },
+    {
+      "speaker": "d",
+      "text": "Allora smetta subito. Per tre giorni mangi solo riso, pane e banane. E niente caffè."
+    },
+    {
+      "speaker": "p",
+      "text": "Neanche uno?"
+    },
+    {
+      "speaker": "d",
+      "text": "Neanche uno! Se lunedì sta ancora male, mi telefoni."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Doktora göre sorun muhtemelen ne?",
+      "options": [
+        "Grip",
+        "Midye",
+        "Fazla kahve",
+        "Aç karnına aldığı ilaç"
+      ],
+      "answer": 3,
+      "feedback": "Midyeyi eşi de yemiş ama iyi; sorun baş ağrısı ilacı.",
+      "evidence": "Ecco, forse è quello il problema."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hastanın başka hangi şikâyeti var?",
+      "options": [
+        "Öksürük",
+        "Yorgunluk",
+        "Baş dönmesi",
+        "Ateş"
+      ],
+      "answer": 1,
+      "feedback": "Ateşi yok ama çok yorgun.",
+      "evidence": "No, ma sono molto stanca."
+    },
+    {
+      "id": "q3",
+      "prompt": "Üç gün boyunca ne yiyebilir?",
+      "options": [
+        "Balık ve sebze",
+        "Pirinç, ekmek ve muz",
+        "Yalnızca çorba",
+        "Ne isterse"
+      ],
+      "answer": 1,
+      "feedback": "Hafif yiyecekler, kahve yok.",
+      "evidence": "Per tre giorni mangi solo riso, pane e banane."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pazartesi hâlâ hastaysa ne yapacak?",
+      "options": [
+        "Hastaneye gidecek",
+        "İlacı değiştirecek",
+        "Doktoru arayacak",
+        "Dinlenecek"
+      ],
+      "answer": 2,
+      "feedback": "\"Mi telefoni\": beni arayın.",
+      "evidence": "Se lunedì sta ancora male, mi telefoni."
+    }
+  ]
+}

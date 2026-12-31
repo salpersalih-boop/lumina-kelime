@@ -1,0 +1,141 @@
+{
+  "id": "ru-zor-03",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Голосовое сообщение: поездка на дачу",
+  "titleLatin": "Golosovoye soobşçeniye: poyezdka na daçu",
+  "topic": "Sesli mesaj",
+  "instructions": "Yazlık planı değişiyor. Eski ve yeni bilgiyi karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Tanya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Лёша, привет, это Таня. Звоню насчёт дачи.",
+      "latin": "Lyoşa, privet, eto Tanya. Zvonyu nasçot daçi."
+    },
+    {
+      "speaker": "t",
+      "text": "Мы хотели поехать в субботу утром, но у меня в субботу экзамен. Я узнала об этом только сегодня!",
+      "latin": "Mı hoteli poyehat v subbotu utrom, no u menya v subbotu ekzamen. Ya uznala ob etom tolko sevodnya!"
+    },
+    {
+      "speaker": "t",
+      "text": "Давай поедем в пятницу... нет, в пятницу ты работаешь. Тогда в воскресенье, хорошо?",
+      "latin": "Davay poyedem v pyatnitsu... net, v pyatnitsu tı rabotayeş. Togda v voskresenye, horoşo?"
+    },
+    {
+      "speaker": "t",
+      "text": "Встретимся не на вокзале, а у меня дома, потому что надо взять лопаты и продукты. Их слишком много для одного человека.",
+      "latin": "Vstretimsya ne na vokzale, a u menya doma, potomu şto nado vzyat lopatı i produktı. İh slişkom mnogo dlya odnovo çeloveka."
+    },
+    {
+      "speaker": "t",
+      "text": "Электричка отправляется в восемь двадцать, так что приходи к половине восьмого.",
+      "latin": "Elektriçka otpravlyayetsa v vosem dvadtsat, tak şto prihodi k polovine vosmovo."
+    },
+    {
+      "speaker": "t",
+      "text": "Мясо я уже купила. Возьми, пожалуйста, хлеб и уголь. Помидоры не нужны, на даче они свои.",
+      "latin": "Myaso ya uje kupila. Vozmi, pojaluysta, hleb i ugol. Pomidorı ne nujnı, na daçe oni svoi."
+    },
+    {
+      "speaker": "t",
+      "text": "Да, и ещё. Мой дедушка попросил помочь ему починить крышу. Ты ведь не боишься высоты?",
+      "latin": "Da, i yeşço. Moy deduşka poprosil pomoç yemu poçinit krışu. Tı ved ne boişsya vısotı?"
+    },
+    {
+      "speaker": "t",
+      "text": "Вечером он затопит баню, так что полотенце не забудь.",
+      "latin": "Veçerom on zatopit banyu, tak şto polotentse ne zabud."
+    },
+    {
+      "speaker": "t",
+      "text": "Напиши мне сегодня до десяти, потом я буду заниматься и выключу телефон. Целую!",
+      "latin": "Napişi mne sevodnya do desyati, potom ya budu zanimatsa i vıklyuçu telefon. Tseluyu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Cumartesi neden gidemiyorlar?",
+      "options": [
+        "Tren yok",
+        "Lyoşa çalışıyor",
+        "Yağmur yağacak",
+        "Tanya'nın sınavı var"
+      ],
+      "answer": 3,
+      "feedback": "Lyoşa cuma çalışıyor; cumartesi Tanya'nın sınavı var.",
+      "evidence": "у меня в субботу экзамен.",
+      "evidenceLatin": "u menya v subbotu ekzamen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Tanya'nın evinde",
+        "Lyoşa'nın evinde",
+        "Yazlıkta",
+        "Garda"
+      ],
+      "answer": 0,
+      "feedback": "Eşyalar çok olduğu için garda değil evde.",
+      "evidence": "Встретимся не на вокзале, а у меня дома",
+      "evidenceLatin": "Vstretimsya ne na vokzale, a u menya doma"
+    },
+    {
+      "id": "q3",
+      "prompt": "Lyoşa kaçta gelmeli?",
+      "options": [
+        "08.20",
+        "08.30",
+        "07.00",
+        "07.30"
+      ],
+      "answer": 3,
+      "feedback": "\"К половине восьмого\": sekize yarım kala, 07.30.",
+      "evidence": "так что приходи к половине восьмого.",
+      "evidenceLatin": "tak şto prihodi k polovine vosmovo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Lyoşa ne getirecek?",
+      "options": [
+        "Kürek",
+        "Ekmek ve kömür",
+        "Yalnızca ekmek",
+        "Et ve domates"
+      ],
+      "answer": 1,
+      "feedback": "Et alınmış, domates yazlıkta var.",
+      "evidence": "Возьми, пожалуйста, хлеб и уголь.",
+      "evidenceLatin": "Vozmi, pojaluysta, hleb i ugol."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dede ne için yardım istiyor?",
+      "options": [
+        "Odun kesmek",
+        "Çatıyı onarmak",
+        "Sauna yapmak",
+        "Bahçeyi kazmak"
+      ],
+      "answer": 1,
+      "feedback": "\"Починить крышу\": çatıyı onarmak.",
+      "evidence": "Мой дедушка попросил помочь ему починить крышу.",
+      "evidenceLatin": "Moy deduşka poprosil pomoç yemu poçinit krışu."
+    }
+  ]
+}

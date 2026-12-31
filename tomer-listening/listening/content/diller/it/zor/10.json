@@ -1,0 +1,158 @@
+{
+  "id": "it-zor-10",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Intervista a un giovane liutaio",
+  "topic": "Röportaj",
+  "instructions": "Keman yapan bir gençle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "i": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "t": {
+      "name": "Tommaso",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Oggi incontriamo Tommaso Riva, che a ventinove anni costruisce violini a Cremona. Tommaso, tu suoni il violino?"
+    },
+    {
+      "speaker": "t",
+      "text": "Male, malissimo! Suono la chitarra. I miei clienti lo sanno e ridono sempre."
+    },
+    {
+      "speaker": "i",
+      "text": "E allora come sei arrivato ai violini?"
+    },
+    {
+      "speaker": "t",
+      "text": "Lavoravo in una fabbrica di mobili. Un giorno una signora mi ha portato un vecchio violino rotto e mi ha chiesto se sapevo aggiustarlo, visto che lavoravo con il legno."
+    },
+    {
+      "speaker": "i",
+      "text": "E tu sapevi farlo?"
+    },
+    {
+      "speaker": "t",
+      "text": "No, l'ho rotto ancora di più! Mi sono vergognato tanto che mi sono iscritto a una scuola di liuteria."
+    },
+    {
+      "speaker": "i",
+      "text": "Quanto tempo ci vuole per fare un violino?"
+    },
+    {
+      "speaker": "t",
+      "text": "Circa tre mesi. Ma il legno deve riposare almeno dieci anni. Quello che uso oggi l'ha comprato il mio maestro quando io andavo ancora a scuola."
+    },
+    {
+      "speaker": "i",
+      "text": "Dove vendi i tuoi violini?"
+    },
+    {
+      "speaker": "t",
+      "text": "Pochi in Italia. La maggior parte va in Giappone e in Corea."
+    },
+    {
+      "speaker": "i",
+      "text": "Qual è il momento più bello?"
+    },
+    {
+      "speaker": "t",
+      "text": "Non quando finisco, ma quando qualcuno suona il violino per la prima volta. Prima di quel momento è solo una scatola di legno."
+    },
+    {
+      "speaker": "i",
+      "text": "Le macchine possono sostituire il tuo lavoro?"
+    },
+    {
+      "speaker": "t",
+      "text": "Le uso anch'io, per le parti più semplici. Ma il suono lo decide l'orecchio, non il computer."
+    },
+    {
+      "speaker": "i",
+      "text": "E la signora del violino rotto?"
+    },
+    {
+      "speaker": "t",
+      "text": "Dopo quattro anni gliel'ho finalmente riparato, gratis. Lo suona suo nipote."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tommaso hangi enstrümanı çalıyor?",
+      "options": [
+        "Keman",
+        "Gitar",
+        "Hiçbirini",
+        "Piyano"
+      ],
+      "answer": 1,
+      "feedback": "Kemanı çok kötü çalıyormuş; gitar çalıyor.",
+      "evidence": "Suono la chitarra."
+    },
+    {
+      "id": "q2",
+      "prompt": "Eskiden nerede çalışıyordu?",
+      "options": [
+        "Müzik okulunda",
+        "Mobilya fabrikasında",
+        "Keman mağazasında",
+        "Orkestrada"
+      ],
+      "answer": 1,
+      "feedback": "Ahşapla çalıştığı için kemanı ona getirmişler.",
+      "evidence": "Lavoravo in una fabbrica di mobili."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden okula yazıldı?",
+      "options": [
+        "Müzisyen olmak için",
+        "Ustası istediği için",
+        "İşten çıkarıldığı için",
+        "Kemanı daha çok bozduğu için"
+      ],
+      "answer": 3,
+      "feedback": "Utanınca bu işi öğrenmeye karar vermiş.",
+      "evidence": "No, l'ho rotto ancora di più!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ağaç en az ne kadar beklemeli?",
+      "options": [
+        "10 yıl",
+        "29 yıl",
+        "3 ay",
+        "4 yıl"
+      ],
+      "answer": 0,
+      "feedback": "Yapımı üç ay, ağacın dinlenmesi en az on yıl.",
+      "evidence": "Ma il legno deve riposare almeno dieci anni."
+    },
+    {
+      "id": "q5",
+      "prompt": "Onun için en güzel an hangisi?",
+      "options": [
+        "Tahtayı seçince",
+        "Keman ilk kez çalınınca",
+        "Keman satılınca",
+        "Keman bitince"
+      ],
+      "answer": 1,
+      "feedback": "Bitince değil, biri ilk kez çaldığında.",
+      "evidence": "quando qualcuno suona il violino per la prima volta."
+    }
+  ]
+}

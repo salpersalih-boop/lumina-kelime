@@ -1,0 +1,156 @@
+{
+  "id": "ar-orta-06",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "تَذْكِرَة إِلَى أَسْوَان",
+  "titleLatin": "Tadhkira ilâ aswân",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, tren türü ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "w": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "مَرْحَبًا، أُرِيد تَذْكِرَة إِلَى أَسْوَان.",
+      "latin": "Marḥaban, urîd tadhkira ilâ aswân."
+    },
+    {
+      "speaker": "w",
+      "text": "لِلْيَوْم أَوْ لِغَد؟",
+      "latin": "Lil-yawm aw lighad?"
+    },
+    {
+      "speaker": "m",
+      "text": "لِغَد مِنْ فَضْلِكَ.",
+      "latin": "Lighad min faḍlika."
+    },
+    {
+      "speaker": "w",
+      "text": "هُنَاكَ قِطَار فِي الصَّبَاح، فِي السَّاعَة السَّابِعَة، وَقِطَار فِي اللَّيْل، فِي السَّاعَة الْعَاشِرَة.",
+      "latin": "Hunâka qiṭâr fî aṣ-ṣabâḥ, fî as-sâʿa as-sâbiʿa, waqiṭâr fî al-layl, fî as-sâʿa al-ʿâşira."
+    },
+    {
+      "speaker": "m",
+      "text": "كَمْ سَاعَة الرِّحْلَة؟",
+      "latin": "Kam sâʿa ar-riḥla?"
+    },
+    {
+      "speaker": "w",
+      "text": "ثَلَاث عَشْرَة سَاعَة.",
+      "latin": "Thalâth ʿaşra sâʿa."
+    },
+    {
+      "speaker": "m",
+      "text": "إِذَنْ أُفَضِّل قِطَار اللَّيْل، سَأَنَام فِيهِ.",
+      "latin": "İdhan ufaḍḍil qiṭâr al-layl, sa'anâm fîhi."
+    },
+    {
+      "speaker": "w",
+      "text": "ذَهَاب فَقَطْ أَوْ ذَهَاب وَعَوْدَة؟",
+      "latin": "Dhahâb faqaṭ aw dhahâb waʿawda?"
+    },
+    {
+      "speaker": "m",
+      "text": "ذَهَاب فَقَطْ. سَأَرْجِع بِالطَّائِرَة.",
+      "latin": "Dhahâb faqaṭ. Sa'arciʿ biṭ-ṭâ'ira."
+    },
+    {
+      "speaker": "w",
+      "text": "هَلْ مَعَكِ بِطَاقَةُ طَالِب؟",
+      "latin": "Hal maʿaki biṭâqatu ṭâlib?"
+    },
+    {
+      "speaker": "m",
+      "text": "نَعَمْ، تَفَضَّلْ.",
+      "latin": "Naʿam, tafaḍḍal."
+    },
+    {
+      "speaker": "w",
+      "text": "مُمْتَاز، السِّعْر لِلطُّلَّاب مِائَتَا جُنَيْه.",
+      "latin": "Mumtâz, as-siʿr liṭ-ṭullâb mi'atâ cunayh."
+    },
+    {
+      "speaker": "m",
+      "text": "مِنْ أَيّ رَصِيف؟",
+      "latin": "Min ayy raṣîf?"
+    },
+    {
+      "speaker": "w",
+      "text": "مِنَ الرَّصِيف الثَّامِن. لَا تَنْسَيِ الْمَاء، الرِّحْلَة طَوِيلَة!",
+      "latin": "Mina ar-raṣîf ath-thâmin. Lâ tansayi al-mâ', ar-riḥla ṭawîla!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu hangi trene biniyor?",
+      "options": [
+        "Bu gece 22.00",
+        "Bu sabah 07.00",
+        "Yarın gece 22.00",
+        "Yarın sabah 07.00"
+      ],
+      "answer": 2,
+      "feedback": "Trende uyumak için gece trenini seçiyor.",
+      "evidence": "إِذَنْ أُفَضِّل قِطَار اللَّيْل، سَأَنَام فِيهِ.",
+      "evidenceLatin": "İdhan ufaḍḍil qiṭâr al-layl, sa'anâm fîhi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yolculuk kaç saat sürüyor?",
+      "options": [
+        "7",
+        "10",
+        "3",
+        "13"
+      ],
+      "answer": 3,
+      "feedback": "\"Thalâth ʿaşra\" on üç.",
+      "evidence": "ثَلَاث عَشْرَة سَاعَة.",
+      "evidenceLatin": "Thalâth ʿaşra sâʿa."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nasıl dönecek?",
+      "options": [
+        "Gemiyle",
+        "Uçakla",
+        "Otobüsle",
+        "Trenle"
+      ],
+      "answer": 1,
+      "feedback": "\"Bit-tâ'ira\" uçakla.",
+      "evidence": "سَأَرْجِع بِالطَّائِرَة.",
+      "evidenceLatin": "Sa'arciʿ biṭ-ṭâ'ira."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden indirim alıyor?",
+      "options": [
+        "Öğrenci",
+        "Gidiş dönüş aldı",
+        "Erken aldı",
+        "Gece treni"
+      ],
+      "answer": 0,
+      "feedback": "\"Biṭâqat ṭâlib\" öğrenci kartı.",
+      "evidence": "السِّعْر لِلطُّلَّاب مِائَتَا جُنَيْه.",
+      "evidenceLatin": "As-siʿr liṭ-ṭullâb mi'atâ cunayh."
+    }
+  ]
+}

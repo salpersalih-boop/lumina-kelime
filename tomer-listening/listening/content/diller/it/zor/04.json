@@ -1,0 +1,122 @@
+{
+  "id": "it-zor-04",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Visita guidata alla torre",
+  "topic": "Rehberli gezi",
+  "instructions": "Eski bir kulede tur. Tarihlere ve kullanım amaçlarına dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Rehber",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Benvenuti alla Torre dell'Orologio. Sono Enrico e vi accompagno per i prossimi quaranta minuti."
+    },
+    {
+      "speaker": "g",
+      "text": "La torre è del milletrecentoventi, ma l'orologio è stato aggiunto solo duecento anni dopo."
+    },
+    {
+      "speaker": "g",
+      "text": "Molti pensano che servisse per la guerra. In realtà, da qui si controllavano gli incendi. Un uomo viveva in cima con la famiglia e suonava la campana quando vedeva il fumo."
+    },
+    {
+      "speaker": "g",
+      "text": "Per salire ci sono centonovantotto gradini e non c'è l'ascensore. Chi ha problemi di cuore può aspettare nel cortile, dove proiettiamo un video della vista."
+    },
+    {
+      "speaker": "g",
+      "text": "L'orologio ha una particolarità: ha una sola lancetta, quella delle ore. Una volta i minuti non interessavano a nessuno!"
+    },
+    {
+      "speaker": "g",
+      "text": "A mezzogiorno la campana suona molto forte, quindi vi consiglio di coprirvi le orecchie. Mancano esattamente dieci minuti."
+    },
+    {
+      "speaker": "g",
+      "text": "Dall'alto potete vedere il fiume, e nei giorni limpidi anche il mare. Oggi purtroppo c'è un po' di foschia."
+    },
+    {
+      "speaker": "g",
+      "text": "Lasciate gli zaini all'ingresso, la scala è molto stretta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kule aslında ne için kullanılıyordu?",
+      "options": [
+        "Kilise",
+        "Yangınları gözlemek",
+        "Savaş",
+        "Hapishane"
+      ],
+      "answer": 1,
+      "feedback": "Çoğu kişi savaş sanıyor ama yangın gözetleniyordu.",
+      "evidence": "In realtà, da qui si controllavano gli incendi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat yaklaşık ne zaman eklendi?",
+      "options": [
+        "1520",
+        "1320",
+        "1420",
+        "1200"
+      ],
+      "answer": 0,
+      "feedback": "1320'den iki yüz yıl sonra.",
+      "evidence": "l'orologio è stato aggiunto solo duecento anni dopo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Saatin özelliği ne?",
+      "options": [
+        "Altından yapılmış",
+        "Geri çalışıyor",
+        "Hiç durmamış",
+        "Tek ibresi var"
+      ],
+      "answer": 3,
+      "feedback": "Yalnızca saati gösteriyor, dakika ibresi yok.",
+      "evidence": "ha una sola lancetta, quella delle ore."
+    },
+    {
+      "id": "q4",
+      "prompt": "Şu an saat kaç?",
+      "options": [
+        "12.10",
+        "11.40",
+        "11.50",
+        "12.00"
+      ],
+      "answer": 2,
+      "feedback": "Öğlen on ikiye tam on dakika var.",
+      "evidence": "Mancano esattamente dieci minuti."
+    },
+    {
+      "id": "q5",
+      "prompt": "Bugün neden deniz görünmüyor olabilir?",
+      "options": [
+        "Yağmur yağıyor",
+        "Hava puslu",
+        "Gece",
+        "Binalar kapatıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Foschia\" pus. Deniz yalnızca açık havada görünüyor.",
+      "evidence": "Oggi purtroppo c'è un po' di foschia."
+    }
+  ]
+}

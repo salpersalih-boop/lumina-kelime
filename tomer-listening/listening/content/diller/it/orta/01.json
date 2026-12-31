@@ -1,0 +1,129 @@
+{
+  "id": "it-orta-01",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Un tavolo in giardino",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Garson",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Bay Conti",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Trattoria da Nino, buonasera."
+    },
+    {
+      "speaker": "c",
+      "text": "Buonasera, vorrei prenotare un tavolo per domani sera."
+    },
+    {
+      "speaker": "r",
+      "text": "Per quante persone?"
+    },
+    {
+      "speaker": "c",
+      "text": "Siamo in sei. Anzi no, in otto, vengono anche i miei suoceri."
+    },
+    {
+      "speaker": "r",
+      "text": "Va bene. A che ora?"
+    },
+    {
+      "speaker": "c",
+      "text": "Alle otto e mezza."
+    },
+    {
+      "speaker": "r",
+      "text": "Mi dispiace, a quell'ora ho posto solo dentro. In giardino c'è un tavolo libero dalle nove."
+    },
+    {
+      "speaker": "c",
+      "text": "Preferiamo il giardino, quindi va bene alle nove."
+    },
+    {
+      "speaker": "r",
+      "text": "Perfetto. È un'occasione speciale?"
+    },
+    {
+      "speaker": "c",
+      "text": "Sì, è il compleanno di mia moglie. Posso portare una torta?"
+    },
+    {
+      "speaker": "r",
+      "text": "Certo, la mettiamo in frigo. Mi lascia un nome?"
+    },
+    {
+      "speaker": "c",
+      "text": "Conti. Grazie!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "6",
+        "8",
+        "2",
+        "9"
+      ],
+      "answer": 1,
+      "feedback": "Önce altı diyor, kayınvalide ve kayınpeder için sekize çıkarıyor.",
+      "evidence": "Anzi no, in otto, vengono anche i miei suoceri."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "20.00",
+        "20.30",
+        "21.30",
+        "21.00"
+      ],
+      "answer": 3,
+      "feedback": "Bahçe istediği için dokuzu kabul ediyor.",
+      "evidence": "Preferiamo il giardino, quindi va bene alle nove."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kutlanıyor?",
+      "options": [
+        "Mezuniyet",
+        "Evlilik yıldönümü",
+        "Yeni iş",
+        "Eşinin doğum günü"
+      ],
+      "answer": 3,
+      "feedback": "\"Il compleanno di mia moglie\": eşimin doğum günü.",
+      "evidence": "Sì, è il compleanno di mia moglie."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pasta nereye konacak?",
+      "options": [
+        "Bahçeye",
+        "Masaya",
+        "Buzdolabına",
+        "Arabaya"
+      ],
+      "answer": 2,
+      "feedback": "\"La mettiamo in frigo\": buzdolabına koyarız.",
+      "evidence": "Certo, la mettiamo in frigo."
+    }
+  ]
+}

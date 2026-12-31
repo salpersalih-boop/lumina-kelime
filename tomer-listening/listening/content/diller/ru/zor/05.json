@@ -1,0 +1,146 @@
+{
+  "id": "ru-zor-05",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Подкаст: год без такси",
+  "titleLatin": "Podkast: god bez taksi",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Semyon",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Всем привет! Это подкаст «Маленькие перемены», и с вами Семён.",
+      "latin": "Vsem privet! Eto podkast «Malenkiye peremenı», i s vami Semyon."
+    },
+    {
+      "speaker": "s",
+      "text": "Год назад я посмотрел свои расходы и испугался. За один месяц я потратил на такси двадцать тысяч рублей! И это при том, что метро у меня рядом с домом.",
+      "latin": "God nazad ya posmotrel svoi rashodı i ispugalsya. Za odin mesyats ya potratil na taksi dvadtsat tısyaç rubley! İ eto pri tom, şto metro u menya ryadom s domom."
+    },
+    {
+      "speaker": "s",
+      "text": "Я решил: целый год никаких такси. Друзья смеялись и говорили, что я не выдержу и недели.",
+      "latin": "Ya reşil: tselıy god nikakih taksi. Druzya smeyalis i govorili, şto ya ne vıderju i nedeli."
+    },
+    {
+      "speaker": "s",
+      "text": "Сначала было тяжело, особенно ночью. Два раза я шёл домой пешком полтора часа, потому что метро уже закрылось.",
+      "latin": "Snaçala bılo tyajelo, osobenno noçyu. Dva raza ya şol domoy peşkom poltora çasa, potomu şto metro uje zakrılos."
+    },
+    {
+      "speaker": "s",
+      "text": "Но потом я заметил интересную вещь. Я перестал опаздывать! В такси я всегда думал: ещё успею. А поезд не ждёт.",
+      "latin": "No potom ya zametil interesnuyu veşç. Ya perestal opazdıvat! V taksi ya vsegda dumal: yeşço uspeyu. A poyezd ne jdyot."
+    },
+    {
+      "speaker": "s",
+      "text": "Я думал, что буду скучать в метро. Наоборот, за год я прочитал там тридцать одну книгу.",
+      "latin": "Ya dumal, şto budu skuçat v metro. Naoborot, za god ya proçital tam tridtsat odnu knigu."
+    },
+    {
+      "speaker": "s",
+      "text": "Были ли исключения? Да, одно. В марте моя жена рожала, и, конечно, мы вызвали такси. Думаю, вы меня простите!",
+      "latin": "Bıli li isklyuçeniya? Da, odno. V marte moya jena rojala, i, koneşno, mı vızvali taksi. Dumayu, vı menya prostite!"
+    },
+    {
+      "speaker": "s",
+      "text": "Сколько денег я сэкономил? Больше двухсот тысяч. На них мы купили коляску и поехали на Байкал.",
+      "latin": "Skolko deneg ya sekonomil? Bolşe dvuhsot tısyaç. Na nih mı kupili kolyasku i poyehali na Baykal."
+    },
+    {
+      "speaker": "s",
+      "text": "Сейчас год закончился. Я снова могу ездить на такси, но почти не хочу.",
+      "latin": "Seyças god zakonçilsya. Ya snova mogu yezdit na taksi, no poçti ne hoçu."
+    },
+    {
+      "speaker": "s",
+      "text": "Мой совет: не запрещайте себе всё сразу. Выберите одну привычку и попробуйте хотя бы месяц.",
+      "latin": "Moy sovet: ne zapreşçayte sebe vsyo srazu. Vıberite odnu privıçku i poprobuyte hotya bı mesyats."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Semyon bu kararı neden aldı?",
+      "options": [
+        "Arabası bozuldu",
+        "Çevreyi korumak için",
+        "Taksiye çok para harcıyordu",
+        "Doktoru önerdi"
+      ],
+      "answer": 2,
+      "feedback": "Bir ayda yirmi bin ruble harcadığını görmüş.",
+      "evidence": "За один месяц я потратил на такси двадцать тысяч рублей!",
+      "evidenceLatin": "Za odin mesyats ya potratil na taksi dvadtsat tısyaç rubley!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi beklenmedik değişikliği fark etti?",
+      "options": [
+        "Artık geç kalmıyordu",
+        "Yeni arkadaşlar edindi",
+        "Kilo verdi",
+        "Daha iyi uyudu"
+      ],
+      "answer": 0,
+      "feedback": "Tren beklemediği için zamanında çıkmaya başlamış.",
+      "evidence": "Я перестал опаздывать!",
+      "evidenceLatin": "Ya perestal opazdıvat!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Metroda ne yaptı?",
+      "options": [
+        "Kitap okudu",
+        "Müzik dinledi",
+        "Sıkıldı",
+        "Uyudu"
+      ],
+      "answer": 0,
+      "feedback": "Sıkılacağını sanmış ama 31 kitap okumuş.",
+      "evidence": "за год я прочитал там тридцать одну книгу.",
+      "evidenceLatin": "za god ya proçital tam tridtsat odnu knigu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Taksiye neden bir kez bindi?",
+      "options": [
+        "Hastaydı",
+        "Eşi doğum yapıyordu",
+        "Metro kapalıydı",
+        "Uçağa geç kalmıştı"
+      ],
+      "answer": 1,
+      "feedback": "Metro kapalıyken yürümüş; tek istisna doğum.",
+      "evidence": "В марте моя жена рожала, и, конечно, мы вызвали такси.",
+      "evidenceLatin": "V marte moya jena rojala, i, koneşno, mı vızvali taksi."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Tek bir alışkanlıkla başlamayı",
+        "Her şeyi birden bırakmayı",
+        "Taksiyi hiç kullanmamayı",
+        "Bir yıl beklemeyi"
+      ],
+      "answer": 0,
+      "feedback": "Bir alışkanlık seçip en az bir ay denemek.",
+      "evidence": "Выберите одну привычку и попробуйте хотя бы месяц.",
+      "evidenceLatin": "Vıberite odnu privıçku i poprobuyte hotya bı mesyats."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "zh-zor-07",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "考试以前",
+  "titleLatin": "Kǎo shì yǐ qián",
+  "topic": "Yönerge",
+  "instructions": "Sınav kuralları. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "l": {
+      "name": "Gözetmen",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "同学们好，请坐好，考试以前请听我说几句话。",
+      "latin": "Tóng xué men hǎo, qǐng zuò hǎo, kǎo shì yǐ qián qǐng tīng wǒ shuō jǐ jù huà."
+    },
+    {
+      "speaker": "l",
+      "text": "考试时间是一百分钟，中间不休息。",
+      "latin": "Kǎo shì shí jiān shì yī bǎi fēn zhōng, zhōng jiān bù xiū xi."
+    },
+    {
+      "speaker": "l",
+      "text": "考试有三个部分：听力、阅读和写作。",
+      "latin": "Kǎo shì yǒu sān gè bù fèn: tīng lì, yuè dú hé xiě zuò."
+    },
+    {
+      "speaker": "l",
+      "text": "听力只听一次，所以请认真听。",
+      "latin": "Tīng lì zhǐ tīng yī cì, suǒ yǐ qǐng rèn zhēn tīng."
+    },
+    {
+      "speaker": "l",
+      "text": "请用铅笔回答前面两个部分，写作要用黑色的笔。",
+      "latin": "Qǐng yòng qiān bǐ huí dá qián mian liǎng gè bù fèn, xiě zuò yào yòng hēi sè de bǐ."
+    },
+    {
+      "speaker": "l",
+      "text": "手机请关上，放在书包里，书包放在教室前面。桌子上只能有笔、橡皮和学生证。",
+      "latin": "Shǒu jī qǐng guān shàng, fàng zài shū bāo lǐ, shū bāo fàng zài jiào shì qián mian. Zhuō zi shang zhǐ néng yǒu bǐ, xiàng pí hé xué sheng zhèng."
+    },
+    {
+      "speaker": "l",
+      "text": "不能用词典。写作的时候，如果有不会写的汉字，可以写拼音。",
+      "latin": "Bù néng yòng cí diǎn. Xiě zuò de shí hou, rú guǒ yǒu bù huì xiě de hàn zì, kě yǐ xiě pīn yīn."
+    },
+    {
+      "speaker": "l",
+      "text": "写作有两个题目，你们选一个就可以，至少写一百五十个字。",
+      "latin": "Xiě zuò yǒu liǎng gè tí mù, nǐ men xuǎn yī gè jiù kě yǐ, zhì shǎo xiě yī bǎi wǔ shí gè zì."
+    },
+    {
+      "speaker": "l",
+      "text": "如果要去洗手间，请举手，一次只能去一个人。",
+      "latin": "Rú guǒ yào qù xǐ shǒu jiān, qǐng jǔ shǒu, yī cì zhǐ néng qù yī gè rén."
+    },
+    {
+      "speaker": "l",
+      "text": "迟到十五分钟以上的同学不能进教室。",
+      "latin": "Chí dào shí wǔ fēn zhōng yǐ shàng de tóng xué bù néng jìn jiào shì."
+    },
+    {
+      "speaker": "l",
+      "text": "成绩下个星期三在网上可以看到，请不要给老师打电话问。",
+      "latin": "Chéng jì xià gè xīng qī sān zài wǎng shàng kě yǐ kàn dào, qǐng bù yào gěi lǎo shī dǎ diàn huà wèn."
+    },
+    {
+      "speaker": "l",
+      "text": "好，现在可以开始了，祝大家考出好成绩！",
+      "latin": "Hǎo, xiàn zài kě yǐ kāi shǐ le, zhù dà jiā kǎo chū hǎo chéng jì!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sınav ne kadar sürüyor?",
+      "options": [
+        "15 dakika",
+        "60 dakika",
+        "100 dakika",
+        "150 dakika"
+      ],
+      "answer": 2,
+      "feedback": "\"一百分钟\": yüz dakika, ara yok.",
+      "evidence": "考试时间是一百分钟，中间不休息。",
+      "evidenceLatin": "Kǎo shì shí jiān shì yī bǎi fēn zhōng, zhōng jiān bù xiū xi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dinleme kaç kez çalınacak?",
+      "options": [
+        "İstendiği kadar",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "feedback": "\"只听一次\": yalnızca bir kez.",
+      "evidence": "听力只听一次，所以请认真听。",
+      "evidenceLatin": "Tīng lì zhǐ tīng yī cì, suǒ yǐ qǐng rèn zhēn tīng."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yazma bölümünde hangi kalem kullanılacak?",
+      "options": [
+        "Kurşun kalem",
+        "Siyah kalem",
+        "Mavi kalem",
+        "Fark etmez"
+      ],
+      "answer": 1,
+      "feedback": "İlk iki bölüm kurşun kalem, yazma siyah kalem.",
+      "evidence": "请用铅笔回答前面两个部分，写作要用黑色的笔。",
+      "evidenceLatin": "Qǐng yòng qiān bǐ huí dá qián mian liǎng gè bù fèn, xiě zuò yào yòng hēi sè de bǐ."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yazılamayan bir karakter olursa ne yapılabilir?",
+      "options": [
+        "Pinyin yazılabilir",
+        "Sözlüğe bakılabilir",
+        "Resmi çizilebilir",
+        "Öğretmene sorulabilir"
+      ],
+      "answer": 0,
+      "feedback": "Sözlük yasak ama pinyin serbest.",
+      "evidence": "如果有不会写的汉字，可以写拼音。",
+      "evidenceLatin": "Rú guǒ yǒu bù huì xiě de hàn zì, kě yǐ xiě pīn yīn."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kaç yazma konusu seçilecek?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "1"
+      ],
+      "answer": 3,
+      "feedback": "İki konudan biri yeterli.",
+      "evidence": "写作有两个题目，你们选一个就可以，至少写一百五十个字。",
+      "evidenceLatin": "Xiě zuò yǒu liǎng gè tí mù, nǐ men xuǎn yī gè jiù kě yǐ, zhì shǎo xiě yī bǎi wǔ shí gè zì."
+    }
+  ]
+}

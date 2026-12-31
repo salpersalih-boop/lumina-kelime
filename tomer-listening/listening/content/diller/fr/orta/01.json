@@ -1,0 +1,129 @@
+{
+  "id": "fr-orta-01",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Une table pour quatre",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Garson",
+      "voice": "male"
+    },
+    "c": {
+      "name": "Bayan Morel",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Restaurant Le Jardin, bonjour !"
+    },
+    {
+      "speaker": "c",
+      "text": "Bonjour, je voudrais réserver une table pour samedi soir."
+    },
+    {
+      "speaker": "s",
+      "text": "Oui, pour combien de personnes ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Quatre personnes. Trois adultes et un bébé."
+    },
+    {
+      "speaker": "s",
+      "text": "Très bien. À quelle heure ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Dix-neuf heures trente, c’est possible ?"
+    },
+    {
+      "speaker": "s",
+      "text": "Je suis désolé, à cette heure-là, c’est complet. Dix-neuf heures ou vingt et une heures ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Dix-neuf heures, alors. C’est mieux pour le bébé."
+    },
+    {
+      "speaker": "s",
+      "text": "Vous préférez la salle ou la terrasse ?"
+    },
+    {
+      "speaker": "c",
+      "text": "La terrasse, s’il fait beau."
+    },
+    {
+      "speaker": "s",
+      "text": "C’est noté. À quel nom ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Morel. M, O, R, E, L."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç yetişkin gelecek?",
+      "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "feedback": "Dört kişiler: üç yetişkin ve bir bebek.",
+      "evidence": "Trois adultes et un bébé."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaça yapılıyor?",
+      "options": [
+        "19.00",
+        "19.30",
+        "20.00",
+        "21.00"
+      ],
+      "answer": 0,
+      "feedback": "19.30 dolu; bebek için 19.00'u seçiyor.",
+      "evidence": "Dix-neuf heures, alors."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden erken saati seçiyor?",
+      "options": [
+        "Sinemaya gidecekler",
+        "Daha ucuz",
+        "Bebek için daha uygun",
+        "Restoran erken kapanıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"C'est mieux pour le bébé\": bebek için daha iyi.",
+      "evidence": "C’est mieux pour le bébé."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hava güzelse nerede oturmak istiyor?",
+      "options": [
+        "Barda",
+        "Pencere kenarında",
+        "Salonda",
+        "Terasta"
+      ],
+      "answer": 3,
+      "feedback": "Hava güzelse teras.",
+      "evidence": "La terrasse, s’il fait beau."
+    }
+  ]
+}

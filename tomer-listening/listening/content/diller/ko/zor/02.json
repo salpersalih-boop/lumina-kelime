@@ -1,0 +1,131 @@
+{
+  "id": "ko-zor-02",
+  "level": "KO",
+  "sublevel": "zor",
+  "title": "아홉 시 뉴스",
+  "titleLatin": "Ahop si nyuseu",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "안녕하십니까. 아홉 시 뉴스입니다.",
+      "latin": "Annyeonghasimnikka. Ahop si nyuseuimnida."
+    },
+    {
+      "speaker": "a",
+      "text": "대구의 한 초등학교에서 학생들이 휴대 전화 없는 날을 만들었습니다. 매주 수요일에는 선생님들도 전화기를 상자에 넣습니다.",
+      "latin": "Daeguui han chodeunghakgyoeseo haksaengdeuri hyudae jeonhwa eomneun nareul mandeureotseumnida. Maeju suyoireneun seonsaengnimdeuldo jeonhwagireul sangjae neosseumnida."
+    },
+    {
+      "speaker": "a",
+      "text": "강원도 산에서 길을 잃은 등산객 두 명이 구조됐습니다. 마을의 개가 두 사람을 먼저 찾았습니다. 두 사람 모두 건강합니다.",
+      "latin": "Gangwondo saneseo gireul ireun deungsangaek du myeongi gujodwaetseumnida. Maeurui gaega du sarameul meonjeo chajatseumnida. Du saram modu geonganghamnida."
+    },
+    {
+      "speaker": "a",
+      "text": "서울시는 내년부터 밤 버스를 두 배로 늘립니다. 요금은 오르지 않습니다.",
+      "latin": "Seoulsineun naenyeonbuteo bam beoseureul du baero neullimnida. Yogeumeun oreuji ansseumnida."
+    },
+    {
+      "speaker": "a",
+      "text": "올해는 비가 많이 와서 배추값이 올랐습니다. 그래서 김치를 직접 만드는 사람이 줄었습니다. 반대로 사과값은 내렸습니다.",
+      "latin": "Olhaeneun biga mani waseo baechugapssi ollatseumnida. Geuraeseo gimchireul jikjeop mandeuneun sarami jureotseumnida. Bandaero sagwagapsseun naeryeotseumnida."
+    },
+    {
+      "speaker": "a",
+      "text": "스포츠입니다. 여자 양궁 팀이 세계 대회에서 금메달을 땄습니다. 막내 선수는 열일곱 살입니다.",
+      "latin": "Seupocheuimnida. Yeoja yanggung timi segye daehoeeseo geummedareul ttatseumnida. Mangnae seonsuneun yeorilgop sarimnida."
+    },
+    {
+      "speaker": "a",
+      "text": "내일 날씨입니다. 아침에는 안개가 끼고 오후에는 맑겠습니다. 남쪽은 바람이 강하겠습니다.",
+      "latin": "Naeil nalssiimnida. Achimeneun angaega kkigo ohueneun makgetseumnida. Namjjogeun barami ganghagetseumnida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Çarşamba günleri okulda ne oluyor?",
+      "options": [
+        "Herkes telefonunu kutuya koyuyor",
+        "Ders yok",
+        "Öğretmenler gelmiyor",
+        "Spor yapılıyor"
+      ],
+      "answer": 0,
+      "feedback": "Öğretmenler de dahil.",
+      "evidence": "매주 수요일에는 선생님들도 전화기를 상자에 넣습니다.",
+      "evidenceLatin": "Maeju suyoireneun seonsaengnimdeuldo jeonhwagireul sangjae neosseumnida."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaybolan dağcıları ilk kim buldu?",
+      "options": [
+        "Helikopter",
+        "Köyün köpeği",
+        "Bir çocuk",
+        "Polis"
+      ],
+      "answer": 1,
+      "feedback": "\"Gae\" köpek.",
+      "evidence": "마을의 개가 두 사람을 먼저 찾았습니다.",
+      "evidenceLatin": "Maeurui gaega du sarameul meonjeo chajatseumnida."
+    },
+    {
+      "id": "q3",
+      "prompt": "Seul'de gelecek yıl ne değişecek?",
+      "options": [
+        "Ücret artacak",
+        "Yeni metro açılacak",
+        "Taksiler azalacak",
+        "Gece otobüsleri iki katına çıkacak"
+      ],
+      "answer": 3,
+      "feedback": "\"Du bae\" iki kat.",
+      "evidence": "서울시는 내년부터 밤 버스를 두 배로 늘립니다.",
+      "evidenceLatin": "Seoulsineun naenyeonbuteo bam beoseureul du baero neullimnida."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi ucuzladı?",
+      "options": [
+        "Pirinç",
+        "Lahana",
+        "Kimchi",
+        "Elma"
+      ],
+      "answer": 3,
+      "feedback": "Çin lahanası (baechu) pahalandı, elma ucuzladı.",
+      "evidence": "반대로 사과값은 내렸습니다.",
+      "evidenceLatin": "Bandaero sagwagapsseun naeryeotseumnida."
+    },
+    {
+      "id": "q5",
+      "prompt": "Okçuluk takımının en küçüğü kaç yaşında?",
+      "options": [
+        "7",
+        "16",
+        "17",
+        "27"
+      ],
+      "answer": 2,
+      "feedback": "\"Yeolilgop\" on yedi.",
+      "evidence": "막내 선수는 열일곱 살입니다.",
+      "evidenceLatin": "Mangnae seonsuneun yeorilgop sarimnida."
+    }
+  ]
+}

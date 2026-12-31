@@ -90,12 +90,12 @@
       "id": "q2",
       "prompt": "Dairede ne yok?",
       "options": [
+        "Çamaşır makinesi",
         "Mutfak",
         "Kanepe",
-        "Çamaşır makinesi",
         "Asansör"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Mobilyalı ama çamaşır makinesi yok.",
       "evidence": "No tiene lavadora."
     },
@@ -117,11 +117,11 @@
       "prompt": "İkinci daireyi ne zaman görecek?",
       "options": [
         "Bugün sabah",
-        "Yarın öğleden sonra saat beşte",
         "Cumartesi",
-        "Haftaya"
+        "Haftaya",
+        "Yarın öğleden sonra saat beşte"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Yarın öğleden sonra saat beşte bina girişinde.",
       "evidence": "Claro, a las cinco en el portal."
     }

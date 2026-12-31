@@ -1,0 +1,146 @@
+{
+  "id": "el-zor-03",
+  "level": "EL",
+  "sublevel": "zor",
+  "title": "Ποντκάστ: ένας χρόνος χωρίς αυτοκίνητο",
+  "titleLatin": "Pondkást: énas hrónos horís aftokínito",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Danai",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Γεια σας, είμαι η Δανάη και ακούτε το ποντκάστ «Σιγά σιγά».",
+      "latin": "Ya sas, íme i Dhanái ke akúte to pondkást «Sigá sigá»."
+    },
+    {
+      "speaker": "d",
+      "text": "Πέρσι τον Μάρτιο χάλασε το αυτοκίνητό μου. Ο μηχανικός μου είπε: «Χίλια διακόσια ευρώ». Εγώ είχα μόνο τριακόσια.",
+      "latin": "Pérsi ton Mártio hálase to aftokínitó mu. O mihanikós mu ípe: «Hílya dhyakósya evró». Egó íha móno triakósya."
+    },
+    {
+      "speaker": "d",
+      "text": "Έτσι αποφάσισα να ζήσω έναν χρόνο χωρίς αυτοκίνητο. Στην Αθήνα! Όλοι μου είπαν ότι είμαι τρελή.",
+      "latin": "Étsi apofásisa na zíso énan hróno horís aftokínito. Stin Athína! Óli mu ípan óti íme trelí."
+    },
+    {
+      "speaker": "d",
+      "text": "Τον πρώτο μήνα ήμουν συνέχεια θυμωμένη. Περίμενα το λεωφορείο στη βροχή και έφτανα αργά στη δουλειά.",
+      "latin": "Ton próto mína ímun sinéhia thimoméni. Perímena to leoforío sti vrohí ke éftana argá sti dhulyá."
+    },
+    {
+      "speaker": "d",
+      "text": "Μετά αγόρασα ένα παλιό ποδήλατο από έναν γείτονα, και όλα άλλαξαν. Η διαδρομή κρατάει είκοσι πέντε λεπτά. Με το αυτοκίνητο ήθελα σαράντα!",
+      "latin": "Metá agórasa éna palyó podhílato apó énan yítona, ke óla álaksan. İ dhyadhromí kratái íkosi pénde leptá. Me to aftokínito íthela saránda!"
+    },
+    {
+      "speaker": "d",
+      "text": "Νόμιζα ότι θα χάσω τους φίλους μου, γιατί μένουν μακριά. Τελικά έρχονται αυτοί σε μένα, και μαγειρεύουμε μαζί.",
+      "latin": "Nómiza óti tha háso tus fílus mu, yatí ménun makriá. Teliká érhonde aftí se ména, ke mayirévume mazí."
+    },
+    {
+      "speaker": "d",
+      "text": "Το πιο αστείο; Γνώρισα τη γειτονιά μου. Δέκα χρόνια έμενα εκεί και δεν ήξερα ότι υπάρχει ένα μικρό θέατρο πίσω από το σπίτι μου.",
+      "latin": "To pyo astío? Gnórisa ti yitonyá mu. Dhéka hrónya émena ekí ke dhen íksera óti ipárhi éna mikró théatro píso apó to spíti mu."
+    },
+    {
+      "speaker": "d",
+      "text": "Υπάρχουν και δύσκολα πράγματα. Όταν αρρώστησε ο σκύλος μου, έπρεπε να πάρω ταξί στις τρεις το πρωί.",
+      "latin": "İpárhun ke dhískola prágmata. Ótan aróstise o skílos mu, éprepe na páro taksí stis tris to proí."
+    },
+    {
+      "speaker": "d",
+      "text": "Τώρα ο χρόνος τελείωσε. Έχω τα χρήματα, αλλά αυτοκίνητο δεν αγόρασα. Αγόρασα ένα καινούργιο ποδήλατο.",
+      "latin": "Tóra o hrónos telíose. Ého ta hrímata, alá aftokínito dhen agórasa. Agórasa éna kenúryo podhílato."
+    },
+    {
+      "speaker": "d",
+      "text": "Η συμβουλή μου: δοκιμάστε το μόνο μία μέρα την εβδομάδα. Διαλέξτε την Τετάρτη, όχι τη Δευτέρα!",
+      "latin": "İ simvulí mu: dhokimáste to móno mía méra tin evdhomádha. Dhyalékste tin Tetárti, óhi ti Dheftéra!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Arabasız yaşamaya neden başladı?",
+      "options": [
+        "Ehliyeti bitti",
+        "Çevre için",
+        "Tamir parası yoktu",
+        "Doktoru önerdi"
+      ],
+      "answer": 2,
+      "feedback": "Tamir 1200 euro, onda 300 varmış.",
+      "evidence": "Εγώ είχα μόνο τριακόσια.",
+      "evidenceLatin": "Egó íha móno triakósya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bisikletle işe ne kadar sürüyor?",
+      "options": [
+        "40 dakika",
+        "10 dakika",
+        "20 dakika",
+        "25 dakika"
+      ],
+      "answer": 3,
+      "feedback": "Arabayla kırk dakikaymış.",
+      "evidence": "Η διαδρομή κρατάει είκοσι πέντε λεπτά.",
+      "evidenceLatin": "İ dhyadhromí kratái íkosi pénde leptá."
+    },
+    {
+      "id": "q3",
+      "prompt": "Arkadaşlarıyla ne oldu?",
+      "options": [
+        "Onlar ona geliyor",
+        "Yalnızca telefonla görüşüyor",
+        "Onlar da bisiklet aldı",
+        "Onları kaybetti"
+      ],
+      "answer": 0,
+      "feedback": "Kaybedeceğini sanmıştı.",
+      "evidence": "Τελικά έρχονται αυτοί σε μένα, και μαγειρεύουμε μαζί.",
+      "evidenceLatin": "Teliká érhonde aftí se ména, ke mayirévume mazí."
+    },
+    {
+      "id": "q4",
+      "prompt": "Mahallesinde ne keşfetti?",
+      "options": [
+        "Bir fırın",
+        "Bir tamirci",
+        "Bir park",
+        "Küçük bir tiyatro"
+      ],
+      "answer": 3,
+      "feedback": "On yıldır orada yaşıyormuş.",
+      "evidence": "δεν ήξερα ότι υπάρχει ένα μικρό θέατρο πίσω από το σπίτι μου.",
+      "evidenceLatin": "dhen íksera óti ipárhi éna mikró théatro píso apó to spíti mu."
+    },
+    {
+      "id": "q5",
+      "prompt": "Sonunda ne satın aldı?",
+      "options": [
+        "Hiçbir şey",
+        "Bir motosiklet",
+        "Yeni bir bisiklet",
+        "Yeni bir araba"
+      ],
+      "answer": 2,
+      "feedback": "Parası olduğu hâlde araba almamış.",
+      "evidence": "Αγόρασα ένα καινούργιο ποδήλατο.",
+      "evidenceLatin": "Agórasa éna kenúryo podhílato."
+    }
+  ]
+}

@@ -3,8 +3,8 @@
  * mümkünse farklı bir ses atar.
  */
 
-const FEMALE = /female|woman|samantha|victoria|karen|zira|aria|jenny|susan|libby|sonia|emma|serena|moira|tessa|fiona|ava|allison/i;
-const MALE = /\bmale\b|\bman\b|daniel|alex|david|guy|ryan|george|fred|mark|tom|arthur|oliver|aaron|rishi/i;
+const FEMALE = /female|woman|samantha|victoria|karen|zira|aria|jenny|susan|libby|sonia|emma|serena|moira|tessa|fiona|ava|allison|am[eé]lie|audrey|aur[eé]lie|hortense|julie|denise|[eé]lo[iï]se|vivienne|anna|hedda|katja|petra|marlene|vicki|elsa|isabella|alice|federica|paola|irina|svetlana|milena|dariya|huihui|yaoyao|xiaoxiao|xiaoyi|ting-?ting|zariyah|salma|hoda|laila|fatima|kalpana|swara|lekha|colette|fenna|claire|paulina|zofia|zosia|athina|melina|haruka|nanami|ayumi|sayaka|kyoko|heami|sun-?hi|yuna/i;
+const MALE = /\bmale\b|\bman\b|daniel|alex|david|guy|ryan|george|fred|mark|tom|arthur|oliver|aaron|rishi|thomas|paul|henri|nicolas|jacques|r[eé]my|stefan|conrad|markus|yannick|florian|cosimo|luca|diego|giuseppe|pavel|dmitr[iy]|yuri|kangkang|yunxi|yunyang|yunjian|naayf|hamed|shakir|maged|majed|hemant|madhur|frank|maarten|xander|marek|adam|krzysztof|stefanos|nestoras|ichiro|keita|otoya|hattori|in-?joon|hyunsu/i;
 const QUALITY = /natural|neural|premium|enhanced|google/i;
 
 /** Sesler bazı tarayıcılarda geç yüklenir; kısa bir süre bekler. */

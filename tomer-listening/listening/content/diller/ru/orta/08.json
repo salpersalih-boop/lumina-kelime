@@ -1,0 +1,161 @@
+{
+  "id": "ru-orta-08",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Работа в зоопарке",
+  "titleLatin": "Rabota v zooparke",
+  "topic": "İş görüşmesi",
+  "instructions": "Kısa bir iş görüşmesi. Deneyim, günler ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Müdür",
+      "voice": "male"
+    },
+    "n": {
+      "name": "Nastya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Здравствуйте, Настя. Почему вы хотите работать у нас в зоопарке?",
+      "latin": "Zdravstvuyte, Nastya. Poçemu vı hotite rabotat u nas v zooparke?"
+    },
+    {
+      "speaker": "n",
+      "text": "Я учусь на биолога и очень люблю животных.",
+      "latin": "Ya uçus na biologa i oçen lyublyu jivotnıh."
+    },
+    {
+      "speaker": "d",
+      "text": "Это хорошо. А вы уже где-нибудь работали?",
+      "latin": "Eto horoşo. A vı uje gde-nibud rabotali?"
+    },
+    {
+      "speaker": "n",
+      "text": "Да, в прошлом году я работала в приюте для собак, бесплатно.",
+      "latin": "Da, v proşlom godu ya rabotala v priyute dlya sobak, besplatno."
+    },
+    {
+      "speaker": "d",
+      "text": "Отлично. Но у нас работа не только с животными. Нужно ещё рассказывать гостям о них.",
+      "latin": "Otliçno. No u nas rabota ne tolko s jivotnımi. Nujno yeşço rasskazıvat gostyam o nih."
+    },
+    {
+      "speaker": "n",
+      "text": "Это мне нравится. Я люблю говорить с людьми.",
+      "latin": "Eto mne nravitsa. Ya lyublyu govorit s lyudmi."
+    },
+    {
+      "speaker": "d",
+      "text": "Вы боитесь змей?",
+      "latin": "Vı boites zmey?"
+    },
+    {
+      "speaker": "n",
+      "text": "Честно? Немного. Но пауков не боюсь!",
+      "latin": "Çestno? Nemnogo. No paukov ne boyus!"
+    },
+    {
+      "speaker": "d",
+      "text": "Не волнуйтесь, вы будете работать с птицами. Нам нужен человек на субботу и воскресенье.",
+      "latin": "Ne volnuytes, vı budete rabotat s ptitsami. Nam nujen çelovek na subbotu i voskresenye."
+    },
+    {
+      "speaker": "n",
+      "text": "Мне подходит, у меня занятия с понедельника по пятницу.",
+      "latin": "Mne podhodit, u menya zanyatiya s ponedelnika po pyatnitsu."
+    },
+    {
+      "speaker": "d",
+      "text": "Начало в девять, но птиц надо кормить в половине девятого.",
+      "latin": "Naçalo v devyat, no ptits nado kormit v polovine devyatovo."
+    },
+    {
+      "speaker": "n",
+      "text": "Хорошо, я живу рядом.",
+      "latin": "Horoşo, ya jivu ryadom."
+    },
+    {
+      "speaker": "d",
+      "text": "И ещё: нельзя давать животным свою еду, даже если они очень просят!",
+      "latin": "İ yeşço: nelzya davat jivotnım svoyu yedu, daje yesli oni oçen prosyat!"
+    },
+    {
+      "speaker": "n",
+      "text": "Понимаю. А когда можно начать?",
+      "latin": "Ponimayu. A kogda mojno naçat?"
+    },
+    {
+      "speaker": "d",
+      "text": "Приходите в эту субботу. Первый день вы будете просто смотреть и учиться.",
+      "latin": "Prihodite v etu subbotu. Pervıy den vı budete prosto smotret i uçitsa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nastya'nın hangi deneyimi var?",
+      "options": [
+        "Hayvanat bahçesinde çalıştı",
+        "Hiç yok",
+        "Köpek barınağında çalıştı",
+        "Öğretmenlik yaptı"
+      ],
+      "answer": 2,
+      "feedback": "\"Приют для собак\" köpek barınağı; gönüllü çalışmış.",
+      "evidence": "в прошлом году я работала в приюте для собак, бесплатно.",
+      "evidenceLatin": "v proşlom godu ya rabotala v priyute dlya sobak, besplatno."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi hayvanlarla çalışacak?",
+      "options": [
+        "Köpeklerle",
+        "Örümceklerle",
+        "Yılanlarla",
+        "Kuşlarla"
+      ],
+      "answer": 3,
+      "feedback": "Yılandan biraz korkuyor; kuşlarla çalışacak.",
+      "evidence": "Не волнуйтесь, вы будете работать с птицами.",
+      "evidenceLatin": "Ne volnuytes, vı budete rabotat s ptitsami."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuşlar kaçta besleniyor?",
+      "options": [
+        "08.00",
+        "09.30",
+        "08.30",
+        "09.00"
+      ],
+      "answer": 2,
+      "feedback": "\"В половине девятого\": dokuza yarım kala, 08.30. Dokuz buçuk değil!",
+      "evidence": "птиц надо кормить в половине девятого.",
+      "evidenceLatin": "ptits nado kormit v polovine devyatovo."
+    },
+    {
+      "id": "q4",
+      "prompt": "İlk gün ne yapacak?",
+      "options": [
+        "İzleyip öğrenecek",
+        "Kuşları besleyecek",
+        "Sınava girecek",
+        "Misafir gezdirecek"
+      ],
+      "answer": 0,
+      "feedback": "\"Просто смотреть и учиться\".",
+      "evidence": "Первый день вы будете просто смотреть и учиться.",
+      "evidenceLatin": "Pervıy den vı budete prosto smotret i uçitsa."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "ja-zor-04",
+  "level": "JA",
+  "sublevel": "zor",
+  "title": "まちがえたケーキ",
+  "titleLatin": "Machigaeta kēki",
+  "topic": "Telefon",
+  "instructions": "Pastaneyle telefon. Sorun, çözüm ve saate dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Pastane",
+      "voice": "female"
+    },
+    "y": {
+      "name": "Bay Yamada",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "お電話ありがとうございます。ケーキの店「ゆめ」です。",
+      "latin": "Odenwa arigatō gozaimasu. Kēki no mise “Yume” desu."
+    },
+    {
+      "speaker": "y",
+      "text": "あの、山田です。さっきケーキを取りに行きましたが、箱を開けたら、ちがうケーキでした。",
+      "latin": "Ano, Yamada desu. Sakki kēki o tori ni ikimashita ga, hako o aketara, chigau kēki deshita."
+    },
+    {
+      "speaker": "k",
+      "text": "申し訳ありません！どんなケーキが入っていますか。",
+      "latin": "Mōshiwake arimasen! Donna kēki ga haitte imasu ka."
+    },
+    {
+      "speaker": "y",
+      "text": "チョコレートのケーキで、「おじいちゃん、おめでとう」と書いてあります。私が頼んだのは、娘のいちごのケーキです。",
+      "latin": "Chokorēto no kēki de, “Ojiichan, omedetō” to kaite arimasu. Watashi ga tanonda no wa, musume no ichigo no kēki desu."
+    },
+    {
+      "speaker": "k",
+      "text": "少々お待ちください……。わかりました。同じ名前の山田様がもう一人いらっしゃいます。箱が反対になりました。",
+      "latin": "Shōshō omachi kudasai……. Wakarimashita. Onaji namae no Yamada sama ga mō hitori irasshaimasu. Hako ga hantai ni narimashita."
+    },
+    {
+      "speaker": "y",
+      "text": "そうですか。娘のパーティーは五時からです。今三時ですね。",
+      "latin": "Sō desu ka. Musume no pātī wa go-ji kara desu. Ima san-ji desu ne."
+    },
+    {
+      "speaker": "k",
+      "text": "もう一人の山田様のお宅はとても近いです。私が今取りに行って、四時までにお届けします。",
+      "latin": "Mō hitori no Yamada sama no otaku wa totemo chikai desu. Watashi ga ima tori ni itte, yo-ji made ni otodokeshimasu."
+    },
+    {
+      "speaker": "y",
+      "text": "でも、もう切ってしまったかもしれませんよ。",
+      "latin": "Demo, mō kitte shimatta kamo shiremasen yo."
+    },
+    {
+      "speaker": "k",
+      "text": "そのときは、新しいケーキを作ります。三十分でできます。",
+      "latin": "Sono toki wa, atarashii kēki o tsukurimasu. Sanjuppun de dekimasu."
+    },
+    {
+      "speaker": "y",
+      "text": "わかりました。じゃあ、このチョコレートのケーキは開けないで待っています。",
+      "latin": "Wakarimashita. Jā, kono chokorēto no kēki wa akenaide matte imasu."
+    },
+    {
+      "speaker": "k",
+      "text": "ありがとうございます。おわびに、クッキーも持って行きます。",
+      "latin": "Arigatō gozaimasu. Owabi ni, kukkī mo motte ikimasu."
+    },
+    {
+      "speaker": "y",
+      "text": "娘が喜びます。あ、ろうそくもお願いできますか。八本です。",
+      "latin": "Musume ga yorokobimasu. A, rōsoku mo onegai dekimasu ka. Happon desu."
+    },
+    {
+      "speaker": "k",
+      "text": "はい、八本ですね。すぐに行きます！",
+      "latin": "Hai, happon desu ne. Sugu ni ikimasu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Pasta ezildi",
+        "Pasta gelmedi",
+        "Yazı yanlış yazıldı",
+        "Kutudan başka pasta çıktı"
+      ],
+      "answer": 3,
+      "feedback": "Çilekli yerine çikolatalı pasta.",
+      "evidence": "箱を開けたら、ちがうケーキでした。",
+      "evidenceLatin": "Hako o aketara, chigau kēki deshita."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hata neden oldu?",
+      "options": [
+        "Aynı soyadlı iki müşteri var",
+        "Sipariş kayboldu",
+        "Çırak yeni",
+        "Telefon yanlış anlaşıldı"
+      ],
+      "answer": 0,
+      "feedback": "İki Yamada varmış, kutular karışmış.",
+      "evidence": "同じ名前の山田様がもう一人いらっしゃいます。",
+      "evidenceLatin": "Onaji namae no Yamada sama ga mō hitori irasshaimasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pasta en geç kaçta gelecek?",
+      "options": [
+        "17.00",
+        "15.00",
+        "16.00",
+        "15.30"
+      ],
+      "answer": 2,
+      "feedback": "Parti beşte, pasta dörde kadar.",
+      "evidence": "四時までにお届けします。",
+      "evidenceLatin": "Yo-ji made ni otodokeshimasu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Diğer aile pastayı kestiyse ne olacak?",
+      "options": [
+        "Çikolatalı kalacak",
+        "Para iade edilecek",
+        "Yenisi yapılacak",
+        "Parti ertelenecek"
+      ],
+      "answer": 2,
+      "feedback": "Yarım saatte hazır oluyor.",
+      "evidence": "そのときは、新しいケーキを作ります。",
+      "evidenceLatin": "Sono toki wa, atarashii kēki o tsukurimasu."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kızı kaç yaşına giriyor?",
+      "options": [
+        "10",
+        "5",
+        "4",
+        "8"
+      ],
+      "answer": 3,
+      "feedback": "\"Happon\" sekiz mum.",
+      "evidence": "八本です。",
+      "evidenceLatin": "Happon desu."
+    }
+  ]
+}

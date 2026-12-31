@@ -1,0 +1,129 @@
+{
+  "id": "it-orta-06",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Il treno per Firenze",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, tren türü ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "i": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Buongiorno, vorrei un biglietto per Firenze."
+    },
+    {
+      "speaker": "i",
+      "text": "C'è il treno veloce alle undici e dieci. Arriva in un'ora e mezza e costa quarantotto euro."
+    },
+    {
+      "speaker": "v",
+      "text": "È caro! C'è qualcosa di più economico?"
+    },
+    {
+      "speaker": "i",
+      "text": "Il regionale delle undici e venti. Costa ventidue euro, ma ci mette quasi quattro ore."
+    },
+    {
+      "speaker": "v",
+      "text": "Non ho fretta, prendo il regionale."
+    },
+    {
+      "speaker": "i",
+      "text": "Solo andata?"
+    },
+    {
+      "speaker": "v",
+      "text": "No, andata e ritorno. Torno domenica."
+    },
+    {
+      "speaker": "i",
+      "text": "Allora sono quarantaquattro euro. Si ricordi di timbrare il biglietto prima di salire."
+    },
+    {
+      "speaker": "v",
+      "text": "Dove?"
+    },
+    {
+      "speaker": "i",
+      "text": "Alle macchinette verdi, vicino al binario."
+    },
+    {
+      "speaker": "v",
+      "text": "E da quale binario parte?"
+    },
+    {
+      "speaker": "i",
+      "text": "Dal dodici."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden bölgesel treni seçiyor?",
+      "options": [
+        "Daha hızlı",
+        "Daha erken",
+        "Daha ucuz",
+        "Daha rahat"
+      ],
+      "answer": 2,
+      "feedback": "Acelesi yok, ucuz olanı istiyor.",
+      "evidence": "Non ho fretta, prendo il regionale."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bölgesel tren ne kadar sürüyor?",
+      "options": [
+        "11 saat",
+        "Yaklaşık 4 saat",
+        "1,5 saat",
+        "2 saat"
+      ],
+      "answer": 1,
+      "feedback": "Hızlı tren bir buçuk saat, bölgesel neredeyse dört.",
+      "evidence": "Costa ventidue euro, ma ci mette quasi quattro ore."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar ödüyor?",
+      "options": [
+        "22 €",
+        "44 €",
+        "48 €",
+        "40 €"
+      ],
+      "answer": 1,
+      "feedback": "Gidiş dönüş: iki kere yirmi iki.",
+      "evidence": "Allora sono quarantaquattro euro."
+    },
+    {
+      "id": "q4",
+      "prompt": "Trene binmeden ne yapmalı?",
+      "options": [
+        "Biletini damgalatmalı",
+        "Bavulunu tartmalı",
+        "Kimlik göstermeli",
+        "Koltuk seçmeli"
+      ],
+      "answer": 0,
+      "feedback": "İtalya'da kâğıt bilet yeşil makinede damgalanır.",
+      "evidence": "Si ricordi di timbrare il biglietto prima di salire."
+    }
+  ]
+}

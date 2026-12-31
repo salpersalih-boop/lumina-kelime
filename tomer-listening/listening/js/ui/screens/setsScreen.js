@@ -47,6 +47,7 @@ export function renderSets(root, { level, sublevel, items, filter, onFilter }) {
             ${scoreBadge(it.best)}
           </div>
           <h2 lang="${esc(it.lang)}">${esc(it.title)}</h2>
+          ${it.titleLatin ? `<p class="ls-latin">${esc(it.titleLatin)}</p>` : ''}
           <p class="ls-set-topic">${esc(it.topic)}</p>
           <div class="ls-set-foot">
             ${timeChip(it.seconds)}

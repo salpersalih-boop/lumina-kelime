@@ -1,0 +1,84 @@
+{
+  "id": "it-kolay-06",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "Che tempo fa?",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Şehirleri ve günleri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Sunucu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Buongiorno! Ecco il meteo."
+    },
+    {
+      "speaker": "p",
+      "text": "Oggi a Milano c'è la nebbia."
+    },
+    {
+      "speaker": "p",
+      "text": "A Roma c'è il sole e ci sono venti gradi."
+    },
+    {
+      "speaker": "p",
+      "text": "A Palermo fa caldo, ma c'è molto vento."
+    },
+    {
+      "speaker": "p",
+      "text": "Domani piove in tutta Italia. Prendete l'ombrello!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Milano'da hava nasıl?",
+      "options": [
+        "Karlı",
+        "Güneşli",
+        "Rüzgârlı",
+        "Sisli"
+      ],
+      "answer": 3,
+      "feedback": "\"La nebbia\" sis.",
+      "evidence": "Oggi a Milano c'è la nebbia."
+    },
+    {
+      "id": "q2",
+      "prompt": "Roma'da kaç derece?",
+      "options": [
+        "21",
+        "30",
+        "12",
+        "20"
+      ],
+      "answer": 3,
+      "feedback": "\"Venti gradi\" yirmi derece. \"Vento\" (rüzgâr) ile karıştırma.",
+      "evidence": "A Roma c'è il sole e ci sono venti gradi."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın ne olacak?",
+      "options": [
+        "Her yerde yağmur",
+        "Yalnızca Roma'da yağmur",
+        "Kuzeyde kar",
+        "Her yerde güneş"
+      ],
+      "answer": 0,
+      "feedback": "\"In tutta Italia\": bütün İtalya'da.",
+      "evidence": "Domani piove in tutta Italia."
+    }
+  ]
+}

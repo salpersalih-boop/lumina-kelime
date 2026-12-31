@@ -1,0 +1,154 @@
+{
+  "id": "nl-zor-04",
+  "level": "NL",
+  "sublevel": "zor",
+  "title": "De verkeerde bank",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Mobilya mağazasıyla telefon. Sorun, çözüm ve tarihe dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Bayan Jansen",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Woonwinkel Thuis, met Ruben. Waarmee kan ik u helpen?"
+    },
+    {
+      "speaker": "k",
+      "text": "Met mevrouw Jansen. U hebt vanochtend een bank bezorgd, maar het is de verkeerde."
+    },
+    {
+      "speaker": "m",
+      "text": "Dat is vervelend. Wat klopt er niet?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ik had een grijze besteld, en deze is geel. Knalgeel! Mijn man heeft een zonnebril opgezet."
+    },
+    {
+      "speaker": "m",
+      "text": "O jee. Hebt u het bestelnummer bij de hand?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, dat is vier, vier, nul, negen."
+    },
+    {
+      "speaker": "m",
+      "text": "Ik zie het al. De chauffeur heeft twee adressen verwisseld. Uw grijze bank staat nu bij een familie in Delft."
+    },
+    {
+      "speaker": "k",
+      "text": "En die mensen wilden dus een gele bank?"
+    },
+    {
+      "speaker": "m",
+      "text": "Precies. Ik wil de banken morgen omruilen. Bent u dan thuis?"
+    },
+    {
+      "speaker": "k",
+      "text": "Morgen werk ik tot vijf uur. Kan het 's avonds?"
+    },
+    {
+      "speaker": "m",
+      "text": "Dan rijden we niet meer. Vrijdagochtend misschien, tussen acht en tien?"
+    },
+    {
+      "speaker": "k",
+      "text": "Dat is goed, vrijdag ben ik vrij. Moet ik de bank zelf naar beneden dragen? We wonen op de derde verdieping."
+    },
+    {
+      "speaker": "m",
+      "text": "Nee hoor, dat doen onze mensen. En u krijgt vijftig euro terug voor het ongemak."
+    },
+    {
+      "speaker": "k",
+      "text": "Dat is netjes. Mogen we er tot vrijdag wel op zitten?"
+    },
+    {
+      "speaker": "m",
+      "text": "Natuurlijk, maar liever geen rode wijn!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Kanepe küçük",
+        "Kanepe kırık",
+        "Kanepenin rengi yanlış",
+        "Kanepe gelmedi"
+      ],
+      "answer": 2,
+      "feedback": "\"Bank\" burada kanepe! Gri istemiş, sarı gelmiş.",
+      "evidence": "Ik had een grijze besteld, en deze is geel."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hata nasıl oldu?",
+      "options": [
+        "Şoför iki adresi karıştırdı",
+        "Numara eksikti",
+        "Gri kalmamıştı",
+        "Müşteri yanlış sipariş verdi"
+      ],
+      "answer": 0,
+      "feedback": "\"Verwisseld\" karıştırdı.",
+      "evidence": "De chauffeur heeft twee adressen verwisseld."
+    },
+    {
+      "id": "q3",
+      "prompt": "Değişim ne zaman yapılacak?",
+      "options": [
+        "Cuma sabahı",
+        "Cuma akşamı",
+        "Yarın sabah",
+        "Yarın akşam"
+      ],
+      "answer": 0,
+      "feedback": "Yarın çalışıyor, akşam teslimat yok.",
+      "evidence": "Vrijdagochtend misschien, tussen acht en tien?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Kanepeyi aşağı kim taşıyacak?",
+      "options": [
+        "Bayan Jansen",
+        "Mağazanın çalışanları",
+        "Komşular",
+        "Kocası"
+      ],
+      "answer": 1,
+      "feedback": "Üçüncü kattalar.",
+      "evidence": "Nee hoor, dat doen onze mensen."
+    },
+    {
+      "id": "q5",
+      "prompt": "Mağaza ne teklif ediyor?",
+      "options": [
+        "Ücretsiz kanepe",
+        "15 euro iade",
+        "50 euro iade",
+        "Bir şişe şarap"
+      ],
+      "answer": 2,
+      "feedback": "\"Vijftig\" elli, \"vijftien\" on beş.",
+      "evidence": "En u krijgt vijftig euro terug voor het ongemak."
+    }
+  ]
+}

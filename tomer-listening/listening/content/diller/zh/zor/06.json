@@ -1,0 +1,175 @@
+{
+  "id": "zh-zor-06",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "宾馆里的问题",
+  "titleLatin": "Bīn guǎn lǐ de wèn tí",
+  "topic": "Şikâyet",
+  "instructions": "Otelde bir şikâyet. Sorunlara ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "q": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Bay Ma",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "q",
+      "text": "先生，早上好！您休息得好吗？",
+      "latin": "Xiān sheng, zǎo shang hǎo! Nín xiū xi de hǎo ma?"
+    },
+    {
+      "speaker": "m",
+      "text": "不太好。我住五零八房间，昨天晚上空调一直响，我只睡了三个小时。",
+      "latin": "Bù tài hǎo. Wǒ zhù wǔ líng bā fáng jiān, zuó tiān wǎn shang kōng tiáo yī zhí xiǎng, wǒ zhǐ shuì le sān gè xiǎo shí."
+    },
+    {
+      "speaker": "q",
+      "text": "真对不起！您怎么没给我们打电话？",
+      "latin": "Zhēn duì bù qǐ! Nín zěn me méi gěi wǒ men dǎ diàn huà?"
+    },
+    {
+      "speaker": "m",
+      "text": "我打了，你们说马上来，可是没有人来。",
+      "latin": "Wǒ dǎ le, nǐ men shuō mǎ shàng lái, kě shì méi yǒu rén lái."
+    },
+    {
+      "speaker": "q",
+      "text": "我看看……是的，十一点有记录。昨天晚上只有一个人上班，是我们的问题。",
+      "latin": "Wǒ kàn kàn…… Shì de, shí yī diǎn yǒu jì lù. Zuó tiān wǎn shang zhǐ yǒu yī gè rén shàng bān, shì wǒ men de wèn tí."
+    },
+    {
+      "speaker": "m",
+      "text": "还有，我订的是可以看见湖的房间，可是我的窗户外面是停车场。",
+      "latin": "Hái yǒu, wǒ dìng de shì kě yǐ kàn jiàn hú de fáng jiān, kě shì wǒ de chuāng hu wài mian shì tíng chē chǎng."
+    },
+    {
+      "speaker": "q",
+      "text": "让我查一下。啊，您说得对，您付的是湖景房的钱。",
+      "latin": "Ràng wǒ chá yī xià. A, nín shuō de duì, nín fù de shì hú jǐng fáng de qián."
+    },
+    {
+      "speaker": "m",
+      "text": "那怎么办呢？我还要住两天。",
+      "latin": "Nà zěn me bàn ne? Wǒ hái yào zhù liǎng tiān."
+    },
+    {
+      "speaker": "q",
+      "text": "我马上给您换到九零二，在九楼，可以看见整个湖，也很安静。",
+      "latin": "Wǒ mǎ shàng gěi nín huàn dào jiǔ líng èr, zài jiǔ lóu, kě yǐ kàn jiàn zhěng gè hú, yě hěn ān jìng."
+    },
+    {
+      "speaker": "m",
+      "text": "现在就能换吗？",
+      "latin": "Xiàn zài jiù néng huàn ma?"
+    },
+    {
+      "speaker": "q",
+      "text": "客人十点走，打扫需要一个小时，十一点您就可以进去了。",
+      "latin": "Kè rén shí diǎn zǒu, dǎ sǎo xū yào yī gè xiǎo shí, shí yī diǎn nín jiù kě yǐ jìn qù le."
+    },
+    {
+      "speaker": "m",
+      "text": "好吧。那昨天晚上的钱呢？",
+      "latin": "Hǎo ba. Nà zuó tiān wǎn shang de qián ne?"
+    },
+    {
+      "speaker": "q",
+      "text": "昨天晚上我们不收您的钱。另外，您今天可以免费用我们的游泳池。",
+      "latin": "Zuó tiān wǎn shang wǒ men bù shōu nín de qián. Lìng wài, nín jīn tiān kě yǐ miǎn fèi yòng wǒ men de yóu yǒng chí."
+    },
+    {
+      "speaker": "m",
+      "text": "这还差不多。我的行李很重，有人帮我拿吗？",
+      "latin": "Zhè hái chà bù duō. Wǒ de xíng lǐ hěn zhòng, yǒu rén bāng wǒ ná ma?"
+    },
+    {
+      "speaker": "q",
+      "text": "当然，您先去吃早饭，行李交给我们。",
+      "latin": "Dāng rán, nín xiān qù chī zǎo fàn, xíng lǐ jiāo gěi wǒ men."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Ma neden uyuyamadı?",
+      "options": [
+        "Oda sıcaktı",
+        "Komşular gürültü yaptı",
+        "Klima ses yaptı",
+        "Otopark gürültülüydü"
+      ],
+      "answer": 2,
+      "feedback": "\"空调一直响\": klima sürekli ses çıkarmış.",
+      "evidence": "昨天晚上空调一直响，我只睡了三个小时。",
+      "evidenceLatin": "Zuó tiān wǎn shang kōng tiáo yī zhí xiǎng, wǒ zhǐ shuì le sān gè xiǎo shí."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece neden yardım gelmedi?",
+      "options": [
+        "Tek bir görevli vardı",
+        "Görevli uyuyordu",
+        "Telefon bozuktu",
+        "Aramadı"
+      ],
+      "answer": 0,
+      "feedback": "Aramış ama o gece yalnızca bir kişi çalışıyormuş.",
+      "evidence": "昨天晚上只有一个人上班，是我们的问题。",
+      "evidenceLatin": "Zuó tiān wǎn shang zhǐ yǒu yī gè rén shàng bān, shì wǒ men de wèn tí."
+    },
+    {
+      "id": "q3",
+      "prompt": "Odasının penceresinden ne görünüyor?",
+      "options": [
+        "Cadde",
+        "Havuz",
+        "Otopark",
+        "Göl"
+      ],
+      "answer": 2,
+      "feedback": "Göl manzarası için ödemiş ama otopark görüyor.",
+      "evidence": "可是我的窗户外面是停车场。",
+      "evidenceLatin": "Kě shì wǒ de chuāng hu wài mian shì tíng chē chǎng."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yeni odaya kaçta girebilir?",
+      "options": [
+        "09.00",
+        "10.00",
+        "12.00",
+        "11.00"
+      ],
+      "answer": 3,
+      "feedback": "Misafir onda çıkıyor, temizlik bir saat.",
+      "evidence": "十一点您就可以进去了。",
+      "evidenceLatin": "Shí yī diǎn nín jiù kě yǐ jìn qù le."
+    },
+    {
+      "id": "q5",
+      "prompt": "Otel ayrıca ne teklif ediyor?",
+      "options": [
+        "Taksi",
+        "Ücretsiz akşam yemeği",
+        "Dün gecenin ücretini almıyor",
+        "İki gece ücretsiz"
+      ],
+      "answer": 2,
+      "feedback": "Dün gece ücretsiz, havuz da bedava.",
+      "evidence": "昨天晚上我们不收您的钱。",
+      "evidenceLatin": "Zuó tiān wǎn shang wǒ men bù shōu nín de qián."
+    }
+  ]
+}

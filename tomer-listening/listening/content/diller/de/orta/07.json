@@ -1,0 +1,129 @@
+{
+  "id": "de-orta-07",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Die kaputte Kaffeemaschine",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Mağazaya iade. Sorun ve çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Bayan Krause",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Guten Tag. Was ist das Problem?"
+    },
+    {
+      "speaker": "k",
+      "text": "Diese Kaffeemaschine habe ich vor drei Wochen hier gekauft, und jetzt geht sie nicht mehr."
+    },
+    {
+      "speaker": "v",
+      "text": "Was passiert genau?"
+    },
+    {
+      "speaker": "k",
+      "text": "Das Licht geht an, aber es kommt kein Wasser."
+    },
+    {
+      "speaker": "v",
+      "text": "Haben Sie die Rechnung dabei?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, hier. Den Karton habe ich aber weggeworfen."
+    },
+    {
+      "speaker": "v",
+      "text": "Das macht nichts. Wir können die Maschine reparieren, das dauert etwa zehn Tage."
+    },
+    {
+      "speaker": "k",
+      "text": "Zehn Tage ohne Kaffee? Unmöglich! Kann ich nicht eine neue bekommen?"
+    },
+    {
+      "speaker": "v",
+      "text": "Dieses Modell haben wir im Moment nicht. Aber Sie können das neue Modell nehmen. Es kostet zwanzig Euro mehr."
+    },
+    {
+      "speaker": "k",
+      "text": "Muss ich die zwanzig Euro bezahlen?"
+    },
+    {
+      "speaker": "v",
+      "text": "Eigentlich ja. Aber wissen Sie was? Sie bekommen es zum alten Preis."
+    },
+    {
+      "speaker": "k",
+      "text": "Das ist wirklich nett. Vielen Dank!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Makinenin sorunu ne?",
+      "options": [
+        "Çok ses yapıyor",
+        "Işığı yanmıyor",
+        "Su gelmiyor",
+        "Su sızdırıyor"
+      ],
+      "answer": 2,
+      "feedback": "Işık yanıyor ama su gelmiyor.",
+      "evidence": "Das Licht geht an, aber es kommt kein Wasser."
+    },
+    {
+      "id": "q2",
+      "prompt": "Müşteri neyi atmış?",
+      "options": [
+        "Kabloyu",
+        "Kılavuzu",
+        "Kutuyu",
+        "Faturayı"
+      ],
+      "answer": 2,
+      "feedback": "\"Karton\" kutu. Fatura yanında.",
+      "evidence": "Den Karton habe ich aber weggeworfen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden tamir istemiyor?",
+      "options": [
+        "Parça yok",
+        "On gün sürüyor",
+        "Çok pahalı",
+        "Makine eski"
+      ],
+      "answer": 1,
+      "feedback": "On gün kahvesiz kalmak istemiyor.",
+      "evidence": "Zehn Tage ohne Kaffee? Unmöglich!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Sonunda ne oluyor?",
+      "options": [
+        "Makinesi tamir ediliyor",
+        "Parasını geri alıyor",
+        "20 euro daha ödüyor",
+        "Yeni modeli eski fiyata alıyor"
+      ],
+      "answer": 3,
+      "feedback": "Satıcı fiyat farkını istemiyor.",
+      "evidence": "Sie bekommen es zum alten Preis."
+    }
+  ]
+}

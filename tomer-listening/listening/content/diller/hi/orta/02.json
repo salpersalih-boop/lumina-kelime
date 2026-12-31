@@ -1,0 +1,126 @@
+{
+  "id": "hi-orta-02",
+  "level": "HI",
+  "sublevel": "orta",
+  "title": "मैच या फ़िल्म?",
+  "titleLatin": "Maiç yâ film?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Rohan",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Kavya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "कल फ़िल्म देखने चलें?",
+      "latin": "Kal film dekhne çaleñ?"
+    },
+    {
+      "speaker": "k",
+      "text": "कल तो क्रिकेट मैच है!",
+      "latin": "Kal to krikeṭ maiç hai!"
+    },
+    {
+      "speaker": "r",
+      "text": "अरे हाँ! कहाँ देखेंगे?",
+      "latin": "Are hâñ! Kahâñ dekhenge?"
+    },
+    {
+      "speaker": "k",
+      "text": "मेरे घर पर, बड़ा टीवी है।",
+      "latin": "Mere ghar par, baṛâ ṭîvî hai."
+    },
+    {
+      "speaker": "r",
+      "text": "कितने बजे?",
+      "latin": "Kitne bace?"
+    },
+    {
+      "speaker": "k",
+      "text": "दो बजे आ जाओ।",
+      "latin": "Do bace â câo."
+    },
+    {
+      "speaker": "r",
+      "text": "मैं पकौड़े लाऊँगा।",
+      "latin": "Maiñ pakauṛe lâûñgâ."
+    },
+    {
+      "speaker": "k",
+      "text": "और मैं आम का जूस बनाऊँगी।",
+      "latin": "Aur maiñ âm kâ cûs banâûñgî."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yarın ne yapacaklar?",
+      "options": [
+        "Kriket maçı izleyecekler",
+        "Kriket oynayacaklar",
+        "Alışverişe gidecekler",
+        "Film izleyecekler"
+      ],
+      "answer": 0,
+      "feedback": "Film öneriliyor ama yarın maç var.",
+      "evidence": "कल तो क्रिकेट मैच है!",
+      "evidenceLatin": "Kal to krikeṭ maiç hai!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Rohan'ın evinde",
+        "Stadyumda",
+        "Kavya'nın evinde",
+        "Sinemada"
+      ],
+      "answer": 2,
+      "feedback": "\"Mere ghar par\" benim evimde.",
+      "evidence": "मेरे घर पर, बड़ा टीवी है।",
+      "evidenceLatin": "Mere ghar par, baṛâ ṭîvî hai."
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat kaçta?",
+      "options": [
+        "20.00",
+        "12.00",
+        "10.00",
+        "14.00"
+      ],
+      "answer": 3,
+      "feedback": "\"Do bace\" saat ikide.",
+      "evidence": "दो बजे आ जाओ।",
+      "evidenceLatin": "Do bace â câo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kavya ne hazırlayacak?",
+      "options": [
+        "Tatlı",
+        "Çay",
+        "Kızartma",
+        "Mango suyu"
+      ],
+      "answer": 3,
+      "feedback": "\"Âm kâ cûs\" mango suyu.",
+      "evidence": "और मैं आम का जूस बनाऊँगी।",
+      "evidenceLatin": "Aur maiñ âm kâ cûs banâûñgî."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "zh-zor-03",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "语音留言：换时间",
+  "titleLatin": "Yǔ yīn liú yán: huàn shí jiān",
+  "topic": "Sesli mesaj",
+  "instructions": "Buluşma planı değişiyor. Eski ve yeni bilgiyi karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "h": {
+      "name": "Huang Lei",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "喂，建国，我是黄蕾。我想跟你说说星期六的事。",
+      "latin": "Wèi, Jiàn Guó, wǒ shì Huáng Lěi. Wǒ xiǎng gēn nǐ shuō shuō xīng qī liù de shì."
+    },
+    {
+      "speaker": "h",
+      "text": "我们本来说好上午去博物馆，可是我刚才看了网站，博物馆这个星期六不开门。",
+      "latin": "Wǒ men běn lái shuō hǎo shàng wǔ qù bó wù guǎn, kě shì wǒ gāng cái kàn le wǎng zhàn, bó wù guǎn zhè gè xīng qī liù bù kāi mén."
+    },
+    {
+      "speaker": "h",
+      "text": "所以我想，我们去看京剧怎么样？下午三点开始，票我已经问过了，还有。",
+      "latin": "Suǒ yǐ wǒ xiǎng, wǒ men qù kàn jīng jù zěn me yàng? Xià wǔ sān diǎn kāi shǐ, piào wǒ yǐ jīng wèn guò le, hái yǒu."
+    },
+    {
+      "speaker": "h",
+      "text": "我们先一起吃午饭吧。我知道一家饺子馆，就在剧院后面，十二点半在那儿见，好吗？",
+      "latin": "Wǒ men xiān yī qǐ chī wǔ fàn ba. Wǒ zhī dào yī jiā jiǎo zi guǎn, jiù zài jù yuàn hòu mian, shí èr diǎn bàn zài nàr jiàn, hǎo ma?"
+    },
+    {
+      "speaker": "h",
+      "text": "对了，我表妹从南京来了，她也想去，所以我买三张票。你不用给我钱，上次吃饭是你付的。",
+      "latin": "Duì le, wǒ biǎo mèi cóng Nán jīng lái le, tā yě xiǎng qù, suǒ yǐ wǒ mǎi sān zhāng piào. Nǐ bù yòng gěi wǒ qián, shàng cì chī fàn shì nǐ fù de."
+    },
+    {
+      "speaker": "h",
+      "text": "你别开车来，那儿停车特别贵，坐地铁二号线最方便。",
+      "latin": "Nǐ bié kāi chē lái, nàr tíng chē tè bié guì, zuò dì tiě èr hào xiàn zuì fāng biàn."
+    },
+    {
+      "speaker": "h",
+      "text": "还有一件事，你能不能把我的雨伞带来？上次我忘在你家了。天气预报说星期六要下雨。",
+      "latin": "Hái yǒu yī jiàn shì, nǐ néng bù néng bǎ wǒ de yǔ sǎn dài lái? Shàng cì wǒ wàng zài nǐ jiā le. Tiān qì yù bào shuō xīng qī liù yào xià yǔ."
+    },
+    {
+      "speaker": "h",
+      "text": "你今天晚上给我回个电话吧，要是你没空，我就早点儿告诉表妹。再见！",
+      "latin": "Nǐ jīn tiān wǎn shang gěi wǒ huí gè diàn huà ba, yào shì nǐ méi kòng, wǒ jiù zǎo diǎnr gào su biǎo mèi. Zài jiàn!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden müzeye gitmiyorlar?",
+      "options": [
+        "Çok uzak",
+        "Cumartesi kapalı",
+        "Bilet kalmamış",
+        "Çok pahalı"
+      ],
+      "answer": 1,
+      "feedback": "\"不开门\": açılmıyor, kapalı.",
+      "evidence": "博物馆这个星期六不开门。",
+      "evidenceLatin": "Bó wù guǎn zhè gè xīng qī liù bù kāi mén."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede ve kaçta buluşacaklar?",
+      "options": [
+        "Tiyatroda, 15.00'te",
+        "Mantıcıda, 12.30'da",
+        "Metroda, 12.30'da",
+        "Mantıcıda, 15.00'te"
+      ],
+      "answer": 1,
+      "feedback": "Önce öğle yemeği; oyun üçte.",
+      "evidence": "就在剧院后面，十二点半在那儿见，好吗？",
+      "evidenceLatin": "Jiù zài jù yuàn hòu mian, shí èr diǎn bàn zài nàr jiàn, hǎo ma?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Bilet parasını neden istemiyor?",
+      "options": [
+        "Biletler bedava",
+        "Kuzeni ödüyor",
+        "Geçen sefer yemeği o ödemişti",
+        "Doğum günü"
+      ],
+      "answer": 2,
+      "feedback": "\"上次吃饭是你付的\": geçen sefer yemeği sen ödedin.",
+      "evidence": "你不用给我钱，上次吃饭是你付的。",
+      "evidenceLatin": "Nǐ bù yòng gěi wǒ qián, shàng cì chī fàn shì nǐ fù de."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden arabayla gelmemeli?",
+      "options": [
+        "Otopark çok pahalı",
+        "Yol kapalı",
+        "Araba bozuk",
+        "Çok uzak"
+      ],
+      "answer": 0,
+      "feedback": "\"停车特别贵\": park etmek çok pahalı.",
+      "evidence": "你别开车来，那儿停车特别贵",
+      "evidenceLatin": "Nǐ bié kāi chē lái, nàr tíng chē tè bié guì"
+    },
+    {
+      "id": "q5",
+      "prompt": "Ne getirmesini istiyor?",
+      "options": [
+        "Para",
+        "Kuzenini",
+        "Biletleri",
+        "Şemsiyesini"
+      ],
+      "answer": 3,
+      "feedback": "Şemsiyesini onun evinde unutmuş, cumartesi yağmur var.",
+      "evidence": "你能不能把我的雨伞带来？",
+      "evidenceLatin": "Nǐ néng bù néng bǎ wǒ de yǔ sǎn dài lái?"
+    }
+  ]
+}

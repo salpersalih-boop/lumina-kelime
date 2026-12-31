@@ -1,0 +1,133 @@
+{
+  "id": "pl-orta-05",
+  "level": "PL",
+  "sublevel": "orta",
+  "title": "Zgubiony plecak",
+  "topic": "Kayıp eşya",
+  "instructions": "Kayıp eşya bürosunda. Eşyayı ve yeri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "u": {
+      "name": "Görevli",
+      "voice": "male"
+    },
+    "a": {
+      "name": "Agata",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "u",
+      "text": "Biuro rzeczy znalezionych, słucham."
+    },
+    {
+      "speaker": "a",
+      "text": "Dzień dobry. Zgubiłam plecak, chyba w tramwaju."
+    },
+    {
+      "speaker": "u",
+      "text": "Kiedy to było?"
+    },
+    {
+      "speaker": "a",
+      "text": "Wczoraj, około piątej po południu, w tramwaju numer osiem."
+    },
+    {
+      "speaker": "u",
+      "text": "Jak wygląda ten plecak?"
+    },
+    {
+      "speaker": "a",
+      "text": "Jest zielony, z białą gwiazdą."
+    },
+    {
+      "speaker": "u",
+      "text": "A co jest w środku?"
+    },
+    {
+      "speaker": "a",
+      "text": "Laptop, zeszyt i kanapka. Kanapka nie jest ważna!"
+    },
+    {
+      "speaker": "u",
+      "text": "Chwileczkę... Mam zielony plecak, ale bez gwiazdy."
+    },
+    {
+      "speaker": "a",
+      "text": "To nie mój. A może jest jeszcze jeden?"
+    },
+    {
+      "speaker": "u",
+      "text": "Tak! Ten ma gwiazdę. Ktoś zostawił go u kierowcy."
+    },
+    {
+      "speaker": "a",
+      "text": "Co za szczęście! Laptop jest w środku?"
+    },
+    {
+      "speaker": "u",
+      "text": "Jest. Kanapki nie ma. Proszę przyjść z dowodem, jesteśmy otwarci do czwartej."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Çantayı nerede kaybetmiş?",
+      "options": [
+        "8 numaralı tramvayda",
+        "Otobüste",
+        "Okulda",
+        "5 numaralı tramvayda"
+      ],
+      "answer": 0,
+      "feedback": "Beş saat, sekiz tramvay numarası.",
+      "evidence": "w tramwaju numer osiem."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çanta nasıl?",
+      "options": [
+        "Siyah",
+        "Beyaz, yeşil yıldızlı",
+        "Yeşil, beyaz yıldızlı",
+        "Düz yeşil"
+      ],
+      "answer": 2,
+      "feedback": "\"Gwiazda\" yıldız.",
+      "evidence": "Jest zielony, z białą gwiazdą."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çantada ne eksik?",
+      "options": [
+        "Kimlik",
+        "Bilgisayar",
+        "Defter",
+        "Sandviç"
+      ],
+      "answer": 3,
+      "feedback": "\"Kanapki nie ma\": sandviç yok.",
+      "evidence": "Kanapki nie ma."
+    },
+    {
+      "id": "q4",
+      "prompt": "Agata yanında ne getirmeli?",
+      "options": [
+        "Para",
+        "Kimlik",
+        "Fiş",
+        "Bilet"
+      ],
+      "answer": 1,
+      "feedback": "\"Dowód\" kimlik kartı.",
+      "evidence": "Proszę przyjść z dowodem"
+    }
+  ]
+}

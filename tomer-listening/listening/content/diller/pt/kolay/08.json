@@ -70,12 +70,12 @@
       "id": "q2",
       "prompt": "Öğleden sonraları ne yaptılar?",
       "options": [
-        "Uyudular",
         "Bisiklete bindiler",
+        "Uyudular",
         "Alışveriş yaptılar",
         "Film izlediler"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Öğleden sonra adada bisiklete bindiler.",
       "evidence": "à tarde andávamos de bicicleta pela ilha."
     },
@@ -85,10 +85,10 @@
       "options": [
         "Plaja gittiler",
         "Lagüne yürüdüler",
-        "Halk pazarını gezdiler",
-        "Evde kaldılar"
+        "Evde kaldılar",
+        "Halk pazarını gezdiler"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Yağmurlu günde halk pazarını gezdiler.",
       "evidence": "e nesse dia visitamos o mercado público."
     }

@@ -1,0 +1,141 @@
+{
+  "id": "ru-orta-09",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Как доехать до музея?",
+  "titleLatin": "Kak doyehat do muzeya?",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist müzeye gitmek istiyor. Adımları takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Turist",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Извините, как доехать до исторического музея?",
+      "latin": "İzvinite, kak doyehat do istoriçeskovo muzeya?"
+    },
+    {
+      "speaker": "m",
+      "text": "На автобусе или на метро. На метро быстрее.",
+      "latin": "Na avtobuse ili na metro. Na metro bıstreye."
+    },
+    {
+      "speaker": "t",
+      "text": "А какая линия?",
+      "latin": "A kakaya liniya?"
+    },
+    {
+      "speaker": "m",
+      "text": "Синяя линия, станция «Театральная». Это третья остановка.",
+      "latin": "Sinyaya liniya, stantsiya «Teatralnaya». Eto tretya ostanovka."
+    },
+    {
+      "speaker": "t",
+      "text": "Там нужно делать пересадку?",
+      "latin": "Tam nujno delat peresadku?"
+    },
+    {
+      "speaker": "m",
+      "text": "Нет, не нужно. Когда выйдете, идите направо, мимо фонтана. Музей в красном здании.",
+      "latin": "Net, ne nujno. Kogda vıydete, idite napravo, mimo fontana. Muzey v krasnom zdanii."
+    },
+    {
+      "speaker": "t",
+      "text": "Спасибо! А он сегодня открыт?",
+      "latin": "Spasibo! A on sevodnya otkrıt?"
+    },
+    {
+      "speaker": "m",
+      "text": "Какой сегодня день? Среда? Да, открыт. Он закрыт по вторникам.",
+      "latin": "Kakoy sevodnya den? Sreda? Da, otkrıt. On zakrıt po vtornikam."
+    },
+    {
+      "speaker": "t",
+      "text": "Вы не знаете, сколько стоит билет?",
+      "latin": "Vı ne znayete, skolko stoit bilet?"
+    },
+    {
+      "speaker": "m",
+      "text": "Кажется, пятьсот рублей. Но для студентов бесплатно.",
+      "latin": "Kajetsa, pyatsot rubley. No dlya studentov besplatno."
+    },
+    {
+      "speaker": "t",
+      "text": "Ура, я студентка! Большое спасибо!",
+      "latin": "Ura, ya studentka! Bolşoye spasibo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Adam ne öneriyor?",
+      "options": [
+        "Yürümek",
+        "Metro",
+        "Otobüs",
+        "Taksi"
+      ],
+      "answer": 1,
+      "feedback": "Metro daha hızlı.",
+      "evidence": "На метро быстрее.",
+      "evidenceLatin": "Na metro bıstreye."
+    },
+    {
+      "id": "q2",
+      "prompt": "Müze hangi binada?",
+      "options": [
+        "Beyaz binada",
+        "Tiyatro binasında",
+        "Kırmızı binada",
+        "Mavi binada"
+      ],
+      "answer": 2,
+      "feedback": "Mavi olan metro hattı, müze kırmızı binada.",
+      "evidence": "Музей в красном здании.",
+      "evidenceLatin": "Muzey v krasnom zdanii."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müze hangi gün kapalı?",
+      "options": [
+        "Çarşamba",
+        "Pazartesi",
+        "Perşembe",
+        "Salı"
+      ],
+      "answer": 3,
+      "feedback": "\"По вторникам\": salı günleri. Bugün çarşamba.",
+      "evidence": "Он закрыт по вторникам.",
+      "evidenceLatin": "On zakrıt po vtornikam."
+    },
+    {
+      "id": "q4",
+      "prompt": "Turist bilet için ne ödeyecek?",
+      "options": [
+        "500 ruble",
+        "Hiçbir şey",
+        "250 ruble",
+        "50 ruble"
+      ],
+      "answer": 1,
+      "feedback": "Öğrencilere ücretsiz ve o öğrenci.",
+      "evidence": "Но для студентов бесплатно.",
+      "evidenceLatin": "No dlya studentov besplatno."
+    }
+  ]
+}

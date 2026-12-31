@@ -1,0 +1,113 @@
+{
+  "id": "zh-kolay-08",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "去海边旅行",
+  "titleLatin": "Qù hǎi biān lǚ xíng",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nasıl gittiler, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Chen Jie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "去年夏天，我和两个朋友去海边旅行。",
+      "latin": "Qù nián xià tiān, wǒ hé liǎng gè péng you qù hǎi biān lǚ xíng."
+    },
+    {
+      "speaker": "c",
+      "text": "我们坐飞机去的，两个小时就到了。",
+      "latin": "Wǒ men zuò fēi jī qù de, liǎng gè xiǎo shí jiù dào le."
+    },
+    {
+      "speaker": "c",
+      "text": "我们住在一个小旅馆，离海边很近。",
+      "latin": "Wǒ men zhù zài yī gè xiǎo lǚ guǎn, lí hǎi biān hěn jìn."
+    },
+    {
+      "speaker": "c",
+      "text": "每天早上我们都去游泳，下午在咖啡馆休息。",
+      "latin": "Měi tiān zǎo shang wǒ men dōu qù yóu yǒng, xià wǔ zài kā fēi guǎn xiū xi."
+    },
+    {
+      "speaker": "c",
+      "text": "晚上我们吃海鲜，又便宜又好吃。",
+      "latin": "Wǎn shang wǒ men chī hǎi xiān, yòu pián yi yòu hǎo chī."
+    },
+    {
+      "speaker": "c",
+      "text": "星期三下大雨，我们没有出去，在房间里打牌。",
+      "latin": "Xīng qī sān xià dà yǔ, wǒ men méi yǒu chū qù, zài fáng jiān lǐ dǎ pái."
+    },
+    {
+      "speaker": "c",
+      "text": "最后一天，我给妈妈买了一条漂亮的围巾。",
+      "latin": "Zuì hòu yī tiān, wǒ gěi mā ma mǎi le yī tiáo piào liang de wéi jīn."
+    },
+    {
+      "speaker": "c",
+      "text": "她非常高兴！",
+      "latin": "Tā fēi cháng gāo xìng!"
+    },
+    {
+      "speaker": "c",
+      "text": "明年我想去山里旅行。",
+      "latin": "Míng nián wǒ xiǎng qù shān lǐ lǚ xíng."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nasıl gittiler?",
+      "options": [
+        "Uçakla",
+        "Gemiyle",
+        "Trenle",
+        "Arabayla"
+      ],
+      "answer": 0,
+      "feedback": "\"坐飞机\" uçakla.",
+      "evidence": "我们坐飞机去的，两个小时就到了。",
+      "evidenceLatin": "Wǒ men zuò fēi jī qù de, liǎng gè xiǎo shí jiù dào le."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çarşamba günü ne yaptılar?",
+      "options": [
+        "Alışveriş yaptılar",
+        "Yüzdüler",
+        "Dağa gittiler",
+        "Odada kâğıt oynadılar"
+      ],
+      "answer": 3,
+      "feedback": "Çok yağmur yağdığı için dışarı çıkmadılar.",
+      "evidence": "星期三下大雨，我们没有出去，在房间里打牌。",
+      "evidenceLatin": "Xīng qī sān xià dà yǔ, wǒ men méi yǒu chū qù, zài fáng jiān lǐ dǎ pái."
+    },
+    {
+      "id": "q3",
+      "prompt": "Annesine ne aldı?",
+      "options": [
+        "Çay",
+        "Şapka",
+        "Atkı",
+        "Çanta"
+      ],
+      "answer": 2,
+      "feedback": "\"围巾\" atkı, eşarp.",
+      "evidence": "我给妈妈买了一条漂亮的围巾。",
+      "evidenceLatin": "Wǒ gěi mā ma mǎi le yī tiáo piào liang de wéi jīn."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "ar-zor-06",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "شَكْوَى فِي الْفُنْدُق",
+  "titleLatin": "Şakwâ fî al-funduq",
+  "topic": "Şikâyet",
+  "instructions": "Otelde bir şikâyet. Sorunlara ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "n": {
+      "name": "Misafir",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "صَبَاح الْخَيْر يَا سَيِّدِي! كَيْفَ كَانَتْ لَيْلَتُكَ؟",
+      "latin": "Ṣabâḥ al-khayr yâ sayyidî! Kayfa kânat laylatuka?"
+    },
+    {
+      "speaker": "n",
+      "text": "بِصَرَاحَة، سَيِّئَة. أَنَا فِي الْغُرْفَة مِائَتَيْنِ وَسِتَّة، وَالْمُكَيِّف لَا يَعْمَل. كَانَ الْجَوّ حَارًّا جِدًّا.",
+      "latin": "Biṣarâḥa, sayyi'a. Anâ fî al-ghurfa mi'atayni wasitta, wal-mukayyif lâ yaʿmal. Kâna al-caww ḥârran ciddan."
+    },
+    {
+      "speaker": "m",
+      "text": "أَنَا آسِفَة جِدًّا. هَلِ اتَّصَلْتَ بِنَا؟",
+      "latin": "Anâ âsifa ciddan. Hali attaṣalta binâ?"
+    },
+    {
+      "speaker": "n",
+      "text": "نَعَمْ، اِتَّصَلْتُ. جَاءَ عَامِل وَقَالَ إِنَّهُ سَيَرْجِع، وَلٰكِنَّهُ لَمْ يَرْجِعْ.",
+      "latin": "Naʿam, ittaṣaltu. Câ'a ʿâmil waqâla innahu sayarciʿ, walâkinnahu lam yarciʿ."
+    },
+    {
+      "speaker": "m",
+      "text": "هٰذَا خَطَأ مِنَّا. هَلْ هُنَاكَ مُشْكِلَة أُخْرَى؟",
+      "latin": "Hâdhâ khaṭa' minnâ. Hal hunâka muşkila ukhrâ?"
+    },
+    {
+      "speaker": "n",
+      "text": "نَعَمْ. حَجَزْتُ غُرْفَة مَعَ إِطْلَالَة عَلَى الْبَحْر، وَأَنَا أَرَى الْمَطْبَخ!",
+      "latin": "Naʿam. Ḥacaztu ghurfa maʿa iṭlâla ʿalâ al-baḥr, wa'anâ arâ al-maṭbakh!"
+    },
+    {
+      "speaker": "m",
+      "text": "لَحْظَة مِنْ فَضْلِكَ... صَحِيح، الْحَجْز مَعَ إِطْلَالَة عَلَى الْبَحْر. سَأُغَيِّر غُرْفَتَكَ فَوْرًا.",
+      "latin": "Laḥẓa min faḍlika... Ṣaḥîḥ, al-ḥacz maʿa iṭlâla ʿalâ al-baḥr. Sa'ughayyir ghurfataka fawran."
+    },
+    {
+      "speaker": "n",
+      "text": "وَهَلْ سَأَدْفَع أَكْثَر؟",
+      "latin": "Wahal sa'adfaʿ akthar?"
+    },
+    {
+      "speaker": "m",
+      "text": "لَا، أَبَدًا. وَلَنْ تَدْفَعَ ثَمَن اللَّيْلَة الْمَاضِيَة أَيْضًا.",
+      "latin": "Lâ, abadan. Walan tadfaʿa thaman al-layla al-mâḍiya ayḍan."
+    },
+    {
+      "speaker": "n",
+      "text": "هٰذَا لَطِيف. مَتَى تَكُون الْغُرْفَة جَاهِزَة؟",
+      "latin": "Hâdhâ laṭîf. Matâ takûn al-ghurfa câhiza?"
+    },
+    {
+      "speaker": "m",
+      "text": "بَعْدَ سَاعَتَيْنِ، فِي الثَّانِيَة عَشْرَة. الْغُرْفَة فِي الطَّابِق السَّادِس.",
+      "latin": "Baʿda sâʿatayni, fî ath-thâniya ʿaşra. Al-ghurfa fî aṭ-ṭâbiq as-sâdis."
+    },
+    {
+      "speaker": "n",
+      "text": "وَلٰكِنْ عِنْدِي اِجْتِمَاع فِي الْحَادِيَة عَشْرَة.",
+      "latin": "Walâkin ʿindî ictimâʿ fî al-ḥâdiya ʿaşra."
+    },
+    {
+      "speaker": "m",
+      "text": "لَا تَقْلَقْ، اُتْرُكْ حَقَائِبَكَ هُنَا، وَنَحْنُ سَنَنْقُلُهَا.",
+      "latin": "Lâ taqlaq, utruk ḥaqâ'ibaka hunâ, wanaḥnu sananquluhâ."
+    },
+    {
+      "speaker": "n",
+      "text": "شُكْرًا. وَهَلْ يُمْكِن أَنْ أَشْرَبَ قَهْوَة الْآن؟",
+      "latin": "Şukran. Wahal yumkin an aşraba qahwa al-ân?"
+    },
+    {
+      "speaker": "m",
+      "text": "طَبْعًا، الْقَهْوَة هَدِيَّة مِنَّا.",
+      "latin": "Ṭabʿan, al-qahwa hadiyya minnâ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Odadaki sorun ne?",
+      "options": [
+        "Gürültü var",
+        "Oda kirli",
+        "Oda soğuk",
+        "Klima çalışmıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Al-mukayyif\" klima.",
+      "evidence": "وَالْمُكَيِّف لَا يَعْمَل.",
+      "evidenceLatin": "Wal-mukayyif lâ yaʿmal."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gelen işçi ne yaptı?",
+      "options": [
+        "Hiç gelmedi",
+        "Klimayı onardı",
+        "Yeni oda verdi",
+        "Dönerim dedi ama dönmedi"
+      ],
+      "answer": 3,
+      "feedback": "\"Lam yarciʿ\": geri dönmedi.",
+      "evidence": "جَاءَ عَامِل وَقَالَ إِنَّهُ سَيَرْجِع، وَلٰكِنَّهُ لَمْ يَرْجِعْ.",
+      "evidenceLatin": "Câ'a ʿâmil waqâla innahu sayarciʿ, walâkinnahu lam yarciʿ."
+    },
+    {
+      "id": "q3",
+      "prompt": "Odası nereye bakıyor?",
+      "options": [
+        "Mutfağa",
+        "Otoparka",
+        "Denize",
+        "Bahçeye"
+      ],
+      "answer": 0,
+      "feedback": "Deniz manzarası ayırtmış ama mutfağı görüyor.",
+      "evidence": "وَأَنَا أَرَى الْمَطْبَخ!",
+      "evidenceLatin": "Wa'anâ arâ al-maṭbakh!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Yeni oda ne zaman hazır?",
+      "options": [
+        "14.00",
+        "11.00",
+        "10.00",
+        "12.00"
+      ],
+      "answer": 3,
+      "feedback": "\"Ath-thâniya ʿaşra\" on iki; toplantı on birde.",
+      "evidence": "بَعْدَ سَاعَتَيْنِ، فِي الثَّانِيَة عَشْرَة.",
+      "evidenceLatin": "Baʿda sâʿatayni, fî ath-thâniya ʿaşra."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ücret hakkında hangisi doğru?",
+      "options": [
+        "Tüm kalış ücretsiz",
+        "Dün gece ücretsiz",
+        "Kahve ücretli",
+        "Yeni oda daha pahalı"
+      ],
+      "answer": 1,
+      "feedback": "Fark ödenmiyor, dün gecenin ücreti de alınmıyor.",
+      "evidence": "وَلَنْ تَدْفَعَ ثَمَن اللَّيْلَة الْمَاضِيَة أَيْضًا.",
+      "evidenceLatin": "Walan tadfaʿa thaman al-layla al-mâḍiya ayḍan."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "ru-zor-01",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Объявление в аэропорту",
+  "titleLatin": "Obyavleniye v aeroportu",
+  "topic": "Duyuru",
+  "instructions": "Havaalanı duyurusu. Yeni saat ve kapıya dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Уважаемые пассажиры! Внимание!",
+      "latin": "Uvajayemıye passajirı! Vnimaniye!"
+    },
+    {
+      "speaker": "a",
+      "text": "Рейс двести семь до Екатеринбурга задерживается из-за сильного тумана.",
+      "latin": "Reys dvesti sem do Yekaterinburga zaderjivayetsa iz-za silnovo tumana."
+    },
+    {
+      "speaker": "a",
+      "text": "Новое время вылета: семнадцать часов пятьдесят минут.",
+      "latin": "Novoye vremya vıleta: semnadtsat çasov pyatdesyat minut."
+    },
+    {
+      "speaker": "a",
+      "text": "Обратите внимание: посадка будет не у выхода двенадцать, а у выхода два.",
+      "latin": "Obratite vnimaniye: posadka budet ne u vıhoda dvenadtsat, a u vıhoda dva."
+    },
+    {
+      "speaker": "a",
+      "text": "Посадка начнётся за сорок минут до вылета.",
+      "latin": "Posadka naçnyotsa za sorok minut do vıleta."
+    },
+    {
+      "speaker": "a",
+      "text": "Пассажиры этого рейса могут получить бесплатный обед в кафе на втором этаже. Покажите, пожалуйста, посадочный талон.",
+      "latin": "Passajirı etovo reysa mogut poluçit besplatnıy obed v kafe na vtorom etaje. Pokajite, pojaluysta, posadoçnıy talon."
+    },
+    {
+      "speaker": "a",
+      "text": "Пассажиров с детьми приглашаем в комнату матери и ребёнка. Она находится рядом с аптекой.",
+      "latin": "Passajirov s detmi priglaşayem v komnatu materi i rebyonka. Ona nahoditsa ryadom s aptekoy."
+    },
+    {
+      "speaker": "a",
+      "text": "Если вы опаздываете на другой самолёт, подойдите к стойке информации.",
+      "latin": "Yesli vı opazdıvayete na drugoy samolyot, podoydite k stoyke informatsii."
+    },
+    {
+      "speaker": "a",
+      "text": "Не оставляйте свои вещи без присмотра.",
+      "latin": "Ne ostavlyayte svoi veşçi bez prismotra."
+    },
+    {
+      "speaker": "a",
+      "text": "Приносим извинения за задержку. Спасибо за понимание!",
+      "latin": "Prinosim izvineniya za zaderjku. Spasibo za ponimaniye!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Uçuş neden gecikiyor?",
+      "options": [
+        "Yoğun sis var",
+        "Kar yağıyor",
+        "Uçak arızalı",
+        "Pilot gecikti"
+      ],
+      "answer": 0,
+      "feedback": "\"Из-за сильного тумана\": yoğun sis yüzünden.",
+      "evidence": "задерживается из-за сильного тумана.",
+      "evidenceLatin": "zaderjivayetsa iz-za silnovo tumana."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni kalkış saati kaç?",
+      "options": [
+        "17.15",
+        "07.50",
+        "17.40",
+        "17.50"
+      ],
+      "answer": 3,
+      "feedback": "\"Семнадцать часов пятьдесят минут\".",
+      "evidence": "Новое время вылета: семнадцать часов пятьдесят минут.",
+      "evidenceLatin": "Novoye vremya vıleta: semnadtsat çasov pyatdesyat minut."
+    },
+    {
+      "id": "q3",
+      "prompt": "Biniş hangi kapıdan?",
+      "options": [
+        "12",
+        "2",
+        "20",
+        "7"
+      ],
+      "answer": 1,
+      "feedback": "On iki değil, iki.",
+      "evidence": "посадка будет не у выхода двенадцать, а у выхода два.",
+      "evidenceLatin": "posadka budet ne u vıhoda dvenadtsat, a u vıhoda dva."
+    },
+    {
+      "id": "q4",
+      "prompt": "Biniş kaçta başlıyor?",
+      "options": [
+        "17.10",
+        "18.30",
+        "17.50",
+        "17.40"
+      ],
+      "answer": 0,
+      "feedback": "17.50'den kırk dakika önce: 17.10.",
+      "evidence": "Посадка начнётся за сорок минут до вылета.",
+      "evidenceLatin": "Posadka naçnyotsa za sorok minut do vıleta."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ücretsiz yemek için ne göstermek gerekiyor?",
+      "options": [
+        "Biniş kartı",
+        "Kredi kartı",
+        "Pasaport",
+        "Bagaj fişi"
+      ],
+      "answer": 0,
+      "feedback": "\"Посадочный талон\" biniş kartı.",
+      "evidence": "Покажите, пожалуйста, посадочный талон.",
+      "evidenceLatin": "Pokajite, pojaluysta, posadoçnıy talon."
+    }
+  ]
+}

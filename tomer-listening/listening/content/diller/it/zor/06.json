@@ -1,0 +1,150 @@
+{
+  "id": "it-zor-06",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Reclamo in lavanderia",
+  "topic": "Şikâyet",
+  "instructions": "Kuru temizlemecide bir şikâyet. Sorunlara ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "c": {
+      "name": "Çalışan",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Bayan Sala",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "Buongiorno, signora Sala. È venuta a ritirare la giacca?"
+    },
+    {
+      "speaker": "s",
+      "text": "No, l'ho ritirata ieri, e purtroppo la riporto indietro. Guardi qui, sulla manica."
+    },
+    {
+      "speaker": "c",
+      "text": "Vedo una macchia. C'era già prima?"
+    },
+    {
+      "speaker": "s",
+      "text": "No! La macchia di vino era sul davanti, e quella è sparita. Questa invece è nuova."
+    },
+    {
+      "speaker": "c",
+      "text": "Strano... Sembra inchiostro. Forse c'era una penna in tasca?"
+    },
+    {
+      "speaker": "s",
+      "text": "Ho controllato le tasche prima di portarla. E poi ho una foto della giacca, fatta proprio qui, il giorno della consegna."
+    },
+    {
+      "speaker": "c",
+      "text": "Ha ragione, nella foto la manica è pulita. Allora è successo da noi."
+    },
+    {
+      "speaker": "s",
+      "text": "Il problema è che mi serve per un matrimonio, sabato!"
+    },
+    {
+      "speaker": "c",
+      "text": "Oggi è mercoledì. Posso provare a pulirla entro venerdì sera, ma non Le garantisco il risultato."
+    },
+    {
+      "speaker": "s",
+      "text": "E se la macchia non va via?"
+    },
+    {
+      "speaker": "c",
+      "text": "In quel caso Le rimborsiamo il valore della giacca. Ha ancora lo scontrino del negozio?"
+    },
+    {
+      "speaker": "s",
+      "text": "Sì, l'ho pagata centoquaranta euro due anni fa."
+    },
+    {
+      "speaker": "c",
+      "text": "Bene. Intanto Le restituisco i dodici euro della pulizia."
+    },
+    {
+      "speaker": "s",
+      "text": "La ringrazio. Allora passo venerdì alle sette."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yeni leke nerede?",
+      "options": [
+        "Cepte",
+        "Önde",
+        "Kolda",
+        "Yakada"
+      ],
+      "answer": 2,
+      "feedback": "\"Manica\" kol. Öndeki şarap lekesi çıkmış.",
+      "evidence": "Guardi qui, sulla manica."
+    },
+    {
+      "id": "q2",
+      "prompt": "Leke neye benziyor?",
+      "options": [
+        "Kahve",
+        "Mürekkep",
+        "Yağ",
+        "Şarap"
+      ],
+      "answer": 1,
+      "feedback": "\"Inchiostro\" mürekkep.",
+      "evidence": "Sembra inchiostro."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bayan Sala haklı olduğunu nasıl gösteriyor?",
+      "options": [
+        "Fotoğrafla",
+        "Videoyla",
+        "Fişle",
+        "Tanıkla"
+      ],
+      "answer": 0,
+      "feedback": "Teslim günü çekilmiş fotoğrafta kol temiz.",
+      "evidence": "nella foto la manica è pulita."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ceket ona ne için lazım?",
+      "options": [
+        "Tatil",
+        "İş görüşmesi",
+        "Düğün",
+        "Doğum günü"
+      ],
+      "answer": 2,
+      "feedback": "\"Matrimonio\" düğün, cumartesi günü.",
+      "evidence": "mi serve per un matrimonio, sabato!"
+    },
+    {
+      "id": "q5",
+      "prompt": "Bugün geri ne kadar alıyor?",
+      "options": [
+        "0 €",
+        "20 €",
+        "140 €",
+        "12 €"
+      ],
+      "answer": 3,
+      "feedback": "Temizlik parası 12 euro hemen iade; 140 yalnızca leke çıkmazsa.",
+      "evidence": "Intanto Le restituisco i dodici euro della pulizia."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ar-kolay-03",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "يَوْم فِي حَيَاةِ خَالِد",
+  "titleLatin": "Yawm fî ḥayâti khâlid",
+  "topic": "Günlük hayat",
+  "instructions": "Halid'in bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "يَسْتَيْقِظ خَالِد فِي السَّاعَة السَّادِسَة صَبَاحًا.",
+      "latin": "Yastayqiẓ khâlid fî as-sâʿa as-sâdisa ṣabâḥan."
+    },
+    {
+      "speaker": "n",
+      "text": "يَغْسِل وَجْهَهُ وَيُصَلِّي.",
+      "latin": "Yaghsil wac·hahu wayuṣallî."
+    },
+    {
+      "speaker": "n",
+      "text": "ثُمَّ يَأْكُل الْخُبْز وَالْجُبْن، وَيَشْرَب الشَّاي.",
+      "latin": "Thumma ya'kul al-khubz wal-cubn, wayaşrab aş-şây."
+    },
+    {
+      "speaker": "n",
+      "text": "فِي السَّاعَة الثَّامِنَة يَذْهَب إِلَى الْعَمَل بِالْحَافِلَة.",
+      "latin": "Fî as-sâʿa ath-thâmina yadhhab ilâ al-ʿamal bil-ḥâfila."
+    },
+    {
+      "speaker": "n",
+      "text": "يَعْمَل خَالِد فِي مَكْتَبَة كَبِيرَة.",
+      "latin": "Yaʿmal khâlid fî maktaba kabîra."
+    },
+    {
+      "speaker": "n",
+      "text": "فِي السَّاعَة الْوَاحِدَة يَأْكُل الْغَدَاء مَعَ أَصْدِقَائِهِ.",
+      "latin": "Fî as-sâʿa al-wâḥida ya'kul al-ghadâ' maʿa aṣdiqâ'ihi."
+    },
+    {
+      "speaker": "n",
+      "text": "يَرْجِع إِلَى الْبَيْت فِي السَّاعَة الْخَامِسَة.",
+      "latin": "Yarciʿ ilâ al-bayt fî as-sâʿa al-khâmisa."
+    },
+    {
+      "speaker": "n",
+      "text": "فِي الْمَسَاء يَلْعَب مَعَ أَوْلَادِهِ وَيَقْرَأ لَهُمْ قِصَّة.",
+      "latin": "Fî al-masâ' yalʿab maʿa awlâdihi wayaqra' lahum qiṣṣa."
+    },
+    {
+      "speaker": "n",
+      "text": "يَنَام خَالِد فِي السَّاعَة الْحَادِيَة عَشْرَة.",
+      "latin": "Yanâm khâlid fî as-sâʿa al-ḥâdiya ʿaşra."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Halid işe nasıl gidiyor?",
+      "options": [
+        "Metroyla",
+        "Arabayla",
+        "Yürüyerek",
+        "Otobüsle"
+      ],
+      "answer": 3,
+      "feedback": "\"Ḥâfila\" otobüs.",
+      "evidence": "يَذْهَب إِلَى الْعَمَل بِالْحَافِلَة.",
+      "evidenceLatin": "Yadhhab ilâ al-ʿamal bil-ḥâfila."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Lokantada",
+        "Okulda",
+        "Bankada",
+        "Kütüphanede"
+      ],
+      "answer": 3,
+      "feedback": "\"Maktaba\" kütüphane ya da kitabevi.",
+      "evidence": "يَعْمَل خَالِد فِي مَكْتَبَة كَبِيرَة.",
+      "evidenceLatin": "Yaʿmal khâlid fî maktaba kabîra."
+    },
+    {
+      "id": "q3",
+      "prompt": "Eve kaçta dönüyor?",
+      "options": [
+        "20.00",
+        "13.00",
+        "17.00",
+        "18.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Al-khâmisa\" beş; öğle yemeği birde.",
+      "evidence": "يَرْجِع إِلَى الْبَيْت فِي السَّاعَة الْخَامِسَة.",
+      "evidenceLatin": "Yarciʿ ilâ al-bayt fî as-sâʿa al-khâmisa."
+    }
+  ]
+}

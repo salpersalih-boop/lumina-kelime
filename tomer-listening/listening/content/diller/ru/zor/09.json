@@ -1,0 +1,121 @@
+{
+  "id": "ru-zor-09",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Объявление: лифт не работает",
+  "titleLatin": "Obyavleniye: lift ne rabotayet",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Уважаемые жильцы! Сегодня лифт не работает до шести часов вечера.",
+      "latin": "Uvajayemıye jiltsı! Sevodnya lift ne rabotayet do şesti çasov veçera."
+    },
+    {
+      "speaker": "a",
+      "text": "Горячей воды не будет завтра, с девяти до часу.",
+      "latin": "Goryaçey vodı ne budet zavtra, s devyati do çasu."
+    },
+    {
+      "speaker": "a",
+      "text": "Холодная вода будет.",
+      "latin": "Holodnaya voda budet."
+    },
+    {
+      "speaker": "a",
+      "text": "Пожалуйста, не оставляйте велосипеды на лестнице.",
+      "latin": "Pojaluysta, ne ostavlyayte velosipedı na lestnitse."
+    },
+    {
+      "speaker": "a",
+      "text": "Место для них есть в подвале. Ключ у консьержа.",
+      "latin": "Mesto dlya nih yest v podvale. Klyuç u konsyerja."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Asansör ne zamana kadar çalışmıyor?",
+      "options": [
+        "Yarın 13.00'e kadar",
+        "Yarın 18.00'e kadar",
+        "Bugün 09.00'a kadar",
+        "Bugün 18.00'e kadar"
+      ],
+      "answer": 3,
+      "feedback": "\"До шести часов вечера\": akşam altıya kadar.",
+      "evidence": "Сегодня лифт не работает до шести часов вечера.",
+      "evidenceLatin": "Sevodnya lift ne rabotayet do şesti çasov veçera."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yarın ne kesilecek?",
+      "options": [
+        "Gaz",
+        "Soğuk su",
+        "Sıcak su",
+        "Elektrik"
+      ],
+      "answer": 2,
+      "feedback": "Soğuk su olacak, sıcak su olmayacak.",
+      "evidence": "Горячей воды не будет завтра, с девяти до часу.",
+      "evidenceLatin": "Goryaçey vodı ne budet zavtra, s devyati do çasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kesinti kaçta bitiyor?",
+      "options": [
+        "13.00",
+        "09.00",
+        "21.00",
+        "18.00"
+      ],
+      "answer": 0,
+      "feedback": "\"До часу\": saat bire kadar.",
+      "evidence": "с девяти до часу.",
+      "evidenceLatin": "s devyati do çasu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bisikletler nereye konmalı?",
+      "options": [
+        "Bahçeye",
+        "Asansöre",
+        "Bodruma",
+        "Merdivene"
+      ],
+      "answer": 2,
+      "feedback": "\"В подвале\" bodrumda.",
+      "evidence": "Место для них есть в подвале.",
+      "evidenceLatin": "Mesto dlya nih yest v podvale."
+    },
+    {
+      "id": "q5",
+      "prompt": "Anahtar kimde?",
+      "options": [
+        "Tamircide",
+        "Komşuda",
+        "Yöneticide",
+        "Kapıcıda"
+      ],
+      "answer": 3,
+      "feedback": "\"Консьерж\" binanın görevlisi.",
+      "evidence": "Ключ у консьержа.",
+      "evidenceLatin": "Klyuç u konsyerja."
+    }
+  ]
+}

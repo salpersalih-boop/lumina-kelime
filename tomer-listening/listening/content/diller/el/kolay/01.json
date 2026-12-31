@@ -1,0 +1,98 @@
+{
+  "id": "el-kolay-01",
+  "level": "EL",
+  "sublevel": "kolay",
+  "title": "Γεια σας, είμαι ο Νίκος",
+  "titleLatin": "Ya sas, íme o Níkos",
+  "topic": "Tanışma",
+  "instructions": "Nikos kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Nikos",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Γεια σας! Με λένε Νίκο.",
+      "latin": "Ya sas! Me léne Níko."
+    },
+    {
+      "speaker": "n",
+      "text": "Είμαι τριάντα δύο χρονών.",
+      "latin": "Íme triánda dhío hronón."
+    },
+    {
+      "speaker": "n",
+      "text": "Είμαι από την Κρήτη, αλλά τώρα μένω στην Αθήνα.",
+      "latin": "Íme apó tin Kríti, alá tóra méno stin Athína."
+    },
+    {
+      "speaker": "n",
+      "text": "Είμαι μάγειρας σε ένα μικρό εστιατόριο.",
+      "latin": "Íme máyiras se éna mikró estiatório."
+    },
+    {
+      "speaker": "n",
+      "text": "Μου αρέσει η θάλασσα και η μουσική.",
+      "latin": "Mu arési i thálasa ke i musikí."
+    },
+    {
+      "speaker": "n",
+      "text": "Μιλάω ελληνικά και λίγα τουρκικά.",
+      "latin": "Miláo eliniká ke líga turkiká."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nikos şimdi nerede yaşıyor?",
+      "options": [
+        "Girit'te",
+        "İzmir'de",
+        "Atina'da",
+        "Selanik'te"
+      ],
+      "answer": 2,
+      "feedback": "Giritli (Κρήτη) ama şimdi Atina'da.",
+      "evidence": "αλλά τώρα μένω στην Αθήνα.",
+      "evidenceLatin": "alá tóra méno stin Athína."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "32",
+        "12",
+        "30",
+        "23"
+      ],
+      "answer": 0,
+      "feedback": "\"Triánda dhío\" otuz iki.",
+      "evidence": "Είμαι τριάντα δύο χρονών.",
+      "evidenceLatin": "Íme triánda dhío hronón."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Garson",
+        "Aşçı",
+        "Denizci",
+        "Müzisyen"
+      ],
+      "answer": 1,
+      "feedback": "\"Máyiras\" aşçı.",
+      "evidence": "Είμαι μάγειρας σε ένα μικρό εστιατόριο.",
+      "evidenceLatin": "Íme máyiras se éna mikró estiatório."
+    }
+  ]
+}

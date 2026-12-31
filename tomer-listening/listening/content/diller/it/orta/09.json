@@ -1,0 +1,121 @@
+{
+  "id": "it-orta-09",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Come arrivo allo stadio?",
+  "topic": "Yol tarifi",
+  "instructions": "Maça gidecek biri stadı arıyor. Adımları sırayla takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Scusi, signora, come arrivo allo stadio?"
+    },
+    {
+      "speaker": "d",
+      "text": "Oggi c'è la partita, quindi non prenda l'autobus, è bloccato nel traffico."
+    },
+    {
+      "speaker": "t",
+      "text": "Allora in metropolitana?"
+    },
+    {
+      "speaker": "d",
+      "text": "Sì, la linea rossa. La fermata è qui dietro, davanti al teatro."
+    },
+    {
+      "speaker": "t",
+      "text": "Quante fermate sono?"
+    },
+    {
+      "speaker": "d",
+      "text": "Sei. Poi deve camminare per dieci minuti. Segua i tifosi, è impossibile sbagliare!"
+    },
+    {
+      "speaker": "t",
+      "text": "Il biglietto della metro si compra in stazione?"
+    },
+    {
+      "speaker": "d",
+      "text": "Sì, oppure in quel bar all'angolo. In stazione oggi c'è una fila lunghissima."
+    },
+    {
+      "speaker": "t",
+      "text": "Allora vado al bar. La partita comincia alle sei, ce la faccio?"
+    },
+    {
+      "speaker": "d",
+      "text": "Sono le quattro e mezza, ha tutto il tempo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın neden otobüsü önermiyor?",
+      "options": [
+        "Çok pahalı",
+        "Trafik var",
+        "Stada gitmiyor",
+        "Bugün çalışmıyor"
+      ],
+      "answer": 1,
+      "feedback": "Maç yüzünden otobüs trafikte kalıyor.",
+      "evidence": "quindi non prenda l'autobus, è bloccato nel traffico."
+    },
+    {
+      "id": "q2",
+      "prompt": "Metro durağı nerede?",
+      "options": [
+        "Barın önünde",
+        "Köprünün altında",
+        "Tiyatronun önünde",
+        "Stadın yanında"
+      ],
+      "answer": 2,
+      "feedback": "\"Davanti al teatro\": tiyatronun önünde.",
+      "evidence": "La fermata è qui dietro, davanti al teatro."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bileti nereden alacak?",
+      "options": [
+        "Tiyatrodan",
+        "Köşedeki bardan",
+        "İstasyondan",
+        "Stattan"
+      ],
+      "answer": 1,
+      "feedback": "İstasyonda uzun kuyruk var.",
+      "evidence": "Allora vado al bar."
+    },
+    {
+      "id": "q4",
+      "prompt": "Maça ne kadar var?",
+      "options": [
+        "1,5 saat",
+        "2 saat",
+        "Yarım saat",
+        "1 saat"
+      ],
+      "answer": 0,
+      "feedback": "Saat 16.30, maç 18.00'de.",
+      "evidence": "Sono le quattro e mezza, ha tutto il tempo."
+    }
+  ]
+}

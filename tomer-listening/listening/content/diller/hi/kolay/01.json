@@ -1,0 +1,98 @@
+{
+  "id": "hi-kolay-01",
+  "level": "HI",
+  "sublevel": "kolay",
+  "title": "नमस्ते, मैं प्रिया हूँ",
+  "titleLatin": "Namaste, maiñ priyâ hûñ",
+  "topic": "Tanışma",
+  "instructions": "Priya kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Priya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "नमस्ते! मेरा नाम प्रिया है।",
+      "latin": "Namaste! Merâ nâm priyâ hai."
+    },
+    {
+      "speaker": "p",
+      "text": "मैं चौबीस साल की हूँ।",
+      "latin": "Maiñ çaubîs sâl kî hûñ."
+    },
+    {
+      "speaker": "p",
+      "text": "मैं जयपुर से हूँ, लेकिन अब दिल्ली में रहती हूँ।",
+      "latin": "Maiñ caypur se hûñ, lekin ab dillî meñ rahtî hûñ."
+    },
+    {
+      "speaker": "p",
+      "text": "मैं एक बैंक में काम करती हूँ।",
+      "latin": "Maiñ ek baink meñ kâm kartî hûñ."
+    },
+    {
+      "speaker": "p",
+      "text": "मुझे नाचना और चाय पीना पसंद है।",
+      "latin": "Muche nâçnâ aur çây pînâ pasand hai."
+    },
+    {
+      "speaker": "p",
+      "text": "आपका नाम क्या है?",
+      "latin": "Âpkâ nâm kyâ hai?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Priya şimdi nerede yaşıyor?",
+      "options": [
+        "Mumbai'de",
+        "Delhi'de",
+        "Agra'da",
+        "Jaipur'da"
+      ],
+      "answer": 1,
+      "feedback": "Jaipurlu ama şimdi Delhi'de (दिल्ली).",
+      "evidence": "लेकिन अब दिल्ली में रहती हूँ।",
+      "evidenceLatin": "Lekin ab dillî meñ rahtî hûñ."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "42",
+        "14",
+        "20",
+        "24"
+      ],
+      "answer": 3,
+      "feedback": "\"Çaubîs\" yirmi dört.",
+      "evidence": "मैं चौबीस साल की हूँ।",
+      "evidenceLatin": "Maiñ çaubîs sâl kî hûñ."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Okulda",
+        "Çay evinde",
+        "Bankada",
+        "Dans okulunda"
+      ],
+      "answer": 2,
+      "feedback": "Dans ve çay sevdiği şeyler.",
+      "evidence": "मैं एक बैंक में काम करती हूँ।",
+      "evidenceLatin": "Maiñ ek baink meñ kâm kartî hûñ."
+    }
+  ]
+}

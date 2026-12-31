@@ -1,0 +1,96 @@
+{
+  "id": "nl-kolay-02",
+  "level": "NL",
+  "sublevel": "kolay",
+  "title": "De woonboot van Daan",
+  "topic": "Ev",
+  "instructions": "Bir tekne ev anlatılıyor. Eşyalara ve komşulara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Daan",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Ik woon niet in een huis, maar op een boot."
+    },
+    {
+      "speaker": "d",
+      "text": "Mijn boot is groen en ligt in een gracht in Amsterdam."
+    },
+    {
+      "speaker": "d",
+      "text": "Er is een kleine keuken, een slaapkamer en een badkamer."
+    },
+    {
+      "speaker": "d",
+      "text": "Ik heb geen tuin, maar ik heb wel veel planten op het dak."
+    },
+    {
+      "speaker": "d",
+      "text": "In de winter is het soms koud. Dan maak ik de kachel aan."
+    },
+    {
+      "speaker": "d",
+      "text": "Mijn buren zijn eenden. Ze komen elke ochtend voor brood."
+    },
+    {
+      "speaker": "d",
+      "text": "Als er een grote boot langskomt, beweegt mijn koffie!"
+    },
+    {
+      "speaker": "d",
+      "text": "Ik wil nooit meer in een gewoon huis wonen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Daan nerede yaşıyor?",
+      "options": [
+        "Bir apartmanda",
+        "Bir otelde",
+        "Bir çiftlikte",
+        "Bir teknede"
+      ],
+      "answer": 3,
+      "feedback": "\"Boot\" tekne.",
+      "evidence": "Ik woon niet in een huis, maar op een boot."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bitkileri nerede?",
+      "options": [
+        "Pencerede",
+        "Çatıda",
+        "Bahçede",
+        "Mutfakta"
+      ],
+      "answer": 1,
+      "feedback": "Bahçesi yok, bitkiler çatıda (dak).",
+      "evidence": "maar ik heb wel veel planten op het dak."
+    },
+    {
+      "id": "q3",
+      "prompt": "Her sabah kim geliyor?",
+      "options": [
+        "Fırıncı",
+        "Postacı",
+        "Ördekler",
+        "Turistler"
+      ],
+      "answer": 2,
+      "feedback": "\"Eenden\" ördekler; ekmek için geliyorlar.",
+      "evidence": "Mijn buren zijn eenden."
+    }
+  ]
+}

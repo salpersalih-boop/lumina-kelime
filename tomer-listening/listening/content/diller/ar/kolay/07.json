@@ -1,0 +1,112 @@
+{
+  "id": "ar-kolay-07",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "أَيْنَ الْمَتْحَف؟",
+  "titleLatin": "Ayna al-matḥaf?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Turist",
+      "voice": "female"
+    },
+    "r": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "عَفْوًا، أَيْنَ الْمَتْحَف؟",
+      "latin": "ʿAfwan, ayna al-matḥaf?"
+    },
+    {
+      "speaker": "r",
+      "text": "اِمْشِي إِلَى الْأَمَام، ثُمَّ إِلَى الْيَمِين.",
+      "latin": "İmşî ilâ al-amâm, thumma ilâ al-yamîn."
+    },
+    {
+      "speaker": "s",
+      "text": "هَلْ هُوَ بَعِيد؟",
+      "latin": "Hal huwa baʿîd?"
+    },
+    {
+      "speaker": "r",
+      "text": "لَا، خَمْس دَقَائِق فَقَطْ.",
+      "latin": "Lâ, khams daqâ'iq faqaṭ."
+    },
+    {
+      "speaker": "s",
+      "text": "وَمَاذَا بِجَانِب الْمَتْحَف؟",
+      "latin": "Wamâdhâ bicânib al-matḥaf?"
+    },
+    {
+      "speaker": "r",
+      "text": "بِجَانِبِهِ مَسْجِد كَبِير.",
+      "latin": "Bicânibihi mascid kabîr."
+    },
+    {
+      "speaker": "s",
+      "text": "شُكْرًا جَزِيلًا!",
+      "latin": "Şukran cazîlan!"
+    },
+    {
+      "speaker": "r",
+      "text": "عَفْوًا!",
+      "latin": "ʿAfwan!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Turist nereyi arıyor?",
+      "options": [
+        "Oteli",
+        "Müzeyi",
+        "Camiyi",
+        "Pazarı"
+      ],
+      "answer": 1,
+      "feedback": "\"Matḥaf\" müze.",
+      "evidence": "عَفْوًا، أَيْنَ الْمَتْحَف؟",
+      "evidenceLatin": "ʿAfwan, ayna al-matḥaf?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi yöne dönecek?",
+      "options": [
+        "Dönmeyecek",
+        "Geri",
+        "Sağa",
+        "Sola"
+      ],
+      "answer": 2,
+      "feedback": "\"Al-yamîn\" sağ, \"al-yasâr\" sol.",
+      "evidence": "اِمْشِي إِلَى الْأَمَام، ثُمَّ إِلَى الْيَمِين.",
+      "evidenceLatin": "İmşî ilâ al-amâm, thumma ilâ al-yamîn."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müzenin yanında ne var?",
+      "options": [
+        "Bir park",
+        "Bir banka",
+        "Bir okul",
+        "Büyük bir cami"
+      ],
+      "answer": 3,
+      "feedback": "\"Mascid\" cami, mescit.",
+      "evidence": "بِجَانِبِهِ مَسْجِد كَبِير.",
+      "evidenceLatin": "Bicânibihi mascid kabîr."
+    }
+  ]
+}

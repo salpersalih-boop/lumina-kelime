@@ -1,0 +1,100 @@
+{
+  "id": "en-kolay-04",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "At the juice stand",
+  "topic": "Sipariş",
+  "instructions": "Meyve suyu tezgâhında kısa bir diyalog.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Kate",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hello! What would you like?"
+    },
+    {
+      "speaker": "k",
+      "text": "An orange juice, please."
+    },
+    {
+      "speaker": "s",
+      "text": "Small or large?"
+    },
+    {
+      "speaker": "k",
+      "text": "Large, please. No ice."
+    },
+    {
+      "speaker": "s",
+      "text": "Anything to eat?"
+    },
+    {
+      "speaker": "k",
+      "text": "Yes, one banana."
+    },
+    {
+      "speaker": "s",
+      "text": "That's four dollars, please."
+    },
+    {
+      "speaker": "k",
+      "text": "Here you are. Thank you!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kate hangi meyve suyunu istiyor?",
+      "options": [
+        "Elma",
+        "Çilek",
+        "Portakal",
+        "Muz"
+      ],
+      "answer": 2,
+      "feedback": "Portakal suyu istiyor; muzu yemek için alıyor.",
+      "evidence": "An orange juice, please."
+    },
+    {
+      "id": "q2",
+      "prompt": "İçeceği nasıl istiyor?",
+      "options": [
+        "Küçük ve buzlu",
+        "Büyük ve buzsuz",
+        "Büyük ve buzlu",
+        "Küçük ve buzsuz"
+      ],
+      "answer": 1,
+      "feedback": "\"No ice\" buz olmasın demek.",
+      "evidence": "Large, please. No ice."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "14 dolar",
+        "4 dolar",
+        "5 dolar",
+        "3 dolar"
+      ],
+      "answer": 1,
+      "feedback": "\"Four dollars\" dört dolar.",
+      "evidence": "That's four dollars, please."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "el-orta-03",
+  "level": "EL",
+  "sublevel": "orta",
+  "title": "Διαμέρισμα για ενοικίαση",
+  "titleLatin": "Dhyamérizma ya enikíasi",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Aleksis",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Περάστε, κύριε Αλέξη. Αυτό είναι το διαμέρισμα.",
+      "latin": "Peráste, kírie Aléksi. Aftó íne to dhyamérizma."
+    },
+    {
+      "speaker": "a",
+      "text": "Ευχαριστώ. Σε ποιον όροφο είμαστε;",
+      "latin": "Efharistó. Se pyon órofo ímaste?"
+    },
+    {
+      "speaker": "i",
+      "text": "Στον πέμπτο. Έχει ασανσέρ, αλλά είναι λίγο αργό.",
+      "latin": "Ston pémbto. Éhi asansér, alá íne lígo argó."
+    },
+    {
+      "speaker": "a",
+      "text": "Τι ωραία θέα! Αυτή είναι η Ακρόπολη;",
+      "latin": "Ti oréa théa! Aftí íne i Akrópoli?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ναι, αλλά τη βλέπετε μόνο από την κουζίνα!",
+      "latin": "Ne, alá ti vlépete móno apó tin kuzína!"
+    },
+    {
+      "speaker": "a",
+      "text": "Δεν πειράζει, μου αρέσει να μαγειρεύω. Υπάρχουν έπιπλα;",
+      "latin": "Dhen pirázi, mu arési na mayirévo. İpárhun épipla?"
+    },
+    {
+      "speaker": "i",
+      "text": "Κρεβάτι, καναπές και ψυγείο. Πλυντήριο δεν υπάρχει.",
+      "latin": "Kreváti, kanapés ke psiyío. Plindírio dhen ipárhi."
+    },
+    {
+      "speaker": "a",
+      "text": "Θα αγοράσω ένα. Πόσο είναι το ενοίκιο;",
+      "latin": "Tha agoráso éna. Póso íne to eníkio?"
+    },
+    {
+      "speaker": "i",
+      "text": "Πεντακόσια ευρώ τον μήνα. Το νερό είναι μέσα, το ρεύμα το πληρώνετε εσείς.",
+      "latin": "Pendakósya evró ton mína. To neró íne mésa, to révma to plirónete esís."
+    },
+    {
+      "speaker": "a",
+      "text": "Και η θέρμανση;",
+      "latin": "Ke i thérmansi?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ανάβει από τις έξι ως τις δέκα το βράδυ.",
+      "latin": "Anávi apó tis éksi os tis dhéka to vrádhi."
+    },
+    {
+      "speaker": "a",
+      "text": "Έχω έναν σκύλο. Επιτρέπεται;",
+      "latin": "Ého énan skílo. Epitrépete?"
+    },
+    {
+      "speaker": "i",
+      "text": "Είναι μεγάλος;",
+      "latin": "Íne megálos?"
+    },
+    {
+      "speaker": "a",
+      "text": "Όχι, είναι μικρός και πολύ ήσυχος.",
+      "latin": "Óhi, íne mikrós ke polí ísihos."
+    },
+    {
+      "speaker": "i",
+      "text": "Τότε εντάξει. Και εγώ έχω δύο. Μόνο μην απλώνετε ρούχα στην μπροστινή βεράντα, το απαγορεύει ο κανονισμός.",
+      "latin": "Tóte endáksi. Ke egó ého dhío. Móno min aplónete rúha stin brostiní veránda, to apagorévi o kanonizmós."
+    },
+    {
+      "speaker": "a",
+      "text": "Κατάλαβα. Πότε μπορώ να μπω;",
+      "latin": "Katálava. Póte boró na bo?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ο υδραυλικός έρχεται την Πέμπτη να φτιάξει το μπάνιο. Από το Σάββατο είναι δικό σας.",
+      "latin": "O idhravlikós érhete tin Pémbti na ftyáksi to bányo. Apó to Sávato íne dhikó sas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Akropolis nereden görünüyor?",
+      "options": [
+        "Yatak odasından",
+        "Asansörden",
+        "Balkondan",
+        "Mutfaktan"
+      ],
+      "answer": 3,
+      "feedback": "\"Kuzína\" mutfak.",
+      "evidence": "Ναι, αλλά τη βλέπετε μόνο από την κουζίνα!",
+      "evidenceLatin": "Ne, alá ti vlépete móno apó tin kuzína!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Dairede ne yok?",
+      "options": [
+        "Çamaşır makinesi",
+        "Kanepe",
+        "Yatak",
+        "Buzdolabı"
+      ],
+      "answer": 0,
+      "feedback": "\"Plindírio\" çamaşır makinesi.",
+      "evidence": "Πλυντήριο δεν υπάρχει.",
+      "evidenceLatin": "Plindírio dhen ipárhi."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne yasak?",
+      "options": [
+        "Yemek yapmak",
+        "Köpek",
+        "Ön balkona çamaşır asmak",
+        "Müzik"
+      ],
+      "answer": 2,
+      "feedback": "Bina yönetmeliği yasaklıyor.",
+      "evidence": "Μόνο μην απλώνετε ρούχα στην μπροστινή βεράντα",
+      "evidenceLatin": "Móno min aplónete rúha stin brostiní veránda"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman taşınabilir?",
+      "options": [
+        "Hemen",
+        "Gelecek ay",
+        "Cumartesi",
+        "Perşembe"
+      ],
+      "answer": 2,
+      "feedback": "Perşembe tesisatçı geliyor.",
+      "evidence": "Από το Σάββατο είναι δικό σας.",
+      "evidenceLatin": "Apó to Sávato íne dhikó sas."
+    }
+  ]
+}

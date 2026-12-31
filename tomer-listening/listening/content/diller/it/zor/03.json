@@ -1,0 +1,122 @@
+{
+  "id": "it-zor-03",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Messaggio vocale: la gita",
+  "topic": "Sesli mesaj",
+  "instructions": "Gezi planı değişiyor. Eski ve yeni bilgiyi karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Daniela",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Ciao Pietro, sono Daniela. Ti chiamo per la gita di domenica."
+    },
+    {
+      "speaker": "d",
+      "text": "Avevamo deciso di andare al lago, ma ho visto le previsioni e lì è previsto un temporale. Che ne dici di andare a Siena? Almeno possiamo visitare qualcosa al coperto."
+    },
+    {
+      "speaker": "d",
+      "text": "Ho guardato gli orari: il treno costa poco, ma la domenica ce ne sono solo due. Quindi è meglio andare in macchina."
+    },
+    {
+      "speaker": "d",
+      "text": "La mia è dal meccanico fino a martedì. Possiamo prendere la tua? Naturalmente la benzina la pago io."
+    },
+    {
+      "speaker": "d",
+      "text": "Partiamo alle otto, non alle dieci come avevamo detto, così evitiamo il traffico."
+    },
+    {
+      "speaker": "d",
+      "text": "Ah, viene anche mia cugina Irene. È simpatica, vedrai, però soffre il mal d'auto, quindi deve sedersi davanti."
+    },
+    {
+      "speaker": "d",
+      "text": "Porta scarpe comode, a Siena si cammina parecchio."
+    },
+    {
+      "speaker": "d",
+      "text": "Fammi sapere entro stasera, perché vorrei prenotare la visita al Duomo. Un bacio!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden göle gitmiyorlar?",
+      "options": [
+        "Fırtına bekleniyor",
+        "Çok kalabalık",
+        "Çok uzak",
+        "Göl kapalı"
+      ],
+      "answer": 0,
+      "feedback": "\"Un temporale\": fırtına.",
+      "evidence": "lì è previsto un temporale."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kimin arabasıyla gidecekler?",
+      "options": [
+        "Kiralık araba",
+        "Pietro'nun",
+        "Irene'nin",
+        "Daniela'nın"
+      ],
+      "answer": 1,
+      "feedback": "Daniela'nınki tamirde.",
+      "evidence": "La mia è dal meccanico fino a martedì."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçta yola çıkmayı öneriyor?",
+      "options": [
+        "09.00",
+        "08.00",
+        "10.00",
+        "18.00"
+      ],
+      "answer": 1,
+      "feedback": "On eski plan; trafikten kaçmak için sekiz.",
+      "evidence": "Partiamo alle otto, non alle dieci come avevamo detto"
+    },
+    {
+      "id": "q4",
+      "prompt": "Irene neden önde oturmalı?",
+      "options": [
+        "Yolu biliyor",
+        "Arabayı o kullanıyor",
+        "Araba tutuyor",
+        "Boyu uzun"
+      ],
+      "answer": 2,
+      "feedback": "\"Mal d'auto\" araba tutması.",
+      "evidence": "soffre il mal d'auto, quindi deve sedersi davanti."
+    },
+    {
+      "id": "q5",
+      "prompt": "Daniela neden bu akşam cevap istiyor?",
+      "options": [
+        "Tren bileti alacak",
+        "Katedral turu ayırtacak",
+        "Irene'ye söyleyecek",
+        "Otel ayırtacak"
+      ],
+      "answer": 1,
+      "feedback": "\"Prenotare la visita al Duomo\".",
+      "evidence": "perché vorrei prenotare la visita al Duomo."
+    }
+  ]
+}

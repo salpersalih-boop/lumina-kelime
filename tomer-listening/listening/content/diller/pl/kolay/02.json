@@ -1,0 +1,96 @@
+{
+  "id": "pl-kolay-02",
+  "level": "PL",
+  "sublevel": "kolay",
+  "title": "Kuchnia babci Zosi",
+  "topic": "Ev",
+  "instructions": "Bir mutfak anlatılıyor. Eşyalara ve yemeklere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Ola",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Moje ulubione miejsce to kuchnia mojej babci."
+    },
+    {
+      "speaker": "o",
+      "text": "Kuchnia jest mała i żółta. Na środku stoi stary, drewniany stół."
+    },
+    {
+      "speaker": "o",
+      "text": "Przy oknie rosną zioła: mięta i koperek."
+    },
+    {
+      "speaker": "o",
+      "text": "Babcia nie ma zmywarki. Ona mówi, że ma dwie zdrowe ręce."
+    },
+    {
+      "speaker": "o",
+      "text": "Na ścianie wisi zegar, ale on zawsze pokazuje trzecią."
+    },
+    {
+      "speaker": "o",
+      "text": "W sobotę robimy razem pierogi. Ja lubię pierogi z serem, a dziadek z kapustą."
+    },
+    {
+      "speaker": "o",
+      "text": "Babcia nigdy nie patrzy do książki kucharskiej. Wszystko pamięta."
+    },
+    {
+      "speaker": "o",
+      "text": "W tej kuchni zawsze jest ciepło."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Büyükannenin mutfağında ne yok?",
+      "options": [
+        "Saat",
+        "Masa",
+        "Bulaşık makinesi",
+        "Pencere"
+      ],
+      "answer": 2,
+      "feedback": "\"Zmywarka\" bulaşık makinesi.",
+      "evidence": "Babcia nie ma zmywarki."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saatin sorunu ne?",
+      "options": [
+        "Duvardan düşüyor",
+        "Çok sesli",
+        "Çok küçük",
+        "Hep üçü gösteriyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Trzecia\" saat üç.",
+      "evidence": "ale on zawsze pokazuje trzecią."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ola hangi mantıyı seviyor?",
+      "options": [
+        "Lahanalı",
+        "Etli",
+        "Mantarlı",
+        "Peynirli"
+      ],
+      "answer": 3,
+      "feedback": "Lahanalıyı dedesi seviyor.",
+      "evidence": "Ja lubię pierogi z serem, a dziadek z kapustą."
+    }
+  ]
+}

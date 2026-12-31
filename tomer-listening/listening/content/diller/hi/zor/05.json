@@ -1,0 +1,170 @@
+{
+  "id": "hi-zor-05",
+  "level": "HI",
+  "sublevel": "zor",
+  "title": "पहाड़ की डाकिया",
+  "titleLatin": "Pahâṛ kî ḍâkiyâ",
+  "topic": "Röportaj",
+  "instructions": "Dağ köylerinin postacısıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "g": {
+      "name": "Gita",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "आज हमारे साथ हैं गीता नेगी। वे तीस साल की हैं और हिमालय के गाँवों में डाक पहुँचाती हैं। गीता जी, आप यह काम कब से कर रही हैं?",
+      "latin": "Âc hamâre sâth haiñ gîtâ negî. Ve tîs sâl kî haiñ aur himâlay ke gâñvoñ meñ ḍâk pahuñçâtî haiñ. Gîtâ cî, âp yah kâm kab se kar rahî haiñ?"
+    },
+    {
+      "speaker": "g",
+      "text": "आठ साल से। पहले मेरे पिताजी यह काम करते थे। जब उनके घुटने ख़राब हो गए, तब मैंने शुरू किया।",
+      "latin": "Âṭh sâl se. Pahle mere pitâcî yah kâm karte the. Cab unke ghuṭne kharâb ho gae, tab mainne şurû kiyâ."
+    },
+    {
+      "speaker": "p",
+      "text": "गाँव वालों ने क्या कहा?",
+      "latin": "Gâñv vâloñ ne kyâ kahâ?"
+    },
+    {
+      "speaker": "g",
+      "text": "उन्होंने कहा कि लड़की इतना नहीं चल पाएगी। मैंने कुछ नहीं कहा, बस अगले दिन समय से पहले पहुँच गई!",
+      "latin": "Unhonne kahâ ki laṛkî itnâ nahîñ çal pâegî. Mainne kuçh nahîñ kahâ, bas agle din samay se pahle pahuñç gaî!"
+    },
+    {
+      "speaker": "p",
+      "text": "आप रोज़ कितना चलती हैं?",
+      "latin": "Âp roz kitnâ çaltî haiñ?"
+    },
+    {
+      "speaker": "g",
+      "text": "लगभग अठारह किलोमीटर। सर्दी में बर्फ़ होती है, तब दो दिन लगते हैं।",
+      "latin": "Lagbhag aṭhârah kilomîṭar. Sardî meñ barf hotî hai, tab do din lagte haiñ."
+    },
+    {
+      "speaker": "p",
+      "text": "आजकल तो सबके पास मोबाइल है। क्या लोग अब भी चिट्ठी लिखते हैं?",
+      "latin": "Âckal to sabke pâs mobâil hai. Kyâ log ab bhî çiṭṭhî likhte haiñ?"
+    },
+    {
+      "speaker": "g",
+      "text": "चिट्ठियाँ कम हैं, लेकिन दवाइयाँ और पेंशन तो मैं ही लाती हूँ। और मैं बूढ़े लोगों के लिए फ़ोन पर संदेश भी पढ़ती हूँ।",
+      "latin": "Çiṭṭhiyâñ kam haiñ, lekin davâiyâñ aur penşan to maiñ hî lâtî hûñ. Aur maiñ bûṛhe logoñ ke lie fon par sandeş bhî paṛhtî hûñ."
+    },
+    {
+      "speaker": "p",
+      "text": "कभी डर लगा?",
+      "latin": "Kabhî ḍar lagâ?"
+    },
+    {
+      "speaker": "g",
+      "text": "एक बार भालू मिला था। मैंने ज़ोर से गाना गाया और वह चला गया। शायद मेरी आवाज़ बहुत बुरी है!",
+      "latin": "Ek bâr bhâlû milâ thâ. Mainne zor se gânâ gâyâ aur voh çalâ gayâ. Şâyad merî âvâz bahut burî hai!"
+    },
+    {
+      "speaker": "p",
+      "text": "सबसे यादगार दिन कौन-सा था?",
+      "latin": "Sabse yâdgâr din kaun-sâ thâ?"
+    },
+    {
+      "speaker": "g",
+      "text": "एक दादी को उनके बेटे की चिट्ठी बीस साल बाद मिली। वह चिट्ठी डाकघर की अलमारी के पीछे गिर गई थी। मैंने पढ़कर सुनाई, और हम दोनों रोए।",
+      "latin": "Ek dâdî ko unke beṭe kî çiṭṭhî bîs sâl bâd milî. Voh çiṭṭhî ḍâkghar kî almârî ke pîçhe gir gaî thî. Mainne paṛhkar sunâî, aur ham donoñ roe."
+    },
+    {
+      "speaker": "p",
+      "text": "आपका सपना क्या है?",
+      "latin": "Âpkâ sapnâ kyâ hai?"
+    },
+    {
+      "speaker": "g",
+      "text": "मैं चाहती हूँ कि हर गाँव में एक छोटा पुस्तकालय हो। अभी मैं हर बार थैले में दो किताबें रखती हूँ।",
+      "latin": "Maiñ çâhtî hûñ ki har gâñv meñ ek çhoṭâ pustakâlay ho. Abhî maiñ har bâr thaile meñ do kitâbeñ rakhtî hûñ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gita bu işe neden başladı?",
+      "options": [
+        "Köylüler istedi",
+        "Okulu bitti",
+        "Maaşı iyiydi",
+        "Babasının dizleri bozuldu"
+      ],
+      "answer": 3,
+      "feedback": "\"Ghuṭne\" dizler.",
+      "evidence": "जब उनके घुटने ख़राब हो गए, तब मैंने शुरू किया।",
+      "evidenceLatin": "Cab unke ghuṭne kharâb ho gae, tab mainne şurû kiyâ."
+    },
+    {
+      "id": "q2",
+      "prompt": "Köylülerin şüphesine nasıl cevap verdi?",
+      "options": [
+        "Babasını çağırdı",
+        "Ertesi gün vaktinden önce vardı",
+        "Onlarla tartıştı",
+        "İşi bıraktı"
+      ],
+      "answer": 1,
+      "feedback": "Bir şey dememiş, göstermiş.",
+      "evidence": "बस अगले दिन समय से पहले पहुँच गई!",
+      "evidenceLatin": "Bas agle din samay se pahle pahuñç gaî!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Mektup azaldı ama neler taşıyor?",
+      "options": [
+        "Kıyafet",
+        "Telefon",
+        "İlaç ve emekli maaşı",
+        "Yiyecek"
+      ],
+      "answer": 2,
+      "feedback": "\"Davâiyâñ\" ilaçlar.",
+      "evidence": "लेकिन दवाइयाँ और पेंशन तो मैं ही लाती हूँ।",
+      "evidenceLatin": "Lekin davâiyâñ aur penşan to maiñ hî lâtî hûñ."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ayıdan nasıl kurtuldu?",
+      "options": [
+        "Yemek attı",
+        "Kaçtı",
+        "Yüksek sesle şarkı söyledi",
+        "Ağaca çıktı"
+      ],
+      "answer": 2,
+      "feedback": "\"Bhâlû\" ayı.",
+      "evidence": "मैंने ज़ोर से गाना गाया और वह चला गया।",
+      "evidenceLatin": "Mainne zor se gânâ gâyâ aur voh çalâ gayâ."
+    },
+    {
+      "id": "q5",
+      "prompt": "Mektup neden 20 yıl gecikti?",
+      "options": [
+        "Dolabın arkasına düşmüş",
+        "Kar yolu kapattı",
+        "Oğlu göndermedi",
+        "Adres yanlıştı"
+      ],
+      "answer": 0,
+      "feedback": "\"Almârî ke pîçhe\" dolabın arkasına.",
+      "evidence": "वह चिट्ठी डाकघर की अलमारी के पीछे गिर गई थी।",
+      "evidenceLatin": "Voh çiṭṭhî ḍâkghar kî almârî ke pîçhe gir gaî thî."
+    }
+  ]
+}

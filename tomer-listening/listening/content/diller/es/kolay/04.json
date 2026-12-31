@@ -71,11 +71,11 @@
       "prompt": "Kahve nasıl olacak?",
       "options": [
         "Şekerli",
-        "Şekersiz",
         "Buzlu",
-        "Sütsüz"
+        "Sütsüz",
+        "Şekersiz"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "\"Sin azúcar\" şekersiz demek.",
       "evidence": "No, sin azúcar, gracias."
     },
@@ -83,12 +83,12 @@
       "id": "q3",
       "prompt": "Hesap ne kadar?",
       "options": [
+        "3,50 €",
         "2,50 €",
         "3,00 €",
-        "3,50 €",
         "4,50 €"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Üç euro elli sent.",
       "evidence": "Son tres euros con cincuenta."
     }

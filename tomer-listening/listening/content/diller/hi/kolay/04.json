@@ -1,0 +1,113 @@
+{
+  "id": "hi-kolay-04",
+  "level": "HI",
+  "sublevel": "kolay",
+  "title": "सुनीता का दिन",
+  "titleLatin": "Sunîtâ kâ din",
+  "topic": "Günlük hayat",
+  "instructions": "Sunita'nın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "सुनीता सुबह पाँच बजे उठती है।",
+      "latin": "Sunîtâ subah pâñç bace uṭhtî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "पहले वह योग करती है, फिर नहाती है।",
+      "latin": "Pahle voh yog kartî hai, phir nahâtî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "सात बजे वह बच्चों के लिए नाश्ता बनाती है।",
+      "latin": "Sât bace voh baççoñ ke lie nâştâ banâtî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "सुनीता एक स्कूल में पढ़ाती है। वह गणित की अध्यापिका है।",
+      "latin": "Sunîtâ ek skûl meñ paṛhâtî hai. Voh gaṇit kî adhyâpikâ hai."
+    },
+    {
+      "speaker": "n",
+      "text": "वह रिक्शे से स्कूल जाती है।",
+      "latin": "Voh rikşe se skûl câtî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "दोपहर को वह दाल और चावल खाती है।",
+      "latin": "Dopahar ko voh dâl aur çâval khâtî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "चार बजे वह घर आती है और थोड़ा आराम करती है।",
+      "latin": "Çâr bace voh ghar âtî hai aur thoṛâ ârâm kartî hai."
+    },
+    {
+      "speaker": "n",
+      "text": "शाम को पूरा परिवार साथ में खाना खाता है।",
+      "latin": "Şâm ko pûrâ parivâr sâth meñ khânâ khâtâ hai."
+    },
+    {
+      "speaker": "n",
+      "text": "रात को दस बजे सुनीता सो जाती है।",
+      "latin": "Rât ko das bace sunîtâ so câtî hai."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sunita kalkınca ilk ne yapıyor?",
+      "options": [
+        "Kahvaltı",
+        "Banyo",
+        "Ders",
+        "Yoga"
+      ],
+      "answer": 3,
+      "feedback": "Önce yoga, sonra banyo.",
+      "evidence": "पहले वह योग करती है, फिर नहाती है।",
+      "evidenceLatin": "Pahle voh yog kartî hai, phir nahâtî hai."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi dersi veriyor?",
+      "options": [
+        "Hintçe",
+        "Matematik",
+        "Tarih",
+        "Spor"
+      ],
+      "answer": 1,
+      "feedback": "\"Gaṇit\" matematik.",
+      "evidence": "वह गणित की अध्यापिका है।",
+      "evidenceLatin": "Voh gaṇit kî adhyâpikâ hai."
+    },
+    {
+      "id": "q3",
+      "prompt": "Okula nasıl gidiyor?",
+      "options": [
+        "Bisikletle",
+        "Yürüyerek",
+        "Otobüsle",
+        "Rikşayla"
+      ],
+      "answer": 3,
+      "feedback": "\"Rikşe se\" rikşayla.",
+      "evidence": "वह रिक्शे से स्कूल जाती है।",
+      "evidenceLatin": "Voh rikşe se skûl câtî hai."
+    }
+  ]
+}

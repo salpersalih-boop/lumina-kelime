@@ -1,0 +1,100 @@
+{
+  "id": "pl-kolay-04",
+  "level": "PL",
+  "sublevel": "kolay",
+  "title": "Sobota Magdy",
+  "topic": "Günlük hayat",
+  "instructions": "Magda'nın cumartesisi. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "W sobotę Magda wstaje o dziewiątej."
+    },
+    {
+      "speaker": "n",
+      "text": "Najpierw pije herbatę z cytryną i słucha radia."
+    },
+    {
+      "speaker": "n",
+      "text": "O dziesiątej idzie na targ. Kupuje jabłka, ser i kwiaty."
+    },
+    {
+      "speaker": "n",
+      "text": "Potem sprząta mieszkanie. Nie lubi odkurzać, ale lubi myć okna."
+    },
+    {
+      "speaker": "n",
+      "text": "O pierwszej je zupę pomidorową."
+    },
+    {
+      "speaker": "n",
+      "text": "Po obiedzie jedzie tramwajem na basen."
+    },
+    {
+      "speaker": "n",
+      "text": "Wieczorem przychodzą do niej przyjaciele. Grają w karty i dużo się śmieją."
+    },
+    {
+      "speaker": "n",
+      "text": "O północy Magda idzie spać."
+    },
+    {
+      "speaker": "n",
+      "text": "W niedzielę nie robi nic!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Magda cumartesi kaçta kalkıyor?",
+      "options": [
+        "07.00",
+        "10.00",
+        "09.00",
+        "13.00"
+      ],
+      "answer": 2,
+      "feedback": "\"O dziewiątej\" dokuzda; onda pazara gidiyor.",
+      "evidence": "W sobotę Magda wstaje o dziewiątej."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi ev işini seviyor?",
+      "options": [
+        "Cam silmeyi",
+        "Ütüyü",
+        "Süpürmeyi",
+        "Bulaşığı"
+      ],
+      "answer": 0,
+      "feedback": "\"Myć okna\" cam silmek.",
+      "evidence": "ale lubi myć okna."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yemekten sonra nereye gidiyor?",
+      "options": [
+        "Sinemaya",
+        "Havuza",
+        "Arkadaşına",
+        "Pazara"
+      ],
+      "answer": 1,
+      "feedback": "\"Basen\" yüzme havuzu.",
+      "evidence": "Po obiedzie jedzie tramwajem na basen."
+    }
+  ]
+}

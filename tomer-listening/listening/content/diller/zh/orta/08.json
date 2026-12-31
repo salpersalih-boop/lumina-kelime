@@ -1,0 +1,176 @@
+{
+  "id": "zh-orta-08",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "书店的工作",
+  "titleLatin": "Shū diàn de gōng zuò",
+  "topic": "İş görüşmesi",
+  "instructions": "Kısa bir iş görüşmesi. Deneyim, günler ve ücret.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Müdür",
+      "voice": "female"
+    },
+    "l": {
+      "name": "Lin Feng",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "你好，林峰，请坐。你为什么想在书店工作？",
+      "latin": "Nǐ hǎo, Lín Fēng, qǐng zuò. Nǐ wèi shén me xiǎng zài shū diàn gōng zuò?"
+    },
+    {
+      "speaker": "l",
+      "text": "我很喜欢看书，而且书店离我的学校很近。",
+      "latin": "Wǒ hěn xǐ huan kàn shū, ér qiě shū diàn lí wǒ de xué xiào hěn jìn."
+    },
+    {
+      "speaker": "j",
+      "text": "你学什么专业？",
+      "latin": "Nǐ xué shén me zhuān yè?"
+    },
+    {
+      "speaker": "l",
+      "text": "我学中文，现在是大学二年级。",
+      "latin": "Wǒ xué zhōng wén, xiàn zài shì dà xué èr nián jí."
+    },
+    {
+      "speaker": "j",
+      "text": "以前工作过吗？",
+      "latin": "Yǐ qián gōng zuò guò ma?"
+    },
+    {
+      "speaker": "l",
+      "text": "去年暑假，我在一家咖啡馆工作了两个月。",
+      "latin": "Qù nián shǔ jià, wǒ zài yī jiā kā fēi guǎn gōng zuò le liǎng gè yuè."
+    },
+    {
+      "speaker": "j",
+      "text": "很好，我们书店里也有一个小咖啡馆！你会做咖啡吗？",
+      "latin": "Hěn hǎo, wǒ men shū diàn lǐ yě yǒu yī gè xiǎo kā fēi guǎn! Nǐ huì zuò kā fēi ma?"
+    },
+    {
+      "speaker": "l",
+      "text": "会，不过我做得不太快。",
+      "latin": "Huì, bù guò wǒ zuò de bù tài kuài."
+    },
+    {
+      "speaker": "j",
+      "text": "没关系。你什么时候有时间？",
+      "latin": "Méi guān xi. Nǐ shén me shí hou yǒu shí jiān?"
+    },
+    {
+      "speaker": "l",
+      "text": "星期一到星期四我有课，星期五下午和周末都可以。",
+      "latin": "Xīng qī yī dào xīng qī sì wǒ yǒu kè, xīng qī wǔ xià wǔ hé zhōu mò dōu kě yǐ."
+    },
+    {
+      "speaker": "j",
+      "text": "我们最需要周末的人，早上十点到下午六点。",
+      "latin": "Wǒ men zuì xū yào zhōu mò de rén, zǎo shang shí diǎn dào xià wǔ liù diǎn."
+    },
+    {
+      "speaker": "l",
+      "text": "没问题。工资是多少？",
+      "latin": "Méi wèn tí. Gōng zī shì duō shǎo?"
+    },
+    {
+      "speaker": "j",
+      "text": "一个小时三十块。买书可以打七折。",
+      "latin": "Yī gè xiǎo shí sān shí kuài. Mǎi shū kě yǐ dǎ qī zhé."
+    },
+    {
+      "speaker": "l",
+      "text": "太好了！那我的工资可能都会买书了！",
+      "latin": "Tài hǎo le! Nà wǒ de gōng zī kě néng dōu huì mǎi shū le!"
+    },
+    {
+      "speaker": "j",
+      "text": "哈哈，很多人都这么说。你会说英语吗？有时候有外国客人。",
+      "latin": "Hā hā, hěn duō rén dōu zhè me shuō. Nǐ huì shuō yīng yǔ ma? Yǒu shí hou yǒu wài guó kè rén."
+    },
+    {
+      "speaker": "l",
+      "text": "会一点儿，可以介绍书。",
+      "latin": "Huì yī diǎnr, kě yǐ jiè shào shū."
+    },
+    {
+      "speaker": "j",
+      "text": "好，那你这个星期六来试一天吧。记得穿舒服的鞋，要站很长时间。",
+      "latin": "Hǎo, nà nǐ zhè gè xīng qī liù lái shì yī tiān ba. Jì de chuān shū fu de xié, yào zhàn hěn cháng shí jiān."
+    },
+    {
+      "speaker": "l",
+      "text": "谢谢您，星期六见！",
+      "latin": "Xiè xie nín, xīng qī liù jiàn!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Lin Feng'in hangi iş deneyimi var?",
+      "options": [
+        "Kafede çalıştı",
+        "Öğretmenlik yaptı",
+        "Kitapçıda çalıştı",
+        "Hiç çalışmadı"
+      ],
+      "answer": 0,
+      "feedback": "Geçen yaz bir kafede iki ay çalışmış.",
+      "evidence": "去年暑假，我在一家咖啡馆工作了两个月。",
+      "evidenceLatin": "Qù nián shǔ jià, wǒ zài yī jiā kā fēi guǎn gōng zuò le liǎng gè yuè."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kitapçının en çok ne zaman elemana ihtiyacı var?",
+      "options": [
+        "Cuma",
+        "Her gün",
+        "Hafta sonu",
+        "Pazartesi"
+      ],
+      "answer": 2,
+      "feedback": "\"周末\" hafta sonu.",
+      "evidence": "我们最需要周末的人，早上十点到下午六点。",
+      "evidenceLatin": "Wǒ men zuì xū yào zhōu mò de rén, zǎo shang shí diǎn dào xià wǔ liù diǎn."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çalışanlara hangi avantaj var?",
+      "options": [
+        "Kitaplarda %70 indirim",
+        "Kitaplarda %30 indirim",
+        "Ücretsiz yemek",
+        "Ücretsiz kahve"
+      ],
+      "answer": 1,
+      "feedback": "\"打七折\": fiyatın yüzde 70'ini ödersin, yani yüzde 30 indirim!",
+      "evidence": "买书可以打七折。",
+      "evidenceLatin": "Mǎi shū kě yǐ dǎ qī zhé."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden rahat ayakkabı giymeli?",
+      "options": [
+        "Uzun süre ayakta duracak",
+        "Yol uzak",
+        "Zemin kaygan",
+        "Kitap taşıyacak"
+      ],
+      "answer": 0,
+      "feedback": "\"要站很长时间\": uzun süre ayakta kalmak gerek.",
+      "evidence": "记得穿舒服的鞋，要站很长时间。",
+      "evidenceLatin": "Jì de chuān shū fu de xié, yào zhàn hěn cháng shí jiān."
+    }
+  ]
+}

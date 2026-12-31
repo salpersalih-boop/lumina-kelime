@@ -1,0 +1,98 @@
+{
+  "id": "ru-kolay-06",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Погода сегодня",
+  "titleLatin": "Pogoda sevodnya",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Şehirleri ve günleri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Sunucu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Доброе утро! Погода на сегодня.",
+      "latin": "Dobroye utro! Pogoda na sevodnya."
+    },
+    {
+      "speaker": "v",
+      "text": "В Москве холодно, минус десять градусов.",
+      "latin": "V Moskve holodno, minus desyat gradusov."
+    },
+    {
+      "speaker": "v",
+      "text": "Идёт снег.",
+      "latin": "İdyot sneg."
+    },
+    {
+      "speaker": "v",
+      "text": "В Сочи тепло и солнечно, плюс пятнадцать.",
+      "latin": "V Soçi teplo i solneçno, plyus pyatnadtsat."
+    },
+    {
+      "speaker": "v",
+      "text": "В Петербурге сильный ветер.",
+      "latin": "V Peterburge silnıy veter."
+    },
+    {
+      "speaker": "v",
+      "text": "Завтра в Москве снега не будет, но будет очень холодно!",
+      "latin": "Zavtra v Moskve snega ne budet, no budet oçen holodno!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün Moskova'da hava nasıl?",
+      "options": [
+        "Yağmurlu",
+        "Karlı",
+        "Güneşli",
+        "Rüzgârlı"
+      ],
+      "answer": 1,
+      "feedback": "\"Идёт снег\" kar yağıyor.",
+      "evidence": "Идёт снег.",
+      "evidenceLatin": "İdyot sneg."
+    },
+    {
+      "id": "q2",
+      "prompt": "Soçi'de kaç derece?",
+      "options": [
+        "50",
+        "10",
+        "5",
+        "15"
+      ],
+      "answer": 3,
+      "feedback": "\"Плюс пятнадцать\" artı on beş.",
+      "evidence": "В Сочи тепло и солнечно, плюс пятнадцать.",
+      "evidenceLatin": "V Soçi teplo i solneçno, plyus pyatnadtsat."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın Moskova'da nasıl olacak?",
+      "options": [
+        "Karsız ama çok soğuk",
+        "Yağmurlu",
+        "Güneşli ve sıcak",
+        "Karlı ve sıcak"
+      ],
+      "answer": 0,
+      "feedback": "Kar yok ama çok soğuk.",
+      "evidence": "Завтра в Москве снега не будет, но будет очень холодно!",
+      "evidenceLatin": "Zavtra v Moskve snega ne budet, no budet oçen holodno!"
+    }
+  ]
+}

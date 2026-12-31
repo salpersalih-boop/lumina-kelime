@@ -1,0 +1,146 @@
+{
+  "id": "fr-zor-06",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Une réclamation au camping",
+  "topic": "Şikâyet",
+  "instructions": "Kampta bir şikâyet. Sorunlara ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Görevli",
+      "voice": "male"
+    },
+    "c": {
+      "name": "Bayan Roux",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Bonjour, madame. Tout se passe bien ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Pas vraiment. Nous sommes arrivés hier, emplacement trente-quatre, et nous n’avons pas fermé l’œil de la nuit."
+    },
+    {
+      "speaker": "g",
+      "text": "Je suis désolé. À cause du bruit ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Oui, mais pas des voisins. C’est la lumière du parking et surtout les camions : ils passent dès cinq heures du matin !"
+    },
+    {
+      "speaker": "g",
+      "text": "Je comprends. Ce sont les livraisons du supermarché."
+    },
+    {
+      "speaker": "c",
+      "text": "En plus, j’avais demandé une place à l’ombre. Je l’ai écrit dans ma réservation."
+    },
+    {
+      "speaker": "g",
+      "text": "Voyons... Effectivement, c’est une erreur de notre part. Je peux vous proposer le soixante-dix, près du lac. Il est sous les arbres."
+    },
+    {
+      "speaker": "c",
+      "text": "C’est loin des douches ?"
+    },
+    {
+      "speaker": "g",
+      "text": "Un peu plus loin, cinq minutes à pied. Mais c’est très calme."
+    },
+    {
+      "speaker": "c",
+      "text": "Ça nous convient. Et pour la nuit dernière ?"
+    },
+    {
+      "speaker": "g",
+      "text": "Je ne peux pas vous rembourser, mais je vous offre la location des vélos pour tout le séjour."
+    },
+    {
+      "speaker": "c",
+      "text": "C’est gentil. Mon fils sera content. On peut déménager maintenant ?"
+    },
+    {
+      "speaker": "g",
+      "text": "L’emplacement se libère à onze heures. Je vous envoie quelqu’un pour vous aider avec la tente."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Aile neden uyuyamamış?",
+      "options": [
+        "Işık ve kamyonlar",
+        "Gürültücü komşular",
+        "Yağmur",
+        "Sıcak hava"
+      ],
+      "answer": 0,
+      "feedback": "Komşular değil; otoparkın ışığı ve kamyonlar.",
+      "evidence": "C’est la lumière du parking et surtout les camions"
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyonda ne istemişti?",
+      "options": [
+        "Elektrikli yer",
+        "Göl manzarası",
+        "Duşa yakın yer",
+        "Gölgede bir yer"
+      ],
+      "answer": 3,
+      "feedback": "\"Une place à l'ombre\" gölgede yer.",
+      "evidence": "j’avais demandé une place à l’ombre."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yeni yerin dezavantajı ne?",
+      "options": [
+        "Daha pahalı",
+        "Daha gürültülü",
+        "Güneş altında",
+        "Duşlara daha uzak"
+      ],
+      "answer": 3,
+      "feedback": "Beş dakika yürümek gerekiyor ama sakin.",
+      "evidence": "Un peu plus loin, cinq minutes à pied."
+    },
+    {
+      "id": "q4",
+      "prompt": "Görevli ne teklif ediyor?",
+      "options": [
+        "Ücretsiz bisiklet",
+        "Para iadesi",
+        "Kahvaltı",
+        "Ücretsiz bir gece"
+      ],
+      "answer": 0,
+      "feedback": "Para iadesi yok; konaklama boyunca bisiklet bedava.",
+      "evidence": "je vous offre la location des vélos pour tout le séjour."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ne zaman taşınabilirler?",
+      "options": [
+        "17.00'de",
+        "Yarın",
+        "11.00'de",
+        "Hemen"
+      ],
+      "answer": 2,
+      "feedback": "Yer on birde boşalıyor.",
+      "evidence": "L’emplacement se libère à onze heures."
+    }
+  ]
+}

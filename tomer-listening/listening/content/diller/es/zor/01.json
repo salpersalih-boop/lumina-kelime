@@ -54,11 +54,11 @@
       "prompt": "Uçuş nereye?",
       "options": [
         "Madrid",
-        "Lizbon",
         "Londra",
-        "Paris"
+        "Paris",
+        "Lizbon"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Lizbon’a giden IB 347 uçuşu.",
       "evidence": "con destino a Lisboa."
     },
@@ -67,11 +67,11 @@
       "prompt": "Biniş hangi kapıdan?",
       "options": [
         "B 20",
-        "B 12",
         "A 12",
+        "B 12",
         "C 20"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "B 20 yerine B 12 kapısından.",
       "evidence": "el embarque se realizará por la puerta B doce, y no por la B veinte"
     },
@@ -79,12 +79,12 @@
       "id": "q3",
       "prompt": "Rötar ne kadar?",
       "options": [
+        "40 dakika",
         "20 dakika",
         "30 dakika",
-        "40 dakika",
         "1 saat"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Yaklaşık kırk dakika.",
       "evidence": "con un retraso aproximado de cuarenta minutos."
     },
@@ -106,11 +106,11 @@
       "prompt": "Kimler önce bankoya çağrılıyor?",
       "options": [
         "İş sınıfı yolcular",
-        "Küçük çocuklu ya da hareket kısıtlı yolcular",
         "Büyük valizi olanlar",
+        "Küçük çocuklu ya da hareket kısıtlı yolcular",
         "Geç kalanlar"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Küçük çocuklu ya da hareket kısıtlılığı olan yolcular.",
       "evidence": "pasajeros con niños pequeños o movilidad reducida"
     }

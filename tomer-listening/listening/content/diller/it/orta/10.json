@@ -1,0 +1,125 @@
+{
+  "id": "it-orta-10",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "La festa di laurea",
+  "topic": "Organizasyon",
+  "instructions": "Mezuniyet partisi planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Beatrice",
+      "voice": "female"
+    },
+    "f": {
+      "name": "Filippo",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Serena si laurea il venti luglio. Le organizziamo una festa?"
+    },
+    {
+      "speaker": "f",
+      "text": "Certo! Dove? A casa mia siamo troppo stretti."
+    },
+    {
+      "speaker": "b",
+      "text": "I miei zii hanno una casa in campagna con la piscina. Ho già chiesto, dicono di sì."
+    },
+    {
+      "speaker": "f",
+      "text": "Fantastico! Quante persone invitiamo?"
+    },
+    {
+      "speaker": "b",
+      "text": "Una trentina. I suoi compagni di corso e i parenti più vicini."
+    },
+    {
+      "speaker": "f",
+      "text": "Per il cibo chiamiamo un ristorante?"
+    },
+    {
+      "speaker": "b",
+      "text": "Costa troppo. Ognuno porta qualcosa. Tu fai le lasagne?"
+    },
+    {
+      "speaker": "f",
+      "text": "Volentieri. E la musica?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ci pensa mio fratello, lui fa il DJ."
+    },
+    {
+      "speaker": "f",
+      "text": "Per il regalo, che ne dici di un viaggio? Serena sogna Lisbona."
+    },
+    {
+      "speaker": "b",
+      "text": "Bello! Se ognuno dà venti euro, ce la facciamo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Parti nerede olacak?",
+      "options": [
+        "Filippo'nun evinde",
+        "Restoranda",
+        "Üniversitede",
+        "Beatrice'nin amcasının kır evinde"
+      ],
+      "answer": 3,
+      "feedback": "Filippo'nun evi dar; havuzlu kır evi ayarlanmış.",
+      "evidence": "I miei zii hanno una casa in campagna con la piscina."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yemek nasıl olacak?",
+      "options": [
+        "Yemek olmayacak",
+        "Beatrice pişirecek",
+        "Restoran getirecek",
+        "Herkes bir şey getirecek"
+      ],
+      "answer": 3,
+      "feedback": "Restoran çok pahalı.",
+      "evidence": "Ognuno porta qualcosa."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müzikle kim ilgileniyor?",
+      "options": [
+        "Bir müzik grubu",
+        "Filippo",
+        "Beatrice'nin erkek kardeşi",
+        "Serena"
+      ],
+      "answer": 2,
+      "feedback": "Kardeşi DJ.",
+      "evidence": "Ci pensa mio fratello, lui fa il DJ."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hediye ne?",
+      "options": [
+        "Lizbon gezisi",
+        "Saat",
+        "Bilgisayar",
+        "Havuz partisi"
+      ],
+      "answer": 0,
+      "feedback": "Serena Lizbon'u hayal ediyor.",
+      "evidence": "Serena sogna Lisbona."
+    }
+  ]
+}

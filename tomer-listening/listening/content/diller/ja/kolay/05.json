@@ -1,0 +1,118 @@
+{
+  "id": "ja-kolay-05",
+  "level": "JA",
+  "sublevel": "kolay",
+  "title": "田中さんの小さい電車",
+  "titleLatin": "Tanaka san no chīsai densha",
+  "topic": "İnsanlar",
+  "instructions": "Bir istasyon görevlisi anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Haru",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "私の町は山の中にあります。とても小さい町です。",
+      "latin": "Watashi no machi wa yama no naka ni arimasu. Totemo chīsai machi desu."
+    },
+    {
+      "speaker": "h",
+      "text": "町の駅に田中さんがいます。田中さんは六十八歳です。",
+      "latin": "Machi no eki ni Tanaka san ga imasu. Tanaka san wa rokujūhassai desu."
+    },
+    {
+      "speaker": "h",
+      "text": "昔、田中さんは大きい会社で働いていました。毎日とてもいそがしかったです。",
+      "latin": "Mukashi, Tanaka san wa ōkii kaisha de hataraite imashita. Mainichi totemo isogashikatta desu."
+    },
+    {
+      "speaker": "h",
+      "text": "五十歳のとき、会社をやめて、この町に来ました。",
+      "latin": "Gojussai no toki, kaisha o yamete, kono machi ni kimashita."
+    },
+    {
+      "speaker": "h",
+      "text": "電車は一日に四回だけ来ます。田中さんはいつも白いぼうしをかぶって、手をふります。",
+      "latin": "Densha wa ichinichi ni yon-kai dake kimasu. Tanaka san wa itsumo shiroi bōshi o kabutte, te o furimasu."
+    },
+    {
+      "speaker": "h",
+      "text": "駅には黒い猫もいます。名前は「駅長」です。猫も小さいぼうしをかぶっています！",
+      "latin": "Eki ni wa kuroi neko mo imasu. Namae wa “Ekichō” desu. Neko mo chīsai bōshi o kabutte imasu!"
+    },
+    {
+      "speaker": "h",
+      "text": "週末はたくさんの人が猫の写真をとりに来ます。",
+      "latin": "Shūmatsu wa takusan no hito ga neko no shashin o tori ni kimasu."
+    },
+    {
+      "speaker": "h",
+      "text": "田中さんは「私より猫のほうが有名です」と言って、笑います。",
+      "latin": "Tanaka san wa “Watashi yori neko no hō ga yūmei desu” to itte, waraimasu."
+    },
+    {
+      "speaker": "h",
+      "text": "雨の日、田中さんは子どもたちにかさを貸します。お金はいりません。",
+      "latin": "Ame no hi, Tanaka san wa kodomo tachi ni kasa o kashimasu. Okane wa irimasen."
+    },
+    {
+      "speaker": "h",
+      "text": "私は毎朝この駅から学校へ行きます。田中さんの「行ってらっしゃい」を聞くと、元気になります。",
+      "latin": "Watashi wa maiasa kono eki kara gakkō e ikimasu. Tanaka san no “Itte rasshai” o kiku to, genki ni narimasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Tanaka kasabaya ne zaman geldi?",
+      "options": [
+        "68 yaşında",
+        "Çocukken",
+        "Geçen yıl",
+        "50 yaşında"
+      ],
+      "answer": 3,
+      "feedback": "Şirketten ayrılıp gelmiş.",
+      "evidence": "五十歳のとき、会社をやめて、この町に来ました。",
+      "evidenceLatin": "Gojussai no toki, kaisha o yamete, kono machi ni kimashita."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren günde kaç kez geliyor?",
+      "options": [
+        "10",
+        "4",
+        "8",
+        "1"
+      ],
+      "answer": 1,
+      "feedback": "\"Yonkai dake\" yalnızca dört kez.",
+      "evidence": "電車は一日に四回だけ来ます。",
+      "evidenceLatin": "Densha wa ichinichi ni yon-kai dake kimasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yağmurlu günlerde çocuklara ne veriyor?",
+      "options": [
+        "Şapka",
+        "Çay",
+        "Şemsiye",
+        "Para"
+      ],
+      "answer": 2,
+      "feedback": "\"Kasa\" şemsiye; ödünç veriyor.",
+      "evidence": "田中さんは子どもたちにかさを貸します。",
+      "evidenceLatin": "Tanaka san wa kodomo tachi ni kasa o kashimasu."
+    }
+  ]
+}

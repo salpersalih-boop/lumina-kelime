@@ -1,0 +1,96 @@
+{
+  "id": "fr-kolay-08",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Vacances en Bretagne",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nerede kaldılar, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Chloé",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "L’été dernier, je suis allée en Bretagne avec mon mari et nos deux enfants."
+    },
+    {
+      "speaker": "c",
+      "text": "Nous avons dormi dans un camping, près de la mer."
+    },
+    {
+      "speaker": "c",
+      "text": "Le matin, les enfants ont joué sur la plage."
+    },
+    {
+      "speaker": "c",
+      "text": "L’après-midi, nous avons fait du vélo."
+    },
+    {
+      "speaker": "c",
+      "text": "Le mardi, il a plu, alors nous avons visité un vieux château."
+    },
+    {
+      "speaker": "c",
+      "text": "Le dernier soir, nous avons mangé des crêpes dans un petit restaurant. Elles étaient délicieuses !"
+    },
+    {
+      "speaker": "c",
+      "text": "L’eau était froide, mais les gens étaient très gentils."
+    },
+    {
+      "speaker": "c",
+      "text": "L’année prochaine, nous voulons aller à la montagne."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nerede kaldılar?",
+      "options": [
+        "Arkadaşlarında",
+        "Şatoda",
+        "Kampta",
+        "Otelde"
+      ],
+      "answer": 2,
+      "feedback": "Denize yakın bir kampta kaldılar.",
+      "evidence": "Nous avons dormi dans un camping, près de la mer."
+    },
+    {
+      "id": "q2",
+      "prompt": "Salı günü neden şatoya gittiler?",
+      "options": [
+        "Bedava olduğu için",
+        "Yağmur yağdığı için",
+        "Plaj kapalı olduğu için",
+        "Çocuklar istediği için"
+      ],
+      "answer": 1,
+      "feedback": "\"Il a plu, alors…\": yağmur yağdı, o yüzden.",
+      "evidence": "Le mardi, il a plu, alors nous avons visité un vieux château."
+    },
+    {
+      "id": "q3",
+      "prompt": "Gelecek yıl nereye gitmek istiyorlar?",
+      "options": [
+        "Yine aynı yere",
+        "Paris'e",
+        "Denize",
+        "Dağa"
+      ],
+      "answer": 3,
+      "feedback": "\"À la montagne\" dağa.",
+      "evidence": "L’année prochaine, nous voulons aller à la montagne."
+    }
+  ]
+}

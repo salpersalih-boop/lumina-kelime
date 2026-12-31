@@ -1,0 +1,151 @@
+{
+  "id": "zh-orta-04",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "看医生",
+  "titleLatin": "Kàn yī shēng",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "请坐。你哪儿不舒服？",
+      "latin": "Qǐng zuò. Nǐ nǎr bù shū fu?"
+    },
+    {
+      "speaker": "b",
+      "text": "我肚子疼，从昨天晚上开始的。",
+      "latin": "Wǒ dǔ zi téng, cóng zuó tiān wǎn shang kāi shǐ de."
+    },
+    {
+      "speaker": "y",
+      "text": "昨天晚上你吃什么了？",
+      "latin": "Zuó tiān wǎn shang nǐ chī shén me le?"
+    },
+    {
+      "speaker": "b",
+      "text": "我和朋友吃了火锅，很辣，还喝了两瓶冰可乐。",
+      "latin": "Wǒ hé péng you chī le huǒ guō, hěn là, hái hē le liǎng píng bīng kě lè."
+    },
+    {
+      "speaker": "y",
+      "text": "发烧吗？",
+      "latin": "Fā shāo ma?"
+    },
+    {
+      "speaker": "b",
+      "text": "不发烧，可是一点儿力气也没有。",
+      "latin": "Bù fā shāo, kě shì yī diǎnr lì qi yě méi yǒu."
+    },
+    {
+      "speaker": "y",
+      "text": "我看看。没什么大问题，就是吃得太辣、太凉了。",
+      "latin": "Wǒ kàn kàn. Méi shén me dà wèn tí, jiù shì chī de tài là, tài liáng le."
+    },
+    {
+      "speaker": "b",
+      "text": "要打针吗？",
+      "latin": "Yào dǎ zhēn ma?"
+    },
+    {
+      "speaker": "y",
+      "text": "不用打针。这个药一天吃三次，饭后吃。",
+      "latin": "Bù yòng dǎ zhēn. Zhè gè yào yī tiān chī sān cì, fàn hòu chī."
+    },
+    {
+      "speaker": "b",
+      "text": "好的。我可以吃什么？",
+      "latin": "Hǎo de. Wǒ kě yǐ chī shén me?"
+    },
+    {
+      "speaker": "y",
+      "text": "这两天喝粥，别吃肉，也别喝咖啡。",
+      "latin": "Zhè liǎng tiān hē zhōu, bié chī ròu, yě bié hē kā fēi."
+    },
+    {
+      "speaker": "b",
+      "text": "明天能去踢足球吗？",
+      "latin": "Míng tiān néng qù tī zú qiú ma?"
+    },
+    {
+      "speaker": "y",
+      "text": "不行！在家休息，星期五以后再去吧。",
+      "latin": "Bù xíng! Zài jiā xiū xi, xīng qī wǔ yǐ hòu zài qù ba."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın neresi ağrıyor?",
+      "options": [
+        "Dişi",
+        "Sırtı",
+        "Karnı",
+        "Başı"
+      ],
+      "answer": 2,
+      "feedback": "\"肚子疼\": karnım ağrıyor.",
+      "evidence": "我肚子疼，从昨天晚上开始的。",
+      "evidenceLatin": "Wǒ dǔ zi téng, cóng zuó tiān wǎn shang kāi shǐ de."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sorunun nedeni ne?",
+      "options": [
+        "Grip",
+        "Çok acı ve soğuk şeyler",
+        "Az uyku",
+        "Futbol"
+      ],
+      "answer": 1,
+      "feedback": "Acı güveç ve buz gibi kola.",
+      "evidence": "就是吃得太辣、太凉了。",
+      "evidenceLatin": "Jiù shì chī de tài là, tài liáng le."
+    },
+    {
+      "id": "q3",
+      "prompt": "İlaç nasıl alınacak?",
+      "options": [
+        "Günde iki kez, yemekten sonra",
+        "Yalnızca gece",
+        "Günde üç kez, yemekten sonra",
+        "Günde üç kez, yemekten önce"
+      ],
+      "answer": 2,
+      "feedback": "\"一天吃三次，饭后吃\".",
+      "evidence": "这个药一天吃三次，饭后吃。",
+      "evidenceLatin": "Zhè gè yào yī tiān chī sān cì, fàn hòu chī."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman futbol oynayabilir?",
+      "options": [
+        "Yarın",
+        "Bir ay sonra",
+        "Cumadan sonra",
+        "Bugün"
+      ],
+      "answer": 2,
+      "feedback": "\"星期五以后\": cumadan sonra.",
+      "evidence": "在家休息，星期五以后再去吧。",
+      "evidenceLatin": "Zài jiā xiū xi, xīng qī wǔ yǐ hòu zài qù ba."
+    }
+  ]
+}

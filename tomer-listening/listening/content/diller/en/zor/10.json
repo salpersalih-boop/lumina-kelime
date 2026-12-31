@@ -1,0 +1,158 @@
+{
+  "id": "en-zor-10",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Interview: a young beekeeper",
+  "topic": "Röportaj",
+  "instructions": "Genç bir arıcıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "i": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "n": {
+      "name": "Noah",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Today I'm talking to Noah Price, who is only twenty-three and already sells honey in fourteen shops. Noah, how did it start?"
+    },
+    {
+      "speaker": "n",
+      "text": "By accident, really. My grandfather had two hives, and when he hurt his knee, somebody had to look after them. I was sixteen and I was terrified."
+    },
+    {
+      "speaker": "i",
+      "text": "Terrified of being stung?"
+    },
+    {
+      "speaker": "n",
+      "text": "Of course! And I was stung, eleven times in the first month. But I learned to move slowly. Bees don't like fast people."
+    },
+    {
+      "speaker": "i",
+      "text": "You studied computer science, didn't you?"
+    },
+    {
+      "speaker": "n",
+      "text": "I did, for one year. I left because I was always looking out of the window. My parents weren't happy, but my grandfather understood."
+    },
+    {
+      "speaker": "i",
+      "text": "How many hives do you have now?"
+    },
+    {
+      "speaker": "n",
+      "text": "Forty. I could have more, but I want to know each one well."
+    },
+    {
+      "speaker": "i",
+      "text": "What's the most difficult part of the job?"
+    },
+    {
+      "speaker": "n",
+      "text": "People think it's the summer, because that's when we collect the honey. For me it's the winter. You can't open the hives, so you just wait and hope they're alive."
+    },
+    {
+      "speaker": "i",
+      "text": "And do you use computers at all these days?"
+    },
+    {
+      "speaker": "n",
+      "text": "Yes, actually! I built a small sensor that measures the temperature inside the hive and sends it to my phone. So that year wasn't wasted."
+    },
+    {
+      "speaker": "i",
+      "text": "What's next for you?"
+    },
+    {
+      "speaker": "n",
+      "text": "I'm going to start visiting schools. Children ask better questions than adults."
+    },
+    {
+      "speaker": "i",
+      "text": "Is there one thing our listeners can do to help bees?"
+    },
+    {
+      "speaker": "n",
+      "text": "Don't cut all the grass in your garden. Leave a wild corner. It's free, and it's less work!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Noah arıcılığa nasıl başladı?",
+      "options": [
+        "Dedesi dizini incitince",
+        "Üniversitede ders alınca",
+        "Bir okul gezisinde",
+        "Bal satın alınca"
+      ],
+      "answer": 0,
+      "feedback": "Dedesi sakatlanınca kovanlara o bakmış.",
+      "evidence": "when he hurt his knee, somebody had to look after them."
+    },
+    {
+      "id": "q2",
+      "prompt": "Üniversiteyle ilgili hangisi doğru?",
+      "options": [
+        "Hâlâ okuyor",
+        "Bir yıl okuyup bıraktı",
+        "Mezun oldu",
+        "Hiç gitmedi"
+      ],
+      "answer": 1,
+      "feedback": "Bilgisayar bilimini bir yıl okumuş.",
+      "evidence": "I did, for one year."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden daha fazla kovan istemiyor?",
+      "options": [
+        "Her birini iyi tanımak istiyor",
+        "Yeri yok",
+        "Parası yok",
+        "Balı satamıyor"
+      ],
+      "answer": 0,
+      "feedback": "Kırk kovanı var; her birini iyi tanımak istiyor.",
+      "evidence": "I could have more, but I want to know each one well."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ona göre en zor dönem hangisi?",
+      "options": [
+        "Sonbahar",
+        "İlkbahar",
+        "Kış",
+        "Yaz"
+      ],
+      "answer": 2,
+      "feedback": "İnsanlar yaz sanıyor ama ona göre kış.",
+      "evidence": "For me it's the winter."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Daha çok bal yemelerini",
+        "Bahçede yabani bir köşe bırakmalarını",
+        "Çimleri sık biçmelerini",
+        "Kovan almalarını"
+      ],
+      "answer": 1,
+      "feedback": "Bütün çimleri biçmeyip bir köşeyi doğal bırakmak.",
+      "evidence": "Leave a wild corner."
+    }
+  ]
+}

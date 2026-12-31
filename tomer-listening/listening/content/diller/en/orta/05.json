@@ -1,0 +1,141 @@
+{
+  "id": "en-orta-05",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "Viewing a flat",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, faturalar ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Emlakçı",
+      "voice": "male"
+    },
+    "z": {
+      "name": "Zoe",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "So, this is the living room. It gets a lot of sun in the afternoon."
+    },
+    {
+      "speaker": "z",
+      "text": "It's lovely. Is the furniture included?"
+    },
+    {
+      "speaker": "a",
+      "text": "The sofa and the table, yes, but not the bed."
+    },
+    {
+      "speaker": "z",
+      "text": "OK, I have my own bed. How much is the rent?"
+    },
+    {
+      "speaker": "a",
+      "text": "It's seven hundred and fifty pounds a month."
+    },
+    {
+      "speaker": "z",
+      "text": "Does that include the bills?"
+    },
+    {
+      "speaker": "a",
+      "text": "It includes water and internet, but not electricity."
+    },
+    {
+      "speaker": "z",
+      "text": "And how far is the nearest tube station?"
+    },
+    {
+      "speaker": "a",
+      "text": "About ten minutes on foot. There's also a bus stop just outside."
+    },
+    {
+      "speaker": "z",
+      "text": "Are pets allowed? I have a cat."
+    },
+    {
+      "speaker": "a",
+      "text": "Cats are fine, but the owner doesn't want dogs."
+    },
+    {
+      "speaker": "z",
+      "text": "Great. When could I move in?"
+    },
+    {
+      "speaker": "a",
+      "text": "The flat is free from the first of May."
+    },
+    {
+      "speaker": "z",
+      "text": "That's a bit late. I have to leave my room on the twentieth of April."
+    },
+    {
+      "speaker": "a",
+      "text": "I'll ask the owner. Maybe she can give you the keys a week earlier."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi eşya daireye dahil değil?",
+      "options": [
+        "Yatak",
+        "Hepsi dahil",
+        "Masa",
+        "Koltuk"
+      ],
+      "answer": 0,
+      "feedback": "Koltuk ve masa var, yatak yok.",
+      "evidence": "The sofa and the table, yes, but not the bed."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi faturayı Zoe ayrıca ödeyecek?",
+      "options": [
+        "Su",
+        "Elektrik",
+        "Hiçbirini",
+        "İnternet"
+      ],
+      "answer": 1,
+      "feedback": "Su ve internet kiraya dahil, elektrik değil.",
+      "evidence": "It includes water and internet, but not electricity."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ev sahibi neyi istemiyor?",
+      "options": [
+        "Misafir",
+        "Köpek",
+        "Öğrenci",
+        "Kedi"
+      ],
+      "answer": 1,
+      "feedback": "Kedi olur, köpek olmaz.",
+      "evidence": "Cats are fine, but the owner doesn't want dogs."
+    },
+    {
+      "id": "q4",
+      "prompt": "Zoe'nin sorunu ne?",
+      "options": [
+        "Metro çok uzak",
+        "Kira çok yüksek",
+        "Daire ona göre geç boşalıyor",
+        "Kedisi kabul edilmiyor"
+      ],
+      "answer": 2,
+      "feedback": "Odasından 20 Nisan'da çıkması gerekiyor, daire 1 Mayıs'ta boşalıyor.",
+      "evidence": "That's a bit late."
+    }
+  ]
+}

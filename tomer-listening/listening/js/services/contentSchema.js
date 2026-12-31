@@ -40,6 +40,7 @@ export function validateSet(set) {
   } else {
     set.script.forEach((line, i) => {
       if (!isStr(line?.text)) err(`script[${i}].text boş`);
+      if (line?.latin != null && !isStr(line.latin)) err(`script[${i}].latin boş olamaz`);
       if (!speakers[line?.speaker]) err(`script[${i}].speaker "${line?.speaker}" speakers içinde tanımlı değil`);
       if (line?.start != null && typeof line.start !== 'number') err(`script[${i}].start sayı olmalı (saniye)`);
     });

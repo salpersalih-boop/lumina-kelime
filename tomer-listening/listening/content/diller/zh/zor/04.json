@@ -1,0 +1,146 @@
+{
+  "id": "zh-zor-04",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "参观茶园",
+  "titleLatin": "Cān guān chá yuán",
+  "topic": "Rehberli gezi",
+  "instructions": "Çay bahçesinde tur. Sayılara ve kurallara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Rehber",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "大家好，欢迎来到我们的茶园。我姓何，今天我带大家参观，一共一个半小时。",
+      "latin": "Dà jiā hǎo, huān yíng lái dào wǒ men de chá yuán. Wǒ xìng Hé, jīn tiān wǒ dài dà jiā cān guān, yī gòng yī gè bàn xiǎo shí."
+    },
+    {
+      "speaker": "d",
+      "text": "这个茶园有三百多年的历史。最早的时候，这里种的不是茶，是水果。",
+      "latin": "Zhè gè chá yuán yǒu sān bǎi duō nián de lì shǐ. Zuì zǎo de shí hou, zhè lǐ zhòng de bù shì chá, shì shuǐ guǒ."
+    },
+    {
+      "speaker": "d",
+      "text": "后来一位从福建来的商人发现，这里的天气特别适合种茶。",
+      "latin": "Hòu lái yī wèi cóng Fú jiàn lái de shāng rén fā xiàn, zhè lǐ de tiān qì tè bié shì hé zhòng chá."
+    },
+    {
+      "speaker": "d",
+      "text": "很多人以为绿茶和红茶是两种不同的树，其实它们来自同一种树，只是做法不一样。",
+      "latin": "Hěn duō rén yǐ wéi lǜ chá hé hóng chá shì liǎng zhǒng bù tóng de shù, qí shí tā men lái zì tóng yī zhǒng shù, zhǐ shì zuò fǎ bù yī yàng."
+    },
+    {
+      "speaker": "d",
+      "text": "现在是四月，是最忙的时候。春天的茶最好，也最贵。",
+      "latin": "Xiàn zài shì sì yuè, shì zuì máng de shí hou. Chūn tiān de chá zuì hǎo, yě zuì guì."
+    },
+    {
+      "speaker": "d",
+      "text": "一个工人一天只能采两斤茶，因为要用手，不能用机器。",
+      "latin": "Yī gè gōng rén yī tiān zhǐ néng cǎi liǎng jīn chá, yīn wèi yào yòng shǒu, bù néng yòng jī qì."
+    },
+    {
+      "speaker": "d",
+      "text": "前面的路有点儿滑，请大家慢慢走。照相没问题，但是请不要自己摘茶叶。",
+      "latin": "Qián mian de lù yǒu diǎnr huá, qǐng dà jiā màn màn zǒu. Zhào xiàng méi wèn tí, dàn shì qǐng bù yào zì jǐ zhāi chá yè."
+    },
+    {
+      "speaker": "d",
+      "text": "参观以后，我们会请大家喝三种茶。喝第一杯的时候不要着急，先闻一闻。",
+      "latin": "Cān guān yǐ hòu, wǒ men huì qǐng dà jiā hē sān zhǒng chá. Hē dì yī bēi de shí hou bù yào zháo jí, xiān wén yī wén."
+    },
+    {
+      "speaker": "d",
+      "text": "如果您想买茶，不用今天拿走，我们可以寄到您家。",
+      "latin": "Rú guǒ nín xiǎng mǎi chá, bù yòng jīn tiān ná zǒu, wǒ men kě yǐ jì dào nín jiā."
+    },
+    {
+      "speaker": "d",
+      "text": "还有一个小秘密：茶水不要用一百度的水，八十度左右最好喝。",
+      "latin": "Hái yǒu yī gè xiǎo mì mì: chá shuǐ bù yào yòng yī bǎi dù de shuǐ, bā shí dù zuǒ yòu zuì hǎo hē."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bahçede ilk olarak ne yetiştiriliyordu?",
+      "options": [
+        "Çay",
+        "Pirinç",
+        "Meyve",
+        "Çiçek"
+      ],
+      "answer": 2,
+      "feedback": "\"不是茶，是水果\": çay değil meyve.",
+      "evidence": "最早的时候，这里种的不是茶，是水果。",
+      "evidenceLatin": "Zuì zǎo de shí hou, zhè lǐ zhòng de bù shì chá, shì shuǐ guǒ."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeşil çay ile siyah çayın farkı ne?",
+      "options": [
+        "İşleme yöntemi",
+        "Yetiştiği yer",
+        "Rengi boyayla veriliyor",
+        "Ağacı"
+      ],
+      "answer": 0,
+      "feedback": "Aynı ağaçtan; yapılış yöntemi farklı.",
+      "evidence": "其实它们来自同一种树，只是做法不一样。",
+      "evidenceLatin": "Qí shí tā men lái zì tóng yī zhǒng shù, zhǐ shì zuò fǎ bù yī yàng."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bir işçi neden günde az çay topluyor?",
+      "options": [
+        "Hava sıcak",
+        "Yol kaygan",
+        "Az çalışıyor",
+        "Elle toplanıyor"
+      ],
+      "answer": 3,
+      "feedback": "Makine kullanılamıyor.",
+      "evidence": "一个工人一天只能采两斤茶，因为要用手，不能用机器。",
+      "evidenceLatin": "Yī gè gōng rén yī tiān zhǐ néng cǎi liǎng jīn chá, yīn wèi yào yòng shǒu, bù néng yòng jī qì."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ziyaretçiler ne yapmamalı?",
+      "options": [
+        "Fotoğraf çekmek",
+        "Çay yaprağı koparmak",
+        "Çay satın almak",
+        "Çay içmek"
+      ],
+      "answer": 1,
+      "feedback": "Fotoğraf serbest, yaprak koparmak yasak.",
+      "evidence": "照相没问题，但是请不要自己摘茶叶。",
+      "evidenceLatin": "Zhào xiàng méi wèn tí, dàn shì qǐng bù yào zì jǐ zhāi chá yè."
+    },
+    {
+      "id": "q5",
+      "prompt": "Çay için en iyi su kaç derece?",
+      "options": [
+        "60",
+        "100",
+        "18",
+        "80"
+      ],
+      "answer": 3,
+      "feedback": "\"八十度左右\": yaklaşık seksen derece.",
+      "evidence": "茶水不要用一百度的水，八十度左右最好喝。",
+      "evidenceLatin": "Chá shuǐ bù yào yòng yī bǎi dù de shuǐ, bā shí dù zuǒ yòu zuì hǎo hē."
+    }
+  ]
+}

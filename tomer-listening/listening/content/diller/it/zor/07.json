@@ -1,0 +1,126 @@
+{
+  "id": "it-zor-07",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Istruzioni per la gara",
+  "topic": "Yönerge",
+  "instructions": "Koşu öncesi açıklamalar. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "o": {
+      "name": "Organizatör",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Buongiorno a tutti i corridori! Ancora qualche minuto di attenzione prima della partenza."
+    },
+    {
+      "speaker": "o",
+      "text": "Il percorso è lungo dieci chilometri. I primi sei sono in città, gli ultimi quattro nel parco."
+    },
+    {
+      "speaker": "o",
+      "text": "Il numero va sul petto, non sulla schiena. Senza numero non riceverete il tempo ufficiale."
+    },
+    {
+      "speaker": "o",
+      "text": "Troverete l'acqua al terzo e al settimo chilometro. Per favore, buttate i bicchieri nei cestini."
+    },
+    {
+      "speaker": "o",
+      "text": "Non si può correre con i cani, e quest'anno sono vietate anche le cuffie, per motivi di sicurezza."
+    },
+    {
+      "speaker": "o",
+      "text": "Se vi sentite male, fermatevi e alzate un braccio. I medici seguono la gara in bicicletta."
+    },
+    {
+      "speaker": "o",
+      "text": "Il tempo massimo è di un'ora e mezza. Dopo, le strade riaprono al traffico."
+    },
+    {
+      "speaker": "o",
+      "text": "Le borse si lasciano nella palestra, non negli spogliatoi, che oggi sono chiusi."
+    },
+    {
+      "speaker": "o",
+      "text": "La premiazione è alle dodici, ma la medaglia la riceverete tutti all'arrivo. In bocca al lupo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Parkurun kaç kilometresi parkta?",
+      "options": [
+        "10",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "feedback": "Altısı şehirde, son dördü parkta.",
+      "evidence": "I primi sei sono in città, gli ultimi quattro nel parco."
+    },
+    {
+      "id": "q2",
+      "prompt": "Numara nereye takılmalı?",
+      "options": [
+        "Göğse",
+        "Sırta",
+        "Şapkaya",
+        "Kola"
+      ],
+      "answer": 0,
+      "feedback": "\"Petto\" göğüs, \"schiena\" sırt.",
+      "evidence": "Il numero va sul petto, non sulla schiena."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bu yıl yeni olarak ne yasak?",
+      "options": [
+        "Köpek",
+        "Kulaklık",
+        "Şapka",
+        "Bisiklet"
+      ],
+      "answer": 1,
+      "feedback": "Köpek zaten yasak; güvenlik için kulaklık da eklenmiş.",
+      "evidence": "quest'anno sono vietate anche le cuffie, per motivi di sicurezza."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kötü hisseden ne yapmalı?",
+      "options": [
+        "Spor salonuna gitmeli",
+        "Yürümeye devam etmeli",
+        "Durup kolunu kaldırmalı",
+        "Telefon etmeli"
+      ],
+      "answer": 2,
+      "feedback": "Bisikletli doktorlar yarışı takip ediyor.",
+      "evidence": "Se vi sentite male, fermatevi e alzate un braccio."
+    },
+    {
+      "id": "q5",
+      "prompt": "Madalyayı kimler alacak?",
+      "options": [
+        "İlk üç kişi",
+        "12.00’den önce bitirenler",
+        "Yalnızca birinci",
+        "Bitiren herkes"
+      ],
+      "answer": 3,
+      "feedback": "Ödül töreni on ikide ama madalya herkese.",
+      "evidence": "la medaglia la riceverete tutti all'arrivo."
+    }
+  ]
+}

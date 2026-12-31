@@ -1,0 +1,113 @@
+{
+  "id": "pl-orta-02",
+  "level": "PL",
+  "sublevel": "orta",
+  "title": "Kino czy grzyby?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş hafta sonu planı yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Ewa",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Marcin",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Marcin, idziemy jutro do kina?"
+    },
+    {
+      "speaker": "m",
+      "text": "Jutro ma być piękna pogoda! Jedźmy do lasu na grzyby."
+    },
+    {
+      "speaker": "e",
+      "text": "Ale ja nie znam się na grzybach."
+    },
+    {
+      "speaker": "m",
+      "text": "Moja mama wszystko sprawdzi."
+    },
+    {
+      "speaker": "e",
+      "text": "No dobrze. O której?"
+    },
+    {
+      "speaker": "m",
+      "text": "O szóstej rano."
+    },
+    {
+      "speaker": "e",
+      "text": "Żartujesz? O ósmej!"
+    },
+    {
+      "speaker": "m",
+      "text": "Zgoda. Weź kosz i kalosze."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sonunda ne yapacaklar?",
+      "options": [
+        "Sinemaya gidecekler",
+        "Yemek pişirecekler",
+        "Mantar toplayacaklar",
+        "Evde kalacaklar"
+      ],
+      "answer": 2,
+      "feedback": "\"Grzyby\" mantar.",
+      "evidence": "Jedźmy do lasu na grzyby."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ewa'nın endişesi ne?",
+      "options": [
+        "Yağmur",
+        "Ormandan korkuyor",
+        "Yol uzak",
+        "Mantarları tanımıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Nie znam się na\": anlamam, bilmem.",
+      "evidence": "Ale ja nie znam się na grzybach."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mantarları kim kontrol edecek?",
+      "options": [
+        "Eczacı",
+        "Ewa",
+        "Marcin'in annesi",
+        "Bir ormancı"
+      ],
+      "answer": 2,
+      "feedback": "Marcin annesine güveniyor.",
+      "evidence": "Moja mama wszystko sprawdzi."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "10.00",
+        "06.00",
+        "18.00",
+        "08.00"
+      ],
+      "answer": 3,
+      "feedback": "Altı çok erken; sekizde anlaşıyorlar.",
+      "evidence": "Żartujesz? O ósmej!"
+    }
+  ]
+}

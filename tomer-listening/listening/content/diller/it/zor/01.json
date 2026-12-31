@@ -1,0 +1,118 @@
+{
+  "id": "it-zor-01",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Annuncio al porto",
+  "topic": "Duyuru",
+  "instructions": "Liman duyurusu. Yeni saat ve iskeleye dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Attenzione, prego. La nave delle quindici e trenta per Capri non partirà a causa del mare mosso."
+    },
+    {
+      "speaker": "a",
+      "text": "La prossima partenza è prevista alle diciassette, ma dal molo quattro e non dal molo quattordici."
+    },
+    {
+      "speaker": "a",
+      "text": "I biglietti già acquistati restano validi. Non è necessario passare in biglietteria."
+    },
+    {
+      "speaker": "a",
+      "text": "Chi non desidera più partire può chiedere il rimborso entro sette giorni, solo online."
+    },
+    {
+      "speaker": "a",
+      "text": "I passeggeri con la macchina devono presentarsi un'ora prima della partenza."
+    },
+    {
+      "speaker": "a",
+      "text": "Nella sala d'attesa sono disponibili acqua e caffè gratuiti."
+    },
+    {
+      "speaker": "a",
+      "text": "Vi ricordiamo inoltre che oggi è l'ultima corsa: dopo le diciassette non ci saranno altre navi fino a domani mattina."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "15.30 gemisi neden kalkmıyor?",
+      "options": [
+        "Yolcu az",
+        "Grev var",
+        "Gemi arızalı",
+        "Deniz dalgalı"
+      ],
+      "answer": 3,
+      "feedback": "\"Mare mosso\" dalgalı deniz.",
+      "evidence": "non partirà a causa del mare mosso."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni sefer hangi iskeleden kalkacak?",
+      "options": [
+        "4",
+        "7",
+        "14",
+        "17"
+      ],
+      "answer": 0,
+      "feedback": "\"Quattro\" dört, \"quattordici\" on dört.",
+      "evidence": "ma dal molo quattro e non dal molo quattordici."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bileti olanlar ne yapmalı?",
+      "options": [
+        "Hiçbir şey, bilet geçerli",
+        "Fark ödemeli",
+        "Gişeye gitmeli",
+        "Yeni bilet almalı"
+      ],
+      "answer": 0,
+      "feedback": "Gişeye uğramaya gerek yok.",
+      "evidence": "I biglietti già acquistati restano validi."
+    },
+    {
+      "id": "q4",
+      "prompt": "Arabalı yolcular en geç kaçta gelmeli?",
+      "options": [
+        "16.00",
+        "15.30",
+        "16.30",
+        "17.00"
+      ],
+      "answer": 0,
+      "feedback": "17.00'den bir saat önce.",
+      "evidence": "devono presentarsi un'ora prima della partenza."
+    },
+    {
+      "id": "q5",
+      "prompt": "17.00 gemisini kaçıran ne yapar?",
+      "options": [
+        "Başka iskeleye gider",
+        "Yarın sabahı bekler",
+        "Trene biner",
+        "18.00 gemisine biner"
+      ],
+      "answer": 1,
+      "feedback": "Bugünün son seferi.",
+      "evidence": "dopo le diciassette non ci saranno altre navi fino a domani mattina."
+    }
+  ]
+}

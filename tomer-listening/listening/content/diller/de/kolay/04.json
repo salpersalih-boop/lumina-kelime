@@ -1,0 +1,100 @@
+{
+  "id": "de-kolay-04",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Am Kiosk",
+  "topic": "Sipariş",
+  "instructions": "Büfede kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "f": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Guten Tag! Was möchten Sie?"
+    },
+    {
+      "speaker": "f",
+      "text": "Eine Zeitung und ein Wasser, bitte."
+    },
+    {
+      "speaker": "v",
+      "text": "Mit oder ohne Kohlensäure?"
+    },
+    {
+      "speaker": "f",
+      "text": "Ohne, bitte."
+    },
+    {
+      "speaker": "v",
+      "text": "Sonst noch etwas?"
+    },
+    {
+      "speaker": "f",
+      "text": "Ja, einen Apfel."
+    },
+    {
+      "speaker": "v",
+      "text": "Das macht vier Euro zehn."
+    },
+    {
+      "speaker": "f",
+      "text": "Hier, bitte. Tschüss!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın nasıl bir su istiyor?",
+      "options": [
+        "Buzlu",
+        "Gazlı",
+        "Limonlu",
+        "Gazsız"
+      ],
+      "answer": 3,
+      "feedback": "\"Ohne Kohlensäure\" gazsız demek.",
+      "evidence": "Ohne, bitte."
+    },
+    {
+      "id": "q2",
+      "prompt": "Başka ne alıyor?",
+      "options": [
+        "Çikolata",
+        "Elma",
+        "Muz",
+        "Sakız"
+      ],
+      "answer": 1,
+      "feedback": "\"Apfel\" elma.",
+      "evidence": "Ja, einen Apfel."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "4,00 €",
+        "4,10 €",
+        "10,40 €",
+        "14,00 €"
+      ],
+      "answer": 1,
+      "feedback": "\"Vier Euro zehn\" dört euro on sent.",
+      "evidence": "Das macht vier Euro zehn."
+    }
+  ]
+}

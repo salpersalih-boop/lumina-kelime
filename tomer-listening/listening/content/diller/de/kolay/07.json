@@ -1,0 +1,96 @@
+{
+  "id": "de-kolay-07",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Wo ist die Post?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Adam",
+      "voice": "male"
+    },
+    "f": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Entschuldigung, wo ist die Post?"
+    },
+    {
+      "speaker": "f",
+      "text": "Gehen Sie geradeaus bis zur Ampel."
+    },
+    {
+      "speaker": "m",
+      "text": "Und dann?"
+    },
+    {
+      "speaker": "f",
+      "text": "Dann gehen Sie rechts. Die Post ist gegenüber der Schule."
+    },
+    {
+      "speaker": "m",
+      "text": "Ist sie heute offen?"
+    },
+    {
+      "speaker": "f",
+      "text": "Ja, bis achtzehn Uhr."
+    },
+    {
+      "speaker": "m",
+      "text": "Vielen Dank!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Adam nereyi arıyor?",
+      "options": [
+        "Postaneyi",
+        "Oteli",
+        "Durağı",
+        "Okulu"
+      ],
+      "answer": 0,
+      "feedback": "\"Die Post\" postane. Okul karşısındaki bina.",
+      "evidence": "Entschuldigung, wo ist die Post?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Trafik ışığında hangi yöne dönecek?",
+      "options": [
+        "Geri",
+        "Sağa",
+        "Sola",
+        "Dönmeyecek"
+      ],
+      "answer": 1,
+      "feedback": "\"Rechts\" sağ; \"geradeaus\" dümdüz.",
+      "evidence": "Dann gehen Sie rechts."
+    },
+    {
+      "id": "q3",
+      "prompt": "Postane bugün kaça kadar açık?",
+      "options": [
+        "18.00",
+        "16.00",
+        "8.00",
+        "20.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Achtzehn Uhr\" 18.00.",
+      "evidence": "Ja, bis achtzehn Uhr."
+    }
+  ]
+}

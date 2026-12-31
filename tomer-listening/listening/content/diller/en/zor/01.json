@@ -1,0 +1,126 @@
+{
+  "id": "en-zor-01",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Flight to Oslo",
+  "topic": "Duyuru",
+  "instructions": "Havaalanı duyurusu. Yeni kapı ve saatlere dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Good evening. This is an announcement for passengers on flight two four seven to Oslo."
+    },
+    {
+      "speaker": "a",
+      "text": "Because of heavy snow in Norway, your flight will not leave at eighteen thirty as planned."
+    },
+    {
+      "speaker": "a",
+      "text": "The new departure time is twenty fifteen."
+    },
+    {
+      "speaker": "a",
+      "text": "Please note that the gate has also changed. The flight will now leave from gate thirty, not gate thirteen."
+    },
+    {
+      "speaker": "a",
+      "text": "Boarding will begin forty minutes before departure."
+    },
+    {
+      "speaker": "a",
+      "text": "Passengers with small children can board first."
+    },
+    {
+      "speaker": "a",
+      "text": "While you are waiting, you can get a free sandwich and a drink at the café next to gate twenty-two. Just show your boarding pass."
+    },
+    {
+      "speaker": "a",
+      "text": "Passengers with a connecting flight should speak to our staff at the information desk immediately."
+    },
+    {
+      "speaker": "a",
+      "text": "We are sorry for the delay and thank you for your patience."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Uçuş neden gecikiyor?",
+      "options": [
+        "Yolcular gecikti",
+        "Personel eksik",
+        "Uçakta arıza var",
+        "Norveç'te yoğun kar var"
+      ],
+      "answer": 3,
+      "feedback": "Sebep Norveç'teki kar.",
+      "evidence": "Because of heavy snow in Norway"
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni kalkış saati kaç?",
+      "options": [
+        "20.15",
+        "19.35",
+        "18.30",
+        "20.50"
+      ],
+      "answer": 0,
+      "feedback": "18.30 eski saat; yenisi 20.15.",
+      "evidence": "The new departure time is twenty fifteen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi kapıdan binilecek?",
+      "options": [
+        "40",
+        "22",
+        "30",
+        "13"
+      ],
+      "answer": 2,
+      "feedback": "\"Thirty\" 30, \"thirteen\" 13. 22 kafenin yanındaki kapı.",
+      "evidence": "The flight will now leave from gate thirty, not gate thirteen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Biniş saat kaçta başlayacak?",
+      "options": [
+        "17.50",
+        "19.35",
+        "19.45",
+        "20.15"
+      ],
+      "answer": 1,
+      "feedback": "20.15'ten kırk dakika önce: 19.35.",
+      "evidence": "Boarding will begin forty minutes before departure."
+    },
+    {
+      "id": "q5",
+      "prompt": "Aktarması olan yolcular ne yapmalı?",
+      "options": [
+        "Danışmaya gitmeli",
+        "Yeni bilet almalı",
+        "Önce binmeli",
+        "Kafede beklemeli"
+      ],
+      "answer": 0,
+      "feedback": "Hemen danışmadaki görevlilerle konuşmalılar.",
+      "evidence": "should speak to our staff at the information desk immediately."
+    }
+  ]
+}

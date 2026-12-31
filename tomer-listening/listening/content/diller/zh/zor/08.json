@@ -1,0 +1,180 @@
+{
+  "id": "zh-zor-08",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "修手表的电话",
+  "titleLatin": "Xiū shǒu biǎo de diàn huà",
+  "topic": "Telefon",
+  "instructions": "Saatçiden telefon. Sorunu, günü ve fiyatı ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Saatçi",
+      "voice": "male"
+    },
+    "z": {
+      "name": "Bayan Zhao",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "喂，是赵女士吗？我是修手表的老徐。",
+      "latin": "Wèi, shì Zhào nǚ shì ma? Wǒ shì xiū shǒu biǎo de Lǎo Xú."
+    },
+    {
+      "speaker": "z",
+      "text": "徐师傅，您好！我的手表修好了吗？",
+      "latin": "Xú shī fu, nín hǎo! Wǒ de shǒu biǎo xiū hǎo le ma?"
+    },
+    {
+      "speaker": "s",
+      "text": "还没有。您说是电池没电了，对吗？我换了电池，可是它还是不走。",
+      "latin": "Hái méi yǒu. Nín shuō shì diàn chí méi diàn le, duì ma? Wǒ huàn le diàn chí, kě shì tā hái shi bù zǒu."
+    },
+    {
+      "speaker": "z",
+      "text": "啊？那是什么问题？",
+      "latin": "A? Nà shì shén me wèn tí?"
+    },
+    {
+      "speaker": "s",
+      "text": "里面进水了，有一个小零件坏了。您是不是戴着它洗澡了？",
+      "latin": "Lǐ mian jìn shuǐ le, yǒu yī gè xiǎo líng jiàn huài le. Nín shì bù shì dài zhe tā xǐ zǎo le?"
+    },
+    {
+      "speaker": "z",
+      "text": "没有啊……哦，我想起来了！上个月我儿子戴着它去游泳了！",
+      "latin": "Méi yǒu a…… Ó, wǒ xiǎng qǐ lái le! Shàng gè yuè wǒ ér zi dài zhe tā qù yóu yǒng le!"
+    },
+    {
+      "speaker": "s",
+      "text": "那就对了。这块表很老，这个零件现在不好找。",
+      "latin": "Nà jiù duì le. Zhè kuài biǎo hěn lǎo, zhè gè líng jiàn xiàn zài bù hǎo zhǎo."
+    },
+    {
+      "speaker": "z",
+      "text": "那怎么办？这是我奶奶留给我的，对我很重要。",
+      "latin": "Nà zěn me bàn? Zhè shì wǒ nǎi nai liú gěi wǒ de, duì wǒ hěn zhòng yào."
+    },
+    {
+      "speaker": "s",
+      "text": "别着急，我有个朋友在天津，他那儿有。寄过来要三天。",
+      "latin": "Bié zháo jí, wǒ yǒu gè péng you zài Tiān jīn, tā nàr yǒu. Jì guò lái yào sān tiān."
+    },
+    {
+      "speaker": "z",
+      "text": "太好了！一共要多少钱？",
+      "latin": "Tài hǎo le! Yī gòng yào duō shǎo qián?"
+    },
+    {
+      "speaker": "s",
+      "text": "零件一百八，修理八十，电池就不收您的钱了。",
+      "latin": "Líng jiàn yī bǎi bā, xiū lǐ bā shí, diàn chí jiù bù shōu nín de qián le."
+    },
+    {
+      "speaker": "z",
+      "text": "没问题，您修吧。什么时候可以拿？",
+      "latin": "Méi wèn tí, nín xiū ba. Shén me shí hou kě yǐ ná?"
+    },
+    {
+      "speaker": "s",
+      "text": "今天星期二，星期六下午您来吧。我六点关门。",
+      "latin": "Jīn tiān xīng qī èr, xīng qī liù xià wǔ nín lái ba. Wǒ liù diǎn guān mén."
+    },
+    {
+      "speaker": "z",
+      "text": "星期六我要带儿子上课，五点半到您那儿，来得及吗？",
+      "latin": "Xīng qī liù wǒ yào dài ér zi shàng kè, wǔ diǎn bàn dào nín nàr, lái de jí ma?"
+    },
+    {
+      "speaker": "s",
+      "text": "来得及。对了，告诉您儿子，下次游泳别戴表了！",
+      "latin": "Lái de jí. Duì le, gào su nín ér zi, xià cì yóu yǒng bié dài biǎo le!"
+    },
+    {
+      "speaker": "z",
+      "text": "哈哈，我一定告诉他！",
+      "latin": "Hā hā, wǒ yī dìng gào su tā!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Saat neden çalışmıyor?",
+      "options": [
+        "Yere düşmüş",
+        "İçine su girmiş",
+        "Çok eski",
+        "Pili bitmiş"
+      ],
+      "answer": 1,
+      "feedback": "Pil değişmiş ama olmamış; içine su girmiş.",
+      "evidence": "里面进水了，有一个小零件坏了。",
+      "evidenceLatin": "Lǐ mian jìn shuǐ le, yǒu yī gè xiǎo líng jiàn huài le."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saate ne olmuş?",
+      "options": [
+        "Yıkanmış",
+        "Oğlu onunla yüzmüş",
+        "Yağmurda kalmış",
+        "Onunla duş almış"
+      ],
+      "answer": 1,
+      "feedback": "Bayan Zhao sonradan hatırlıyor.",
+      "evidence": "上个月我儿子戴着它去游泳了！",
+      "evidenceLatin": "Shàng gè yuè wǒ ér zi dài zhe tā qù yóu yǒng le!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat neden önemli?",
+      "options": [
+        "Büyükannesinden kalma",
+        "Çok pahalı",
+        "Eşinin hediyesi",
+        "Oğlunun ilk saati"
+      ],
+      "answer": 0,
+      "feedback": "\"奶奶留给我的\": büyükannem bana bırakmış.",
+      "evidence": "这是我奶奶留给我的，对我很重要。",
+      "evidenceLatin": "Zhè shì wǒ nǎi nai liú gěi wǒ de, duì wǒ hěn zhòng yào."
+    },
+    {
+      "id": "q4",
+      "prompt": "Toplam ne kadar ödeyecek?",
+      "options": [
+        "260 yuan",
+        "268 yuan",
+        "80 yuan",
+        "180 yuan"
+      ],
+      "answer": 0,
+      "feedback": "180 parça + 80 işçilik; pil bedava.",
+      "evidence": "零件一百八，修理八十，电池就不收您的钱了。",
+      "evidenceLatin": "Líng jiàn yī bǎi bā, xiū lǐ bā shí, diàn chí jiù bù shōu nín de qián le."
+    },
+    {
+      "id": "q5",
+      "prompt": "Saati ne zaman alacak?",
+      "options": [
+        "Cumartesi 18.30'da",
+        "Üç gün sonra 18.00'de",
+        "Salı 17.30'da",
+        "Cumartesi 17.30'da"
+      ],
+      "answer": 3,
+      "feedback": "Dükkân altıda kapanıyor, beş buçukta geliyor.",
+      "evidence": "五点半到您那儿，来得及吗？",
+      "evidenceLatin": "Wǔ diǎn bàn dào nín nàr, lái de jí ma?"
+    }
+  ]
+}

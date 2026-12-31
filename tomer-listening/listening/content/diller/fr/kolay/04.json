@@ -1,0 +1,100 @@
+{
+  "id": "fr-kolay-04",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "À la boulangerie",
+  "topic": "Sipariş",
+  "instructions": "Fırında kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Bonjour, monsieur ! Vous désirez ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Bonjour ! Deux baguettes, s’il vous plaît."
+    },
+    {
+      "speaker": "v",
+      "text": "Et avec ça ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Une tarte aux pommes."
+    },
+    {
+      "speaker": "v",
+      "text": "Une petite ou une grande ?"
+    },
+    {
+      "speaker": "c",
+      "text": "Une petite, merci. C’est combien ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Six euros vingt."
+    },
+    {
+      "speaker": "c",
+      "text": "Voilà. Bonne journée !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç baget alıyor?",
+      "options": [
+        "2",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "feedback": "\"Deux baguettes\" iki baget.",
+      "evidence": "Deux baguettes, s’il vous plaît."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi tartı alıyor?",
+      "options": [
+        "Büyük elmalı",
+        "Küçük çilekli",
+        "Küçük elmalı",
+        "Büyük limonlu"
+      ],
+      "answer": 2,
+      "feedback": "\"Pommes\" elma; küçüğünü istiyor.",
+      "evidence": "Une petite, merci."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "6,00 €",
+        "6,20 €",
+        "2,60 €",
+        "16,20 €"
+      ],
+      "answer": 1,
+      "feedback": "\"Six euros vingt\" altı euro yirmi sent.",
+      "evidence": "Six euros vingt."
+    }
+  ]
+}

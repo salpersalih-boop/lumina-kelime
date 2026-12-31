@@ -1,0 +1,126 @@
+{
+  "id": "el-orta-02",
+  "level": "EL",
+  "sublevel": "orta",
+  "title": "Πάμε για μπάνιο;",
+  "titleLatin": "Páme ya bányo?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sofia",
+      "voice": "female"
+    },
+    "g": {
+      "name": "Yorgos",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Γιώργο, πάμε στη θάλασσα;",
+      "latin": "Yórgo, páme sti thálasa?"
+    },
+    {
+      "speaker": "g",
+      "text": "Σήμερα; Έχει πολλά κύματα!",
+      "latin": "Símera? Éhi polá kímata!"
+    },
+    {
+      "speaker": "s",
+      "text": "Αύριο λοιπόν;",
+      "latin": "Ávrio lipón?"
+    },
+    {
+      "speaker": "g",
+      "text": "Αύριο δουλεύω ως τις τέσσερις.",
+      "latin": "Ávrio dhulévo os tis téseris."
+    },
+    {
+      "speaker": "s",
+      "text": "Πάμε στις πέντε.",
+      "latin": "Páme stis pénde."
+    },
+    {
+      "speaker": "g",
+      "text": "Ωραία. Με το μηχανάκι μου;",
+      "latin": "Oréa. Me to mihanáki mu?"
+    },
+    {
+      "speaker": "s",
+      "text": "Ναι, αλλά φέρε δύο κράνη.",
+      "latin": "Ne, alá fére dhío kráni."
+    },
+    {
+      "speaker": "g",
+      "text": "Και μετά τρώμε παγωτό!",
+      "latin": "Ke metá tróme pagotó!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden bugün gitmiyorlar?",
+      "options": [
+        "Geç oldu",
+        "Yorgos çalışıyor",
+        "Hava soğuk",
+        "Dalga var"
+      ],
+      "answer": 3,
+      "feedback": "\"Kímata\" dalgalar.",
+      "evidence": "Έχει πολλά κύματα!",
+      "evidenceLatin": "Éhi polá kímata!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Yarın kaçta gidecekler?",
+      "options": [
+        "16.00",
+        "17.00",
+        "10.00",
+        "15.00"
+      ],
+      "answer": 1,
+      "feedback": "Dörtte işten çıkıyor, beşte gidiyorlar.",
+      "evidence": "Πάμε στις πέντε.",
+      "evidenceLatin": "Páme stis pénde."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nasıl gidecekler?",
+      "options": [
+        "Yürüyerek",
+        "Motosikletle",
+        "Otobüsle",
+        "Arabayla"
+      ],
+      "answer": 1,
+      "feedback": "\"Mihanáki\" küçük motosiklet.",
+      "evidence": "Με το μηχανάκι μου;",
+      "evidenceLatin": "Me to mihanáki mu?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Yorgos ne getirecek?",
+      "options": [
+        "Dondurma",
+        "Havlu",
+        "İki kask",
+        "Şemsiye"
+      ],
+      "answer": 2,
+      "feedback": "\"Kráni\" kasklar.",
+      "evidence": "Ναι, αλλά φέρε δύο κράνη.",
+      "evidenceLatin": "Ne, alá fére dhío kráni."
+    }
+  ]
+}

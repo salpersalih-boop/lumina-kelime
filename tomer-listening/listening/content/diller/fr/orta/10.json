@@ -1,0 +1,125 @@
+{
+  "id": "fr-orta-10",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Un cadeau pour Papi",
+  "topic": "Organizasyon",
+  "instructions": "Dedeye sürpriz doğum günü. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Emma",
+      "voice": "female"
+    },
+    "l": {
+      "name": "Louis",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Papi va avoir quatre-vingts ans le mois prochain. Il faut organiser quelque chose !"
+    },
+    {
+      "speaker": "l",
+      "text": "On fait une fête au restaurant ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Il n’aime pas trop les restaurants. Je pensais plutôt à un pique-nique au bord de la rivière."
+    },
+    {
+      "speaker": "l",
+      "text": "Bonne idée. Et le cadeau ? Une montre ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Il en a déjà trois. Et si on faisait un album avec des photos de toute la famille ?"
+    },
+    {
+      "speaker": "l",
+      "text": "J’adore ! Je m’occupe des photos. J’ai beaucoup de vieilles images dans mon ordinateur."
+    },
+    {
+      "speaker": "e",
+      "text": "Parfait. Moi, je fais le gâteau. Au citron, son préféré."
+    },
+    {
+      "speaker": "l",
+      "text": "Et Maman ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Elle va inviter les cousins. Mais attention, Papi ne doit rien savoir."
+    },
+    {
+      "speaker": "l",
+      "text": "Alors, qui va l’amener à la rivière ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Toi ! Tu lui dis que vous allez à la pêche."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kutlama nerede olacak?",
+      "options": [
+        "Nehir kenarında",
+        "Restoranda",
+        "Parkta",
+        "Evde"
+      ],
+      "answer": 0,
+      "feedback": "Dede restoran sevmiyor; nehir kenarında piknik.",
+      "evidence": "Je pensais plutôt à un pique-nique au bord de la rivière."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hediye ne olacak?",
+      "options": [
+        "Fotoğraf albümü",
+        "Olta",
+        "Saat",
+        "Bilgisayar"
+      ],
+      "answer": 0,
+      "feedback": "Zaten üç saati var, albüm hazırlıyorlar.",
+      "evidence": "Et si on faisait un album avec des photos de toute la famille ?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Pastayı kim yapacak?",
+      "options": [
+        "Kuzenler",
+        "Anneleri",
+        "Emma",
+        "Louis"
+      ],
+      "answer": 2,
+      "feedback": "Emma limonlu pasta yapıyor; Louis fotoğraflarla ilgileniyor.",
+      "evidence": "Moi, je fais le gâteau."
+    },
+    {
+      "id": "q4",
+      "prompt": "Louis dedesine ne söyleyecek?",
+      "options": [
+        "Restorana gideceklerini",
+        "Balığa gideceklerini",
+        "Kuzenlerin geldiğini",
+        "Parti olduğunu"
+      ],
+      "answer": 1,
+      "feedback": "Sürpriz bozulmasın diye \"balığa gidiyoruz\" diyecek.",
+      "evidence": "Tu lui dis que vous allez à la pêche."
+    }
+  ]
+}

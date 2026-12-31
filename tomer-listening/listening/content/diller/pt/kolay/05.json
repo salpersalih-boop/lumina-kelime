@@ -53,12 +53,12 @@
       "id": "q1",
       "prompt": "Gustavo’nun babası ne iş yapıyor?",
       "options": [
-        "Hemşire",
         "Otobüs şoförü",
+        "Hemşire",
         "Aşçı",
         "Öğretmen"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Babası otobüs şoförü.",
       "evidence": "Meu pai se chama Roberto e é motorista de ônibus."
     },
@@ -80,11 +80,11 @@
       "prompt": "Evde kim çok iyi yemek yapıyor?",
       "options": [
         "Anne",
-        "Baba",
         "Büyükbaba",
+        "Baba",
         "Camila"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Yetmiş yaşındaki büyükbaba çok iyi yemek yapıyor.",
       "evidence": "Ele tem setenta anos e cozinha muito bem."
     }

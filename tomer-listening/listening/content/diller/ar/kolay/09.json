@@ -1,0 +1,98 @@
+{
+  "id": "ar-kolay-09",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "رِسَالَة إِلَى عُمَر",
+  "titleLatin": "Risâla ilâ ʿumar",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Buluşma bilgilerine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Tarık",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "مَرْحَبًا يَا عُمَر! أَنَا طَارِق.",
+      "latin": "Marḥaban yâ ʿumar! Anâ ṭâriq."
+    },
+    {
+      "speaker": "t",
+      "text": "غَدًا عِيد مِيلَاد أَخِي.",
+      "latin": "Ghadan ʿîd mîlâd akhî."
+    },
+    {
+      "speaker": "t",
+      "text": "الْحَفْلَة فِي بَيْتِنَا، السَّاعَة السَّابِعَة مَسَاءً.",
+      "latin": "Al-ḥafla fî baytinâ, as-sâʿa as-sâbiʿa masâ'an."
+    },
+    {
+      "speaker": "t",
+      "text": "أُمِّي تَطْبُخ الْأُرْز وَالدَّجَاج.",
+      "latin": "Ummî taṭbukh al-urz wad-dacâc."
+    },
+    {
+      "speaker": "t",
+      "text": "مِنْ فَضْلِكَ، أَحْضِرِ الْعَصِير.",
+      "latin": "Min faḍlika, aḥḍiri al-ʿaṣîr."
+    },
+    {
+      "speaker": "t",
+      "text": "لَا تَتَأَخَّرْ! مَعَ السَّلَامَة.",
+      "latin": "Lâ tata'akhkhar! Maʿa as-salâma."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yarın ne var?",
+      "options": [
+        "Sınav",
+        "Ömer'in doğum günü",
+        "Tarık'ın kardeşinin doğum günü",
+        "Bir düğün"
+      ],
+      "answer": 2,
+      "feedback": "\"ʿÎd mîlâd akhî\": kardeşimin doğum günü.",
+      "evidence": "غَدًا عِيد مِيلَاد أَخِي.",
+      "evidenceLatin": "Ghadan ʿîd mîlâd akhî."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat kaçta başlıyor?",
+      "options": [
+        "21.00",
+        "18.00",
+        "19.00",
+        "07.00"
+      ],
+      "answer": 2,
+      "feedback": "\"As-sâbiʿa masâ'an\": akşam yedi.",
+      "evidence": "السَّاعَة السَّابِعَة مَسَاءً.",
+      "evidenceLatin": "As-sâʿa as-sâbiʿa masâ'an."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ömer ne getirecek?",
+      "options": [
+        "Meyve suyu",
+        "Pilav",
+        "Tavuk",
+        "Pasta"
+      ],
+      "answer": 0,
+      "feedback": "\"ʿAṣîr\" meyve suyu.",
+      "evidence": "مِنْ فَضْلِكَ، أَحْضِرِ الْعَصِير.",
+      "evidenceLatin": "Min faḍlika, aḥḍiri al-ʿaṣîr."
+    }
+  ]
+}

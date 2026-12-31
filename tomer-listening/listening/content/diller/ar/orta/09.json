@@ -1,0 +1,146 @@
+{
+  "id": "ar-orta-09",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "الطَّرِيق إِلَى الْقَلْعَة",
+  "titleLatin": "Aṭ-ṭarîq ilâ al-qalʿa",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist kaleye gitmek istiyor. Adımları takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "عَفْوًا، كَيْفَ أَذْهَب إِلَى الْقَلْعَة؟",
+      "latin": "ʿAfwan, kayfa adhhab ilâ al-qalʿa?"
+    },
+    {
+      "speaker": "b",
+      "text": "يُمْكِنُكَ أَنْ تَمْشِيَ، وَلٰكِنَّهَا بَعِيدَة. الْحَافِلَة أَفْضَل.",
+      "latin": "Yumkinuka an tamşiya, walâkinnahâ baʿîda. Al-ḥâfila afḍal."
+    },
+    {
+      "speaker": "s",
+      "text": "أَيّ حَافِلَة؟",
+      "latin": "Ayy ḥâfila?"
+    },
+    {
+      "speaker": "b",
+      "text": "الْحَافِلَة رَقْم سَبْعَة. الْمَوْقِف أَمَامَ الْبَنْك.",
+      "latin": "Al-ḥâfila raqm sabʿa. Al-mawqif amâma al-bank."
+    },
+    {
+      "speaker": "s",
+      "text": "وَأَيْنَ أَنْزِل؟",
+      "latin": "Wa'ayna anzil?"
+    },
+    {
+      "speaker": "b",
+      "text": "اِنْزِلْ فِي الْمَحَطَّة الْخَامِسَة، بَعْدَ الْجِسْر. ثُمَّ اِصْعَدِ الدَّرَج.",
+      "latin": "İnzil fî al-maḥaṭṭa al-khâmisa, baʿda al-cisr. Thumma iṣʿadi ad-darac."
+    },
+    {
+      "speaker": "s",
+      "text": "هَلِ الْقَلْعَة مَفْتُوحَة الْآن؟",
+      "latin": "Hali al-qalʿa maftûḥa al-ân?"
+    },
+    {
+      "speaker": "b",
+      "text": "نَعَمْ، حَتَّى السَّاعَة السَّادِسَة. يَوْم الْإِثْنَيْنِ فَقَطْ مُغْلَقَة.",
+      "latin": "Naʿam, ḥattâ as-sâʿa as-sâdisa. Yawm al-ithnayni faqaṭ mughlaqa."
+    },
+    {
+      "speaker": "s",
+      "text": "وَكَمْ ثَمَن التَّذْكِرَة؟",
+      "latin": "Wakam thaman at-tadhkira?"
+    },
+    {
+      "speaker": "b",
+      "text": "مِائَةُ جُنَيْه. وَمِنْ فَوْق تَرَى كُلّ الْمَدِينَة!",
+      "latin": "Mi'atu cunayh. Wamin fawq tarâ kull al-madîna!"
+    },
+    {
+      "speaker": "s",
+      "text": "شُكْرًا لَكِ!",
+      "latin": "Şukran laki!"
+    },
+    {
+      "speaker": "b",
+      "text": "عَفْوًا. خُذْ مَعَكَ مَاء، الدَّرَج طَوِيل!",
+      "latin": "ʿAfwan. Khudh maʿaka mâ', ad-darac ṭawîl!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın neden otobüsü öneriyor?",
+      "options": [
+        "Yol kapalı",
+        "Daha ucuz",
+        "Hava sıcak",
+        "Kale uzak"
+      ],
+      "answer": 3,
+      "feedback": "\"Baʿîda\" uzak.",
+      "evidence": "وَلٰكِنَّهَا بَعِيدَة. الْحَافِلَة أَفْضَل.",
+      "evidenceLatin": "Walâkinnahâ baʿîda. Al-ḥâfila afḍal."
+    },
+    {
+      "id": "q2",
+      "prompt": "Otobüs durağı nerede?",
+      "options": [
+        "Caminin yanında",
+        "Bankanın önünde",
+        "Kalenin önünde",
+        "Köprüden sonra"
+      ],
+      "answer": 1,
+      "feedback": "\"Amâma al-bank\" bankanın önünde. Köprü ineceği yer.",
+      "evidence": "الْمَوْقِف أَمَامَ الْبَنْك.",
+      "evidenceLatin": "Al-mawqif amâma al-bank."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçıncı durakta inecek?",
+      "options": [
+        "6.",
+        "3.",
+        "5.",
+        "7."
+      ],
+      "answer": 2,
+      "feedback": "Yedi otobüsün numarası; beşinci durakta inecek.",
+      "evidence": "اِنْزِلْ فِي الْمَحَطَّة الْخَامِسَة، بَعْدَ الْجِسْر.",
+      "evidenceLatin": "İnzil fî al-maḥaṭṭa al-khâmisa, baʿda al-cisr."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kale hangi gün kapalı?",
+      "options": [
+        "Pazar",
+        "Pazartesi",
+        "Salı",
+        "Cuma"
+      ],
+      "answer": 1,
+      "feedback": "\"Yawm al-ithnayni\" pazartesi.",
+      "evidence": "يَوْم الْإِثْنَيْنِ فَقَطْ مُغْلَقَة.",
+      "evidenceLatin": "Yawm al-ithnayni faqaṭ mughlaqa."
+    }
+  ]
+}

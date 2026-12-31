@@ -1,0 +1,88 @@
+{
+  "id": "en-kolay-03",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "Tom's morning",
+  "topic": "Günlük hayat",
+  "instructions": "Tom'un sabahı. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Tom gets up at half past six every day."
+    },
+    {
+      "speaker": "n",
+      "text": "First, he has a shower. Then he makes breakfast."
+    },
+    {
+      "speaker": "n",
+      "text": "He usually eats toast with cheese and drinks a cup of tea."
+    },
+    {
+      "speaker": "n",
+      "text": "At half past seven, he takes his dog to the park."
+    },
+    {
+      "speaker": "n",
+      "text": "He starts work at nine o'clock. He works in a bank."
+    },
+    {
+      "speaker": "n",
+      "text": "Tom doesn't go to work by car. He goes by bike because it's quick and free."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tom saat kaçta kalkıyor?",
+      "options": [
+        "09.00",
+        "07.30",
+        "06.00",
+        "06.30"
+      ],
+      "answer": 3,
+      "feedback": "\"Half past six\" altı buçuk. Yedi buçukta köpeğini gezdiriyor.",
+      "evidence": "Tom gets up at half past six every day."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kahvaltıda ne içiyor?",
+      "options": [
+        "Çay",
+        "Kahve",
+        "Süt",
+        "Meyve suyu"
+      ],
+      "answer": 0,
+      "feedback": "Peynirli tost yiyor, çay içiyor.",
+      "evidence": "He usually eats toast with cheese and drinks a cup of tea."
+    },
+    {
+      "id": "q3",
+      "prompt": "İşe nasıl gidiyor?",
+      "options": [
+        "Yürüyerek",
+        "Arabayla",
+        "Otobüsle",
+        "Bisikletle"
+      ],
+      "answer": 3,
+      "feedback": "Arabayla değil bisikletle; hızlı ve ücretsiz.",
+      "evidence": "He goes by bike because it's quick and free."
+    }
+  ]
+}

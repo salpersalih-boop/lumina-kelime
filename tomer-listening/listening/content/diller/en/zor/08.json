@@ -1,0 +1,154 @@
+{
+  "id": "en-zor-08",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "A call from the garage",
+  "topic": "Telefon",
+  "instructions": "Araba tamircisinden telefon. Neyin acil olduğunu ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Tamirci",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Bayan Bell",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Hello, is that Mrs Bell? This is Frank from the garage."
+    },
+    {
+      "speaker": "b",
+      "text": "Oh, hello. Is my car ready?"
+    },
+    {
+      "speaker": "m",
+      "text": "Not yet. We found the noise you were worried about. It isn't the engine, luckily. It's the front brakes."
+    },
+    {
+      "speaker": "b",
+      "text": "Is that serious?"
+    },
+    {
+      "speaker": "m",
+      "text": "Yes, they're almost finished. I wouldn't drive it like that."
+    },
+    {
+      "speaker": "b",
+      "text": "How much will it cost?"
+    },
+    {
+      "speaker": "m",
+      "text": "The brakes are two hundred and ten pounds, including the work."
+    },
+    {
+      "speaker": "b",
+      "text": "All right, please do it."
+    },
+    {
+      "speaker": "m",
+      "text": "You also need new tyres at some point, but that can wait until the autumn."
+    },
+    {
+      "speaker": "b",
+      "text": "Good, because I'm going on holiday next week. When can I have the car?"
+    },
+    {
+      "speaker": "m",
+      "text": "The parts arrive tomorrow afternoon, so it'll be ready on Thursday morning."
+    },
+    {
+      "speaker": "b",
+      "text": "I work until five on Thursday. How late are you open?"
+    },
+    {
+      "speaker": "m",
+      "text": "Until six, but if you call me, I can leave the key at the café next door."
+    },
+    {
+      "speaker": "b",
+      "text": "That's very kind. By the way, did you clean the inside?"
+    },
+    {
+      "speaker": "m",
+      "text": "Yes, and I found a child's shoe under the seat. I've put it in the boot."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sesin kaynağı neymiş?",
+      "options": [
+        "Ön frenler",
+        "Motor",
+        "Lastikler",
+        "Kapı"
+      ],
+      "answer": 0,
+      "feedback": "Motor değil, ön frenler.",
+      "evidence": "It's the front brakes."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi iş sonbahara kalabilir?",
+      "options": [
+        "Motor bakımı",
+        "İç temizlik",
+        "Fren değişimi",
+        "Lastik değişimi"
+      ],
+      "answer": 3,
+      "feedback": "Lastikler bekleyebilir, frenler acil.",
+      "evidence": "You also need new tyres at some point, but that can wait until the autumn."
+    },
+    {
+      "id": "q3",
+      "prompt": "Araba ne zaman hazır olacak?",
+      "options": [
+        "Yarın öğleden sonra",
+        "Perşembe sabahı",
+        "Gelecek hafta",
+        "Perşembe akşamı"
+      ],
+      "answer": 1,
+      "feedback": "Yarın yalnızca parçalar geliyor.",
+      "evidence": "it'll be ready on Thursday morning."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bayan Bell geç kalırsa anahtar nerede olacak?",
+      "options": [
+        "Arabanın içinde",
+        "Bagajda",
+        "Evinde",
+        "Yandaki kafede"
+      ],
+      "answer": 3,
+      "feedback": "Tamirci anahtarı yandaki kafeye bırakabilir.",
+      "evidence": "I can leave the key at the café next door."
+    },
+    {
+      "id": "q5",
+      "prompt": "Koltuğun altında ne bulunmuş?",
+      "options": [
+        "Anahtar",
+        "Oyuncak",
+        "Çocuk ayakkabısı",
+        "Telefon"
+      ],
+      "answer": 2,
+      "feedback": "Bir çocuk ayakkabısı; bagaja konmuş.",
+      "evidence": "I found a child's shoe under the seat."
+    }
+  ]
+}

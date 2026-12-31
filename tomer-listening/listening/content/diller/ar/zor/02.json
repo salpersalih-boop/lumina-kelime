@@ -1,0 +1,136 @@
+{
+  "id": "ar-zor-02",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "نَشْرَةُ الْأَخْبَار",
+  "titleLatin": "Naşratu al-akhbâr",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "مَسَاء الْخَيْر، وَهٰذِهِ أَهَمّ الْأَخْبَار.",
+      "latin": "Masâ' al-khayr, wahâdhihi ahamm al-akhbâr."
+    },
+    {
+      "speaker": "m",
+      "text": "اِفْتَتَحَتْ مَدِينَةُ طَنْجَة أَمْس مَكْتَبَة جَدِيدَة. الدُّخُول مَجَّانِيّ لِلْجَمِيع، وَلٰكِنَّ الْقِسْم الْخَاصّ بِالْأَطْفَال سَيُفْتَح فِي الشَّهْر الْقَادِم.",
+      "latin": "İftataḥat madînatu ṭanca ams maktaba cadîda. Ad-dukhûl maccâniyy lil-camîʿ, walâkinna al-qism al-khâṣṣ bil-aṭfâl sayuftaḥ fî aş-şahr al-qâdim."
+    },
+    {
+      "speaker": "m",
+      "text": "وَجَدَ عُمَّال فِي الْأُرْدُنّ بَيْتًا قَدِيمًا تَحْتَ الْأَرْض. كَانُوا يَبْنُون مَوْقِفًا لِلسَّيَّارَات. يَقُول الْعُلَمَاء إِنَّ عُمْر الْبَيْت أَلْفَا سَنَة.",
+      "latin": "Wacada ʿummâl fî al-urdunn baytan qadîman taḥta al-arḍ. Kânû yabnûn mawqifan lis-sayyârât. Yaqûl al-ʿulamâ' inna ʿumr al-bayt alfâ sana."
+    },
+    {
+      "speaker": "m",
+      "text": "فِي الْكُوَيْت أَنْقَذَ طِفْل عُمْرُهُ تِسْع سَنَوَات جَدَّهُ. سَقَطَ الْجَدّ فِي الْمَطْبَخ، فَاتَّصَلَ الطِّفْل بِالْإِسْعَاف وَانْتَظَرَ أَمَامَ الْبَاب.",
+      "latin": "Fî al-kuwayt anqadha ṭifl ʿumruhu tisʿ sanawât caddahu. Saqaṭa al-cadd fî al-maṭbakh, fattaṣala aṭ-ṭifl bil-isʿâf wantaẓara amâma al-bâb."
+    },
+    {
+      "speaker": "m",
+      "text": "أَسْعَار الطَّمَاطِم اِرْتَفَعَتْ، وَلٰكِنَّ أَسْعَار الْبُرْتُقَال اِنْخَفَضَتْ.",
+      "latin": "Asʿâr aṭ-ṭamâṭim irtafaʿat, walâkinna asʿâr al-burtuqâl inkhafaḍat."
+    },
+    {
+      "speaker": "m",
+      "text": "وَفِي الرِّيَاضَة، تَعَادَلَ الْمُنْتَخَب الْمِصْرِيّ مَعَ السِّنِغَال، وَاحِد لِوَاحِد.",
+      "latin": "Wafî ar-riyâḍa, taʿâdala al-muntakhab al-miṣriyy maʿa as-sinighâl, wâḥid liwâḥid."
+    },
+    {
+      "speaker": "m",
+      "text": "وَأَخِيرًا الطَّقْس: غَدًا ضَبَاب فِي الصَّبَاح، فَقُودُوا سَيَّارَاتِكُمْ بِبُطْء.",
+      "latin": "Wa'akhîran aṭ-ṭaqs: ghadan ḍabâb fî aṣ-ṣabâḥ, faqûdû sayyârâtikum bibuṭ'."
+    },
+    {
+      "speaker": "m",
+      "text": "شُكْرًا لَكُمْ، وَتُصْبِحُون عَلَى خَيْر.",
+      "latin": "Şukran lakum, watuṣbiḥûn ʿalâ khayr."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kütüphanenin çocuk bölümü ne zaman açılacak?",
+      "options": [
+        "Dün açıldı",
+        "Gelecek ay",
+        "Yarın",
+        "Gelecek yıl"
+      ],
+      "answer": 1,
+      "feedback": "\"Aş-şahr al-qâdim\" gelecek ay.",
+      "evidence": "سَيُفْتَح فِي الشَّهْر الْقَادِم.",
+      "evidenceLatin": "Sayuftaḥ fî aş-şahr al-qâdim."
+    },
+    {
+      "id": "q2",
+      "prompt": "İşçiler evi bulduklarında ne yapıyorlardı?",
+      "options": [
+        "Yol onarıyorlardı",
+        "Kuyu kazıyorlardı",
+        "Otopark inşa ediyorlardı",
+        "Okul inşa ediyorlardı"
+      ],
+      "answer": 2,
+      "feedback": "\"Mawqif lis-sayyârât\" otopark.",
+      "evidence": "كَانُوا يَبْنُون مَوْقِفًا لِلسَّيَّارَات.",
+      "evidenceLatin": "Kânû yabnûn mawqifan lis-sayyârât."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çocuk dedesini nasıl kurtardı?",
+      "options": [
+        "Komşuyu çağırdı",
+        "Hastaneye koştu",
+        "İlaç verdi",
+        "Ambulansı aradı"
+      ],
+      "answer": 3,
+      "feedback": "\"Al-isʿâf\" ambulans, acil yardım.",
+      "evidence": "فَاتَّصَلَ الطِّفْل بِالْإِسْعَاف وَانْتَظَرَ أَمَامَ الْبَاب.",
+      "evidenceLatin": "Fattaṣala aṭ-ṭifl bil-isʿâf wantaẓara amâma al-bâb."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisinin fiyatı düştü?",
+      "options": [
+        "Ekmek",
+        "Portakal",
+        "Patates",
+        "Domates"
+      ],
+      "answer": 1,
+      "feedback": "\"İrtafaʿat\" yükseldi, \"inkhafaḍat\" düştü.",
+      "evidence": "وَلٰكِنَّ أَسْعَار الْبُرْتُقَال اِنْخَفَضَتْ.",
+      "evidenceLatin": "Walâkinna asʿâr al-burtuqâl inkhafaḍat."
+    },
+    {
+      "id": "q5",
+      "prompt": "Maç nasıl bitti?",
+      "options": [
+        "1-0 Mısır kazandı",
+        "0-0 berabere",
+        "1-1 berabere",
+        "2-1 Senegal kazandı"
+      ],
+      "answer": 2,
+      "feedback": "\"Taʿâdala\" berabere kaldı.",
+      "evidence": "تَعَادَلَ الْمُنْتَخَب الْمِصْرِيّ مَعَ السِّنِغَال، وَاحِد لِوَاحِد.",
+      "evidenceLatin": "Taʿâdala al-muntakhab al-miṣriyy maʿa as-sinighâl, wâḥid liwâḥid."
+    }
+  ]
+}

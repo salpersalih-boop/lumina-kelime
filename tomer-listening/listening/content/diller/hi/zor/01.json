@@ -1,0 +1,121 @@
+{
+  "id": "hi-zor-01",
+  "level": "HI",
+  "sublevel": "zor",
+  "title": "सोसायटी की सूचना",
+  "titleLatin": "Sosâyṭî kî sûçnâ",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "सभी निवासी ध्यान दें। आज दोपहर दो से चार बजे तक बिजली नहीं होगी।",
+      "latin": "Sabhî nivâsî dhyân deñ. Âc dopahar do se çâr bace tak biclî nahîñ hogî."
+    },
+    {
+      "speaker": "s",
+      "text": "लिफ़्ट का प्रयोग न करें।",
+      "latin": "Lifṭ kâ prayog na kareñ."
+    },
+    {
+      "speaker": "s",
+      "text": "पानी आएगा।",
+      "latin": "Pânî âegâ."
+    },
+    {
+      "speaker": "s",
+      "text": "शाम को छत पर दिवाली की बैठक है, छत का दरवाज़ा खुला रहेगा।",
+      "latin": "Şâm ko çhat par divâlî kî baiṭhak hai, çhat kâ darvâzâ khulâ rahegâ."
+    },
+    {
+      "speaker": "s",
+      "text": "कृपया अपनी कुर्सी साथ लाएँ।",
+      "latin": "Kripyâ apnî kursî sâth lâeñ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ne kesilecek?",
+      "options": [
+        "Gaz",
+        "Su",
+        "İnternet",
+        "Elektrik"
+      ],
+      "answer": 3,
+      "feedback": "\"Biclî nahîñ hogî\".",
+      "evidence": "आज दोपहर दो से चार बजे तक बिजली नहीं होगी।",
+      "evidenceLatin": "Âc dopahar do se çâr bace tak biclî nahîñ hogî."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kesinti kaç saat?",
+      "options": [
+        "1",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "İkiden dörde kadar.",
+      "evidence": "आज दोपहर दो से चार बजे तक बिजली नहीं होगी।",
+      "evidenceLatin": "Âc dopahar do se çâr bace tak biclî nahîñ hogî."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne yapılmamalı?",
+      "options": [
+        "Asansör kullanmak",
+        "Kapıyı açmak",
+        "Su kullanmak",
+        "Çatıya çıkmak"
+      ],
+      "answer": 0,
+      "feedback": "\"Lifṭ kâ prayog na kareñ\".",
+      "evidence": "लिफ़्ट का प्रयोग न करें।",
+      "evidenceLatin": "Lifṭ kâ prayog na kareñ."
+    },
+    {
+      "id": "q4",
+      "prompt": "Toplantı nerede?",
+      "options": [
+        "Okulda",
+        "Bahçede",
+        "Çatıda",
+        "Girişte"
+      ],
+      "answer": 2,
+      "feedback": "\"Çhat\" çatı, dam.",
+      "evidence": "शाम को छत पर दिवाली की बैठक है",
+      "evidenceLatin": "Şâm ko çhat par divâlî kî baiṭhak hai"
+    },
+    {
+      "id": "q5",
+      "prompt": "Yanında ne getirmeli?",
+      "options": [
+        "Mum",
+        "Sandalye",
+        "Yemek",
+        "Para"
+      ],
+      "answer": 1,
+      "feedback": "\"Kursî\" sandalye.",
+      "evidence": "कृपया अपनी कुर्सी साथ लाएँ।",
+      "evidenceLatin": "Kripyâ apnî kursî sâth lâeñ."
+    }
+  ]
+}

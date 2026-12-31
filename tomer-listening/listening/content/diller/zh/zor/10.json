@@ -1,0 +1,190 @@
+{
+  "id": "zh-zor-10",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "采访一位年轻的面馆老板",
+  "titleLatin": "Cǎi fǎng yī wèi nián qīng de miàn guǎn lǎo bǎn",
+  "topic": "Röportaj",
+  "instructions": "Genç bir erişteciyle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "j": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "g": {
+      "name": "Gao Yuan",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "今天我们请来了高远。他今年二十九岁，在兰州开了一家很有名的面馆。高远，你小时候就想开饭馆吗？",
+      "latin": "Jīn tiān wǒ men qǐng lái le Gāo Yuǎn. Tā jīn nián èr shí jiǔ suì, zài Lán zhōu kāi le yī jiā hěn yǒu míng de miàn guǎn. Gāo Yuǎn, nǐ xiǎo shí hou jiù xiǎng kāi fàn guǎn ma?"
+    },
+    {
+      "speaker": "g",
+      "text": "没有。我小时候想当足球运动员，每天都在踢球。",
+      "latin": "Méi yǒu. Wǒ xiǎo shí hou xiǎng dāng zú qiú yùn dòng yuán, měi tiān dōu zài tī qiú."
+    },
+    {
+      "speaker": "j",
+      "text": "后来为什么没有踢球呢？",
+      "latin": "Hòu lái wèi shén me méi yǒu tī qiú ne?"
+    },
+    {
+      "speaker": "g",
+      "text": "十八岁的时候，我的腿受伤了，医生说不能再踢了。我在家里坐了三个月，心情很不好。",
+      "latin": "Shí bā suì de shí hou, wǒ de tuǐ shòu shāng le, yī shēng shuō bù néng zài tī le. Wǒ zài jiā lǐ zuò le sān gè yuè, xīn qíng hěn bù hǎo."
+    },
+    {
+      "speaker": "j",
+      "text": "那怎么开始做面条的？",
+      "latin": "Nà zěn me kāi shǐ zuò miàn tiáo de?"
+    },
+    {
+      "speaker": "g",
+      "text": "我爷爷是做拉面的。他说，你腿不行，手还行吧？来，跟我学！我第一次拉的面，粗得像手指一样。",
+      "latin": "Wǒ yé ye shì zuò lā miàn de. Tā shuō, nǐ tuǐ bù xíng, shǒu hái xíng ba? Lái, gēn wǒ xué! Wǒ dì yī cì lā de miàn, cū de xiàng shǒu zhǐ yī yàng."
+    },
+    {
+      "speaker": "j",
+      "text": "学了多长时间？",
+      "latin": "Xué le duō cháng shí jiān?"
+    },
+    {
+      "speaker": "g",
+      "text": "爷爷让我先洗了半年的碗，才让我碰面。那时候我很生气，现在我明白了，他是在看我能不能坚持。",
+      "latin": "Yé ye ràng wǒ xiān xǐ le bàn nián de wǎn, cái ràng wǒ pèng miàn. Nà shí hou wǒ hěn shēng qì, xiàn zài wǒ míng bái le, tā shì zài kàn wǒ néng bù néng jiān chí."
+    },
+    {
+      "speaker": "j",
+      "text": "你的面馆跟别的有什么不一样？",
+      "latin": "Nǐ de miàn guǎn gēn bié de yǒu shén me bù yī yàng?"
+    },
+    {
+      "speaker": "g",
+      "text": "我每天只卖两百碗，卖完就关门。有时候下午一点就没有了。",
+      "latin": "Wǒ měi tiān zhǐ mài liǎng bǎi wǎn, mài wán jiù guān mén. Yǒu shí hou xià wǔ yī diǎn jiù méi yǒu le."
+    },
+    {
+      "speaker": "j",
+      "text": "为什么不多卖一点儿？这样可以多赚钱。",
+      "latin": "Wèi shén me bù duō mài yī diǎnr? Zhè yàng kě yǐ duō zhuàn qián."
+    },
+    {
+      "speaker": "g",
+      "text": "多了就不好吃了。我想让每一碗都是我自己做的。",
+      "latin": "Duō le jiù bù hǎo chī le. Wǒ xiǎng ràng měi yī wǎn dōu shì wǒ zì jǐ zuò de."
+    },
+    {
+      "speaker": "j",
+      "text": "听说你的店里有一张特别的桌子？",
+      "latin": "Tīng shuō nǐ de diàn lǐ yǒu yī zhāng tè bié de zhuō zi?"
+    },
+    {
+      "speaker": "g",
+      "text": "对，窗户旁边那张。没有钱的人可以坐在那儿吃，不用说什么，吃完就走。",
+      "latin": "Duì, chuāng hu páng biān nà zhāng. Méi yǒu qián de rén kě yǐ zuò zài nàr chī, bù yòng shuō shén me, chī wán jiù zǒu."
+    },
+    {
+      "speaker": "j",
+      "text": "真让人感动。你现在还踢球吗？",
+      "latin": "Zhēn ràng rén gǎn dòng. Nǐ xiàn zài hái tī qiú ma?"
+    },
+    {
+      "speaker": "g",
+      "text": "踢不了了，不过每个星期天，我教附近的孩子们踢。他们赢了，我请他们吃面；输了，也请！",
+      "latin": "Tī bù liǎo le, bù guò měi gè xīng qī tiān, wǒ jiāo fù jìn de hái zi men tī. Tā men yíng le, wǒ qǐng tā men chī miàn; shū le, yě qǐng!"
+    },
+    {
+      "speaker": "j",
+      "text": "最后，你想对年轻人说什么？",
+      "latin": "Zuì hòu, nǐ xiǎng duì nián qīng rén shuō shén me?"
+    },
+    {
+      "speaker": "g",
+      "text": "一条路走不通，不是结束。换一条路，慢慢走。",
+      "latin": "Yī tiáo lù zǒu bù tōng, bù shì jié shù. Huàn yī tiáo lù, màn màn zǒu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gao Yuan futbolu neden bıraktı?",
+      "options": [
+        "Dedesi istemedi",
+        "Takım bulamadı",
+        "Bacağından sakatlandı",
+        "Parası yoktu"
+      ],
+      "answer": 2,
+      "feedback": "On sekiz yaşında sakatlanmış.",
+      "evidence": "十八岁的时候，我的腿受伤了，医生说不能再踢了。",
+      "evidenceLatin": "Shí bā suì de shí hou, wǒ de tuǐ shòu shāng le, yī shēng shuō bù néng zài tī le."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dedesi ona önce ne yaptırdı?",
+      "options": [
+        "Altı ay bulaşık yıkattı",
+        "Üç ay hamur açtırdı",
+        "Müşteri karşılattı",
+        "Alışveriş yaptırdı"
+      ],
+      "answer": 0,
+      "feedback": "\"洗了半年的碗\": yarım yıl kâse yıkamış.",
+      "evidence": "爷爷让我先洗了半年的碗，才让我碰面。",
+      "evidenceLatin": "Yé ye ràng wǒ xiān xǐ le bàn nián de wǎn, cái ràng wǒ pèng miàn."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden günde yalnızca 200 kâse satıyor?",
+      "options": [
+        "Hepsini kendisi yapmak istiyor",
+        "Erken eve gitmek istiyor",
+        "Malzeme yetmiyor",
+        "Müşteri az"
+      ],
+      "answer": 0,
+      "feedback": "Fazlası lezzetli olmaz diyor.",
+      "evidence": "我想让每一碗都是我自己做的。",
+      "evidenceLatin": "Wǒ xiǎng ràng měi yī wǎn dōu shì wǒ zì jǐ zuò de."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pencere kenarındaki masa kimler için?",
+      "options": [
+        "Ünlüler",
+        "Parası olmayanlar",
+        "Çocuklar",
+        "Dedesi"
+      ],
+      "answer": 1,
+      "feedback": "Parası olmayan orada sessizce yiyip gidebiliyor.",
+      "evidence": "没有钱的人可以坐在那儿吃，不用说什么，吃完就走。",
+      "evidenceLatin": "Méi yǒu qián de rén kě yǐ zuò zài nàr chī, bù yòng shuō shén me, chī wán jiù zǒu."
+    },
+    {
+      "id": "q5",
+      "prompt": "Çocuklar maçı kaybederse ne yapıyor?",
+      "options": [
+        "Fazladan antrenman yaptırıyor",
+        "Kızıyor",
+        "Yine erişte ısmarlıyor",
+        "Eve gönderiyor"
+      ],
+      "answer": 2,
+      "feedback": "Kazansalar da kaybetseler de ısmarlıyor.",
+      "evidence": "他们赢了，我请他们吃面；输了，也请！",
+      "evidenceLatin": "Tā men yíng le, wǒ qǐng tā men chī miàn; shū le, yě qǐng!"
+    }
+  ]
+}

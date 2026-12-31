@@ -1,0 +1,96 @@
+{
+  "id": "fr-kolay-02",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Mon studio à Lyon",
+  "topic": "Ev",
+  "instructions": "Küçük bir daire anlatılıyor. Kata ve eşyalara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Mathieu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "J’habite dans un petit studio à Lyon."
+    },
+    {
+      "speaker": "m",
+      "text": "Il est au quatrième étage, mais il y a un ascenseur."
+    },
+    {
+      "speaker": "m",
+      "text": "Dans le studio, il y a un lit, une table et deux chaises."
+    },
+    {
+      "speaker": "m",
+      "text": "Le lit est gris et la table est rouge."
+    },
+    {
+      "speaker": "m",
+      "text": "La cuisine est très petite, mais elle est moderne."
+    },
+    {
+      "speaker": "m",
+      "text": "Je n’ai pas de balcon. C’est dommage !"
+    },
+    {
+      "speaker": "m",
+      "text": "Par la fenêtre, je vois une belle place avec un marché."
+    },
+    {
+      "speaker": "m",
+      "text": "Le samedi, j’achète mes légumes là-bas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Stüdyo kaçıncı katta?",
+      "options": [
+        "Zemin",
+        "Üçüncü",
+        "İkinci",
+        "Dördüncü"
+      ],
+      "answer": 3,
+      "feedback": "\"Quatrième étage\" dördüncü kat.",
+      "evidence": "Il est au quatrième étage, mais il y a un ascenseur."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dairede ne yok?",
+      "options": [
+        "Masa",
+        "Balkon",
+        "Pencere",
+        "Mutfak"
+      ],
+      "answer": 1,
+      "feedback": "\"Je n'ai pas de balcon\": balkonum yok.",
+      "evidence": "Je n’ai pas de balcon."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cumartesi günleri ne yapıyor?",
+      "options": [
+        "Mutfakta çalışıyor",
+        "Temizlik yapıyor",
+        "Sebze alıyor",
+        "Ailesine gidiyor"
+      ],
+      "answer": 2,
+      "feedback": "Pencereden gördüğü pazardan sebze alıyor.",
+      "evidence": "Le samedi, j’achète mes légumes là-bas."
+    }
+  ]
+}

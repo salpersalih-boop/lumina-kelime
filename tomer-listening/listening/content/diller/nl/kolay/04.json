@@ -1,0 +1,100 @@
+{
+  "id": "nl-kolay-04",
+  "level": "NL",
+  "sublevel": "kolay",
+  "title": "Een dag met Fatma",
+  "topic": "Günlük hayat",
+  "instructions": "Fatma'nın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Fatma staat om half zeven op."
+    },
+    {
+      "speaker": "n",
+      "text": "Ze ontbijt met brood en hagelslag. Dat is chocolade op brood!"
+    },
+    {
+      "speaker": "n",
+      "text": "Daarna fietst ze naar haar werk. Ook als het regent."
+    },
+    {
+      "speaker": "n",
+      "text": "Fatma is buschauffeur in Den Haag."
+    },
+    {
+      "speaker": "n",
+      "text": "Om twaalf uur eet ze een boterham met haar collega's."
+    },
+    {
+      "speaker": "n",
+      "text": "Om vier uur is ze klaar en haalt ze haar zoon van school."
+    },
+    {
+      "speaker": "n",
+      "text": "Ze eten om zes uur, want Nederlanders eten vroeg."
+    },
+    {
+      "speaker": "n",
+      "text": "'s Avonds belt ze met haar zus in Izmir."
+    },
+    {
+      "speaker": "n",
+      "text": "Om elf uur gaat ze naar bed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fatma kaçta kalkıyor?",
+      "options": [
+        "07.30",
+        "06.00",
+        "07.00",
+        "06.30"
+      ],
+      "answer": 3,
+      "feedback": "\"Half zeven\" yediye yarım kala: 06.30. Yedi buçuk değil!",
+      "evidence": "Fatma staat om half zeven op."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Otobüs şoförü",
+        "Öğretmen",
+        "Fırıncı",
+        "Bisiklet tamircisi"
+      ],
+      "answer": 0,
+      "feedback": "\"Buschauffeur\" otobüs şoförü.",
+      "evidence": "Fatma is buschauffeur in Den Haag."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "Spor yapıyor",
+        "Televizyon izliyor",
+        "Kız kardeşini arıyor",
+        "Çalışıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Zus\" kız kardeş, \"belt\" telefon ediyor.",
+      "evidence": "'s Avonds belt ze met haar zus in Izmir."
+    }
+  ]
+}

@@ -113,10 +113,10 @@
       "options": [
         "Cumartesi ve pazar",
         "Sadece pazar",
-        "Pazar ve pazartesi",
-        "Hiçbir gün"
+        "Hiçbir gün",
+        "Pazar ve pazartesi"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Pazar ve pazartesi kapalı.",
       "evidence": "Domingo e segunda a gente fecha."
     },
@@ -125,11 +125,11 @@
       "prompt": "İlk gün saat kaçta gelmeli?",
       "options": [
         "Bir",
-        "Bir buçuk",
         "İki",
+        "Bir buçuk",
         "İki buçuk"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Ekibi tanımak için yarım saat erken, bir buçukta.",
       "evidence": "Chega à uma e meia, meia hora antes, para conhecer a equipe."
     }

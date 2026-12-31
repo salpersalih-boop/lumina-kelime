@@ -1,0 +1,156 @@
+{
+  "id": "el-orta-04",
+  "level": "EL",
+  "sublevel": "orta",
+  "title": "Το πλοίο για τη Νάξο",
+  "titleLatin": "To plío ya ti Nákso",
+  "topic": "Yolculuk",
+  "instructions": "Gemi bileti alınıyor. Saat, süre ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Καλημέρα, θέλω ένα εισιτήριο για τη Νάξο.",
+      "latin": "Kaliméra, thélo éna isitírio ya ti Nákso."
+    },
+    {
+      "speaker": "p",
+      "text": "Για πότε;",
+      "latin": "Ya póte?"
+    },
+    {
+      "speaker": "t",
+      "text": "Για αύριο το πρωί.",
+      "latin": "Ya ávrio to proí."
+    },
+    {
+      "speaker": "p",
+      "text": "Υπάρχει ένα γρήγορο πλοίο στις εφτά και ένα αργό στις οχτώ.",
+      "latin": "İpárhi éna grígoro plío stis eftá ke éna argó stis ohtó."
+    },
+    {
+      "speaker": "t",
+      "text": "Πόση ώρα κάνει το γρήγορο;",
+      "latin": "Pósi óra káni to grígoro?"
+    },
+    {
+      "speaker": "p",
+      "text": "Τρεισήμισι ώρες, και κοστίζει εβδομήντα ευρώ.",
+      "latin": "Trisímisi óres, ke kostízi evdhomínda evró."
+    },
+    {
+      "speaker": "t",
+      "text": "Και το αργό;",
+      "latin": "Ke to argó?"
+    },
+    {
+      "speaker": "p",
+      "text": "Πέντε ώρες, σαράντα ευρώ.",
+      "latin": "Pénde óres, saránda evró."
+    },
+    {
+      "speaker": "t",
+      "text": "Παίρνω το αργό. Θέλω να κάθομαι έξω και να βλέπω τη θάλασσα.",
+      "latin": "Pérno to argó. Thélo na káthome ékso ke na vlépo ti thálasa."
+    },
+    {
+      "speaker": "p",
+      "text": "Έχετε αυτοκίνητο;",
+      "latin": "Éhete aftokínito?"
+    },
+    {
+      "speaker": "t",
+      "text": "Όχι, μόνο ένα ποδήλατο.",
+      "latin": "Óhi, móno éna podhílato."
+    },
+    {
+      "speaker": "p",
+      "text": "Το ποδήλατο ταξιδεύει δωρεάν. Από ποιο λιμάνι θέλετε, από τον Πειραιά;",
+      "latin": "To podhílato taksidhévi dhoreán. Apó pyo limáni thélete, apó ton Pireá?"
+    },
+    {
+      "speaker": "t",
+      "text": "Ναι. Σε ποια πύλη;",
+      "latin": "Ne. Se pya píli?"
+    },
+    {
+      "speaker": "p",
+      "text": "Στην πύλη έξι. Να είστε εκεί μία ώρα πριν.",
+      "latin": "Stin píli éksi. Na íste ekí mía óra prin."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden yavaş gemiyi seçiyor?",
+      "options": [
+        "Geç kalkıyor",
+        "Arabası var",
+        "Hızlısı dolu",
+        "Dışarıda oturup denizi görmek istiyor"
+      ],
+      "answer": 3,
+      "feedback": "Üstelik daha ucuz.",
+      "evidence": "Θέλω να κάθομαι έξω και να βλέπω τη θάλασσα.",
+      "evidenceLatin": "Thélo na káthome ékso ke na vlépo ti thálasa."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bilet ne kadar?",
+      "options": [
+        "50 euro",
+        "40 euro",
+        "70 euro",
+        "14 euro"
+      ],
+      "answer": 1,
+      "feedback": "\"Saránda\" kırk.",
+      "evidence": "Πέντε ώρες, σαράντα ευρώ.",
+      "evidenceLatin": "Pénde óres, saránda evró."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bisiklet için ne ödüyor?",
+      "options": [
+        "6 euro",
+        "7 euro",
+        "5 euro",
+        "Hiçbir şey"
+      ],
+      "answer": 3,
+      "feedback": "\"Dhoreán\" ücretsiz.",
+      "evidence": "Το ποδήλατο ταξιδεύει δωρεάν.",
+      "evidenceLatin": "To podhílato taksidhévi dhoreán."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaçta limanda olmalı?",
+      "options": [
+        "09.00",
+        "06.00",
+        "07.00",
+        "08.00"
+      ],
+      "answer": 2,
+      "feedback": "Gemi sekizde, bir saat önce orada olmalı.",
+      "evidence": "Να είστε εκεί μία ώρα πριν.",
+      "evidenceLatin": "Na íste ekí mía óra prin."
+    }
+  ]
+}

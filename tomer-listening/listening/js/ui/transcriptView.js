@@ -1,6 +1,9 @@
 import { esc, ICONS } from './dom.js';
 import { cumulative, locate } from '../core/timing.js';
 
+/** Kelime ya da boşluk; Çince ve Japoncada boşluk olmadığı için her karakter ayrı parçadır. */
+const TOKENS = /\s+|[\u3005\u3040-\u30ff\u3400-\u9fff][^\s\p{L}\p{N}“《「]*|[^\s\u3005\u3040-\u30ff\u3400-\u9fff]+/gu;
+
 /**
  * Dinleme metni (okuyarak dinleme).
  *
@@ -10,6 +13,7 @@ import { cumulative, locate } from '../core/timing.js';
  *   tarayıcı kelime sınırı bildiriyorsa birebir, bildirmiyorsa süre tahminiyle.
  * - Cevaplar kontrol edilince metin kendiliğinden açılır ve her sorunun kanıt
  *   cümlesi soru numarasıyla işaretlenir.
+ * - Satırda "latin" varsa (Rusça, Arapça, Çince, Japonca …) okunuşu Latin harfleriyle altında yazar.
  *
  * @param {HTMLElement} root
  * @param {object} set
@@ -33,7 +37,7 @@ export function mountTranscript(root, set, colors = {}) {
     const evidenceAt = pos => ranges.find(r => pos >= r.start && pos < r.start + r.len);
     const seen = new Set();
     let pos = 0;
-    return (text.match(/\S+|\s+/g) ?? []).map(tok => {
+    return (text.match(TOKENS) ?? []).map(tok => {
       const at = pos;
       pos += tok.length;
       const ev = evidenceAt(at);
@@ -63,7 +67,10 @@ export function mountTranscript(root, set, colors = {}) {
           ${set.script.map((l, i) => `
             <li data-line="${i}">
               ${multi ? `<span class="ls-who" style="--voice:${colors[l.speaker] ?? 'var(--accent-1)'}">${esc(set.speakers[l.speaker].name)}</span>` : ''}
-              <span class="ls-say">${lineHtml(l.text, marks[i])}</span>
+              <div class="ls-text">
+                <span class="ls-say" dir="auto">${lineHtml(l.text, marks[i])}</span>
+                ${l.latin ? `<span class="ls-latin" lang="und-Latn" dir="ltr">${esc(l.latin)}</span>` : ''}
+              </div>
             </li>`).join('')}
         </ol>
       </section>`;

@@ -1,0 +1,109 @@
+{
+  "id": "en-orta-03",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "Saturday or Sunday?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş gün seçiyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Amy",
+      "voice": "female"
+    },
+    "j": {
+      "name": "Josh",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Shall we go climbing on Saturday?"
+    },
+    {
+      "speaker": "j",
+      "text": "I can't. I'm helping my dad."
+    },
+    {
+      "speaker": "a",
+      "text": "What about Sunday morning?"
+    },
+    {
+      "speaker": "j",
+      "text": "Sunday is good, but not too early."
+    },
+    {
+      "speaker": "a",
+      "text": "Eleven?"
+    },
+    {
+      "speaker": "j",
+      "text": "Perfect. Shall I bring lunch?"
+    },
+    {
+      "speaker": "a",
+      "text": "No, I'll make sandwiches. Just bring water."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Josh cumartesi neden gelemiyor?",
+      "options": [
+        "Hasta",
+        "Babasına yardım ediyor",
+        "Çalışıyor",
+        "Sınavı var"
+      ],
+      "answer": 1,
+      "feedback": "Cumartesi babasına yardım edecek.",
+      "evidence": "I'm helping my dad."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapmayı planlıyorlar?",
+      "options": [
+        "Tırmanış",
+        "Yüzme",
+        "Bisiklet",
+        "Piknik"
+      ],
+      "answer": 0,
+      "feedback": "\"Go climbing\" tırmanışa gitmek.",
+      "evidence": "Shall we go climbing on Saturday?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne zaman buluşacaklar?",
+      "options": [
+        "Pazar 07.00'de",
+        "Cumartesi 11.00'de",
+        "Pazar öğleden sonra",
+        "Pazar 11.00'de"
+      ],
+      "answer": 3,
+      "feedback": "Pazar sabahı, çok erken değil: on bir.",
+      "evidence": "Eleven?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Josh ne getirecek?",
+      "options": [
+        "Kahve",
+        "Meyve",
+        "Su",
+        "Sandviç"
+      ],
+      "answer": 2,
+      "feedback": "Sandviçleri Amy yapıyor, Josh su getiriyor.",
+      "evidence": "Just bring water."
+    }
+  ]
+}

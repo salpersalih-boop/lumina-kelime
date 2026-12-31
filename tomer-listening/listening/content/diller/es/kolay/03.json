@@ -58,11 +58,11 @@
       "prompt": "Marta saat kaçta kalkıyor?",
       "options": [
         "Altıda",
-        "Yedide",
         "Sekizde",
+        "Yedide",
         "Dokuzda"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Sabah yedide kalkıyor.",
       "evidence": "Me levanto a las siete de la mañana."
     },
@@ -72,10 +72,10 @@
       "options": [
         "Arabayla",
         "Metroyla",
-        "Otobüsle",
-        "Yürüyerek"
+        "Yürüyerek",
+        "Otobüsle"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Saat sekizde otobüse biniyor.",
       "evidence": "A las ocho tomo el autobús al trabajo."
     },
@@ -84,11 +84,11 @@
       "prompt": "Marta akşam yemeğini saat kaçta yiyor?",
       "options": [
         "Yedide",
-        "Sekizde",
         "Dokuzda",
+        "Sekizde",
         "Onda"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Dokuzda akşam yemeği yiyor.",
       "evidence": "Ceno a las nueve y veo una serie."
     }

@@ -1,0 +1,106 @@
+{
+  "id": "it-zor-09",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Avviso: ascensore guasto",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Avviso per i clienti. L'ascensore è guasto fino a giovedì."
+    },
+    {
+      "speaker": "a",
+      "text": "Per il reparto bambini usate le scale mobili, a destra della cassa."
+    },
+    {
+      "speaker": "a",
+      "text": "Chi ha un passeggino può chiedere aiuto al personale."
+    },
+    {
+      "speaker": "a",
+      "text": "Il ristorante al terzo piano resta aperto, ma oggi chiude alle venti."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Asansör ne zamana kadar bozuk?",
+      "options": [
+        "Salı",
+        "Pazar",
+        "Perşembe",
+        "Cuma"
+      ],
+      "answer": 2,
+      "feedback": "\"Fino a giovedì\": perşembeye kadar.",
+      "evidence": "L'ascensore è guasto fino a giovedì."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çocuk reyonuna nasıl çıkılır?",
+      "options": [
+        "Arka kapıdan",
+        "Rampadan",
+        "Yürüyen merdivenle",
+        "Asansörle"
+      ],
+      "answer": 2,
+      "feedback": "\"Scale mobili\" yürüyen merdiven.",
+      "evidence": "Per il reparto bambini usate le scale mobili"
+    },
+    {
+      "id": "q3",
+      "prompt": "Yürüyen merdiven nerede?",
+      "options": [
+        "Kasanın solunda",
+        "Restoranda",
+        "Girişte",
+        "Kasanın sağında"
+      ],
+      "answer": 3,
+      "feedback": "\"A destra della cassa\".",
+      "evidence": "a destra della cassa."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kim yardım isteyebilir?",
+      "options": [
+        "Bebek arabası olanlar",
+        "Yaşlılar",
+        "Turistler",
+        "Restoran müşterileri"
+      ],
+      "answer": 0,
+      "feedback": "\"Passeggino\" bebek arabası.",
+      "evidence": "Chi ha un passeggino può chiedere aiuto al personale."
+    },
+    {
+      "id": "q5",
+      "prompt": "Restoran bugün kaçta kapanıyor?",
+      "options": [
+        "18.00",
+        "13.00",
+        "22.00",
+        "20.00"
+      ],
+      "answer": 3,
+      "feedback": "\"Alle venti\" 20.00.",
+      "evidence": "ma oggi chiude alle venti."
+    }
+  ]
+}

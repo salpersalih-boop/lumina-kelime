@@ -1,0 +1,131 @@
+{
+  "id": "ja-zor-02",
+  "level": "JA",
+  "sublevel": "zor",
+  "title": "夜のニュース",
+  "titleLatin": "Yoru no nyūsu",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "こんばんは。夜のニュースです。",
+      "latin": "Konbanwa. Yoru no nyūsu desu."
+    },
+    {
+      "speaker": "n",
+      "text": "今朝、北海道で大雪が降りました。飛行機が三十便止まりましたが、電車は動いています。",
+      "latin": "Kesa, Hokkaidō de ōyuki ga orimashita. Hikōki ga sanjūbin tomarimashita ga, densha wa ugoite imasu."
+    },
+    {
+      "speaker": "n",
+      "text": "名古屋の動物園でペンギンの赤ちゃんが生まれました。名前は来月、子どもたちが決めます。",
+      "latin": "Nagoya no dōbutsuen de pengin no akachan ga umaremashita. Namae wa raigetsu, kodomo tachi ga kimemasu."
+    },
+    {
+      "speaker": "n",
+      "text": "九十歳の男性が、富士山に登りました。孫といっしょに二日かかったそうです。「次は泳ぎたい」と話しています。",
+      "latin": "Kyūjūsai no dansei ga, Fuji-san ni noborimashita. Mago to issho ni futsuka kakatta sō desu. “Tsugi wa oyogitai” to hanashite imasu."
+    },
+    {
+      "speaker": "n",
+      "text": "米の値段がまた上がりました。野菜は少し安くなりました。",
+      "latin": "Kome no nedan ga mata agarimashita. Yasai wa sukoshi yasuku narimashita."
+    },
+    {
+      "speaker": "n",
+      "text": "サッカーです。日本は韓国に二対一で勝ちました。",
+      "latin": "Sakkā desu. Nihon wa Kankoku ni ni tai ichi de kachimashita."
+    },
+    {
+      "speaker": "n",
+      "text": "明日の天気です。東京は晴れ、風が強いでしょう。",
+      "latin": "Ashita no tenki desu. Tōkyō wa hare, kaze ga tsuyoi deshō."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hokkaido'da ne durdu?",
+      "options": [
+        "Uçaklar",
+        "Gemiler",
+        "Trenler",
+        "Otobüsler"
+      ],
+      "answer": 0,
+      "feedback": "Trenler çalışıyor, otuz uçuş iptal.",
+      "evidence": "飛行機が三十便止まりましたが、電車は動いています。",
+      "evidenceLatin": "Hikōki ga sanjūbin tomarimashita ga, densha wa ugoite imasu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yavru penguenin adını kim koyacak?",
+      "options": [
+        "Belediye başkanı",
+        "Ziyaretçi turistler",
+        "Çocuklar",
+        "Bakıcılar"
+      ],
+      "answer": 2,
+      "feedback": "Gelecek ay karar verecekler.",
+      "evidence": "名前は来月、子どもたちが決めます。",
+      "evidenceLatin": "Namae wa raigetsu, kodomo tachi ga kimemasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "90 yaşındaki adam şimdi ne istiyor?",
+      "options": [
+        "Dinlenmek",
+        "Yüzmek",
+        "Yine tırmanmak",
+        "Uçmak"
+      ],
+      "answer": 1,
+      "feedback": "\"Oyogitai\" yüzmek istiyorum.",
+      "evidence": "「次は泳ぎたい」と話しています。",
+      "evidenceLatin": "“Tsugi wa oyogitai” to hanashite imasu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Pirinç",
+        "Balık",
+        "Sebze",
+        "Et"
+      ],
+      "answer": 0,
+      "feedback": "\"Kome\" pirinç; sebze biraz ucuzladı.",
+      "evidence": "米の値段がまた上がりました。",
+      "evidenceLatin": "Kome no nedan ga mata agarimashita."
+    },
+    {
+      "id": "q5",
+      "prompt": "Maç nasıl bitti?",
+      "options": [
+        "Japonya 1-0 kazandı",
+        "Kore 2-1 kazandı",
+        "Japonya 2-1 kazandı",
+        "Berabere"
+      ],
+      "answer": 2,
+      "feedback": "\"Ni tai ichi de kachimashita\".",
+      "evidence": "日本は韓国に二対一で勝ちました。",
+      "evidenceLatin": "Nihon wa Kankoku ni ni tai ichi de kachimashita."
+    }
+  ]
+}

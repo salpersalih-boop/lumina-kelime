@@ -87,11 +87,11 @@
       "prompt": "Müşterinin numarası ne?",
       "options": [
         "40",
-        "41",
         "42",
+        "41",
         "43"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Kırk iki numara.",
       "evidence": "Quarenta e dois."
     },
@@ -100,11 +100,11 @@
       "prompt": "Ucuz ayakkabının sorunu ne?",
       "options": [
         "Rengi farklı",
-        "Dar geliyor",
         "Kirli",
-        "Yırtık"
+        "Yırtık",
+        "Dar geliyor"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Sadece 41 var ve dar geliyor.",
       "evidence": "Hmm, ficou apertado."
     },

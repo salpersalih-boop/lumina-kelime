@@ -1,0 +1,146 @@
+{
+  "id": "zh-orta-01",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "订一张桌子",
+  "titleLatin": "Dìng yī zhāng zhuō zi",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Garson",
+      "voice": "female"
+    },
+    "l": {
+      "name": "Bay Liu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "您好，这里是花园饭店。",
+      "latin": "Nín hǎo, zhè lǐ shì huā yuán fàn diàn."
+    },
+    {
+      "speaker": "l",
+      "text": "你好，我想订一张桌子，星期六晚上。",
+      "latin": "Nǐ hǎo, wǒ xiǎng dìng yī zhāng zhuō zi, xīng qī liù wǎn shang."
+    },
+    {
+      "speaker": "f",
+      "text": "好的，请问几位？",
+      "latin": "Hǎo de, qǐng wèn jǐ wèi?"
+    },
+    {
+      "speaker": "l",
+      "text": "六位。啊，不对，是八位，我爸爸妈妈也来。",
+      "latin": "Liù wèi. A, bù duì, shì bā wèi, wǒ bà ba mā ma yě lái."
+    },
+    {
+      "speaker": "f",
+      "text": "您几点到？",
+      "latin": "Nín jǐ diǎn dào?"
+    },
+    {
+      "speaker": "l",
+      "text": "六点半可以吗？",
+      "latin": "Liù diǎn bàn kě yǐ ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "对不起，六点半没有大桌子了。七点可以吗？",
+      "latin": "Duì bù qǐ, liù diǎn bàn méi yǒu dà zhuō zi le. Qī diǎn kě yǐ ma?"
+    },
+    {
+      "speaker": "l",
+      "text": "可以，那就七点吧。",
+      "latin": "Kě yǐ, nà jiù qī diǎn ba."
+    },
+    {
+      "speaker": "f",
+      "text": "您想坐外面还是里面？",
+      "latin": "Nín xiǎng zuò wài mian hái shi lǐ mian?"
+    },
+    {
+      "speaker": "l",
+      "text": "里面吧，外面太冷了。你们有没有不辣的菜？我妈妈不能吃辣的。",
+      "latin": "Lǐ mian ba, wài mian tài lěng le. Nǐ men yǒu méi yǒu bù là de cài? Wǒ mā ma bù néng chī là de."
+    },
+    {
+      "speaker": "f",
+      "text": "当然有。请问您贵姓？",
+      "latin": "Dāng rán yǒu. Qǐng wèn nín guì xìng?"
+    },
+    {
+      "speaker": "l",
+      "text": "我姓刘。谢谢！",
+      "latin": "Wǒ xìng Liú. Xiè xie!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "10",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer": 1,
+      "feedback": "Önce altı diyor, anne babasıyla sekiz oluyor.",
+      "evidence": "啊，不对，是八位，我爸爸妈妈也来。",
+      "evidenceLatin": "A, bù duì, shì bā wèi, wǒ bà ba mā ma yě lái."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "18.30",
+        "19.00",
+        "19.30",
+        "18.00"
+      ],
+      "answer": 1,
+      "feedback": "Altı buçukta büyük masa yok; yedide anlaşıyorlar.",
+      "evidence": "可以，那就七点吧。",
+      "evidenceLatin": "Kě yǐ, nà jiù qī diǎn ba."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden içeride oturmak istiyor?",
+      "options": [
+        "Dışarısı gürültülü",
+        "Dışarısı soğuk",
+        "Dışarısı dolu",
+        "Yağmur yağıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"外面太冷了\": dışarısı çok soğuk.",
+      "evidence": "里面吧，外面太冷了。",
+      "evidenceLatin": "Lǐ mian ba, wài mian tài lěng le."
+    },
+    {
+      "id": "q4",
+      "prompt": "Annesi ne yiyemiyor?",
+      "options": [
+        "Acı",
+        "Tatlı",
+        "Et",
+        "Balık"
+      ],
+      "answer": 0,
+      "feedback": "\"不能吃辣的\": acı yiyemiyor.",
+      "evidence": "我妈妈不能吃辣的。",
+      "evidenceLatin": "Wǒ mā ma bù néng chī là de."
+    }
+  ]
+}

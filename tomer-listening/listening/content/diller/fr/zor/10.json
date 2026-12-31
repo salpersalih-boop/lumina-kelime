@@ -1,0 +1,158 @@
+{
+  "id": "fr-zor-10",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Entretien avec une jeune boulangère",
+  "topic": "Röportaj",
+  "instructions": "Genç bir fırıncıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "i": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "a": {
+      "name": "Aïcha",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Aujourd’hui, je reçois Aïcha Benali. À vingt-six ans, elle vient d’ouvrir sa deuxième boulangerie. Aïcha, vous rêviez de ce métier quand vous étiez petite ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Pas du tout ! Je voulais être avocate. J’ai même étudié le droit pendant deux ans."
+    },
+    {
+      "speaker": "i",
+      "text": "Et qu’est-ce qui s’est passé ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Pendant mes études, je travaillais le week-end dans une boulangerie pour payer mon loyer. Un matin, le boulanger était malade et j’ai fait le pain toute seule. Il était raté, mais j’étais heureuse."
+    },
+    {
+      "speaker": "i",
+      "text": "Vos parents ont accepté votre décision ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Mon père, oui, tout de suite. Ma mère ne m’a pas parlé pendant une semaine ! Maintenant, c’est ma meilleure cliente."
+    },
+    {
+      "speaker": "i",
+      "text": "Vous vous levez à quelle heure ?"
+    },
+    {
+      "speaker": "a",
+      "text": "À trois heures. On s’habitue. Le plus dur, ce n’est pas de se lever, c’est de se coucher à vingt heures quand tous vos amis sortent."
+    },
+    {
+      "speaker": "i",
+      "text": "Votre pain aux olives est célèbre. C’est une recette de famille ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Les gens le croient, mais non. C’est une erreur ! J’avais oublié le sel, alors j’ai ajouté des olives pour donner du goût."
+    },
+    {
+      "speaker": "i",
+      "text": "Que faites-vous du pain qui reste le soir ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Je ne le jette jamais. Une association vient le chercher pour les étudiants qui ont peu d’argent. Moi aussi, j’ai connu ça."
+    },
+    {
+      "speaker": "i",
+      "text": "Et une troisième boulangerie, c’est pour bientôt ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Non, je préfère former des apprentis. J’en ai deux, et l’année prochaine, j’en aurai quatre."
+    },
+    {
+      "speaker": "i",
+      "text": "Un conseil pour ceux qui nous écoutent ?"
+    },
+    {
+      "speaker": "a",
+      "text": "N’ayez pas peur de changer de chemin. Deux ans de droit, ce n’est pas du temps perdu : je lis très bien mes contrats !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Aïcha eskiden ne olmak istiyordu?",
+      "options": [
+        "Doktor",
+        "Fırıncı",
+        "Öğretmen",
+        "Avukat"
+      ],
+      "answer": 3,
+      "feedback": "İki yıl hukuk okumuş.",
+      "evidence": "Je voulais être avocate."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kararına kim önce karşı çıktı?",
+      "options": [
+        "Babası",
+        "Fırıncı",
+        "Arkadaşları",
+        "Annesi"
+      ],
+      "answer": 3,
+      "feedback": "Annesi bir hafta konuşmamış; şimdi en iyi müşterisi.",
+      "evidence": "Ma mère ne m’a pas parlé pendant une semaine !"
+    },
+    {
+      "id": "q3",
+      "prompt": "İşin en zor yanı ne?",
+      "options": [
+        "Hamur yoğurmak",
+        "Erken kalkmak",
+        "Müşteriler",
+        "Erken yatmak"
+      ],
+      "answer": 3,
+      "feedback": "Üçte kalkmak değil, arkadaşları gezerken sekizde yatmak.",
+      "evidence": "c’est de se coucher à vingt heures quand tous vos amis sortent."
+    },
+    {
+      "id": "q4",
+      "prompt": "Zeytinli ekmek nasıl ortaya çıktı?",
+      "options": [
+        "Bir müşterinin isteğiyle",
+        "Tuzu unutunca",
+        "Aile tarifinden",
+        "Bir yarışma için"
+      ],
+      "answer": 1,
+      "feedback": "Herkes aile tarifi sanıyor ama bir hatadan doğmuş.",
+      "evidence": "J’avais oublié le sel, alors j’ai ajouté des olives pour donner du goût."
+    },
+    {
+      "id": "q5",
+      "prompt": "Akşam kalan ekmek ne oluyor?",
+      "options": [
+        "Ertesi gün satılıyor",
+        "Hayvanlara veriliyor",
+        "Öğrencilere veriliyor",
+        "Çöpe atılıyor"
+      ],
+      "answer": 2,
+      "feedback": "Bir dernek, parası az olan öğrenciler için alıyor.",
+      "evidence": "Une association vient le chercher pour les étudiants qui ont peu d’argent."
+    }
+  ]
+}

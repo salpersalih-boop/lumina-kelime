@@ -1,0 +1,112 @@
+{
+  "id": "ar-kolay-04",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "فِي الْمَقْهَى",
+  "titleLatin": "Fî al-maqhâ",
+  "topic": "Sipariş",
+  "instructions": "Kafede kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Garson",
+      "voice": "male"
+    },
+    "z": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "أَهْلًا وَسَهْلًا! مَاذَا تَشْرَبِين؟",
+      "latin": "Ahlan wasahlan! Mâdhâ taşrabîn?"
+    },
+    {
+      "speaker": "z",
+      "text": "قَهْوَة مِنْ فَضْلِكَ.",
+      "latin": "Qahwa min faḍlika."
+    },
+    {
+      "speaker": "n",
+      "text": "مَعَ السُّكَّر؟",
+      "latin": "Maʿa as-sukkar?"
+    },
+    {
+      "speaker": "z",
+      "text": "لَا، بِدُون سُكَّر.",
+      "latin": "Lâ, bidûn sukkar."
+    },
+    {
+      "speaker": "n",
+      "text": "وَمَاذَا تَأْكُلِين؟",
+      "latin": "Wamâdhâ ta'kulîn?"
+    },
+    {
+      "speaker": "z",
+      "text": "قِطْعَةَ كَعْك بِالتَّمْر.",
+      "latin": "Qiṭʿata kaʿk bit-tamr."
+    },
+    {
+      "speaker": "n",
+      "text": "الْحِسَاب خَمْسُون جُنَيْهًا.",
+      "latin": "Al-ḥisâb khamsûn cunayhan."
+    },
+    {
+      "speaker": "z",
+      "text": "تَفَضَّلْ، شُكْرًا.",
+      "latin": "Tafaḍḍal, şukran."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri kahveyi nasıl istiyor?",
+      "options": [
+        "Sütlü",
+        "Şekersiz",
+        "Şekerli",
+        "Soğuk"
+      ],
+      "answer": 1,
+      "feedback": "\"Bidûn sukkar\" şekersiz.",
+      "evidence": "لَا، بِدُون سُكَّر.",
+      "evidenceLatin": "Lâ, bidûn sukkar."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yiyor?",
+      "options": [
+        "Hurmalı kek",
+        "Elmalı kek",
+        "Hiçbir şey",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "\"Tamr\" hurma.",
+      "evidence": "قِطْعَةَ كَعْك بِالتَّمْر.",
+      "evidenceLatin": "Qiṭʿata kaʿk bit-tamr."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hesap ne kadar?",
+      "options": [
+        "5 cüneyh",
+        "15 cüneyh",
+        "50 cüneyh",
+        "60 cüneyh"
+      ],
+      "answer": 2,
+      "feedback": "\"Khamsûn\" elli.",
+      "evidence": "الْحِسَاب خَمْسُون جُنَيْهًا.",
+      "evidenceLatin": "Al-ḥisâb khamsûn cunayhan."
+    }
+  ]
+}

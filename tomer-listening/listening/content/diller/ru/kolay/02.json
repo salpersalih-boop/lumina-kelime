@@ -1,0 +1,123 @@
+{
+  "id": "ru-kolay-02",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Моя комната",
+  "titleLatin": "Moya komnata",
+  "topic": "Ev",
+  "instructions": "Bir oda anlatılıyor. Renklere ve eşyalara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dima",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Это моя комната. Она маленькая, но уютная.",
+      "latin": "Eto moya komnata. Ona malenkaya, no uyutnaya."
+    },
+    {
+      "speaker": "d",
+      "text": "Здесь стоит кровать, стол и синее кресло.",
+      "latin": "Zdes stoit krovat, stol i sineye kreslo."
+    },
+    {
+      "speaker": "d",
+      "text": "На столе лежат книги и компьютер.",
+      "latin": "Na stole lejat knigi i kompyuter."
+    },
+    {
+      "speaker": "d",
+      "text": "На стене висит большая карта мира.",
+      "latin": "Na stene visit bolşaya karta mira."
+    },
+    {
+      "speaker": "d",
+      "text": "У меня нет телевизора. Я смотрю фильмы на компьютере.",
+      "latin": "U menya net televizora. Ya smotryu filmı na kompyutere."
+    },
+    {
+      "speaker": "d",
+      "text": "Окно выходит в парк. Утром я слышу птиц.",
+      "latin": "Okno vıhodit v park. Utrom ya slışu ptits."
+    },
+    {
+      "speaker": "d",
+      "text": "Моя кошка всегда спит в кресле.",
+      "latin": "Moya koşka vsegda spit v kresle."
+    },
+    {
+      "speaker": "d",
+      "text": "Поэтому я сижу на кровати!",
+      "latin": "Poetomu ya siju na krovati!"
+    },
+    {
+      "speaker": "d",
+      "text": "Я очень люблю свою комнату.",
+      "latin": "Ya oçen lyublyu svoyu komnatu."
+    },
+    {
+      "speaker": "d",
+      "text": "Вечером здесь тихо и тепло.",
+      "latin": "Veçerom zdes tiho i teplo."
+    },
+    {
+      "speaker": "d",
+      "text": "Я пью чай и читаю.",
+      "latin": "Ya pyu çay i çitayu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Koltuk ne renk?",
+      "options": [
+        "Mavi",
+        "Siyah",
+        "Yeşil",
+        "Kırmızı"
+      ],
+      "answer": 0,
+      "feedback": "\"Синее\" koyu mavi.",
+      "evidence": "Здесь стоит кровать, стол и синее кресло.",
+      "evidenceLatin": "Zdes stoit krovat, stol i sineye kreslo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Harita",
+        "Yatak",
+        "Televizyon",
+        "Bilgisayar"
+      ],
+      "answer": 2,
+      "feedback": "Televizyonu yok, filmleri bilgisayarda izliyor.",
+      "evidence": "У меня нет телевизора.",
+      "evidenceLatin": "U menya net televizora."
+    },
+    {
+      "id": "q3",
+      "prompt": "Dima neden yatakta oturuyor?",
+      "options": [
+        "Koltukta kedi uyuyor",
+        "Hasta",
+        "Koltuk kırık",
+        "Sandalye yok"
+      ],
+      "answer": 0,
+      "feedback": "Kedisi hep koltukta uyuyor.",
+      "evidence": "Моя кошка всегда спит в кресле.",
+      "evidenceLatin": "Moya koşka vsegda spit v kresle."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "de-kolay-05",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Meine Familie in Köln",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Tim",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Meine Familie wohnt in Köln."
+    },
+    {
+      "speaker": "t",
+      "text": "Mein Vater heißt Stefan und ist Polizist."
+    },
+    {
+      "speaker": "t",
+      "text": "Meine Mutter heißt Karin. Sie arbeitet in einer Bank."
+    },
+    {
+      "speaker": "t",
+      "text": "Ich habe eine Schwester. Sie heißt Nele und ist vier Jahre älter als ich."
+    },
+    {
+      "speaker": "t",
+      "text": "Nele ist verheiratet und hat ein Baby. Ich bin also Onkel!"
+    },
+    {
+      "speaker": "t",
+      "text": "Das Baby heißt Mia und ist fünf Monate alt."
+    },
+    {
+      "speaker": "t",
+      "text": "Meine Großeltern leben auf dem Land. Sie haben Hühner und einen großen Garten."
+    },
+    {
+      "speaker": "t",
+      "text": "Wir besuchen sie jeden Monat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tim'in annesi nerede çalışıyor?",
+      "options": [
+        "Okulda",
+        "Poliste",
+        "Bankada",
+        "Bahçede"
+      ],
+      "answer": 2,
+      "feedback": "Anne bankada, baba polis.",
+      "evidence": "Sie arbeitet in einer Bank."
+    },
+    {
+      "id": "q2",
+      "prompt": "Mia kim?",
+      "options": [
+        "Tim'in annesi",
+        "Nele'nin bebeği",
+        "Nele'nin arkadaşı",
+        "Tim'in kız kardeşi"
+      ],
+      "answer": 1,
+      "feedback": "Mia ablasının bebeği; Tim onun dayısı.",
+      "evidence": "Das Baby heißt Mia und ist fünf Monate alt."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyükanne ve büyükbabasını ne sıklıkta ziyaret ediyorlar?",
+      "options": [
+        "Her gün",
+        "Her ay",
+        "Yılda bir",
+        "Her hafta"
+      ],
+      "answer": 1,
+      "feedback": "\"Jeden Monat\" her ay.",
+      "evidence": "Wir besuchen sie jeden Monat."
+    }
+  ]
+}

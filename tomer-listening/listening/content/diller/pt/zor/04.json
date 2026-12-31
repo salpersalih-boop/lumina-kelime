@@ -62,11 +62,11 @@
       "prompt": "Kilisenin inşası ne zaman başladı?",
       "options": [
         "1621",
-        "1721",
         "1821",
+        "1721",
         "1921"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Bin yedi yüz yirmi birde.",
       "evidence": "A construção começou em mil setecentos e vinte e um"
     },
@@ -75,11 +75,11 @@
       "prompt": "Kuleler hangi tarzda?",
       "options": [
         "Barok",
-        "Gotik",
         "Neoklasik",
+        "Gotik",
         "Modern"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Alt kısım barok, kuleler neoklasik.",
       "evidence": "as torres são neoclássicas."
     },
@@ -88,11 +88,11 @@
       "prompt": "İçeride fotoğraf çekmek için kural ne?",
       "options": [
         "Yasak",
-        "Flaşsız serbest",
         "Sadece telefonla",
-        "Ücretli"
+        "Ücretli",
+        "Flaşsız serbest"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Flaşsız çekilebilir.",
       "evidence": "podem tirar fotos, mas sem flash"
     },
@@ -100,12 +100,12 @@
       "id": "q4",
       "prompt": "Markette ne kadar serbest zaman var?",
       "options": [
-        "30 dakika",
         "45 dakika",
+        "30 dakika",
         "1 saat",
         "2 saat"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Kırk beş dakika.",
       "evidence": "Lá vocês terão quarenta e cinco minutos livres para comer alguma coisa."
     },
@@ -115,10 +115,10 @@
       "options": [
         "Kilisede",
         "Markette",
-        "Meydandaki çeşmede",
-        "Otobüste"
+        "Otobüste",
+        "Meydandaki çeşmede"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Saat ikide meydandaki çeşmede.",
       "evidence": "Nos encontramos de novo às duas em ponto, na fonte da praça."
     }

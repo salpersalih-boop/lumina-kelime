@@ -1,0 +1,158 @@
+{
+  "id": "pl-zor-05",
+  "level": "PL",
+  "sublevel": "zor",
+  "title": "Rozmowa z latarniczką",
+  "topic": "Röportaj",
+  "instructions": "Genç bir deniz feneri bekçisiyle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Bianka",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Moim gościem jest dziś Bianka Morska. Ma trzydzieści jeden lat i pracuje w latarni morskiej. Bianka, skąd taki pomysł?"
+    },
+    {
+      "speaker": "b",
+      "text": "Przez przypadek! Byłam księgową w Poznaniu. Pojechałam nad morze na weekend, a w latarni wisiała kartka: „Szukamy pracownika”."
+    },
+    {
+      "speaker": "r",
+      "text": "I zadzwoniłaś od razu?"
+    },
+    {
+      "speaker": "b",
+      "text": "Nie, najpierw weszłam na górę. Dwieście jedenaście schodów. Na górze już wiedziałam."
+    },
+    {
+      "speaker": "r",
+      "text": "Co powiedziała rodzina?"
+    },
+    {
+      "speaker": "b",
+      "text": "Mama płakała, a tata zapytał, czy jest tam internet. Jest, ale tylko na dole."
+    },
+    {
+      "speaker": "r",
+      "text": "Światło działa dziś automatycznie. Co więc robisz?"
+    },
+    {
+      "speaker": "b",
+      "text": "Sprawdzam lampę, myję szyby i oprowadzam turystów. Najgorsze są ptaki, bo brudzą okna zaraz po myciu."
+    },
+    {
+      "speaker": "r",
+      "text": "Czy zdarzyło się coś niebezpiecznego?"
+    },
+    {
+      "speaker": "b",
+      "text": "Raz, w grudniu. Był sztorm i zabrakło prądu. Generator też nie działał. Przez trzy godziny świeciłam starą lampą, ręcznie."
+    },
+    {
+      "speaker": "r",
+      "text": "Ktoś to zauważył?"
+    },
+    {
+      "speaker": "b",
+      "text": "Tak. Tydzień później przyszedł rybak z wielką rybą i powiedział tylko: „Dziękuję za światło”."
+    },
+    {
+      "speaker": "r",
+      "text": "Nie czujesz się samotna?"
+    },
+    {
+      "speaker": "b",
+      "text": "W Poznaniu mieszkałam w bloku i nie znałam żadnego sąsiada. Tutaj znam całą wieś."
+    },
+    {
+      "speaker": "r",
+      "text": "Czego nauczyła cię ta praca?"
+    },
+    {
+      "speaker": "b",
+      "text": "Że nie muszę być wszędzie. Wystarczy stać w jednym miejscu i świecić."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bianka eskiden ne iş yapıyordu?",
+      "options": [
+        "Balıkçı",
+        "Muhasebeci",
+        "Rehber",
+        "Elektrikçi"
+      ],
+      "answer": 1,
+      "feedback": "\"Księgowa\" muhasebeci (kadın).",
+      "evidence": "Byłam księgową w Poznaniu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Aramadan önce ne yaptı?",
+      "options": [
+        "Eve döndü",
+        "Fenerin tepesine çıktı",
+        "İnterneti denedi",
+        "Annesine sordu"
+      ],
+      "answer": 1,
+      "feedback": "İki yüz on bir basamak.",
+      "evidence": "Nie, najpierw weszłam na górę."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden en çok kuşlardan şikâyetçi?",
+      "options": [
+        "Turistleri korkutuyorlar",
+        "Camları kirletiyorlar",
+        "Çok ötüyorlar",
+        "Lambayı kırıyorlar"
+      ],
+      "answer": 1,
+      "feedback": "Tam yıkadıktan sonra kirletiyorlar.",
+      "evidence": "bo brudzą okna zaraz po myciu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Fırtınada ne yaptı?",
+      "options": [
+        "Eski lambayla elle ışık verdi",
+        "Kıyıya kaçtı",
+        "Balıkçıyı aradı",
+        "Jeneratörü onardı"
+      ],
+      "answer": 0,
+      "feedback": "Elektrik de jeneratör de çalışmıyormuş.",
+      "evidence": "Przez trzy godziny świeciłam starą lampą, ręcznie."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yalnızlık hakkında ne diyor?",
+      "options": [
+        "Burada bütün köyü tanıyor",
+        "Çok yalnız",
+        "Poznań'ı özlüyor",
+        "Komşusu yok"
+      ],
+      "answer": 0,
+      "feedback": "Poznań'da hiçbir komşusunu tanımıyormuş.",
+      "evidence": "Tutaj znam całą wieś."
+    }
+  ]
+}

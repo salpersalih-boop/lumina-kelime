@@ -1,0 +1,110 @@
+{
+  "id": "pl-zor-01",
+  "level": "PL",
+  "sublevel": "zor",
+  "title": "Komunikat na basenie",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Uwaga! Mały basen będzie zamknięty od czternastej do piętnastej."
+    },
+    {
+      "speaker": "k",
+      "text": "W tym czasie mamy lekcję dla dzieci."
+    },
+    {
+      "speaker": "k",
+      "text": "Duży basen jest otwarty jak zwykle."
+    },
+    {
+      "speaker": "k",
+      "text": "Przypominamy: czepek jest obowiązkowy."
+    },
+    {
+      "speaker": "k",
+      "text": "Można go kupić w kasie za dziesięć złotych. Dziękujemy!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Küçük havuz ne kadar kapalı?",
+      "options": [
+        "15 dakika",
+        "1 saat",
+        "2 saat",
+        "Bütün gün"
+      ],
+      "answer": 1,
+      "feedback": "14.00'ten 15.00'e.",
+      "evidence": "Mały basen będzie zamknięty od czternastej do piętnastej."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden kapalı?",
+      "options": [
+        "Temizlik var",
+        "Çocuklara ders var",
+        "Arıza var",
+        "Yarışma var"
+      ],
+      "answer": 1,
+      "feedback": "\"Lekcja dla dzieci\".",
+      "evidence": "W tym czasie mamy lekcję dla dzieci."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyük havuz hakkında hangisi doğru?",
+      "options": [
+        "O da kapalı",
+        "Her zamanki gibi açık",
+        "Yalnızca çocuklara",
+        "Daha pahalı"
+      ],
+      "answer": 1,
+      "feedback": "\"Jak zwykle\" her zamanki gibi.",
+      "evidence": "Duży basen jest otwarty jak zwykle."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zorunlu?",
+      "options": [
+        "Terlik",
+        "Havlu",
+        "Bone",
+        "Gözlük"
+      ],
+      "answer": 2,
+      "feedback": "\"Czepek\" bone, \"obowiązkowy\" zorunlu.",
+      "evidence": "czepek jest obowiązkowy."
+    },
+    {
+      "id": "q5",
+      "prompt": "Nereden alınabilir?",
+      "options": [
+        "Öğretmenden",
+        "Kasadan",
+        "Otomattan",
+        "Kafeden"
+      ],
+      "answer": 1,
+      "feedback": "On zlotiye kasada.",
+      "evidence": "Można go kupić w kasie za dziesięć złotych."
+    }
+  ]
+}

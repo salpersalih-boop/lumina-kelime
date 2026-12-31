@@ -1,0 +1,98 @@
+{
+  "id": "ar-kolay-01",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "اِسْمِي مَرْيَم",
+  "titleLatin": "İsmî maryam",
+  "topic": "Tanışma",
+  "instructions": "Meryem kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Meryem",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "مَرْحَبًا! اِسْمِي مَرْيَم.",
+      "latin": "Marḥaban! İsmî maryam."
+    },
+    {
+      "speaker": "m",
+      "text": "عُمْرِي ثَلَاثُون سَنَة.",
+      "latin": "ʿUmrî thalâthûn sana."
+    },
+    {
+      "speaker": "m",
+      "text": "أَنَا مِنَ الْمَغْرِب، وَأَسْكُن الْآن فِي الْقَاهِرَة.",
+      "latin": "Anâ mina al-maghrib, wa'askun al-ân fî al-qâhira."
+    },
+    {
+      "speaker": "m",
+      "text": "أَنَا طَبِيبَة، وَأَعْمَل فِي مُسْتَشْفًى كَبِير.",
+      "latin": "Anâ ṭabîba, wa'aʿmal fî mustaşfan kabîr."
+    },
+    {
+      "speaker": "m",
+      "text": "أَتَكَلَّم الْعَرَبِيَّة وَالْفَرَنْسِيَّة.",
+      "latin": "Atakallam al-ʿarabiyya wal-faransiyya."
+    },
+    {
+      "speaker": "m",
+      "text": "أُحِبّ الْقِرَاءَة وَالْقَهْوَة.",
+      "latin": "Uḥibb al-qirâ'a wal-qahwa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Meryem şimdi nerede yaşıyor?",
+      "options": [
+        "Şam'da",
+        "Kahire'de",
+        "Paris'te",
+        "Fas'ta"
+      ],
+      "answer": 1,
+      "feedback": "Faslı ama şimdi Kahire'de (القاهرة) yaşıyor.",
+      "evidence": "وَأَسْكُن الْآن فِي الْقَاهِرَة",
+      "evidenceLatin": "Wa'askun al-ân fî al-qâhira"
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "30",
+        "20",
+        "33",
+        "13"
+      ],
+      "answer": 0,
+      "feedback": "\"Thalâthûn\" otuz.",
+      "evidence": "عُمْرِي ثَلَاثُون سَنَة.",
+      "evidenceLatin": "ʿUmrî thalâthûn sana."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Öğrenci",
+        "Öğretmen",
+        "Hemşire",
+        "Doktor"
+      ],
+      "answer": 3,
+      "feedback": "\"Ṭabîba\" kadın doktor.",
+      "evidence": "أَنَا طَبِيبَة",
+      "evidenceLatin": "Anâ ṭabîba"
+    }
+  ]
+}

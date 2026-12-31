@@ -42,11 +42,11 @@
       "prompt": "Rio’da hava nasıl?",
       "options": [
         "Yağmurlu",
-        "Güneşli",
         "Bulutlu",
+        "Güneşli",
         "Rüzgârlı"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Rio’da güneşli, 31 derece.",
       "evidence": "Hoje no Rio de Janeiro faz sol e a temperatura é de trinta e um graus."
     },
@@ -54,12 +54,12 @@
       "id": "q2",
       "prompt": "Porto Alegre’de ne zaman yağmur yağacak?",
       "options": [
+        "Gece",
         "Sabah",
         "Öğlen",
-        "Gece",
         "Yarın"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Gece yağmur yağacak.",
       "evidence": "Em Porto Alegre o dia é nublado e vai chover à noite."
     },
@@ -68,11 +68,11 @@
       "prompt": "Brasília’da hava nasıl?",
       "options": [
         "Soğuk",
-        "Sıcak ama kuru",
         "Yağmurlu",
-        "Karlı"
+        "Karlı",
+        "Sıcak ama kuru"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Sıcak ama hava çok kuru.",
       "evidence": "Em Brasília faz calor, mas o ar está muito seco."
     }

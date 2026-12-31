@@ -77,12 +77,12 @@
       "id": "q1",
       "prompt": "Konuk şu an hangi odada?",
       "options": [
-        "308",
         "312",
+        "308",
         "408",
         "412"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Üç yüz on iki numaralı odada.",
       "evidence": "Estoy en la habitación trescientos doce"
     },
@@ -91,11 +91,11 @@
       "prompt": "İlk sorun ne?",
       "options": [
         "Wifi yavaş",
-        "Klima çalışmıyor",
         "Oda kirli",
-        "Gürültü var"
+        "Gürültü var",
+        "Klima çalışmıyor"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Klima çalışmıyor ve çok sıcak.",
       "evidence": "el aire acondicionado no funciona y hace muchísimo calor."
     },
@@ -116,12 +116,12 @@
       "id": "q4",
       "prompt": "Otel ek olarak ne sunuyor?",
       "options": [
-        "İndirim",
         "Ücretsiz kahvaltı",
+        "İndirim",
         "Ücretsiz taksi",
         "Masaj"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yarınki kahvaltı otelden.",
       "evidence": "el desayuno de mañana corre por cuenta del hotel."
     },
@@ -130,11 +130,11 @@
       "prompt": "Kahvaltı saat kaça kadar?",
       "options": [
         "Dokuz",
-        "On",
         "On buçuk",
+        "On",
         "On bir"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Yediden on buçuğa kadar.",
       "evidence": "De siete a diez y media, en el restaurante de la planta baja."
     }

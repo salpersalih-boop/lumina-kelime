@@ -54,11 +54,11 @@
       "prompt": "Leo cumartesi sabahı ne yapıyor?",
       "options": [
         "Çalışıyor",
-        "Futbol maçı var",
         "Büyükannesini ziyaret ediyor",
+        "Futbol maçı var",
         "Uyuyor"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Cumartesi sabahı futbol maçı var.",
       "evidence": "De manhã tenho jogo de futebol."
     },
@@ -66,12 +66,12 @@
       "id": "q2",
       "prompt": "Konser nerede ve saat kaçta?",
       "options": [
-        "Stadyumda, beşte",
         "Meydanda, altıda",
+        "Stadyumda, beşte",
         "Parkta, yedide",
         "Okulda, sekizde"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Meydanda, saat altıda ücretsiz konser.",
       "evidence": "Tem um show grátis na praça, às seis."
     },
@@ -81,10 +81,10 @@
       "options": [
         "Leo çalışıyor",
         "Bia seyahatte",
-        "Leo büyükannesini ziyaret edecek",
-        "Yağmur yağacak"
+        "Yağmur yağacak",
+        "Leo büyükannesini ziyaret edecek"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Leo pazar günü büyükannesini ziyaret edecek.",
       "evidence": "no domingo não posso, vou visitar minha avó."
     },
@@ -92,12 +92,12 @@
       "id": "q4",
       "prompt": "Nerede buluşacaklar?",
       "options": [
-        "Meydanın önünde",
         "Leo’nun evinde",
+        "Meydanın önünde",
         "Stadyumda",
         "Kafede"
       ],
-      "answer": 0,
+      "answer": 1,
       "feedback": "Cumartesi beşte meydanın önünde.",
       "evidence": "a gente se encontra no sábado às cinco, na frente da praça."
     }

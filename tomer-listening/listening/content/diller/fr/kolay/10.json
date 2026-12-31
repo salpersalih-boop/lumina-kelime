@@ -1,0 +1,104 @@
+{
+  "id": "fr-kolay-10",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Mon amie Inès",
+  "topic": "İnsanlar",
+  "instructions": "Yakın bir arkadaş anlatılıyor. Görünüşüne ve alışkanlıklarına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Jules",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Ma meilleure amie s’appelle Inès. Nous sommes voisins."
+    },
+    {
+      "speaker": "j",
+      "text": "Elle a vingt-deux ans. Elle est grande et elle a les cheveux courts et noirs."
+    },
+    {
+      "speaker": "j",
+      "text": "Elle porte toujours des lunettes vertes."
+    },
+    {
+      "speaker": "j",
+      "text": "Inès est étudiante en médecine. Elle travaille beaucoup, mais elle est toujours de bonne humeur."
+    },
+    {
+      "speaker": "j",
+      "text": "Le mercredi soir, nous allons ensemble à la piscine. Elle nage très vite et moi, je nage lentement."
+    },
+    {
+      "speaker": "j",
+      "text": "Le vendredi, elle travaille dans un café pour gagner un peu d’argent."
+    },
+    {
+      "speaker": "j",
+      "text": "Elle adore les animaux. Elle a une tortue qui s’appelle Turbo. C’est drôle, parce qu’une tortue n’est pas rapide !"
+    },
+    {
+      "speaker": "j",
+      "text": "Inès n’aime pas cuisiner. Alors, le dimanche, je prépare le dîner et elle fait la vaisselle."
+    },
+    {
+      "speaker": "j",
+      "text": "L’été prochain, elle va partir au Sénégal pour aider dans un hôpital."
+    },
+    {
+      "speaker": "j",
+      "text": "Je suis très fier d’elle, mais elle va me manquer."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Inès ne okuyor?",
+      "options": [
+        "Tıp",
+        "Veterinerlik",
+        "Müzik",
+        "Hukuk"
+      ],
+      "answer": 0,
+      "feedback": "\"Étudiante en médecine\" tıp öğrencisi. Hayvanları yalnızca seviyor.",
+      "evidence": "Inès est étudiante en médecine."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çarşamba akşamları ne yapıyorlar?",
+      "options": [
+        "Yüzüyorlar",
+        "Yemek yapıyorlar",
+        "Kafede çalışıyorlar",
+        "Sinemaya gidiyorlar"
+      ],
+      "answer": 0,
+      "feedback": "Çarşamba havuz, cuma kafe, pazar yemek.",
+      "evidence": "Le mercredi soir, nous allons ensemble à la piscine."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pazar günü yemeği kim yapıyor?",
+      "options": [
+        "Inès",
+        "Birlikte",
+        "Jules",
+        "Annesi"
+      ],
+      "answer": 2,
+      "feedback": "Yemeği Jules yapıyor, Inès bulaşık yıkıyor.",
+      "evidence": "je prépare le dîner et elle fait la vaisselle."
+    }
+  ]
+}

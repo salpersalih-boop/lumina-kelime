@@ -1,0 +1,96 @@
+{
+  "id": "fr-kolay-07",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Où est la gare ?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Kadın",
+      "voice": "female"
+    },
+    "h": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Pardon, monsieur, où est la gare ?"
+    },
+    {
+      "speaker": "h",
+      "text": "C’est facile. Allez tout droit jusqu’à l’église."
+    },
+    {
+      "speaker": "f",
+      "text": "D’accord, et après ?"
+    },
+    {
+      "speaker": "h",
+      "text": "Après, tournez à droite. La gare est en face du parc."
+    },
+    {
+      "speaker": "f",
+      "text": "C’est loin ?"
+    },
+    {
+      "speaker": "h",
+      "text": "Non, dix minutes à pied."
+    },
+    {
+      "speaker": "f",
+      "text": "Merci beaucoup !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın nereye gitmek istiyor?",
+      "options": [
+        "Metroya",
+        "Parka",
+        "Kiliseye",
+        "Gara"
+      ],
+      "answer": 3,
+      "feedback": "\"La gare\" tren garı. Kilise ve park yol üzerindeki işaretler.",
+      "evidence": "où est la gare ?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiliseden sonra ne yapacak?",
+      "options": [
+        "Sola dönecek",
+        "Düz gidecek",
+        "Sağa dönecek",
+        "Otobüse binecek"
+      ],
+      "answer": 2,
+      "feedback": "\"À droite\" sağa; \"tout droit\" ise dümdüz demek, karıştırma.",
+      "evidence": "Après, tournez à droite."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yürüyerek ne kadar sürüyor?",
+      "options": [
+        "10 dakika",
+        "6 dakika",
+        "12 dakika",
+        "2 dakika"
+      ],
+      "answer": 0,
+      "feedback": "\"Dix minutes à pied\": yürüyerek on dakika.",
+      "evidence": "Non, dix minutes à pied."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "zh-kolay-02",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "我的房间",
+  "titleLatin": "Wǒ de fáng jiān",
+  "topic": "Ev",
+  "instructions": "Bir oda anlatılıyor. Eşyalara ve renklere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "w": {
+      "name": "Wang Ming",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "w",
+      "text": "这是我的房间，不大，但是很干净。",
+      "latin": "Zhè shì wǒ de fáng jiān, bù dà, dàn shì hěn gān jìng."
+    },
+    {
+      "speaker": "w",
+      "text": "房间里有一张床、一张桌子和两把椅子。",
+      "latin": "Fáng jiān lǐ yǒu yī zhāng chuáng, yī zhāng zhuō zi hé liǎng bǎ yǐ zi."
+    },
+    {
+      "speaker": "w",
+      "text": "桌子是白色的，椅子是红色的。",
+      "latin": "Zhuō zi shì bái sè de, yǐ zi shì hóng sè de."
+    },
+    {
+      "speaker": "w",
+      "text": "桌子上有很多书和一台电脑。",
+      "latin": "Zhuō zi shang yǒu hěn duō shū hé yī tái diàn nǎo."
+    },
+    {
+      "speaker": "w",
+      "text": "我没有电视，因为我不喜欢看电视。",
+      "latin": "Wǒ méi yǒu diàn shì, yīn wèi wǒ bù xǐ huan kàn diàn shì."
+    },
+    {
+      "speaker": "w",
+      "text": "窗户外面有一棵大树。",
+      "latin": "Chuāng hu wài mian yǒu yī kē dà shù."
+    },
+    {
+      "speaker": "w",
+      "text": "早上我常常听见小鸟唱歌。",
+      "latin": "Zǎo shang wǒ cháng cháng tīng jiàn xiǎo niǎo chàng gē."
+    },
+    {
+      "speaker": "w",
+      "text": "我的猫喜欢睡在我的床上。",
+      "latin": "Wǒ de māo xǐ huan shuì zài wǒ de chuáng shàng."
+    },
+    {
+      "speaker": "w",
+      "text": "我很喜欢我的房间。",
+      "latin": "Wǒ hěn xǐ huan wǒ de fáng jiān."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sandalyeler ne renk?",
+      "options": [
+        "Beyaz",
+        "Siyah",
+        "Kırmızı",
+        "Mavi"
+      ],
+      "answer": 2,
+      "feedback": "Masa beyaz (白色), sandalyeler kırmızı (红色).",
+      "evidence": "桌子是白色的，椅子是红色的。",
+      "evidenceLatin": "Zhuō zi shì bái sè de, yǐ zi shì hóng sè de."
+    },
+    {
+      "id": "q2",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Bilgisayar",
+        "Televizyon",
+        "Yatak",
+        "Kitap"
+      ],
+      "answer": 1,
+      "feedback": "\"我没有电视\": televizyonum yok.",
+      "evidence": "我没有电视，因为我不喜欢看电视。",
+      "evidenceLatin": "Wǒ méi yǒu diàn shì, yīn wèi wǒ bù xǐ huan kàn diàn shì."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kedi nerede uyuyor?",
+      "options": [
+        "Yatakta",
+        "Ağaçta",
+        "Masada",
+        "Sandalyede"
+      ],
+      "answer": 0,
+      "feedback": "\"睡在我的床上\": yatağımda uyuyor.",
+      "evidence": "我的猫喜欢睡在我的床上。",
+      "evidenceLatin": "Wǒ de māo xǐ huan shuì zài wǒ de chuáng shàng."
+    }
+  ]
+}

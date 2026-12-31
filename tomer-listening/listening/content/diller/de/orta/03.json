@@ -1,0 +1,109 @@
+{
+  "id": "de-orta-03",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Kino oder Schwimmbad?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş hafta sonu planı yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Marie",
+      "voice": "female"
+    },
+    "o": {
+      "name": "Oliver",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Gehen wir morgen ins Schwimmbad?"
+    },
+    {
+      "speaker": "o",
+      "text": "Lieber nicht, ich bin erkältet."
+    },
+    {
+      "speaker": "m",
+      "text": "Dann ins Kino?"
+    },
+    {
+      "speaker": "o",
+      "text": "Gern! Aber erst nach sechs."
+    },
+    {
+      "speaker": "m",
+      "text": "Der Film beginnt um sieben."
+    },
+    {
+      "speaker": "o",
+      "text": "Super. Holst du mich ab?"
+    },
+    {
+      "speaker": "m",
+      "text": "Nein, mein Auto ist kaputt. Wir treffen uns dort."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Oliver neden yüzmeye gitmiyor?",
+      "options": [
+        "Çalışıyor",
+        "Yüzme bilmiyor",
+        "Parası yok",
+        "Üşütmüş"
+      ],
+      "answer": 3,
+      "feedback": "\"Ich bin erkältet\": üşüttüm.",
+      "evidence": "Lieber nicht, ich bin erkältet."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nereye gidecekler?",
+      "options": [
+        "Tiyatroya",
+        "Havuza",
+        "Sinemaya",
+        "Kafeye"
+      ],
+      "answer": 2,
+      "feedback": "Havuz olmuyor, sinemada anlaşıyorlar.",
+      "evidence": "Dann ins Kino?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Film saat kaçta başlıyor?",
+      "options": [
+        "17.00",
+        "19.00",
+        "18.00",
+        "20.00"
+      ],
+      "answer": 1,
+      "feedback": "Altıdan sonra müsait; film yedide.",
+      "evidence": "Der Film beginnt um sieben."
+    },
+    {
+      "id": "q4",
+      "prompt": "Nasıl buluşacaklar?",
+      "options": [
+        "Sinemada",
+        "Oliver'in evinde",
+        "Marie onu alacak",
+        "Durakta"
+      ],
+      "answer": 0,
+      "feedback": "Marie'nin arabası bozuk, orada buluşuyorlar.",
+      "evidence": "Wir treffen uns dort."
+    }
+  ]
+}

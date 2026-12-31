@@ -69,12 +69,12 @@
       "id": "q1",
       "prompt": "Marcos siparişi ne zaman verdi?",
       "options": [
-        "Dün",
         "İki hafta önce",
+        "Dün",
         "Bir ay önce",
         "Salı günü"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "İki hafta önce sipariş vermiş.",
       "evidence": "Hice un pedido hace dos semanas y todavía no ha llegado."
     },
@@ -109,11 +109,11 @@
       "prompt": "Marcos ne alıyor?",
       "options": [
         "Para iadesi",
-        "5 euroluk kupon",
         "Yeni ürün",
-        "Hiçbir şey"
+        "Hiçbir şey",
+        "5 euroluk kupon"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Rahatsızlık için beş euroluk kupon.",
       "evidence": "le mando un cupón de cinco euros por las molestias."
     }

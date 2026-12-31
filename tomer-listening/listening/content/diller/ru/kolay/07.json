@@ -1,0 +1,112 @@
+{
+  "id": "ru-kolay-07",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Где метро?",
+  "titleLatin": "Gde metro?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "j": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Извините, где метро?",
+      "latin": "İzvinite, gde metro?"
+    },
+    {
+      "speaker": "j",
+      "text": "Идите прямо, потом налево.",
+      "latin": "İdite pryamo, potom nalevo."
+    },
+    {
+      "speaker": "m",
+      "text": "Это далеко?",
+      "latin": "Eto daleko?"
+    },
+    {
+      "speaker": "j",
+      "text": "Нет, пять минут пешком.",
+      "latin": "Net, pyat minut peşkom."
+    },
+    {
+      "speaker": "m",
+      "text": "А что там рядом?",
+      "latin": "A şto tam ryadom?"
+    },
+    {
+      "speaker": "j",
+      "text": "Рядом большой магазин и аптека.",
+      "latin": "Ryadom bolşoy magazin i apteka."
+    },
+    {
+      "speaker": "m",
+      "text": "Понятно. Спасибо большое!",
+      "latin": "Ponyatno. Spasibo bolşoye!"
+    },
+    {
+      "speaker": "j",
+      "text": "Пожалуйста!",
+      "latin": "Pojaluysta!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Turist nereyi arıyor?",
+      "options": [
+        "Eczaneyi",
+        "Müzeyi",
+        "Mağazayı",
+        "Metroyu"
+      ],
+      "answer": 3,
+      "feedback": "Eczane ve mağaza metronun yanında.",
+      "evidence": "Извините, где метро?",
+      "evidenceLatin": "İzvinite, gde metro?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi yöne dönecek?",
+      "options": [
+        "Sağa",
+        "Dönmeyecek",
+        "Geri",
+        "Sola"
+      ],
+      "answer": 3,
+      "feedback": "\"Налево\" sola, \"направо\" sağa.",
+      "evidence": "Идите прямо, потом налево.",
+      "evidenceLatin": "İdite pryamo, potom nalevo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yürüyerek kaç dakika?",
+      "options": [
+        "10",
+        "2",
+        "5",
+        "15"
+      ],
+      "answer": 2,
+      "feedback": "\"Пять минут пешком\": yürüyerek beş dakika.",
+      "evidence": "Нет, пять минут пешком.",
+      "evidenceLatin": "Net, pyat minut peşkom."
+    }
+  ]
+}

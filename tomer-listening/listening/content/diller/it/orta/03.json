@@ -1,0 +1,109 @@
+{
+  "id": "it-orta-03",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Pizza o gelato?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş akşamı planlıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "g": {
+      "name": "Giorgio",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Marta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Marta, stasera andiamo a mangiare una pizza?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ho già cenato. Prendiamo un gelato?"
+    },
+    {
+      "speaker": "g",
+      "text": "Buona idea! In piazza?"
+    },
+    {
+      "speaker": "m",
+      "text": "No, c'è troppa gente. Meglio al porto."
+    },
+    {
+      "speaker": "g",
+      "text": "Ci vediamo alle nove?"
+    },
+    {
+      "speaker": "m",
+      "text": "Alle nove e un quarto."
+    },
+    {
+      "speaker": "g",
+      "text": "D'accordo, offro io!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Marta neden pizza istemiyor?",
+      "options": [
+        "Pizza sevmiyor",
+        "Diyette",
+        "Yemek yemiş",
+        "Parası yok"
+      ],
+      "answer": 2,
+      "feedback": "\"Ho già cenato\": akşam yemeğini yedim bile.",
+      "evidence": "Ho già cenato."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Meydanda",
+        "Pizzacıda",
+        "Marta'nın evinde",
+        "Limanda"
+      ],
+      "answer": 3,
+      "feedback": "Meydan çok kalabalık, liman daha iyi.",
+      "evidence": "Meglio al porto."
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat kaçta buluşacaklar?",
+      "options": [
+        "21.30",
+        "21.00",
+        "21.15",
+        "20.45"
+      ],
+      "answer": 2,
+      "feedback": "\"Le nove e un quarto\": dokuzu çeyrek geçe.",
+      "evidence": "Alle nove e un quarto."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hesabı kim ödeyecek?",
+      "options": [
+        "Giorgio",
+        "Marta",
+        "Yarı yarıya",
+        "Belli değil"
+      ],
+      "answer": 0,
+      "feedback": "\"Offro io\": ben ısmarlıyorum.",
+      "evidence": "D'accordo, offro io!"
+    }
+  ]
+}

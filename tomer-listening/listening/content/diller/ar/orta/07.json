@@ -1,0 +1,156 @@
+{
+  "id": "ar-orta-07",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "حَاسُوب لَا يَعْمَل",
+  "titleLatin": "Ḥâsûb lâ yaʿmal",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Bozulan bir bilgisayar. Sorun ve çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "z": {
+      "name": "Müşteri",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "z",
+      "text": "مَرْحَبًا، اِشْتَرَيْتُ هٰذَا الْحَاسُوب مِنْ هُنَا قَبْلَ شَهْر، وَالْآن لَا يَعْمَل.",
+      "latin": "Marḥaban, iştaraytu hâdhâ al-ḥâsûb min hunâ qabla şahr, wal-ân lâ yaʿmal."
+    },
+    {
+      "speaker": "m",
+      "text": "مَا الْمُشْكِلَة بِالضَّبْط؟",
+      "latin": "Mâ al-muşkila biḍ-ḍabṭ?"
+    },
+    {
+      "speaker": "z",
+      "text": "الشَّاشَة سَوْدَاء، وَأَسْمَع صَوْتًا غَرِيبًا.",
+      "latin": "Aş-şâşa sawdâ', wa'asmaʿ ṣawtan gharîban."
+    },
+    {
+      "speaker": "m",
+      "text": "هَلْ سَقَطَ عَلَى الْأَرْض؟",
+      "latin": "Hal saqaṭa ʿalâ al-arḍ?"
+    },
+    {
+      "speaker": "z",
+      "text": "لَا، أَبَدًا. كَانَ عَلَى الْمَكْتَب.",
+      "latin": "Lâ, abadan. Kâna ʿalâ al-maktab."
+    },
+    {
+      "speaker": "m",
+      "text": "هَلِ الْفَاتُورَة مَعَكَ؟",
+      "latin": "Hali al-fâtûra maʿaka?"
+    },
+    {
+      "speaker": "z",
+      "text": "نَعَمْ، هٰذِهِ هِيَ.",
+      "latin": "Naʿam, hâdhihi hiya."
+    },
+    {
+      "speaker": "m",
+      "text": "جَيِّد، الضَّمَان سَنَتَانِ. سَنُصْلِحُهُ مَجَّانًا.",
+      "latin": "Cayyid, aḍ-ḍamân sanatâni. Sanuṣliḥuhu maccânan."
+    },
+    {
+      "speaker": "z",
+      "text": "كَمْ يَوْمًا تَحْتَاجُون؟ أَنَا طَالِب، وَأَحْتَاج إِلَيْهِ لِلدِّرَاسَة.",
+      "latin": "Kam yawman taḥtâcûn? Anâ ṭâlib, wa'aḥtâc ilayhi lid-dirâsa."
+    },
+    {
+      "speaker": "m",
+      "text": "عَشَرَةُ أَيَّام تَقْرِيبًا.",
+      "latin": "ʿAşaratu ayyâm taqrîban."
+    },
+    {
+      "speaker": "z",
+      "text": "عَشَرَةُ أَيَّام؟ هٰذَا كَثِير! عِنْدِي اِمْتِحَانَات.",
+      "latin": "ʿAşaratu ayyâm? Hâdhâ kathîr! ʿİndî imtiḥânât."
+    },
+    {
+      "speaker": "m",
+      "text": "أَفْهَم. يُمْكِن أَنْ نُعْطِيَكَ حَاسُوبًا آخَر حَتَّى ذٰلِكَ الْيَوْم.",
+      "latin": "Afham. Yumkin an nuʿṭiyaka ḥâsûban âkhar ḥattâ dhâlika al-yawm."
+    },
+    {
+      "speaker": "z",
+      "text": "حَقًّا؟ شُكْرًا! وَمَاذَا عَنْ صُوَرِي وَمِلَفَّاتِي؟",
+      "latin": "Ḥaqqan? Şukran! Wamâdhâ ʿan ṣuwarî wamilaffâtî?"
+    },
+    {
+      "speaker": "m",
+      "text": "لَا تَقْلَقْ، سَنَحْفَظُهَا كُلَّهَا.",
+      "latin": "Lâ taqlaq, sanaḥfaẓuhâ kullahâ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bilgisayarın sorunu ne?",
+      "options": [
+        "Şarj olmuyor",
+        "Çok yavaş",
+        "Ekran siyah, garip bir ses var",
+        "Yere düşmüş"
+      ],
+      "answer": 2,
+      "feedback": "\"Şâşa sawdâ'\" siyah ekran.",
+      "evidence": "الشَّاشَة سَوْدَاء، وَأَسْمَع صَوْتًا غَرِيبًا.",
+      "evidenceLatin": "Aş-şâşa sawdâ', wa'asmaʿ ṣawtan gharîban."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tamir neden ücretsiz?",
+      "options": [
+        "Sorun küçük",
+        "Müşteri öğrenci",
+        "Mağaza hatalı",
+        "Garantisi var"
+      ],
+      "answer": 3,
+      "feedback": "\"Ḍamân\" garanti, iki yıl.",
+      "evidence": "جَيِّد، الضَّمَان سَنَتَانِ. سَنُصْلِحُهُ مَجَّانًا.",
+      "evidenceLatin": "Cayyid, aḍ-ḍamân sanatâni. Sanuṣliḥuhu maccânan."
+    },
+    {
+      "id": "q3",
+      "prompt": "Tamir ne kadar sürecek?",
+      "options": [
+        "2 gün",
+        "1 ay",
+        "20 gün",
+        "Yaklaşık 10 gün"
+      ],
+      "answer": 3,
+      "feedback": "\"ʿAşarat ayyâm\" on gün.",
+      "evidence": "عَشَرَةُ أَيَّام تَقْرِيبًا.",
+      "evidenceLatin": "ʿAşaratu ayyâm taqrîban."
+    },
+    {
+      "id": "q4",
+      "prompt": "O sürede müşteri ne kullanacak?",
+      "options": [
+        "Telefonunu",
+        "Hiçbir şey",
+        "Mağazanın verdiği bilgisayarı",
+        "Arkadaşınınkini"
+      ],
+      "answer": 2,
+      "feedback": "Mağaza geçici olarak başka bir bilgisayar veriyor.",
+      "evidence": "يُمْكِن أَنْ نُعْطِيَكَ حَاسُوبًا آخَر حَتَّى ذٰلِكَ الْيَوْم.",
+      "evidenceLatin": "Yumkin an nuʿṭiyaka ḥâsûban âkhar ḥattâ dhâlika al-yawm."
+    }
+  ]
+}

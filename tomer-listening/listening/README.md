@@ -333,7 +333,7 @@ Her soruda Türkçe açıklama ve metindeki kanıt cümlesi bulunur. Kontrol son
 
 TÖMER seviyelerinden bağımsız ikinci katalog: dil kartları → Kolay / Orta / Zor → metinler. Metinler hedef dilde, sorular ve şıklar Türkçe (`questionLang: "tr"`); kanıt cümlesi hedef dilde. Manifest'teki her dil `id` (iki harf), `label`, `flag`, `lang` (sesin dili; her setin `audio.lang` değeri bununla eşleşmeli) taşır. İçeriği olmayan diller "Yakında" olarak görünür.
 
-Şu an İspanyolca ve Portekizce'de 10'ar Kolay (3 soru), Orta (4 soru, diyalog) ve Zor (5 soru, 3 dinleme hakkı) metin var; her zorlukta kısa, orta ve uzun metin karışık.
+Şu an İspanyolca, Portekizce, İngilizce, Fransızca, Almanca, İtalyanca, Rusça, Arapça ve Çincede 10'ar Kolay (3 soru), Orta (4 soru, diyalog) ve Zor (5 soru, 3 dinleme hakkı) metin var; Hintçe, Felemenkçe, Lehçe, Yunanca, Japonca ve Korecede her zorlukta 5'er metin var; her zorlukta kısa, orta ve uzun metin karışık.
 
 ### İspanyolca (es-ES)
 
@@ -405,6 +405,257 @@ TÖMER seviyelerinden bağımsız ikinci katalog: dil kartları → Kolay / Orta
 | Zor | 9 | Kısa | 50 | Aviso: fechamento da biblioteca |
 | Zor | 10 | Uzun | 190 | Entrevista: uma chef jovem |
 
+### İngilizce (en-US)
+
+| Zorluk | # | Uzunluk | Kelime | Başlık |
+|---|---|---|---|---|
+| Kolay | 1 | Kısa | 45 | Hi, I'm Olivia |
+| Kolay | 2 | Orta | 78 | My little flat |
+| Kolay | 3 | Orta | 68 | Tom's morning |
+| Kolay | 4 | Kısa | 31 | At the juice stand |
+| Kolay | 5 | Orta | 72 | A photo of my family |
+| Kolay | 6 | Kısa | 35 | Sunny and windy |
+| Kolay | 7 | Kısa | 40 | Where is the bookshop? |
+| Kolay | 8 | Orta | 97 | A week by the lake |
+| Kolay | 9 | Kısa | 34 | A note for Jack |
+| Kolay | 10 | Uzun | 134 | My funny neighbour |
+| Orta | 1 | Orta | 94 | A table by the window |
+| Orta | 2 | Orta | 94 | These boots are too tight |
+| Orta | 3 | Kısa | 36 | Saturday or Sunday? |
+| Orta | 4 | Orta | 98 | A sore back |
+| Orta | 5 | Uzun | 143 | Viewing a flat |
+| Orta | 6 | Orta | 78 | The next train to Bristol |
+| Orta | 7 | Uzun | 119 | The wrong lamp |
+| Orta | 8 | Uzun | 152 | A chat about a part-time job |
+| Orta | 9 | Orta | 100 | The way to the castle |
+| Orta | 10 | Orta | 102 | Planning Nina's farewell |
+| Zor | 1 | Uzun | 124 | Flight to Oslo |
+| Zor | 2 | Orta | 107 | City news at eight |
+| Zor | 3 | Uzun | 127 | Voicemail: a new plan for Friday |
+| Zor | 4 | Uzun | 165 | Harbour walking tour |
+| Zor | 5 | Uzun | 203 | Podcast: a month without social media |
+| Zor | 6 | Uzun | 168 | Complaint about a repair |
+| Zor | 7 | Uzun | 143 | Before the exam begins |
+| Zor | 8 | Uzun | 166 | A call from the garage |
+| Zor | 9 | Kısa | 45 | Notice: the pool is closed |
+| Zor | 10 | Uzun | 244 | Interview: a young beekeeper |
+
+### Fransızca (fr-FR)
+
+| Zorluk | # | Uzunluk | Kelime | Başlık |
+|---|---|---|---|---|
+| Kolay | 1 | Kısa | 35 | Je m’appelle Camille |
+| Kolay | 2 | Orta | 74 | Mon studio à Lyon |
+| Kolay | 3 | Orta | 74 | La journée de Hugo |
+| Kolay | 4 | Kısa | 33 | À la boulangerie |
+| Kolay | 5 | Orta | 71 | Ma grande famille |
+| Kolay | 6 | Kısa | 41 | La météo du jour |
+| Kolay | 7 | Kısa | 36 | Où est la gare ? |
+| Kolay | 8 | Orta | 84 | Vacances en Bretagne |
+| Kolay | 9 | Kısa | 35 | Un message pour Léa |
+| Kolay | 10 | Uzun | 132 | Mon amie Inès |
+| Orta | 1 | Orta | 85 | Une table pour quatre |
+| Orta | 2 | Orta | 102 | Le manteau bleu |
+| Orta | 3 | Kısa | 36 | Un ciné ce soir ? |
+| Orta | 4 | Orta | 98 | Chez le dentiste |
+| Orta | 5 | Uzun | 154 | La colocation |
+| Orta | 6 | Orta | 91 | Au guichet de la gare |
+| Orta | 7 | Uzun | 123 | Un colis perdu |
+| Orta | 8 | Uzun | 159 | Un entretien à la ferme |
+| Orta | 9 | Orta | 96 | Pour aller au marché |
+| Orta | 10 | Uzun | 117 | Un cadeau pour Papi |
+| Zor | 1 | Orta | 104 | Annonce à la gare |
+| Zor | 2 | Uzun | 126 | Les infos de midi |
+| Zor | 3 | Uzun | 125 | Message vocal : la réunion |
+| Zor | 4 | Uzun | 157 | Visite guidée du vieux moulin |
+| Zor | 5 | Uzun | 208 | Podcast : vivre sans voiture |
+| Zor | 6 | Uzun | 165 | Une réclamation au camping |
+| Zor | 7 | Uzun | 136 | Consignes avant l’examen |
+| Zor | 8 | Uzun | 170 | L’appel du plombier |
+| Zor | 9 | Kısa | 37 | Avis : travaux au parking |
+| Zor | 10 | Uzun | 254 | Entretien avec une jeune boulangère |
+
+### Almanca (de-DE)
+
+| Zorluk | # | Uzunluk | Kelime | Başlık |
+|---|---|---|---|---|
+| Kolay | 1 | Kısa | 40 | Ich heiße Jonas |
+| Kolay | 2 | Orta | 66 | Mein WG-Zimmer |
+| Kolay | 3 | Orta | 63 | Lenas Montag |
+| Kolay | 4 | Kısa | 31 | Am Kiosk |
+| Kolay | 5 | Orta | 73 | Meine Familie in Köln |
+| Kolay | 6 | Kısa | 35 | Das Wetter heute |
+| Kolay | 7 | Kısa | 33 | Wo ist die Post? |
+| Kolay | 8 | Orta | 72 | Eine Woche in den Bergen |
+| Kolay | 9 | Kısa | 30 | Eine Nachricht an Felix |
+| Kolay | 10 | Uzun | 131 | Mein Kollege Herr Schulz |
+| Orta | 1 | Orta | 82 | Ein Tisch für Sonntag |
+| Orta | 2 | Orta | 103 | Das karierte Hemd |
+| Orta | 3 | Kısa | 37 | Kino oder Schwimmbad? |
+| Orta | 4 | Orta | 88 | In der Apotheke |
+| Orta | 5 | Uzun | 148 | Die Wohnung im Altbau |
+| Orta | 6 | Orta | 91 | Der Zug nach Hamburg |
+| Orta | 7 | Uzun | 113 | Die kaputte Kaffeemaschine |
+| Orta | 8 | Uzun | 148 | Ein Gespräch im Kindergarten |
+| Orta | 9 | Orta | 92 | Wie komme ich zum Zoo? |
+| Orta | 10 | Orta | 93 | Das Grillfest |
+| Zor | 1 | Orta | 91 | Durchsage am Bahnsteig |
+| Zor | 2 | Orta | 107 | Nachrichten am Morgen |
+| Zor | 3 | Uzun | 116 | Sprachnachricht: der Umzug |
+| Zor | 4 | Uzun | 143 | Führung durch die Schokoladenfabrik |
+| Zor | 5 | Uzun | 195 | Podcast: um fünf Uhr aufstehen |
+| Zor | 6 | Uzun | 152 | Beschwerde im Fitnessstudio |
+| Zor | 7 | Uzun | 134 | Vor der Fahrprüfung |
+| Zor | 8 | Uzun | 141 | Anruf aus der Fahrradwerkstatt |
+| Zor | 9 | Kısa | 39 | Hinweis: die Bücherei schließt früher |
+| Zor | 10 | Uzun | 217 | Interview mit einer Lokführerin |
+
+### İtalyanca (it-IT)
+
+| Zorluk | # | Uzunluk | Kelime | Başlık |
+|---|---|---|---|---|
+| Kolay | 1 | Kısa | 34 | Mi chiamo Giulia |
+| Kolay | 2 | Orta | 63 | La mia casa al mare |
+| Kolay | 3 | Orta | 60 | La giornata di Marco |
+| Kolay | 4 | Kısa | 42 | Al bar |
+| Kolay | 5 | Orta | 67 | La mia famiglia italiana |
+| Kolay | 6 | Kısa | 35 | Che tempo fa? |
+| Kolay | 7 | Kısa | 36 | Dov'è il supermercato? |
+| Kolay | 8 | Orta | 73 | Una settimana in Sardegna |
+| Kolay | 9 | Kısa | 27 | Un messaggio per Luca |
+| Kolay | 10 | Uzun | 123 | La mia vicina Rosa |
+| Orta | 1 | Orta | 86 | Un tavolo in giardino |
+| Orta | 2 | Orta | 83 | Una borsa da cambiare |
+| Orta | 3 | Kısa | 36 | Pizza o gelato? |
+| Orta | 4 | Orta | 98 | Dal medico |
+| Orta | 5 | Uzun | 150 | L'appartamento in centro |
+| Orta | 6 | Orta | 86 | Il treno per Firenze |
+| Orta | 7 | Orta | 108 | La pizza sbagliata |
+| Orta | 8 | Uzun | 131 | Un colloquio in gelateria |
+| Orta | 9 | Orta | 91 | Come arrivo allo stadio? |
+| Orta | 10 | Orta | 99 | La festa di laurea |
+| Zor | 1 | Orta | 99 | Annuncio al porto |
+| Zor | 2 | Uzun | 118 | Notizie della sera |
+| Zor | 3 | Uzun | 133 | Messaggio vocale: la gita |
+| Zor | 4 | Uzun | 149 | Visita guidata alla torre |
+| Zor | 5 | Uzun | 186 | Podcast: imparare a cucinare a trent'anni |
+| Zor | 6 | Uzun | 159 | Reclamo in lavanderia |
+| Zor | 7 | Uzun | 137 | Istruzioni per la gara |
+| Zor | 8 | Uzun | 133 | Telefonata dal veterinario |
+| Zor | 9 | Kısa | 43 | Avviso: ascensore guasto |
+| Zor | 10 | Uzun | 211 | Intervista a un giovane liutaio |
+
+Yaygın dillerde 30 (10/10/10), az bilinen dillerde 15 (5/5/5) metin hedeflenir. Doğru şıkların yeri A–D arasında eşit dağıtılır.
+
 ## Tarayıcı desteği
 
 Güncel Chrome, Edge, Safari ve Firefox. TTS sesleri işletim sistemine bağlıdır. Ses bulunamazsa oynatıcı anlaşılır bir hata mesajı gösterir; bu durumda setlere `audio.src` ile kayıt eklenebilir.
+
+### Okunuş (Rusça, Arapça, Çince, Hintçe, Yunanca, Japonca, Korece)
+
+Set JSON'unda isteğe bağlı `titleLatin`, `script[].latin` ve `questions[].evidenceLatin` alanları Latin harfleriyle okunuşu taşır; metnin, başlığın ve kanıt cümlesinin altında gösterilir. Rusça Türkçe harflerle yaklaşık yazılır, Çince pinyindir, Arapça harekeli metinden üretilir (kelime sonu harekeleri durak okunuşuna göre çoğunlukla yazılmaz).
+
+### Rusça (ru-RU)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Меня зовут Анна | Столик на пятницу | Объявление в аэропорту |
+| 2 | Моя комната | Тёплая куртка | Вечерние новости |
+| 3 | День Игоря | Каток или кино? | Голосовое сообщение: поездка на дачу |
+| 4 | В кафе | У врача | Экскурсия по старой фабрике |
+| 5 | Моя семья | Новая квартира | Подкаст: год без такси |
+| 6 | Погода сегодня | Билет до Петербурга | Жалоба в гостинице |
+| 7 | Где метро? | Сломанный телефон | Перед экзаменом |
+| 8 | Неделя на море | Работа в зоопарке | Звонок из ателье |
+| 9 | Сообщение для Саши | Как доехать до музея? | Объявление: лифт не работает |
+| 10 | Мой сосед дядя Коля | Сюрприз для бабушки | Интервью с молодой лётчицей |
+
+### Arapça (ar-SA)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | اِسْمِي مَرْيَم | حَجْز طَاوِلَة | إِعْلَان فِي الْمَطَار |
+| 2 | غُرْفَتِي | فِي سُوق الْمَلَابِس | نَشْرَةُ الْأَخْبَار |
+| 3 | يَوْم فِي حَيَاةِ خَالِد | مَاذَا نَفْعَل الْيَوْم؟ | رِسَالَة صَوْتِيَّة: تَغْيِير الْمَوْعِد |
+| 4 | فِي الْمَقْهَى | عِنْدَ الطَّبِيب | جَوْلَة فِي مَصْنَع الصَّابُون |
+| 5 | عَائِلَتِي | شَقَّة لِلْإِيجَار | بُودْكَاسْت: شَهْر بِدُون هَاتِف فِي اللَّيْل |
+| 6 | الطَّقْس الْيَوْم | تَذْكِرَة إِلَى أَسْوَان | شَكْوَى فِي الْفُنْدُق |
+| 7 | أَيْنَ الْمَتْحَف؟ | حَاسُوب لَا يَعْمَل | قَبْلَ الِامْتِحَان |
+| 8 | رِحْلَة إِلَى الْبَحْر | مُقَابَلَةُ عَمَل فِي مَخْبَز | مُكَالَمَة مِنَ الْمُصَوِّر |
+| 9 | رِسَالَة إِلَى عُمَر | الطَّرِيق إِلَى الْقَلْعَة | إِعْلَان فِي الْبِنَايَة |
+| 10 | جَارِي الْعَمّ حَسَن | مُفَاجَأَة لِأَبِي | مُقَابَلَة مَعَ حَكَوَاتِيَّة شَابَّة |
+
+### Çince (zh-CN)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | 你好，我叫李娜 | 订一张桌子 | 机场广播 |
+| 2 | 我的房间 | 买一件毛衣 | 晚间新闻 |
+| 3 | 小张的一天 | 周末做什么？ | 语音留言：换时间 |
+| 4 | 在茶馆 | 看医生 | 参观茶园 |
+| 5 | 我的家人 | 租房子 | 播客：一个月不买东西 |
+| 6 | 今天的天气 | 买火车票 | 宾馆里的问题 |
+| 7 | 请问，地铁站在哪儿？ | 送错了的菜 | 考试以前 |
+| 8 | 去海边旅行 | 书店的工作 | 修手表的电话 |
+| 9 | 给小明的留言 | 去长城怎么走？ | 通知：图书馆 |
+| 10 | 我的邻居王奶奶 | 给老师的惊喜 | 采访一位年轻的面馆老板 |
+
+### Hintçe (hi-IN)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | नमस्ते, मैं प्रिया हूँ | रेस्तराँ में मेज़ | सोसायटी की सूचना |
+| 2 | हमारा घर | मैच या फ़िल्म? | आज के समाचार |
+| 3 | चाय की दुकान पर | डॉक्टर के पास | पॉडकास्ट: माँ की रसोई |
+| 4 | सुनीता का दिन | किराये का मकान | दर्ज़ी की ग़लती |
+| 5 | रामू काका की नाव | वाराणसी का टिकट | पहाड़ की डाकिया |
+
+### Felemenkçe (nl-NL)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Hoi, ik ben Sanne | Een tafel op het terras | Omroep in de bibliotheek |
+| 2 | De woonboot van Daan | Schaatsen of taart? | Het nieuws van acht uur |
+| 3 | Op de markt | Een kamer in Leiden | Podcast: een jaar zonder nieuwe kleren |
+| 4 | Een dag met Fatma | Bij de huisarts | De verkeerde bank |
+| 5 | Opa Kees en zijn fietsen | De trein naar Maastricht | Gesprek met een dijkwachter |
+
+### Lehçe (pl-PL)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Cześć, jestem Kuba | Bilet do Zakopanego | Komunikat na basenie |
+| 2 | Kuchnia babci Zosi | Kino czy grzyby? | Wiadomości lokalne |
+| 3 | W piekarni | Mieszkanie z balkonem | Podcast: sto listów |
+| 4 | Sobota Magdy | U dentysty | Tort, który nie dojechał |
+| 5 | Pan Stanisław z parteru | Zgubiony plecak | Rozmowa z latarniczką |
+
+### Yunanca (el-GR)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Γεια σας, είμαι ο Νίκος | Τραπέζι δίπλα στη θάλασσα | Ανακοίνωση στο μουσείο |
+| 2 | Το σπίτι στο νησί | Πάμε για μπάνιο; | Οι ειδήσεις των εννιά |
+| 3 | Στο περίπτερο | Διαμέρισμα για ενοικίαση | Ποντκάστ: ένας χρόνος χωρίς αυτοκίνητο |
+| 4 | Η μέρα της Μαρίας | Το πλοίο για τη Νάξο | Η λάθος βαλίτσα |
+| 5 | Ο κύριος Θανάσης και οι μέλισσες | Στον γιατρό | Συνέντευξη με μία δασκάλα |
+
+### Japonca (ja-JP)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | はじめまして、ユキです | 土曜日の予約 | デパートのお知らせ |
+| 2 | 私のアパート | 花見に行こう | 夜のニュース |
+| 3 | ラーメン屋で | 部屋をさがす | ポッドキャスト：朝の五分 |
+| 4 | けんじさんの一日 | 病院で | まちがえたケーキ |
+| 5 | 田中さんの小さい電車 | 忘れ物の電話 | 海女さんに聞く |
+
+### Korece (ko-KR)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | 안녕하세요, 저는 지우예요 | 식당 예약 | 지하철 안내 방송 |
+| 2 | 우리 집 옥상 | 콘서트에 갈까요? | 아홉 시 뉴스 |
+| 3 | 분식집에서 | 방을 구해요 | 팟캐스트: 할아버지의 라디오 |
+| 4 | 수진 씨의 월요일 | 약국에서 | 바뀐 택배 |
+| 5 | 시장의 김 할머니 | 제주도 가는 비행기 | 섬마을 버스 기사 인터뷰 |

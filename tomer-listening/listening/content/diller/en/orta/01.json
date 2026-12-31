@@ -1,0 +1,125 @@
+{
+  "id": "en-orta-01",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "A table by the window",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "w": {
+      "name": "Garson",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Bay Harris",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "w",
+      "text": "Good afternoon, Blue Door Restaurant. How can I help you?"
+    },
+    {
+      "speaker": "c",
+      "text": "Hello, I'd like to book a table for Thursday evening."
+    },
+    {
+      "speaker": "w",
+      "text": "Certainly. For how many people?"
+    },
+    {
+      "speaker": "c",
+      "text": "Four... no, sorry, five. My sister is coming too."
+    },
+    {
+      "speaker": "w",
+      "text": "And what time?"
+    },
+    {
+      "speaker": "c",
+      "text": "Around eight, if possible."
+    },
+    {
+      "speaker": "w",
+      "text": "I'm afraid we're full at eight. I have a table at half past seven or at nine."
+    },
+    {
+      "speaker": "c",
+      "text": "Half past seven is fine. Could we sit by the window?"
+    },
+    {
+      "speaker": "w",
+      "text": "Yes, I'll write that down. What's the name, please?"
+    },
+    {
+      "speaker": "c",
+      "text": "Harris. One more thing: my sister doesn't eat meat."
+    },
+    {
+      "speaker": "w",
+      "text": "No problem, we have six vegetarian dishes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişilik masa ayırtılıyor?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "feedback": "Önce dört diyor, sonra kız kardeşi için beşe çıkarıyor. Altı, etsiz yemek sayısı.",
+      "evidence": "no, sorry, five."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "19.30",
+        "20.00",
+        "20.30",
+        "21.00"
+      ],
+      "answer": 0,
+      "feedback": "Sekiz dolu; yedi buçuğu kabul ediyor.",
+      "evidence": "Half past seven is fine."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müşteri nerede oturmak istiyor?",
+      "options": [
+        "Üst katta",
+        "Kapının yanında",
+        "Bahçede",
+        "Pencere kenarında"
+      ],
+      "answer": 3,
+      "feedback": "\"By the window\" pencere kenarı.",
+      "evidence": "Could we sit by the window?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Kız kardeşi hakkında ne öğreniyoruz?",
+      "options": [
+        "Balık sevmiyor",
+        "Et yemiyor",
+        "Gelemeyecek",
+        "Geç kalacak"
+      ],
+      "answer": 1,
+      "feedback": "Et yemiyor; restoranda etsiz yemek var.",
+      "evidence": "my sister doesn't eat meat."
+    }
+  ]
+}

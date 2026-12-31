@@ -1,0 +1,113 @@
+{
+  "id": "zh-kolay-05",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "我的家人",
+  "titleLatin": "Wǒ de jiā rén",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "x": {
+      "name": "Xiaomei",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "x",
+      "text": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
+      "latin": "Wǒ jiā yǒu wǔ kǒu rén: bà ba, mā ma, gē ge, mèi mei hé wǒ."
+    },
+    {
+      "speaker": "x",
+      "text": "我爸爸是司机，他每天开公共汽车。",
+      "latin": "Wǒ bà ba shì sī jī, tā měi tiān kāi gōng gòng qì chē."
+    },
+    {
+      "speaker": "x",
+      "text": "我妈妈是护士，在医院工作。",
+      "latin": "Wǒ mā ma shì hù shì, zài yī yuàn gōng zuò."
+    },
+    {
+      "speaker": "x",
+      "text": "我哥哥今年二十岁，是大学生。",
+      "latin": "Wǒ gē ge jīn nián èr shí suì, shì dà xué sheng."
+    },
+    {
+      "speaker": "x",
+      "text": "他学习中国历史。",
+      "latin": "Tā xué xí Zhōng guó lì shǐ."
+    },
+    {
+      "speaker": "x",
+      "text": "我妹妹才七岁，她很可爱。",
+      "latin": "Wǒ mèi mei cái qī suì, tā hěn kě ài."
+    },
+    {
+      "speaker": "x",
+      "text": "我们还有一只小狗，它叫豆豆。",
+      "latin": "Wǒ men hái yǒu yī zhī xiǎo gǒu, tā jiào Dòu dou."
+    },
+    {
+      "speaker": "x",
+      "text": "星期天我们一起包饺子。",
+      "latin": "Xīng qī tiān wǒ men yī qǐ bāo jiǎo zi."
+    },
+    {
+      "speaker": "x",
+      "text": "我爱我的家。",
+      "latin": "Wǒ ài wǒ de jiā."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ailede kaç kişi var?",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "feedback": "\"五口人\": beş kişi.",
+      "evidence": "我家有五口人",
+      "evidenceLatin": "Wǒ jiā yǒu wǔ kǒu rén"
+    },
+    {
+      "id": "q2",
+      "prompt": "Anne ne iş yapıyor?",
+      "options": [
+        "Hemşire",
+        "Şoför",
+        "Aşçı",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "Anne hemşire (护士), baba şoför (司机).",
+      "evidence": "我妈妈是护士，在医院工作。",
+      "evidenceLatin": "Wǒ mā ma shì hù shì, zài yī yuàn gōng zuò."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pazar günü birlikte ne yapıyorlar?",
+      "options": [
+        "Alışveriş",
+        "Temizlik",
+        "Spor",
+        "Mantı"
+      ],
+      "answer": 3,
+      "feedback": "\"包饺子\": Çin mantısı yapmak.",
+      "evidence": "星期天我们一起包饺子。",
+      "evidenceLatin": "Xīng qī tiān wǒ men yī qǐ bāo jiǎo zi."
+    }
+  ]
+}

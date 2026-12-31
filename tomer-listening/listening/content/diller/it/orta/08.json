@@ -1,0 +1,141 @@
+{
+  "id": "it-orta-08",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Un colloquio in gelateria",
+  "topic": "İş görüşmesi",
+  "instructions": "Yaz işi için kısa bir görüşme. Deneyim, saatler ve ücret.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Bayan Ferri",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Andrea",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Ciao Andrea, siediti. Allora, cerchi un lavoro per l'estate?"
+    },
+    {
+      "speaker": "a",
+      "text": "Sì, da giugno a settembre. Poi ricomincio l'università."
+    },
+    {
+      "speaker": "t",
+      "text": "Che cosa studi?"
+    },
+    {
+      "speaker": "a",
+      "text": "Chimica. Forse mi serve anche per fare il gelato!"
+    },
+    {
+      "speaker": "t",
+      "text": "Eh, non è uno scherzo, è proprio così! Hai già lavorato con il pubblico?"
+    },
+    {
+      "speaker": "a",
+      "text": "Sì, l'anno scorso ho venduto biglietti in un cinema."
+    },
+    {
+      "speaker": "t",
+      "text": "Bene. Parli qualche lingua straniera? Qui vengono molti turisti."
+    },
+    {
+      "speaker": "a",
+      "text": "Parlo bene l'inglese e capisco lo spagnolo."
+    },
+    {
+      "speaker": "t",
+      "text": "Ottimo. L'orario è dalle quattro del pomeriggio a mezzanotte. Il lunedì siamo chiusi."
+    },
+    {
+      "speaker": "a",
+      "text": "Per me va bene, la mattina dormo volentieri."
+    },
+    {
+      "speaker": "t",
+      "text": "La paga è di nove euro all'ora, più le mance."
+    },
+    {
+      "speaker": "a",
+      "text": "E posso mangiare il gelato?"
+    },
+    {
+      "speaker": "t",
+      "text": "Una coppetta al giorno! Però durante il lavoro niente telefono."
+    },
+    {
+      "speaker": "a",
+      "text": "D'accordo. Quando comincio?"
+    },
+    {
+      "speaker": "t",
+      "text": "Vieni sabato per una prova di due ore. Porta un paio di scarpe comode."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Andrea geçen yıl ne yapmış?",
+      "options": [
+        "Ders vermiş",
+        "Turist gezdirmiş",
+        "Dondurmacıda çalışmış",
+        "Sinemada bilet satmış"
+      ],
+      "answer": 3,
+      "feedback": "Bir sinemada bilet satmış.",
+      "evidence": "l'anno scorso ho venduto biglietti in un cinema."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yabancı dil neden önemli?",
+      "options": [
+        "Yurt dışına satıyorlar",
+        "Çok turist geliyor",
+        "Tarifler İngilizce",
+        "Müdür yabancı"
+      ],
+      "answer": 1,
+      "feedback": "\"Qui vengono molti turisti\".",
+      "evidence": "Qui vengono molti turisti."
+    },
+    {
+      "id": "q3",
+      "prompt": "İş saatleri nasıl?",
+      "options": [
+        "08.00-16.00",
+        "16.00-24.00",
+        "16.00-22.00",
+        "14.00-22.00"
+      ],
+      "answer": 1,
+      "feedback": "Öğleden sonra dörtten gece yarısına kadar.",
+      "evidence": "L'orario è dalle quattro del pomeriggio a mezzanotte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Çalışırken ne yasak?",
+      "options": [
+        "Oturmak",
+        "Bahşiş almak",
+        "Telefon",
+        "Dondurma yemek"
+      ],
+      "answer": 2,
+      "feedback": "Günde bir kap dondurma serbest, telefon yasak.",
+      "evidence": "Però durante il lavoro niente telefono."
+    }
+  ]
+}

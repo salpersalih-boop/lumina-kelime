@@ -1,0 +1,151 @@
+{
+  "id": "ru-orta-04",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "У врача",
+  "titleLatin": "U vraça",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Проходите, садитесь. На что жалуетесь?",
+      "latin": "Prohodite, sadites. Na şto jaluyetes?"
+    },
+    {
+      "speaker": "b",
+      "text": "У меня болит горло и высокая температура.",
+      "latin": "U menya bolit gorlo i vısokaya temperatura."
+    },
+    {
+      "speaker": "v",
+      "text": "Какая температура?",
+      "latin": "Kakaya temperatura?"
+    },
+    {
+      "speaker": "b",
+      "text": "Вчера была тридцать восемь и пять, сегодня тридцать семь и восемь.",
+      "latin": "Vçera bıla tridtsat vosem i pyat, sevodnya tridtsat sem i vosem."
+    },
+    {
+      "speaker": "v",
+      "text": "Кашель есть?",
+      "latin": "Kaşel yest?"
+    },
+    {
+      "speaker": "b",
+      "text": "Нет, но я плохо сплю.",
+      "latin": "Net, no ya ploho splyu."
+    },
+    {
+      "speaker": "v",
+      "text": "Откройте рот. Да, горло красное. Это не грипп, это простуда.",
+      "latin": "Otkroyte rot. Da, gorlo krasnoye. Eto ne gripp, eto prostuda."
+    },
+    {
+      "speaker": "b",
+      "text": "Мне нужны антибиотики?",
+      "latin": "Mne nujnı antibiotiki?"
+    },
+    {
+      "speaker": "v",
+      "text": "Нет, не нужны. Пейте тёплую воду и полощите горло три раза в день.",
+      "latin": "Net, ne nujnı. Peyte tyopluyu vodu i poloşçite gorlo tri raza v den."
+    },
+    {
+      "speaker": "b",
+      "text": "А на работу можно?",
+      "latin": "A na rabotu mojno?"
+    },
+    {
+      "speaker": "v",
+      "text": "Лучше три дня посидите дома. Я дам вам справку.",
+      "latin": "Luçşe tri dnya posidite doma. Ya dam vam spravku."
+    },
+    {
+      "speaker": "b",
+      "text": "Спасибо. А мороженое можно?",
+      "latin": "Spasibo. A morojenoye mojno?"
+    },
+    {
+      "speaker": "v",
+      "text": "Можно, но немного!",
+      "latin": "Mojno, no nemnogo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün ateşi kaç?",
+      "options": [
+        "38,8",
+        "38,5",
+        "37,8",
+        "37,5"
+      ],
+      "answer": 2,
+      "feedback": "38,5 dünkü ateşi; bugün düşmüş.",
+      "evidence": "сегодня тридцать семь и восемь.",
+      "evidenceLatin": "sevodnya tridtsat sem i vosem."
+    },
+    {
+      "id": "q2",
+      "prompt": "Doktora göre hastalığı ne?",
+      "options": [
+        "Soğuk algınlığı",
+        "Alerji",
+        "Grip",
+        "Bademcik ameliyatı"
+      ],
+      "answer": 0,
+      "feedback": "\"Простуда\" soğuk algınlığı; grip değil.",
+      "evidence": "Это не грипп, это простуда.",
+      "evidenceLatin": "Eto ne gripp, eto prostuda."
+    },
+    {
+      "id": "q3",
+      "prompt": "Doktor ne öneriyor?",
+      "options": [
+        "Antibiyotik",
+        "Bol kahve",
+        "Soğuk duş",
+        "Günde üç kez gargara"
+      ],
+      "answer": 3,
+      "feedback": "Antibiyotiğe gerek yok; ılık su ve gargara.",
+      "evidence": "Пейте тёплую воду и полощите горло три раза в день.",
+      "evidenceLatin": "Peyte tyopluyu vodu i poloşçite gorlo tri raza v den."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç gün evde kalmalı?",
+      "options": [
+        "3",
+        "7",
+        "10",
+        "1"
+      ],
+      "answer": 0,
+      "feedback": "\"Три дня посидите дома\": üç gün evde.",
+      "evidence": "Лучше три дня посидите дома.",
+      "evidenceLatin": "Luçşe tri dnya posidite doma."
+    }
+  ]
+}

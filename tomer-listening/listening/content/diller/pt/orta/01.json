@@ -78,11 +78,11 @@
       "prompt": "Rezervasyon hangi gün için?",
       "options": [
         "Perşembe",
-        "Cuma",
         "Cumartesi",
+        "Cuma",
         "Pazar"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Cuma günü için.",
       "evidence": "eu queria reservar uma mesa para sexta-feira."
     },
@@ -91,11 +91,11 @@
       "prompt": "Kaç kişi gelecek?",
       "options": [
         "Üç",
-        "Dört",
         "Beş",
+        "Dört",
         "Altı"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Önce dört diyor, sonra kuzeniyle beş.",
       "evidence": "Quatro. Ah não, cinco, minha prima também vem."
     },
@@ -116,12 +116,12 @@
       "id": "q4",
       "prompt": "Ana en son ne soruyor?",
       "options": [
-        "Park yeri",
         "Vegan seçenek",
+        "Park yeri",
         "Kartla ödeme",
         "Çocuk menüsü"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Vegan seçenek olup olmadığını soruyor.",
       "evidence": "vocês têm opção vegana?"
     }

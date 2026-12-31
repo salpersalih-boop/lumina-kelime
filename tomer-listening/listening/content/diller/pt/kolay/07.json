@@ -62,11 +62,11 @@
       "prompt": "İkinci trafik ışığında ne yapmalı?",
       "options": [
         "Sola dönmeli",
-        "Sağa dönmeli",
         "Düz gitmeli",
-        "Geri dönmeli"
+        "Geri dönmeli",
+        "Sağa dönmeli"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "İkinci ışıkta sağa dönecek.",
       "evidence": "No segundo sinal, vire à direita."
     },
@@ -74,12 +74,12 @@
       "id": "q2",
       "prompt": "Banka neyin yanında?",
       "options": [
-        "Eczanenin",
         "Okulun",
         "Restoranın",
+        "Eczanenin",
         "Otelin"
       ],
-      "answer": 0,
+      "answer": 2,
       "feedback": "Eczanenin yanında, meydanın karşısında.",
       "evidence": "O banco fica ao lado da farmácia, em frente à praça."
     },

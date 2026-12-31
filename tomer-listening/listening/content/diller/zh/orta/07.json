@@ -1,0 +1,156 @@
+{
+  "id": "zh-orta-07",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "送错了的菜",
+  "titleLatin": "Sòng cuò le de cài",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Yanlış gelen bir yemek siparişi. Çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    },
+    "f": {
+      "name": "Restoran",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "喂，是北京饭馆吗？",
+      "latin": "Wèi, shì Běi jīng fàn guǎn ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "是的，您好。",
+      "latin": "Shì de, nín hǎo."
+    },
+    {
+      "speaker": "k",
+      "text": "我半个小时以前点了外卖，刚送到，可是菜错了。",
+      "latin": "Wǒ bàn gè xiǎo shí yǐ qián diǎn le wài mài, gāng sòng dào, kě shì cài cuò le."
+    },
+    {
+      "speaker": "f",
+      "text": "真对不起！您点的是什么？",
+      "latin": "Zhēn duì bù qǐ! Nín diǎn de shì shén me?"
+    },
+    {
+      "speaker": "k",
+      "text": "我点了鸡肉炒饭和一个汤。汤是对的，可是炒饭是牛肉的。",
+      "latin": "Wǒ diǎn le jī ròu chǎo fàn hé yī gè tāng. Tāng shì duì de, kě shì chǎo fàn shì niú ròu de."
+    },
+    {
+      "speaker": "f",
+      "text": "请告诉我您的电话号码，后面四个数就行。",
+      "latin": "Qǐng gào su wǒ nín de diàn huà hào mǎ, hòu mian sì gè shù jiù xíng."
+    },
+    {
+      "speaker": "k",
+      "text": "六二八九。",
+      "latin": "Liù èr bā jiǔ."
+    },
+    {
+      "speaker": "f",
+      "text": "找到了。是我们的错。我马上给您再做一份，二十分钟送到。",
+      "latin": "Zhǎo dào le. Shì wǒ men de cuò. Wǒ mǎ shàng gěi nín zài zuò yī fèn, èr shí fēn zhōng sòng dào."
+    },
+    {
+      "speaker": "k",
+      "text": "二十分钟太久了，我一点要开会。",
+      "latin": "Èr shí fēn zhōng tài jiǔ le, wǒ yī diǎn yào kāi huì."
+    },
+    {
+      "speaker": "f",
+      "text": "那我把炒饭的钱还给您，可以吗？一共二十八块。",
+      "latin": "Nà wǒ bǎ chǎo fàn de qián huán gěi nín, kě yǐ ma? Yī gòng èr shí bā kuài."
+    },
+    {
+      "speaker": "k",
+      "text": "也行。那这个牛肉炒饭怎么办？",
+      "latin": "Yě xíng. Nà zhè gè niú ròu chǎo fàn zěn me bàn?"
+    },
+    {
+      "speaker": "f",
+      "text": "您留着吧，不用还给我们。",
+      "latin": "Nín liú zhe ba, bù yòng huán gěi wǒ men."
+    },
+    {
+      "speaker": "k",
+      "text": "好吧，我同事正好没吃饭。",
+      "latin": "Hǎo ba, wǒ tóng shì zhèng hǎo méi chī fàn."
+    },
+    {
+      "speaker": "f",
+      "text": "下次您来，我们送您一杯果汁。",
+      "latin": "Xià cì nín lái, wǒ men sòng nín yī bēi guǒ zhī."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi yemek yanlış geldi?",
+      "options": [
+        "Çorba",
+        "Erişte",
+        "Pilav",
+        "Meyve suyu"
+      ],
+      "answer": 2,
+      "feedback": "Tavuklu istemişti, dana etli gelmiş.",
+      "evidence": "汤是对的，可是炒饭是牛肉的。",
+      "evidenceLatin": "Tāng shì duì de, kě shì chǎo fàn shì niú ròu de."
+    },
+    {
+      "id": "q2",
+      "prompt": "Müşteri neden yenisini beklemiyor?",
+      "options": [
+        "Aç değil",
+        "Saat birde toplantısı var",
+        "Restoran kapanıyor",
+        "Dışarı çıkıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"我一点要开会\": birde toplantım var.",
+      "evidence": "二十分钟太久了，我一点要开会。",
+      "evidenceLatin": "Èr shí fēn zhōng tài jiǔ le, wǒ yī diǎn yào kāi huì."
+    },
+    {
+      "id": "q3",
+      "prompt": "Restoran ne yapıyor?",
+      "options": [
+        "Pilavın parasını iade ediyor",
+        "Yeni pilav gönderiyor",
+        "Hiçbir şey",
+        "Yemeği geri alıyor"
+      ],
+      "answer": 0,
+      "feedback": "28 yuan iade ediliyor.",
+      "evidence": "那我把炒饭的钱还给您，可以吗？",
+      "evidenceLatin": "Nà wǒ bǎ chǎo fàn de qián huán gěi nín, kě yǐ ma?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Yanlış gelen yemek ne olacak?",
+      "options": [
+        "Geri gönderilecek",
+        "Akşama kalacak",
+        "Çöpe atılacak",
+        "İş arkadaşı yiyecek"
+      ],
+      "answer": 3,
+      "feedback": "İş arkadaşı henüz yemek yememiş.",
+      "evidence": "好吧，我同事正好没吃饭。",
+      "evidenceLatin": "Hǎo ba, wǒ tóng shì zhèng hǎo méi chī fàn."
+    }
+  ]
+}

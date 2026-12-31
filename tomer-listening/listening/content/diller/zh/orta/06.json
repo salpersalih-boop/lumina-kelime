@@ -1,0 +1,156 @@
+{
+  "id": "zh-orta-06",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "买火车票",
+  "titleLatin": "Mǎi huǒ chē piào",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, süre ve koltuğa dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "s": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "你好，我要买一张去西安的票。",
+      "latin": "Nǐ hǎo, wǒ yào mǎi yī zhāng qù Xī ān de piào."
+    },
+    {
+      "speaker": "s",
+      "text": "哪天的？",
+      "latin": "Nǎ tiān de?"
+    },
+    {
+      "speaker": "c",
+      "text": "后天的，十五号。",
+      "latin": "Hòu tiān de, shí wǔ hào."
+    },
+    {
+      "speaker": "s",
+      "text": "高铁有上午九点二十的，还有下午两点的。",
+      "latin": "Gāo tiě yǒu shàng wǔ jiǔ diǎn èr shí de, hái yǒu xià wǔ liǎng diǎn de."
+    },
+    {
+      "speaker": "c",
+      "text": "高铁要几个小时？",
+      "latin": "Gāo tiě yào jǐ gè xiǎo shí?"
+    },
+    {
+      "speaker": "s",
+      "text": "五个半小时，五百一十五块。",
+      "latin": "Wǔ gè bàn xiǎo shí, wǔ bǎi yī shí wǔ kuài."
+    },
+    {
+      "speaker": "c",
+      "text": "有没有便宜一点儿的？",
+      "latin": "Yǒu méi yǒu pián yi yī diǎnr de?"
+    },
+    {
+      "speaker": "s",
+      "text": "普通火车一百五，不过要十四个小时。",
+      "latin": "Pǔ tōng huǒ chē yī bǎi wǔ, bù guò yào shí sì gè xiǎo shí."
+    },
+    {
+      "speaker": "c",
+      "text": "太慢了！我还是坐高铁吧，上午的。",
+      "latin": "Tài màn le! Wǒ hái shi zuò gāo tiě ba, shàng wǔ de."
+    },
+    {
+      "speaker": "s",
+      "text": "要靠窗户的座位吗？",
+      "latin": "Yào kào chuāng hu de zuò wèi ma?"
+    },
+    {
+      "speaker": "c",
+      "text": "要，谢谢。",
+      "latin": "Yào, xiè xie."
+    },
+    {
+      "speaker": "s",
+      "text": "请给我看一下您的护照。",
+      "latin": "Qǐng gěi wǒ kàn yī xià nín de hù zhào."
+    },
+    {
+      "speaker": "c",
+      "text": "给您。在几号站台上车？",
+      "latin": "Gěi nín. Zài jǐ hào zhàn tái shàng chē?"
+    },
+    {
+      "speaker": "s",
+      "text": "后天看大屏幕，现在还不知道。请早点儿到，提前半个小时。",
+      "latin": "Hòu tiān kàn dà píng mù, xiàn zài hái bù zhī dào. Qǐng zǎo diǎnr dào, tí qián bàn gè xiǎo shí."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu ne zaman gidiyor?",
+      "options": [
+        "Yarın",
+        "Bugün",
+        "Haftaya",
+        "Öbür gün"
+      ],
+      "answer": 3,
+      "feedback": "\"后天\" öbür gün, \"明天\" yarın.",
+      "evidence": "后天的，十五号。",
+      "evidenceLatin": "Hòu tiān de, shí wǔ hào."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi treni seçiyor?",
+      "options": [
+        "Normal tren",
+        "Gece treni",
+        "14.00 hızlı tren",
+        "09.20 hızlı tren"
+      ],
+      "answer": 3,
+      "feedback": "Normal tren çok yavaş; sabahki hızlı trene biniyor.",
+      "evidence": "我还是坐高铁吧，上午的。",
+      "evidenceLatin": "Wǒ hái shi zuò gāo tiě ba, shàng wǔ de."
+    },
+    {
+      "id": "q3",
+      "prompt": "Normal tren kaç saat sürüyor?",
+      "options": [
+        "5,5",
+        "14",
+        "4",
+        "9"
+      ],
+      "answer": 1,
+      "feedback": "\"十四个小时\": on dört saat.",
+      "evidence": "普通火车一百五，不过要十四个小时。",
+      "evidenceLatin": "Pǔ tōng huǒ chē yī bǎi wǔ, bù guò yào shí sì gè xiǎo shí."
+    },
+    {
+      "id": "q4",
+      "prompt": "Peron nasıl öğrenilecek?",
+      "options": [
+        "Büyük ekrandan",
+        "Biletten",
+        "Görevliden",
+        "Telefonla"
+      ],
+      "answer": 0,
+      "feedback": "\"看大屏幕\": büyük ekrana bakın.",
+      "evidence": "后天看大屏幕，现在还不知道。",
+      "evidenceLatin": "Hòu tiān kàn dà píng mù, xiàn zài hái bù zhī dào."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ru-kolay-03",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "День Игоря",
+  "titleLatin": "Den İgorya",
+  "topic": "Günlük hayat",
+  "instructions": "İgor'un bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Игорь встаёт в семь часов утра.",
+      "latin": "İgor vstayot v sem çasov utra."
+    },
+    {
+      "speaker": "n",
+      "text": "Он делает зарядку и принимает душ.",
+      "latin": "On delayet zaryadku i prinimayet duş."
+    },
+    {
+      "speaker": "n",
+      "text": "На завтрак он ест кашу и пьёт кофе.",
+      "latin": "Na zavtrak on yest kaşu i pyot kofe."
+    },
+    {
+      "speaker": "n",
+      "text": "В восемь часов он едет на работу на трамвае.",
+      "latin": "V vosem çasov on yedet na rabotu na tramvaye."
+    },
+    {
+      "speaker": "n",
+      "text": "Игорь работает на почте. Там много людей и писем.",
+      "latin": "İgor rabotayet na poçte. Tam mnogo lyudey i pisem."
+    },
+    {
+      "speaker": "n",
+      "text": "В час дня он обедает в кафе.",
+      "latin": "V ças dnya on obedayet v kafe."
+    },
+    {
+      "speaker": "n",
+      "text": "Он кончает работу в шесть.",
+      "latin": "On konçayet rabotu v şest."
+    },
+    {
+      "speaker": "n",
+      "text": "Вечером Игорь гуляет с собакой и звонит маме.",
+      "latin": "Veçerom İgor gulyayet s sobakoy i zvonit mame."
+    },
+    {
+      "speaker": "n",
+      "text": "В одиннадцать часов он ложится спать.",
+      "latin": "V odinnadtsat çasov on lojitsa spat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "İgor işe nasıl gidiyor?",
+      "options": [
+        "Tramvayla",
+        "Metroyla",
+        "Arabayla",
+        "Yürüyerek"
+      ],
+      "answer": 0,
+      "feedback": "\"На трамвае\" tramvayla.",
+      "evidence": "В восемь часов он едет на работу на трамвае.",
+      "evidenceLatin": "V vosem çasov on yedet na rabotu na tramvaye."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Bankada",
+        "Hastanede",
+        "Postanede",
+        "Kafede"
+      ],
+      "answer": 2,
+      "feedback": "\"Почта\" postane.",
+      "evidence": "Игорь работает на почте.",
+      "evidenceLatin": "İgor rabotayet na poçte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğle yemeğini kaçta yiyor?",
+      "options": [
+        "12.00",
+        "18.00",
+        "11.00",
+        "13.00"
+      ],
+      "answer": 3,
+      "feedback": "\"В час дня\": gündüz saat birde.",
+      "evidence": "В час дня он обедает в кафе.",
+      "evidenceLatin": "V ças dnya on obedayet v kafe."
+    }
+  ]
+}

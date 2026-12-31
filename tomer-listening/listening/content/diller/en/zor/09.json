@@ -1,0 +1,110 @@
+{
+  "id": "en-zor-09",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Notice: the pool is closed",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Attention, please. The main pool will close at three today for cleaning, not at five."
+    },
+    {
+      "speaker": "a",
+      "text": "The children's pool stays open until six."
+    },
+    {
+      "speaker": "a",
+      "text": "Tickets bought today are valid again tomorrow."
+    },
+    {
+      "speaker": "a",
+      "text": "Lost something? Ask at reception, not at the café."
+    },
+    {
+      "speaker": "a",
+      "text": "The gym upstairs is open as usual."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Büyük havuz bugün kaçta kapanıyor?",
+      "options": [
+        "18.00",
+        "13.00",
+        "15.00",
+        "17.00"
+      ],
+      "answer": 2,
+      "feedback": "Beşte değil, üçte kapanıyor.",
+      "evidence": "The main pool will close at three today for cleaning, not at five."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden kapanıyor?",
+      "options": [
+        "Tatil",
+        "Arıza",
+        "Yarışma",
+        "Temizlik"
+      ],
+      "answer": 3,
+      "feedback": "\"For cleaning\": temizlik için.",
+      "evidence": "for cleaning"
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat altıya kadar ne açık?",
+      "options": [
+        "Çocuk havuzu",
+        "Kafe",
+        "Büyük havuz",
+        "Resepsiyon"
+      ],
+      "answer": 0,
+      "feedback": "Çocuk havuzu altıya kadar açık.",
+      "evidence": "The children's pool stays open until six."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bugün alınan biletle ne yapılabilir?",
+      "options": [
+        "Para iadesi alınır",
+        "Kafede indirim olur",
+        "Spor salonuna girilir",
+        "Yarın tekrar girilebilir"
+      ],
+      "answer": 3,
+      "feedback": "Bilet yarın da geçerli.",
+      "evidence": "Tickets bought today are valid again tomorrow."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kayıp eşya nereye sorulmalı?",
+      "options": [
+        "Kafeye",
+        "Resepsiyona",
+        "Cankurtarana",
+        "Spor salonuna"
+      ],
+      "answer": 1,
+      "feedback": "Kafeye değil, resepsiyona.",
+      "evidence": "Ask at reception, not at the café."
+    }
+  ]
+}

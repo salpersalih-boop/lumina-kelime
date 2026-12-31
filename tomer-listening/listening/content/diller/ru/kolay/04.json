@@ -1,0 +1,112 @@
+{
+  "id": "ru-kolay-04",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "В кафе",
+  "titleLatin": "V kafe",
+  "topic": "Sipariş",
+  "instructions": "Kafede kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Garson",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Здравствуйте! Что вы хотите?",
+      "latin": "Zdravstvuyte! Şto vı hotite?"
+    },
+    {
+      "speaker": "k",
+      "text": "Здравствуйте! Чай и пирожок, пожалуйста.",
+      "latin": "Zdravstvuyte! Çay i pirojok, pojaluysta."
+    },
+    {
+      "speaker": "o",
+      "text": "Пирожок с мясом или с картошкой?",
+      "latin": "Pirojok s myasom ili s kartoşkoy?"
+    },
+    {
+      "speaker": "k",
+      "text": "С картошкой.",
+      "latin": "S kartoşkoy."
+    },
+    {
+      "speaker": "o",
+      "text": "Чай с сахаром?",
+      "latin": "Çay s saharom?"
+    },
+    {
+      "speaker": "k",
+      "text": "Нет, без сахара.",
+      "latin": "Net, bez sahara."
+    },
+    {
+      "speaker": "o",
+      "text": "Двести рублей.",
+      "latin": "Dvesti rubley."
+    },
+    {
+      "speaker": "k",
+      "text": "Вот, пожалуйста. Спасибо!",
+      "latin": "Vot, pojaluysta. Spasibo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın nasıl bir börek istiyor?",
+      "options": [
+        "Etli",
+        "Elmalı",
+        "Peynirli",
+        "Patatesli"
+      ],
+      "answer": 3,
+      "feedback": "\"С картошкой\" patatesli.",
+      "evidence": "С картошкой.",
+      "evidenceLatin": "S kartoşkoy."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çayı nasıl istiyor?",
+      "options": [
+        "Limonlu",
+        "Sütlü",
+        "Şekerli",
+        "Şekersiz"
+      ],
+      "answer": 3,
+      "feedback": "\"Без сахара\" şekersiz.",
+      "evidence": "Нет, без сахара.",
+      "evidenceLatin": "Net, bez sahara."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "300 ruble",
+        "200 ruble",
+        "100 ruble",
+        "20 ruble"
+      ],
+      "answer": 1,
+      "feedback": "\"Двести\" iki yüz. \"Двадцать\" (yirmi) ile karıştırma.",
+      "evidence": "Двести рублей.",
+      "evidenceLatin": "Dvesti rubley."
+    }
+  ]
+}

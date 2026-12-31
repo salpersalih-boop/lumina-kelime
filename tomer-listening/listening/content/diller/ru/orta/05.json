@@ -1,0 +1,166 @@
+{
+  "id": "ru-orta-05",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Новая квартира",
+  "titleLatin": "Novaya kvartira",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "r": {
+      "name": "Roman",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Здравствуйте, проходите! Обувь можно оставить здесь.",
+      "latin": "Zdravstvuyte, prohodite! Obuv mojno ostavit zdes."
+    },
+    {
+      "speaker": "r",
+      "text": "Спасибо. Какая светлая квартира!",
+      "latin": "Spasibo. Kakaya svetlaya kvartira!"
+    },
+    {
+      "speaker": "h",
+      "text": "Да, окна на юг. Здесь две комнаты, кухня и балкон.",
+      "latin": "Da, okna na yug. Zdes dve komnatı, kuhnya i balkon."
+    },
+    {
+      "speaker": "r",
+      "text": "Мебель остаётся?",
+      "latin": "Mebel ostayotsa?"
+    },
+    {
+      "speaker": "h",
+      "text": "Диван, шкаф и холодильник остаются. Стиральную машину мы заберём.",
+      "latin": "Divan, şkaf i holodilnik ostayutsa. Stiralnuyu maşinu mı zaberyom."
+    },
+    {
+      "speaker": "r",
+      "text": "Понятно, машину я куплю. А сколько стоит квартира в месяц?",
+      "latin": "Ponyatno, maşinu ya kuplyu. A skolko stoit kvartira v mesyats?"
+    },
+    {
+      "speaker": "h",
+      "text": "Сорок тысяч. Вода и отопление уже включены, а за свет вы платите сами.",
+      "latin": "Sorok tısyaç. Voda i otopleniye uje vklyuçenı, a za svet vı platite sami."
+    },
+    {
+      "speaker": "r",
+      "text": "Хорошо. А до метро далеко?",
+      "latin": "Horoşo. A do metro daleko?"
+    },
+    {
+      "speaker": "h",
+      "text": "Пешком двадцать минут, но автобус останавливается прямо у дома.",
+      "latin": "Peşkom dvadtsat minut, no avtobus ostanavlivayetsa pryamo u doma."
+    },
+    {
+      "speaker": "r",
+      "text": "Это удобно. У меня есть собака, маленькая. Можно?",
+      "latin": "Eto udobno. U menya yest sobaka, malenkaya. Mojno?"
+    },
+    {
+      "speaker": "h",
+      "text": "Маленькую можно. Но соседка снизу не любит шум, поэтому после одиннадцати нужно быть тише.",
+      "latin": "Malenkuyu mojno. No sosedka snizu ne lyubit şum, poetomu posle odinnadtsati nujno bıt tişe."
+    },
+    {
+      "speaker": "r",
+      "text": "Без проблем, мы с собакой рано ложимся спать!",
+      "latin": "Bez problem, mı s sobakoy rano lojimsya spat!"
+    },
+    {
+      "speaker": "h",
+      "text": "Тогда отлично. Когда вы хотите переехать?",
+      "latin": "Togda otliçno. Kogda vı hotite pereyehat?"
+    },
+    {
+      "speaker": "r",
+      "text": "Если можно, пятнадцатого февраля.",
+      "latin": "Yesli mojno, pyatnadtsatovo fevralya."
+    },
+    {
+      "speaker": "h",
+      "text": "Мы уезжаем двадцатого. Давайте двадцать первого?",
+      "latin": "Mı uyezjayem dvadtsatovo. Davayte dvadtsat pervovo?"
+    },
+    {
+      "speaker": "r",
+      "text": "Хорошо, я подожду.",
+      "latin": "Horoşo, ya podojdu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi eşya dairede kalmıyor?",
+      "options": [
+        "Dolap",
+        "Kanepe",
+        "Buzdolabı",
+        "Çamaşır makinesi"
+      ],
+      "answer": 3,
+      "feedback": "\"Стиральную машину мы заберём\": onu götürüyorlar.",
+      "evidence": "Стиральную машину мы заберём.",
+      "evidenceLatin": "Stiralnuyu maşinu mı zaberyom."
+    },
+    {
+      "id": "q2",
+      "prompt": "Roman hangi faturayı ayrıca ödeyecek?",
+      "options": [
+        "Hiçbirini",
+        "Elektrik",
+        "Su",
+        "Isıtma"
+      ],
+      "answer": 1,
+      "feedback": "\"Свет\" burada elektrik demek.",
+      "evidence": "а за свет вы платите сами.",
+      "evidenceLatin": "a za svet vı platite sami."
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat 23.00'ten sonra neden sessiz olmalı?",
+      "options": [
+        "Alt komşu gürültü sevmiyor",
+        "Bebek var",
+        "Yasa böyle",
+        "Köpek uyuyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Соседка снизу\": alttaki komşu.",
+      "evidence": "соседка снизу не любит шум",
+      "evidenceLatin": "sosedka snizu ne lyubit şum"
+    },
+    {
+      "id": "q4",
+      "prompt": "Roman ne zaman taşınacak?",
+      "options": [
+        "20 Şubat",
+        "21 Şubat",
+        "15 Şubat",
+        "11 Şubat"
+      ],
+      "answer": 1,
+      "feedback": "15'ini istemişti ama ev sahibi 20'sinde çıkıyor.",
+      "evidence": "Давайте двадцать первого?",
+      "evidenceLatin": "Davayte dvadtsat pervovo?"
+    }
+  ]
+}

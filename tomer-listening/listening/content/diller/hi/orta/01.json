@@ -1,0 +1,141 @@
+{
+  "id": "hi-orta-01",
+  "level": "HI",
+  "sublevel": "orta",
+  "title": "रेस्तराँ में मेज़",
+  "titleLatin": "Restarâñ meñ mez",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "n": {
+      "name": "Neha",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "नमस्ते, ताज रेस्तराँ!",
+      "latin": "Namaste, tâc restarâñ!"
+    },
+    {
+      "speaker": "n",
+      "text": "नमस्ते, मुझे रविवार के लिए एक मेज़ चाहिए।",
+      "latin": "Namaste, muche ravivâr ke lie ek mez çâhie."
+    },
+    {
+      "speaker": "r",
+      "text": "कितने लोग आएँगे?",
+      "latin": "Kitne log âeñge?"
+    },
+    {
+      "speaker": "n",
+      "text": "छह लोग। नहीं, रुकिए, आठ लोग। मेरे चाचा-चाची भी आएँगे।",
+      "latin": "Çhah log. Nahîñ, rukie, âṭh log. Mere çâçâ-çâçî bhî âeñge."
+    },
+    {
+      "speaker": "r",
+      "text": "कितने बजे?",
+      "latin": "Kitne bace?"
+    },
+    {
+      "speaker": "n",
+      "text": "शाम को सात बजे।",
+      "latin": "Şâm ko sât bace."
+    },
+    {
+      "speaker": "r",
+      "text": "माफ़ कीजिए, सात बजे जगह नहीं है। साढ़े आठ बजे ठीक है?",
+      "latin": "Mâf kîcie, sât bace cagah nahîñ hai. Sâṛhe âṭh bace ṭhîk hai?"
+    },
+    {
+      "speaker": "n",
+      "text": "हाँ, ठीक है। क्या आपके यहाँ बिना मिर्च का खाना मिलता है? मेरा बेटा छोटा है।",
+      "latin": "Hâñ, ṭhîk hai. Kyâ âpke yahâñ binâ mirç kâ khânâ miltâ hai? Merâ beṭâ çhoṭâ hai."
+    },
+    {
+      "speaker": "r",
+      "text": "जी हाँ, बच्चों के लिए अलग खाना है।",
+      "latin": "Cî hâñ, baççoñ ke lie alag khânâ hai."
+    },
+    {
+      "speaker": "n",
+      "text": "बहुत अच्छा। उस दिन मेरे पिताजी का जन्मदिन है। क्या हम केक ला सकते हैं?",
+      "latin": "Bahut aççhâ. Us din mere pitâcî kâ canmadin hai. Kyâ ham kek lâ sakte haiñ?"
+    },
+    {
+      "speaker": "r",
+      "text": "ज़रूर, हम केक फ़्रिज में रख देंगे।",
+      "latin": "Zarûr, ham kek fric meñ rakh denge."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "8",
+        "10",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "feedback": "Önce altı diyor, amca ve yengesiyle sekiz.",
+      "evidence": "नहीं, रुकिए, आठ लोग।",
+      "evidenceLatin": "Nahîñ, rukie, âṭh log."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "08.00",
+        "19.00",
+        "19.30",
+        "20.30"
+      ],
+      "answer": 3,
+      "feedback": "\"Sâṛhe âṭh\" sekiz buçuk.",
+      "evidence": "साढ़े आठ बजे ठीक है?",
+      "evidenceLatin": "Sâṛhe âṭh bace ṭhîk hai?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Oğlu için nasıl yemek istiyor?",
+      "options": [
+        "Tatlı",
+        "Acısız",
+        "Etsiz",
+        "Soğuk"
+      ],
+      "answer": 1,
+      "feedback": "\"Binâ mirç\" biberi olmayan.",
+      "evidence": "क्या आपके यहाँ बिना मिर्च का खाना मिलता है?",
+      "evidenceLatin": "Kyâ âpke yahâñ binâ mirç kâ khânâ miltâ hai?"
+    },
+    {
+      "id": "q4",
+      "prompt": "O gün ne kutlanacak?",
+      "options": [
+        "Bayram",
+        "Babasının doğum günü",
+        "Düğün",
+        "Oğlunun doğum günü"
+      ],
+      "answer": 1,
+      "feedback": "\"Canmadin\" doğum günü.",
+      "evidence": "उस दिन मेरे पिताजी का जन्मदिन है।",
+      "evidenceLatin": "Us din mere pitâcî kâ canmadin hai."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "ja-orta-04",
+  "level": "JA",
+  "sublevel": "orta",
+  "title": "病院で",
+  "titleLatin": "Byōin de",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "どうしましたか。",
+      "latin": "Dō shimashita ka."
+    },
+    {
+      "speaker": "k",
+      "text": "のどが痛いです。そして、声が出ません。",
+      "latin": "Nodo ga itai desu. Soshite, koe ga demasen."
+    },
+    {
+      "speaker": "i",
+      "text": "いつからですか。",
+      "latin": "Itsu kara desu ka."
+    },
+    {
+      "speaker": "k",
+      "text": "おとといからです。おととい、カラオケで五時間歌いました。",
+      "latin": "Ototoi kara desu. Ototoi, karaoke de go-jikan utaimashita."
+    },
+    {
+      "speaker": "i",
+      "text": "五時間！熱はありますか。",
+      "latin": "Go-jikan! Netsu wa arimasu ka."
+    },
+    {
+      "speaker": "k",
+      "text": "いいえ、ありません。",
+      "latin": "Iie, arimasen."
+    },
+    {
+      "speaker": "i",
+      "text": "口を開けてください。ああ、赤いですね。かぜではありません。歌いすぎです。",
+      "latin": "Kuchi o akete kudasai. Ā, akai desu ne. Kaze de wa arimasen. Utaisugi desu."
+    },
+    {
+      "speaker": "k",
+      "text": "薬を飲まなければなりませんか。",
+      "latin": "Kusuri o nomanakereba narimasen ka."
+    },
+    {
+      "speaker": "i",
+      "text": "はい、朝と夜、ごはんのあとに飲んでください。",
+      "latin": "Hai, asa to yoru, gohan no ato ni nonde kudasai."
+    },
+    {
+      "speaker": "k",
+      "text": "会社に行ってもいいですか。",
+      "latin": "Kaisha ni itte mo ii desu ka."
+    },
+    {
+      "speaker": "i",
+      "text": "いいですが、三日間あまり話さないでください。",
+      "latin": "Ii desu ga, mikkakan amari hanasanaide kudasai."
+    },
+    {
+      "speaker": "k",
+      "text": "私は電話の仕事です……。",
+      "latin": "Watashi wa denwa no shigoto desu……."
+    },
+    {
+      "speaker": "i",
+      "text": "では、会社に手紙を書きます。そして、カラオケは来月までだめですよ。",
+      "latin": "De wa, kaisha ni tegami o kakimasu. Soshite, karaoke wa raigetsu made dame desu yo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorunun nedeni ne?",
+      "options": [
+        "Soğuk algınlığı",
+        "Çok şarkı söylemek",
+        "Soğuk su",
+        "Toz"
+      ],
+      "answer": 1,
+      "feedback": "Beş saat karaoke; \"utaisugi\" fazla şarkı söylemek.",
+      "evidence": "かぜではありません。歌いすぎです。",
+      "evidenceLatin": "Kaze de wa arimasen. Utaisugi desu."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlacı ne zaman alacak?",
+      "options": [
+        "Yemekten önce",
+        "Sabah ve akşam, yemekten sonra",
+        "Yalnızca sabah",
+        "Günde üç kez"
+      ],
+      "answer": 1,
+      "feedback": "\"Gohan no ato ni\" yemekten sonra.",
+      "evidence": "朝と夜、ごはんのあとに飲んでください。",
+      "evidenceLatin": "Asa to yoru, gohan no ato ni nonde kudasai."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç gün az konuşmalı?",
+      "options": [
+        "5",
+        "30",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "feedback": "\"Mikkakan\" üç gün.",
+      "evidence": "三日間あまり話さないでください。",
+      "evidenceLatin": "Mikkakan amari hanasanaide kudasai."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bu neden sorun?",
+      "options": [
+        "Telefonda çalışıyor",
+        "Öğretmen",
+        "Yarın düğünü var",
+        "Şarkıcı"
+      ],
+      "answer": 0,
+      "feedback": "\"Denwa no shigoto\" telefonla yapılan iş.",
+      "evidence": "私は電話の仕事です……。",
+      "evidenceLatin": "Watashi wa denwa no shigoto desu……."
+    }
+  ]
+}

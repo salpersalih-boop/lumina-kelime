@@ -69,12 +69,12 @@
       "id": "q1",
       "prompt": "Hasta ne zamandan beri rahatsız?",
       "options": [
-        "Dünden beri",
         "Pazartesiden beri",
+        "Dünden beri",
         "Bir haftadır",
         "Bir aydır"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Pazartesiden beri boğazı ağrıyor.",
       "evidence": "Me duele la garganta desde el lunes y tengo un poco de fiebre."
     },
@@ -97,10 +97,10 @@
       "options": [
         "Su",
         "Çay",
-        "Kahve ve soğuk içecekler",
-        "Süt"
+        "Süt",
+        "Kahve ve soğuk içecekler"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Kahve ve soğuk içecek yok.",
       "evidence": "Nada de café ni bebidas frías."
     },
@@ -109,11 +109,11 @@
       "prompt": "Doktor işe gitmek konusunda ne diyor?",
       "options": [
         "Hemen gidebilir",
-        "İki gün dinlensin",
         "Bir hafta izin alsın",
+        "İki gün dinlensin",
         "Hastaneye yatsın"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "İki gün dinlenmesi daha iyi.",
       "evidence": "Mejor descanse dos días."
     }

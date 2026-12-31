@@ -1,0 +1,126 @@
+{
+  "id": "en-zor-05",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Podcast: a month without social media",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "h": {
+      "name": "Hazel",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Welcome back to Small Changes. I'm Hazel, and today I want to talk about something I tried in March: a whole month without social media."
+    },
+    {
+      "speaker": "h",
+      "text": "Why did I do it? Not because I hated it. I simply looked at my phone one evening and saw that I had spent three hours on it that day."
+    },
+    {
+      "speaker": "h",
+      "text": "The first week was harder than I expected. I kept picking up my phone without thinking, even in the lift."
+    },
+    {
+      "speaker": "h",
+      "text": "In the second week, something strange happened. I was bored, and because I was bored, I started drawing again. I hadn't done that since school."
+    },
+    {
+      "speaker": "h",
+      "text": "I thought I would sleep better, and honestly, that didn't change much. But I could concentrate for longer, especially when I was reading."
+    },
+    {
+      "speaker": "h",
+      "text": "The hardest part wasn't missing the news. It was missing my friends' birthdays! I forgot two of them."
+    },
+    {
+      "speaker": "h",
+      "text": "So, did I delete everything for ever? No. I'm back, but I only use one app, and only at the weekend."
+    },
+    {
+      "speaker": "h",
+      "text": "If you want to try it, my advice is simple: don't do it alone. Ask a friend to do it with you. I didn't, and I regret it."
+    },
+    {
+      "speaker": "h",
+      "text": "Next week, we'll talk about cooking for the whole week in two hours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hazel buna neden karar verdi?",
+      "options": [
+        "Günde üç saat harcadığını gördü",
+        "Doktoru önerdi",
+        "Sosyal medyadan nefret ediyordu",
+        "Telefonu bozuldu"
+      ],
+      "answer": 0,
+      "feedback": "Nefret ettiği için değil; bir günde üç saat geçirdiğini fark etti.",
+      "evidence": "saw that I had spent three hours on it that day."
+    },
+    {
+      "id": "q2",
+      "prompt": "İkinci hafta ne yapmaya başladı?",
+      "options": [
+        "Kitap yazmaya",
+        "Spora",
+        "Yemek kursuna",
+        "Resim çizmeye"
+      ],
+      "answer": 3,
+      "feedback": "Sıkılınca yeniden çizmeye başladı.",
+      "evidence": "I started drawing again."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi beklentisi gerçekleşmedi?",
+      "options": [
+        "Daha çok okumak",
+        "Sıkılmamak",
+        "Daha uzun odaklanmak",
+        "Daha iyi uyumak"
+      ],
+      "answer": 3,
+      "feedback": "Uykusu pek değişmedi; odaklanması iyileşti.",
+      "evidence": "I thought I would sleep better, and honestly, that didn't change much."
+    },
+    {
+      "id": "q4",
+      "prompt": "En zor kısmı neydi?",
+      "options": [
+        "Haberleri kaçırmak",
+        "Sıkılmak",
+        "Doğum günlerini kaçırmak",
+        "Telefonu kapatmak"
+      ],
+      "answer": 2,
+      "feedback": "Haberler değil, arkadaşlarının doğum günleri.",
+      "evidence": "It was missing my friends' birthdays!"
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Bütün uygulamaları silmeyi",
+        "Yalnızca hafta içi kullanmayı",
+        "Yalnız denemeyi",
+        "Bir arkadaşla birlikte yapmayı"
+      ],
+      "answer": 3,
+      "feedback": "Kendisi yalnız yapmış ve pişman.",
+      "evidence": "Ask a friend to do it with you."
+    }
+  ]
+}

@@ -62,11 +62,11 @@
       "prompt": "Raquel tatilde kaç gün kaldı?",
       "options": [
         "Bir hafta",
-        "On gün",
         "İki hafta",
-        "Bir ay"
+        "Bir ay",
+        "On gün"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "On gün küçük bir köyde kaldılar.",
       "evidence": "Estuvimos diez días en un pueblo pequeño cerca del mar."
     },
@@ -87,12 +87,12 @@
       "id": "q3",
       "prompt": "Yağmurlu günlerde ne yaptılar?",
       "options": [
-        "Katedrali gezdiler",
         "Kart oynadılar",
+        "Katedrali gezdiler",
         "Dondurma yediler",
         "Plaja gittiler"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yağmurlu iki günde evde kart oynadılar.",
       "evidence": "jugamos a las cartas en casa."
     }

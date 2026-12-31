@@ -1,0 +1,121 @@
+{
+  "id": "el-zor-01",
+  "level": "EL",
+  "sublevel": "zor",
+  "title": "Ανακοίνωση στο μουσείο",
+  "titleLatin": "Anakínosi sto musío",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Αγαπητοί επισκέπτες, το μουσείο κλείνει σε είκοσι λεπτά.",
+      "latin": "Agapití episképtes, to musío klíni se íkosi leptá."
+    },
+    {
+      "speaker": "a",
+      "text": "Η αίθουσα τρία είναι ήδη κλειστή.",
+      "latin": "İ éthusa tría íne ídhi klistí."
+    },
+    {
+      "speaker": "a",
+      "text": "Παρακαλούμε, πάρτε τις τσάντες σας από την είσοδο.",
+      "latin": "Parakalúme, párte tis tsándes sas apó tin ísodho."
+    },
+    {
+      "speaker": "a",
+      "text": "Αύριο, πρώτη Κυριακή του μήνα, η είσοδος είναι δωρεάν.",
+      "latin": "Ávrio, próti Kiriakí tu mína, i ísodhos íne dhoreán."
+    },
+    {
+      "speaker": "a",
+      "text": "Το καφέ μένει ανοιχτό ως τις δέκα.",
+      "latin": "To kafé méni anihtó os tis dhéka."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müze ne zaman kapanıyor?",
+      "options": [
+        "20 dakika sonra",
+        "10 dakika sonra",
+        "Saat 10.00'da",
+        "Yarın"
+      ],
+      "answer": 0,
+      "feedback": "\"Íkosi leptá\" yirmi dakika.",
+      "evidence": "το μουσείο κλείνει σε είκοσι λεπτά.",
+      "evidenceLatin": "to musío klíni se íkosi leptá."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi salon şimdiden kapalı?",
+      "options": [
+        "2",
+        "10",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "feedback": "\"Éthusa tría\" üç numaralı salon.",
+      "evidence": "Η αίθουσα τρία είναι ήδη κλειστή.",
+      "evidenceLatin": "İ éthusa tría íne ídhi klistí."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ziyaretçiler ne almalı?",
+      "options": [
+        "Çantalarını",
+        "Kahvelerini",
+        "Biletlerini",
+        "Haritalarını"
+      ],
+      "answer": 0,
+      "feedback": "\"Tsándes\" çantalar; girişte.",
+      "evidence": "πάρτε τις τσάντες σας από την είσοδο.",
+      "evidenceLatin": "párte tis tsándes sas apó tin ísodho."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yarın giriş neden ücretsiz?",
+      "options": [
+        "Yeni sergi",
+        "Ulusal bayram",
+        "Ayın ilk pazarı",
+        "Müzenin yıldönümü"
+      ],
+      "answer": 2,
+      "feedback": "\"Próti Kiryakí tu mína\".",
+      "evidence": "Αύριο, πρώτη Κυριακή του μήνα, η είσοδος είναι δωρεάν.",
+      "evidenceLatin": "Ávrio, próti Kiriakí tu mína, i ísodhos íne dhoreán."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ne geç saate kadar açık?",
+      "options": [
+        "Salon 3",
+        "Bahçe",
+        "Kafe",
+        "Dükkân"
+      ],
+      "answer": 2,
+      "feedback": "Saat ona kadar.",
+      "evidence": "Το καφέ μένει ανοιχτό ως τις δέκα.",
+      "evidenceLatin": "To kafé méni anihtó os tis dhéka."
+    }
+  ]
+}

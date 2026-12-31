@@ -1,0 +1,146 @@
+{
+  "id": "ru-orta-06",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Билет до Петербурга",
+  "titleLatin": "Bilet do Peterburga",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, vagon türü ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Здравствуйте! Мне нужен билет до Петербурга на завтра.",
+      "latin": "Zdravstvuyte! Mne nujen bilet do Peterburga na zavtra."
+    },
+    {
+      "speaker": "k",
+      "text": "Есть быстрый поезд в девять утра. Четыре часа в пути.",
+      "latin": "Yest bıstrıy poyezd v devyat utra. Çetıre çasa v puti."
+    },
+    {
+      "speaker": "t",
+      "text": "Сколько он стоит?",
+      "latin": "Skolko on stoit?"
+    },
+    {
+      "speaker": "k",
+      "text": "Шесть тысяч.",
+      "latin": "Şest tısyaç."
+    },
+    {
+      "speaker": "t",
+      "text": "Ой, дорого. А что-нибудь дешевле?",
+      "latin": "Oy, dorogo. A şto-nibud deşevle?"
+    },
+    {
+      "speaker": "k",
+      "text": "Есть ночной поезд. Он отправляется в двадцать три сорок и приезжает в восемь утра. Две тысячи пятьсот.",
+      "latin": "Yest noçnoy poyezd. On otpravlyayetsa v dvadtsat tri sorok i priyezjayet v vosem utra. Dve tısyaçi pyatsot."
+    },
+    {
+      "speaker": "t",
+      "text": "Прекрасно, и за гостиницу платить не надо! Беру ночной.",
+      "latin": "Prekrasno, i za gostinitsu platit ne nado! Beru noçnoy."
+    },
+    {
+      "speaker": "k",
+      "text": "Место верхнее или нижнее?",
+      "latin": "Mesto verhneye ili nijneye?"
+    },
+    {
+      "speaker": "t",
+      "text": "Нижнее, если есть.",
+      "latin": "Nijneye, yesli yest."
+    },
+    {
+      "speaker": "k",
+      "text": "Осталось только верхнее.",
+      "latin": "Ostalos tolko verhneye."
+    },
+    {
+      "speaker": "t",
+      "text": "Ну ладно, пусть будет верхнее.",
+      "latin": "Nu ladno, pust budet verhneye."
+    },
+    {
+      "speaker": "k",
+      "text": "Ваш паспорт, пожалуйста. Вагон семь, место двенадцать.",
+      "latin": "Vaş pasport, pojaluysta. Vagon sem, mesto dvenadtsat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden gece trenini seçiyor?",
+      "options": [
+        "Daha rahat",
+        "Gündüz işi var",
+        "Daha hızlı",
+        "Daha ucuz"
+      ],
+      "answer": 3,
+      "feedback": "Hem ucuz hem otel parası gerekmiyor.",
+      "evidence": "Ой, дорого. А что-нибудь дешевле?",
+      "evidenceLatin": "Oy, dorogo. A şto-nibud deşevle?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece treni kaçta kalkıyor?",
+      "options": [
+        "20.40",
+        "23.40",
+        "08.00",
+        "23.14"
+      ],
+      "answer": 1,
+      "feedback": "\"Двадцать три сорок\": 23.40. Sekiz varış saati.",
+      "evidence": "Он отправляется в двадцать три сорок и приезжает в восемь утра.",
+      "evidenceLatin": "On otpravlyayetsa v dvadtsat tri sorok i priyezjayet v vosem utra."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi yeri alıyor?",
+      "options": [
+        "Alt yatağı",
+        "Pencere kenarını",
+        "Koridoru",
+        "Üst yatağı"
+      ],
+      "answer": 3,
+      "feedback": "Alt istedi ama yalnızca üst kalmış.",
+      "evidence": "Осталось только верхнее.",
+      "evidenceLatin": "Ostalos tolko verhneye."
+    },
+    {
+      "id": "q4",
+      "prompt": "Vagon numarası kaç?",
+      "options": [
+        "12",
+        "7",
+        "4",
+        "9"
+      ],
+      "answer": 1,
+      "feedback": "Vagon yedi, yer on iki.",
+      "evidence": "Вагон семь, место двенадцать.",
+      "evidenceLatin": "Vagon sem, mesto dvenadtsat."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "ru-orta-10",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Сюрприз для бабушки",
+  "titleLatin": "Syurpriz dlya babuşki",
+  "topic": "Organizasyon",
+  "instructions": "Büyükanneye sürpriz planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Liza",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Kirill",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Кирилл, в воскресенье у бабушки день рождения. Что будем делать?",
+      "latin": "Kirill, v voskresenye u babuşki den rojdeniya. Şto budem delat?"
+    },
+    {
+      "speaker": "k",
+      "text": "Давай сделаем сюрприз! Она любит театр.",
+      "latin": "Davay sdelayem syurpriz! Ona lyubit teatr."
+    },
+    {
+      "speaker": "l",
+      "text": "Билеты сейчас очень дорогие. Может быть, устроим праздник дома?",
+      "latin": "Biletı seyças oçen dorogiye. Mojet bıt, ustroim prazdnik doma?"
+    },
+    {
+      "speaker": "k",
+      "text": "Хорошо. Я приготовлю салат и рыбу.",
+      "latin": "Horoşo. Ya prigotovlyu salat i rıbu."
+    },
+    {
+      "speaker": "l",
+      "text": "А я испеку торт. С яблоками, как она любит.",
+      "latin": "A ya ispeku tort. S yablokami, kak ona lyubit."
+    },
+    {
+      "speaker": "k",
+      "text": "Кто купит цветы?",
+      "latin": "Kto kupit tsvetı?"
+    },
+    {
+      "speaker": "l",
+      "text": "Папа. Он знает, где продают белые розы.",
+      "latin": "Papa. On znayet, gde prodayut belıye rozı."
+    },
+    {
+      "speaker": "k",
+      "text": "А что подарим?",
+      "latin": "A şto podarim?"
+    },
+    {
+      "speaker": "l",
+      "text": "Я нашла её старое фото с дедушкой. Сделаем большой портрет.",
+      "latin": "Ya naşla yeyo staroye foto s deduşkoy. Sdelayem bolşoy portret."
+    },
+    {
+      "speaker": "k",
+      "text": "Отличная идея! Но как мы всё приготовим, если она дома?",
+      "latin": "Otliçnaya ideya! No kak mı vsyo prigotovim, yesli ona doma?"
+    },
+    {
+      "speaker": "l",
+      "text": "Мама поведёт её утром в парк, а в два часа они вернутся.",
+      "latin": "Mama povedyot yeyo utrom v park, a v dva çasa oni vernutsa."
+    },
+    {
+      "speaker": "k",
+      "text": "Значит, у нас будет только четыре часа!",
+      "latin": "Znaçit, u nas budet tolko çetıre çasa!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden tiyatroya gitmiyorlar?",
+      "options": [
+        "Tiyatro kapalı",
+        "Büyükanne sevmiyor",
+        "Biletler pahalı",
+        "Bilet kalmamış"
+      ],
+      "answer": 2,
+      "feedback": "Büyükanne tiyatroyu seviyor ama biletler çok pahalı.",
+      "evidence": "Билеты сейчас очень дорогие.",
+      "evidenceLatin": "Biletı seyças oçen dorogiye."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pastayı kim yapacak?",
+      "options": [
+        "Anneleri",
+        "Liza",
+        "Babaları",
+        "Kirill"
+      ],
+      "answer": 1,
+      "feedback": "Kirill salata ve balık, Liza elmalı pasta.",
+      "evidence": "А я испеку торт.",
+      "evidenceLatin": "A ya ispeku tort."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hediye ne?",
+      "options": [
+        "Tiyatro bileti",
+        "Kitap",
+        "Beyaz güller",
+        "Büyük bir portre"
+      ],
+      "answer": 3,
+      "feedback": "Dedesiyle eski fotoğrafından portre.",
+      "evidence": "Сделаем большой портрет.",
+      "evidenceLatin": "Sdelayem bolşoy portret."
+    },
+    {
+      "id": "q4",
+      "prompt": "Anne o sırada ne yapacak?",
+      "options": [
+        "Büyükanneyi parka götürecek",
+        "Fotoğraf çekecek",
+        "Yemek pişirecek",
+        "Çiçek alacak"
+      ],
+      "answer": 0,
+      "feedback": "Ev hazırlanırken büyükanneyi parka götürüyor.",
+      "evidence": "Мама поведёт её утром в парк",
+      "evidenceLatin": "Mama povedyot yeyo utrom v park"
+    }
+  ]
+}

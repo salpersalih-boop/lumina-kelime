@@ -1,0 +1,98 @@
+{
+  "id": "zh-kolay-01",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "你好，我叫李娜",
+  "titleLatin": "Nǐ hǎo, wǒ jiào Lǐ Nà",
+  "topic": "Tanışma",
+  "instructions": "Li Na kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Li Na",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "你好！我叫李娜。",
+      "latin": "Nǐ hǎo! Wǒ jiào Lǐ Nà."
+    },
+    {
+      "speaker": "l",
+      "text": "我今年二十六岁。",
+      "latin": "Wǒ jīn nián èr shí liù suì."
+    },
+    {
+      "speaker": "l",
+      "text": "我是上海人，现在住在北京。",
+      "latin": "Wǒ shì Shàng hǎi rén, xiàn zài zhù zài Běi jīng."
+    },
+    {
+      "speaker": "l",
+      "text": "我是老师，我教英语。",
+      "latin": "Wǒ shì lǎo shī, wǒ jiāo yīng yǔ."
+    },
+    {
+      "speaker": "l",
+      "text": "我会说汉语和英语。",
+      "latin": "Wǒ huì shuō hàn yǔ hé yīng yǔ."
+    },
+    {
+      "speaker": "l",
+      "text": "我喜欢喝茶，也喜欢看电影。",
+      "latin": "Wǒ xǐ huan hē chá, yě xǐ huan kàn diàn yǐng."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Li Na şimdi nerede yaşıyor?",
+      "options": [
+        "Londra'da",
+        "Şanghay'da",
+        "Pekin'de",
+        "Kanton'da"
+      ],
+      "answer": 2,
+      "feedback": "Şanghaylı ama şimdi Pekin'de (北京) yaşıyor.",
+      "evidence": "我是上海人，现在住在北京。",
+      "evidenceLatin": "Wǒ shì Shàng hǎi rén, xiàn zài zhù zài Běi jīng."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "62",
+        "16",
+        "26",
+        "20"
+      ],
+      "answer": 2,
+      "feedback": "\"二十六岁\": yirmi altı yaşında.",
+      "evidence": "我今年二十六岁。",
+      "evidenceLatin": "Wǒ jīn nián èr shí liù suì."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Öğrenci",
+        "Çaycı",
+        "Doktor",
+        "İngilizce öğretmeni"
+      ],
+      "answer": 3,
+      "feedback": "\"我教英语\": İngilizce öğretiyorum.",
+      "evidence": "我是老师，我教英语。",
+      "evidenceLatin": "Wǒ shì lǎo shī, wǒ jiāo yīng yǔ."
+    }
+  ]
+}

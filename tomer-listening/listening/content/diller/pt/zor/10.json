@@ -81,12 +81,12 @@
       "id": "q1",
       "prompt": "Helena profesyonel olarak ilk nerede çalıştı?",
       "options": [
-        "Lyon’da bir restoranda",
         "Limandaki bir restoranda bulaşıkçı olarak",
+        "Lyon’da bir restoranda",
         "Büyükannesinin lokantasında",
         "Bir otelde"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "On yedi yaşında limandaki bir restoranda bulaşık yıkayarak.",
       "evidence": "lavando pratos em um restaurante do porto."
     },
@@ -94,12 +94,12 @@
       "id": "q2",
       "prompt": "Fransa’da kaç yıl kaldı?",
       "options": [
+        "Dört",
         "İki",
         "Üç",
-        "Dört",
         "Beş"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Lyon’da dört yıl, iki farklı restoranda.",
       "evidence": "fiquei quatro anos em dois restaurantes diferentes."
     },
@@ -121,11 +121,11 @@
       "prompt": "Helena’nın kendi favori yemeği ne?",
       "options": [
         "Karidesli moqueca",
-        "Mısır unlu sardalya",
         "Fransız soğan çorbası",
-        "Deniz ürünleri tabağı"
+        "Deniz ürünleri tabağı",
+        "Mısır unlu sardalya"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "En çok istenen moqueca ama onunki büyükannesinin tarifi, mısır unlu sardalya.",
       "evidence": "sardinha com farinha de milho, a receita da minha avó."
     },

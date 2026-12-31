@@ -1,0 +1,133 @@
+{
+  "id": "fr-orta-02",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Le manteau bleu",
+  "topic": "Alışveriş",
+  "instructions": "Giyim mağazasında. Beden, renk ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Antoine",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Bonjour, je peux vous aider ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Oui, je cherche un manteau pour l’hiver."
+    },
+    {
+      "speaker": "v",
+      "text": "Quelle est votre taille ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Je fais du quarante-huit, je crois."
+    },
+    {
+      "speaker": "v",
+      "text": "Essayez ce modèle. Il existe en noir et en bleu."
+    },
+    {
+      "speaker": "a",
+      "text": "Le noir est un peu triste. Je vais essayer le bleu."
+    },
+    {
+      "speaker": "v",
+      "text": "Alors, ça va ?"
+    },
+    {
+      "speaker": "a",
+      "text": "Il est trop grand. Vous avez une taille plus petite ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Oui, voici le quarante-six."
+    },
+    {
+      "speaker": "a",
+      "text": "Ah, il est parfait ! Il coûte combien ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Cent vingt euros, mais aujourd’hui, il y a une réduction de trente euros."
+    },
+    {
+      "speaker": "a",
+      "text": "Super, je le prends. Je peux payer en espèces ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Bien sûr. Gardez le ticket : vous avez quinze jours pour l’échanger."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Antoine neden siyahı istemiyor?",
+      "options": [
+        "Çok pahalı",
+        "Kasvetli buluyor",
+        "Siyah montu var",
+        "Bedeni yok"
+      ],
+      "answer": 1,
+      "feedback": "\"Un peu triste\": biraz hüzünlü, kasvetli.",
+      "evidence": "Le noir est un peu triste."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi bedeni alıyor?",
+      "options": [
+        "50",
+        "46",
+        "48",
+        "44"
+      ],
+      "answer": 1,
+      "feedback": "48 büyük geldi, 46 tam oldu.",
+      "evidence": "Oui, voici le quarante-six."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "150 €",
+        "90 €",
+        "30 €",
+        "120 €"
+      ],
+      "answer": 1,
+      "feedback": "Yüz yirmi euro eksi otuz euro indirim: doksan.",
+      "evidence": "Cent vingt euros, mais aujourd’hui, il y a une réduction de trente euros."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ürünü kaç gün içinde değiştirebilir?",
+      "options": [
+        "30",
+        "50",
+        "15",
+        "5"
+      ],
+      "answer": 2,
+      "feedback": "\"Quinze jours\" on beş gün. \"Cinq\" (5) ile karıştırma.",
+      "evidence": "vous avez quinze jours pour l’échanger."
+    }
+  ]
+}

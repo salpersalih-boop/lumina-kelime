@@ -1,0 +1,113 @@
+{
+  "id": "ar-kolay-08",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "رِحْلَة إِلَى الْبَحْر",
+  "titleLatin": "Riḥla ilâ al-baḥr",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nasıl gittiler, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Hüda",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "فِي الصَّيْف الْمَاضِي سَافَرْتُ إِلَى الْبَحْر مَعَ أُخْتِي.",
+      "latin": "Fî aṣ-ṣayf al-mâḍî sâfartu ilâ al-baḥr maʿa ukhtî."
+    },
+    {
+      "speaker": "h",
+      "text": "سَافَرْنَا بِالْقِطَار، وَكَانَتِ الرِّحْلَة طَوِيلَة.",
+      "latin": "Sâfarnâ bil-qiṭâr, wakânati ar-riḥla ṭawîla."
+    },
+    {
+      "speaker": "h",
+      "text": "سَكَنَّا فِي فُنْدُق صَغِير قَرِيب مِنَ الشَّاطِئ.",
+      "latin": "Sakannâ fî funduq ṣaghîr qarîb mina aş-şâṭi'."
+    },
+    {
+      "speaker": "h",
+      "text": "فِي الصَّبَاح كُنَّا نَسْبَح فِي الْبَحْر.",
+      "latin": "Fî aṣ-ṣabâḥ kunnâ nasbaḥ fî al-baḥr."
+    },
+    {
+      "speaker": "h",
+      "text": "وَفِي الْمَسَاء كُنَّا نَأْكُل السَّمَك وَنَمْشِي فِي الْمَدِينَة.",
+      "latin": "Wafî al-masâ' kunnâ na'kul as-samak wanamşî fî al-madîna."
+    },
+    {
+      "speaker": "h",
+      "text": "يَوْم الْأَرْبِعَاء كَانَ الْبَحْر خَطِيرًا، فَذَهَبْنَا إِلَى السُّوق.",
+      "latin": "Yawm al-arbiʿâ' kâna al-baḥr khaṭîran, fadhahabnâ ilâ as-sûq."
+    },
+    {
+      "speaker": "h",
+      "text": "اِشْتَرَيْتُ لِأُمِّي حَقِيبَة جَمِيلَة، وَاشْتَرَتْ أُخْتِي قُبَّعَة.",
+      "latin": "İştaraytu li'ummî ḥaqîba camîla, waştarat ukhtî qubbaʿa."
+    },
+    {
+      "speaker": "h",
+      "text": "فِي الْيَوْم الْأَخِير أَخَذْنَا صُوَرًا كَثِيرَة.",
+      "latin": "Fî al-yawm al-akhîr akhadhnâ ṣuwaran kathîra."
+    },
+    {
+      "speaker": "h",
+      "text": "كَانَتْ عُطْلَة رَائِعَة!",
+      "latin": "Kânat ʿuṭla râ'iʿa!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Denize nasıl gittiler?",
+      "options": [
+        "Otobüsle",
+        "Trenle",
+        "Arabayla",
+        "Uçakla"
+      ],
+      "answer": 1,
+      "feedback": "\"Bil-qiṭâr\" trenle.",
+      "evidence": "سَافَرْنَا بِالْقِطَار، وَكَانَتِ الرِّحْلَة طَوِيلَة.",
+      "evidenceLatin": "Sâfarnâ bil-qiṭâr, wakânati ar-riḥla ṭawîla."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çarşamba günü neden çarşıya gittiler?",
+      "options": [
+        "Deniz tehlikeliydi",
+        "Para bitti",
+        "Otel kapalıydı",
+        "Yağmur yağdı"
+      ],
+      "answer": 0,
+      "feedback": "\"Khaṭîr\" tehlikeli.",
+      "evidence": "يَوْم الْأَرْبِعَاء كَانَ الْبَحْر خَطِيرًا، فَذَهَبْنَا إِلَى السُّوق.",
+      "evidenceLatin": "Yawm al-arbiʿâ' kâna al-baḥr khaṭîran, fadhahabnâ ilâ as-sûq."
+    },
+    {
+      "id": "q3",
+      "prompt": "Annesine ne aldı?",
+      "options": [
+        "Fotoğraf",
+        "Şapka",
+        "Çanta",
+        "Balık"
+      ],
+      "answer": 2,
+      "feedback": "Şapkayı kız kardeşi aldı; anneye çanta.",
+      "evidence": "اِشْتَرَيْتُ لِأُمِّي حَقِيبَة جَمِيلَة",
+      "evidenceLatin": "İştaraytu li'ummî ḥaqîba camîla"
+    }
+  ]
+}

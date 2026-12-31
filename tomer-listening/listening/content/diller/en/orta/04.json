@@ -1,0 +1,125 @@
+{
+  "id": "en-orta-04",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "A sore back",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Nedenlere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Come in. What's the problem?"
+    },
+    {
+      "speaker": "p",
+      "text": "My back hurts. It started on Friday."
+    },
+    {
+      "speaker": "d",
+      "text": "Did you lift something heavy?"
+    },
+    {
+      "speaker": "p",
+      "text": "Yes, I moved some furniture at the weekend, but it hurt before that."
+    },
+    {
+      "speaker": "d",
+      "text": "Do you sit a lot at work?"
+    },
+    {
+      "speaker": "p",
+      "text": "About nine hours a day. I'm a designer."
+    },
+    {
+      "speaker": "d",
+      "text": "I see. I don't think it's serious. You don't need an X-ray."
+    },
+    {
+      "speaker": "p",
+      "text": "Should I stay in bed?"
+    },
+    {
+      "speaker": "d",
+      "text": "No, please don't. Walk for twenty minutes every day and stand up every hour."
+    },
+    {
+      "speaker": "p",
+      "text": "And tablets?"
+    },
+    {
+      "speaker": "d",
+      "text": "Take one in the evening, but only for three days. Come back in two weeks if it still hurts."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ağrı ne zaman başladı?",
+      "options": [
+        "Hafta sonu",
+        "İki hafta önce",
+        "Cuma",
+        "Pazartesi"
+      ],
+      "answer": 2,
+      "feedback": "Eşyaları hafta sonu taşıdı ama ağrı cuma günü başlamıştı.",
+      "evidence": "It started on Friday."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hastanın işi ne?",
+      "options": [
+        "Tasarımcı",
+        "Nakliyeci",
+        "Spor hocası",
+        "Şoför"
+      ],
+      "answer": 0,
+      "feedback": "Tasarımcı ve günde dokuz saat oturuyor.",
+      "evidence": "I'm a designer."
+    },
+    {
+      "id": "q3",
+      "prompt": "Doktor ne yapmasını istemiyor?",
+      "options": [
+        "İlaç almasını",
+        "Yürümesini",
+        "Yatakta kalmasını",
+        "Ayağa kalkmasını"
+      ],
+      "answer": 2,
+      "feedback": "\"Should I stay in bed?\" sorusuna hayır diyor.",
+      "evidence": "No, please don't."
+    },
+    {
+      "id": "q4",
+      "prompt": "İlacı kaç gün alacak?",
+      "options": [
+        "20",
+        "2",
+        "14",
+        "3"
+      ],
+      "answer": 3,
+      "feedback": "Akşamları bir tane, yalnızca üç gün.",
+      "evidence": "Take one in the evening, but only for three days."
+    }
+  ]
+}

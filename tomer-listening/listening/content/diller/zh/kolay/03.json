@@ -1,0 +1,113 @@
+{
+  "id": "zh-kolay-03",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "小张的一天",
+  "titleLatin": "Xiǎo Zhāng de yī tiān",
+  "topic": "Günlük hayat",
+  "instructions": "Xiao Zhang'ın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "小张每天早上六点半起床。",
+      "latin": "Xiǎo Zhāng měi tiān zǎo shang liù diǎn bàn qǐ chuáng."
+    },
+    {
+      "speaker": "n",
+      "text": "他先跑步，然后吃早饭。",
+      "latin": "Tā xiān pǎo bù, rán hòu chī zǎo fàn."
+    },
+    {
+      "speaker": "n",
+      "text": "早饭他吃两个包子，喝一杯豆浆。",
+      "latin": "Zǎo fàn tā chī liǎng gè bāo zi, hē yī bēi dòu jiāng."
+    },
+    {
+      "speaker": "n",
+      "text": "八点他坐地铁去上班。",
+      "latin": "Bā diǎn tā zuò dì tiě qù shàng bān."
+    },
+    {
+      "speaker": "n",
+      "text": "他在一家银行工作。",
+      "latin": "Tā zài yī jiā yín háng gōng zuò."
+    },
+    {
+      "speaker": "n",
+      "text": "中午十二点他和同事一起吃午饭。",
+      "latin": "Zhōng wǔ shí èr diǎn tā hé tóng shì yī qǐ chī wǔ fàn."
+    },
+    {
+      "speaker": "n",
+      "text": "下午五点半他下班。",
+      "latin": "Xià wǔ wǔ diǎn bàn tā xià bān."
+    },
+    {
+      "speaker": "n",
+      "text": "晚上他学习英语，不看电视。",
+      "latin": "Wǎn shang tā xué xí yīng yǔ, bù kàn diàn shì."
+    },
+    {
+      "speaker": "n",
+      "text": "他十一点睡觉。",
+      "latin": "Tā shí yī diǎn shuì jiào."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Xiao Zhang kaçta kalkıyor?",
+      "options": [
+        "08.00",
+        "07.30",
+        "06.00",
+        "06.30"
+      ],
+      "answer": 3,
+      "feedback": "\"六点半\": altı buçuk.",
+      "evidence": "小张每天早上六点半起床。",
+      "evidenceLatin": "Xiǎo Zhāng měi tiān zǎo shang liù diǎn bàn qǐ chuáng."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Okulda",
+        "Bankada",
+        "Restoranda",
+        "Metroda"
+      ],
+      "answer": 1,
+      "feedback": "\"银行\" banka.",
+      "evidence": "他在一家银行工作。",
+      "evidenceLatin": "Tā zài yī jiā yín háng gōng zuò."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "İngilizce çalışıyor",
+        "Yemek yapıyor",
+        "Televizyon izliyor",
+        "Koşuyor"
+      ],
+      "answer": 0,
+      "feedback": "Koşuyu sabah yapıyor; akşam İngilizce.",
+      "evidence": "晚上他学习英语，不看电视。",
+      "evidenceLatin": "Wǎn shang tā xué xí yīng yǔ, bù kàn diàn shì."
+    }
+  ]
+}

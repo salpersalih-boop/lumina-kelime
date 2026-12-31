@@ -91,11 +91,11 @@
       "prompt": "Larissa hangi filmleri tercih ediyor?",
       "options": [
         "Aksiyon",
-        "Komedi",
         "Korku",
+        "Komedi",
         "Belgesel"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Thiago aksiyon seviyor, Larissa komedi tercih ediyor.",
       "evidence": "Ele gosta de filmes de ação, mas eu prefiro comédia."
     },
@@ -104,11 +104,11 @@
       "prompt": "Temmuzda nereye gitmek istiyorlar?",
       "options": [
         "Şili’ye uçakla",
-        "Uruguay’a arabayla",
         "Arjantin’e otobüsle",
+        "Uruguay’a arabayla",
         "Rio’ya trenle"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Otobüsle Arjantin’e gitmek istiyorlar.",
       "evidence": "Em julho queremos viajar para a Argentina de ônibus."
     }

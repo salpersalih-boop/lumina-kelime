@@ -1,0 +1,118 @@
+{
+  "id": "el-kolay-05",
+  "level": "EL",
+  "sublevel": "kolay",
+  "title": "Ο κύριος Θανάσης και οι μέλισσες",
+  "titleLatin": "O kírios Thanásis ke i mélises",
+  "topic": "İnsanlar",
+  "instructions": "Bir arıcı anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dimitris",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Στο χωριό μου ζει ο κύριος Θανάσης. Είναι εβδομήντα χρονών και έχει άσπρα γένια.",
+      "latin": "Sto horió mu zi o kírios Thanásis. Íne evdhomínda hronón ke éhi áspra yénya."
+    },
+    {
+      "speaker": "d",
+      "text": "Παλιά ήταν ταξιτζής στην Αθήνα. Δεν του άρεσε ο θόρυβος και γύρισε στο χωριό.",
+      "latin": "Palyá ítan taksicís stin Athína. Dhen tu árese o thórivos ke yírise sto horió."
+    },
+    {
+      "speaker": "d",
+      "text": "Τώρα έχει τριάντα κουτιά με μέλισσες πάνω στο βουνό.",
+      "latin": "Tóra éhi triánda kutyá me mélises páno sto vunó."
+    },
+    {
+      "speaker": "d",
+      "text": "Κάθε πρωί πηγαίνει εκεί με τον γάιδαρό του. Ο γάιδαρος λέγεται Φεράρι!",
+      "latin": "Káthe proí piyéni ekí me ton gáidharó tu. O gáidharos léyete Ferári!"
+    },
+    {
+      "speaker": "d",
+      "text": "Ο κύριος Θανάσης μιλάει στις μέλισσες. Λέει ότι αυτές ακούν καλύτερα από τους ανθρώπους.",
+      "latin": "O kírios Thanásis milái stis mélises. Léi óti aftés akún kalítera apó tus anthrópus."
+    },
+    {
+      "speaker": "d",
+      "text": "Το μέλι του είναι το πιο νόστιμο στην περιοχή. Το δίνει σε όλους τους γείτονες.",
+      "latin": "To méli tu íne to pyo nóstimo stin periohí. To dhíni se ólus tus yítones."
+    },
+    {
+      "speaker": "d",
+      "text": "Όταν ήμουν μικρός, μία μέλισσα με τσίμπησε στη μύτη. Έκλαψα πολύ.",
+      "latin": "Ótan ímun mikrós, mía mélisa me tsímbise sti míti. Éklapsa polí."
+    },
+    {
+      "speaker": "d",
+      "text": "Ο κύριος Θανάσης μου έδωσε ένα κουτάλι μέλι και μου είπε: «Τώρα είστε φίλοι».",
+      "latin": "O kírios Thanásis mu édhose éna kutáli méli ke mu ípe: «Tóra íste fíli»."
+    },
+    {
+      "speaker": "d",
+      "text": "Από τότε τον βοηθάω κάθε Σάββατο.",
+      "latin": "Apó tóte ton voitháo káthe Sávato."
+    },
+    {
+      "speaker": "d",
+      "text": "Του χρόνου θα έχω και εγώ το πρώτο μου κουτί με μέλισσες.",
+      "latin": "Tu hrónu tha ého ke egó to próto mu kutí me mélises."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Thanasis eskiden ne iş yapıyordu?",
+      "options": [
+        "Çoban",
+        "Taksici",
+        "Öğretmen",
+        "Arıcı"
+      ],
+      "answer": 1,
+      "feedback": "\"Taksicís\" taksici.",
+      "evidence": "Παλιά ήταν ταξιτζής στην Αθήνα.",
+      "evidenceLatin": "Palyá ítan taksicís stin Athína."
+    },
+    {
+      "id": "q2",
+      "prompt": "'Ferrari' kim?",
+      "options": [
+        "Eşeği",
+        "Kedisi",
+        "Köpeği",
+        "Arabası"
+      ],
+      "answer": 0,
+      "feedback": "\"Gáidharos\" eşek.",
+      "evidence": "Ο γάιδαρος λέγεται Φεράρι!",
+      "evidenceLatin": "O gáidharos léyete Ferári!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Dimitris ona ne zaman yardım ediyor?",
+      "options": [
+        "Her cumartesi",
+        "Her sabah",
+        "Pazarları",
+        "Yazın"
+      ],
+      "answer": 0,
+      "feedback": "\"Sávato\" cumartesi.",
+      "evidence": "Από τότε τον βοηθάω κάθε Σάββατο.",
+      "evidenceLatin": "Apó tóte ton voitháo káthe Sávato."
+    }
+  ]
+}

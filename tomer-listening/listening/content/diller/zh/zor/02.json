@@ -1,0 +1,136 @@
+{
+  "id": "zh-zor-02",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "晚间新闻",
+  "titleLatin": "Wǎn jiān xīn wén",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "x": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "x",
+      "text": "晚上好，现在是新闻时间。",
+      "latin": "Wǎn shang hǎo, xiàn zài shì xīn wén shí jiān."
+    },
+    {
+      "speaker": "x",
+      "text": "从下个月开始，杭州六十五岁以上的老人坐公共汽车和地铁都不用买票。",
+      "latin": "Cóng xià gè yuè kāi shǐ, Háng zhōu liù shí wǔ suì yǐ shàng de lǎo rén zuò gōng gòng qì chē hé dì tiě dōu bù yòng mǎi piào."
+    },
+    {
+      "speaker": "x",
+      "text": "昨天夜里，一家面包店着火了。一位送牛奶的司机最先看见，马上打了电话。店里没有人，所以没有人受伤。",
+      "latin": "Zuó tiān yè lǐ, yī jiā miàn bāo diàn zháo huǒ le. Yī wèi sòng niú nǎi de sī jī zuì xiān kàn jiàn, mǎ shàng dǎ le diàn huà. Diàn lǐ méi yǒu rén, suǒ yǐ méi yǒu rén shòu shāng."
+    },
+    {
+      "speaker": "x",
+      "text": "云南的一个小学生写信给市长，说学校前面的路很危险。三个星期以后，那里有了红绿灯。",
+      "latin": "Yún nán de yī gè xiǎo xué sheng xiě xìn gěi shì zhǎng, shuō xué xiào qián mian de lù hěn wēi xiǎn. Sān gè xīng qī yǐ hòu, nà lǐ yǒu le hóng lǜ dēng."
+    },
+    {
+      "speaker": "x",
+      "text": "今年苹果特别多，价格比去年便宜了三分之一，可是葡萄贵了。",
+      "latin": "Jīn nián píng guǒ tè bié duō, jià gé bǐ qù nián pián yi le sān fēn zhī yī, kě shì pú tao guì le."
+    },
+    {
+      "speaker": "x",
+      "text": "体育方面，中国女子排球队三比一赢了巴西队，后天和意大利队比赛。",
+      "latin": "Tǐ yù fāng miàn, Zhōng guó nǚ zǐ pái qiú duì sān bǐ yī yíng le Bā xī duì, hòu tiān hé Yì dà lì duì bǐ sài."
+    },
+    {
+      "speaker": "x",
+      "text": "最后是天气：明天南方有大雨，北方刮风，出门请小心。",
+      "latin": "Zuì hòu shì tiān qì: míng tiān nán fāng yǒu dà yǔ, běi fāng guā fēng, chū mén qǐng xiǎo xīn."
+    },
+    {
+      "speaker": "x",
+      "text": "今天的新闻就到这里，谢谢收看，再见。",
+      "latin": "Jīn tiān de xīn wén jiù dào zhè lǐ, xiè xie shōu kàn, zài jiàn."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangzhou'da kimler ücretsiz yolculuk edecek?",
+      "options": [
+        "56 yaş üstü",
+        "Herkes",
+        "65 yaş üstü",
+        "Öğrenciler"
+      ],
+      "answer": 2,
+      "feedback": "\"六十五岁以上的老人\": 65 yaş üstü yaşlılar.",
+      "evidence": "杭州六十五岁以上的老人坐公共汽车和地铁都不用买票。",
+      "evidenceLatin": "Háng zhōu liù shí wǔ suì yǐ shàng de lǎo rén zuò gōng gòng qì chē hé dì tiě dōu bù yòng mǎi piào."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yangını ilk kim gördü?",
+      "options": [
+        "Komşu",
+        "Fırıncı",
+        "Süt dağıtan şoför",
+        "Polis"
+      ],
+      "answer": 2,
+      "feedback": "\"送牛奶的司机\": süt getiren şoför.",
+      "evidence": "一位送牛奶的司机最先看见，马上打了电话。",
+      "evidenceLatin": "Yī wèi sòng niú nǎi de sī jī zuì xiān kàn jiàn, mǎ shàng dǎ le diàn huà."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğrencinin mektubundan sonra ne oldu?",
+      "options": [
+        "Trafik ışığı kondu",
+        "Hiçbir şey",
+        "Yol kapatıldı",
+        "Okul taşındı"
+      ],
+      "answer": 0,
+      "feedback": "Üç hafta sonra trafik ışığı (红绿灯) gelmiş.",
+      "evidence": "三个星期以后，那里有了红绿灯。",
+      "evidenceLatin": "Sān gè xīng qī yǐ hòu, nà lǐ yǒu le hóng lǜ dēng."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangi meyve pahalandı?",
+      "options": [
+        "Portakal",
+        "Muz",
+        "Elma",
+        "Üzüm"
+      ],
+      "answer": 3,
+      "feedback": "Elma üçte bir ucuzladı, üzüm pahalandı.",
+      "evidence": "价格比去年便宜了三分之一，可是葡萄贵了。",
+      "evidenceLatin": "Jià gé bǐ qù nián pián yi le sān fēn zhī yī, kě shì pú tao guì le."
+    },
+    {
+      "id": "q5",
+      "prompt": "Voleybol takımı bir sonraki maçı kiminle oynuyor?",
+      "options": [
+        "Japonya",
+        "Brezilya",
+        "Amerika",
+        "İtalya"
+      ],
+      "answer": 3,
+      "feedback": "Brezilya'yı yendi; öbür gün İtalya.",
+      "evidence": "后天和意大利队比赛。",
+      "evidenceLatin": "Hòu tiān hé Yì dà lì duì bǐ sài."
+    }
+  ]
+}

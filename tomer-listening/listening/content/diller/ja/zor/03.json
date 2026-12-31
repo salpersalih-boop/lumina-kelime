@@ -1,0 +1,146 @@
+{
+  "id": "ja-zor-03",
+  "level": "JA",
+  "sublevel": "zor",
+  "title": "ポッドキャスト：朝の五分",
+  "titleLatin": "Poddokyasuto: asa no go-fun",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Naoki",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "みなさん、こんにちは。「小さい一歩」のナオキです。",
+      "latin": "Minasan, konnichiwa. “Chīsai ippo” no Naoki desu."
+    },
+    {
+      "speaker": "n",
+      "text": "今日は、私が一年間続けたことについて話します。それは、毎朝五分だけそうじをすることです。",
+      "latin": "Kyō wa, watashi ga ichinenkan tsuzuketa koto ni tsuite hanashimasu. Sore wa, maiasa go-fun dake sōji o suru koto desu."
+    },
+    {
+      "speaker": "n",
+      "text": "一年前、私の部屋はひどかったです。ある日、友だちが急に来て、「どろぼうが入ったの？」と聞きました。どろぼうではありません。いつもの部屋です！",
+      "latin": "Ichinen mae, watashi no heya wa hidokatta desu. Aru hi, tomodachi ga kyū ni kite, “Dorobō ga haitta no?” to kikimashita. Dorobō de wa arimasen. Itsumo no heya desu!"
+    },
+    {
+      "speaker": "n",
+      "text": "とてもはずかしくて、次の日から始めました。",
+      "latin": "Totemo hazukashikute, tsugi no hi kara hajimemashita."
+    },
+    {
+      "speaker": "n",
+      "text": "最初は「五分では何もできない」と思っていました。でも、五分で机がきれいになりました。次の日は窓、その次の日はくつです。",
+      "latin": "Saisho wa “Go-fun de wa nani mo dekinai” to omotte imashita. Demo, go-fun de tsukue ga kirei ni narimashita. Tsugi no hi wa mado, sono tsugi no hi wa kutsu desu."
+    },
+    {
+      "speaker": "n",
+      "text": "一番びっくりしたのは、なくしたものが見つかったことです。かぎが三つ、お金が四千円、そして母からの手紙です。",
+      "latin": "Ichiban bikkurishita no wa, nakushita mono ga mitsukatta koto desu. Kagi ga mittsu, okane ga yonsen en, soshite haha kara no tegami desu."
+    },
+    {
+      "speaker": "n",
+      "text": "手紙は五年前のものでした。私は読んでいませんでした。すぐ母に電話をしました。母は笑って、「返事が遅いね」と言いました。",
+      "latin": "Tegami wa go-nen mae no mono deshita. Watashi wa yonde imasen deshita. Sugu haha ni denwa o shimashita. Haha wa waratte, “Henji ga osoi ne” to iimashita."
+    },
+    {
+      "speaker": "n",
+      "text": "もちろん、できない日もありました。そんな日は、ペンを一本だけ片づけました。",
+      "latin": "Mochiron, dekinai hi mo arimashita. Sonna hi wa, pen o ippon dake katazukemashita."
+    },
+    {
+      "speaker": "n",
+      "text": "今は友だちがいつ来てもだいじょうぶです。",
+      "latin": "Ima wa tomodachi ga itsu kite mo daijōbu desu."
+    },
+    {
+      "speaker": "n",
+      "text": "私のアドバイスです。時間を長くしないでください。五分でやめることが大切です。やめるから、明日もできます。",
+      "latin": "Watashi no adobaisu desu. Jikan o nagaku shinaide kudasai. Go-fun de yameru koto ga taisetsu desu. Yameru kara, ashita mo dekimasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Naoki neden temizliğe başladı?",
+      "options": [
+        "Annesi istedi",
+        "Taşındı",
+        "Evine hırsız girdi",
+        "Arkadaşı evi soyulmuş sandı"
+      ],
+      "answer": 3,
+      "feedback": "\"Dorobō\" hırsız; dağınık odasını öyle sanmış.",
+      "evidence": "「どろぼうが入ったの？」と聞きました。",
+      "evidenceLatin": "“Dorobō ga haitta no?” to kikimashita."
+    },
+    {
+      "id": "q2",
+      "prompt": "Onu en çok ne şaşırttı?",
+      "options": [
+        "Odanın büyüklüğü",
+        "Kaybettiği şeyleri bulması",
+        "Çok yorulması",
+        "Komşunun yardımı"
+      ],
+      "answer": 1,
+      "feedback": "Anahtar, para ve bir mektup.",
+      "evidence": "なくしたものが見つかったことです。",
+      "evidenceLatin": "Nakushita mono ga mitsukatta koto desu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mektup kimdendi?",
+      "options": [
+        "Arkadaşından",
+        "Bir hırsızdan",
+        "Ev sahibinden",
+        "Annesinden"
+      ],
+      "answer": 3,
+      "feedback": "Beş yıldır okunmamış.",
+      "evidence": "母からの手紙です。",
+      "evidenceLatin": "Haha kara no tegami desu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yapamadığı günlerde ne yapıyordu?",
+      "options": [
+        "Arkadaşını çağırıyordu",
+        "Bir kalemi kaldırıyordu",
+        "Hiçbir şey",
+        "Ertesi gün iki katını"
+      ],
+      "answer": 1,
+      "feedback": "\"Ippon dake\" yalnızca bir tane.",
+      "evidence": "そんな日は、ペンを一本だけ片づけました。",
+      "evidenceLatin": "Sonna hi wa, pen o ippon dake katazukemashita."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Süreyi uzatmak",
+        "Beş dakikada bırakmak",
+        "Hafta sonu yapmak",
+        "Yardım almak"
+      ],
+      "answer": 1,
+      "feedback": "Bıraktığın için yarın da yaparsın.",
+      "evidence": "五分でやめることが大切です。",
+      "evidenceLatin": "Go-fun de yameru koto ga taisetsu desu."
+    }
+  ]
+}

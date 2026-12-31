@@ -1,0 +1,103 @@
+{
+  "id": "ru-kolay-01",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Меня зовут Анна",
+  "titleLatin": "Menya zovut Anna",
+  "topic": "Tanışma",
+  "instructions": "Anna kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Anna",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Привет! Меня зовут Анна.",
+      "latin": "Privet! Menya zovut Anna."
+    },
+    {
+      "speaker": "a",
+      "text": "Мне двадцать пять лет. Я из Казани.",
+      "latin": "Mne dvadtsat pyat let. Ya iz Kazani."
+    },
+    {
+      "speaker": "a",
+      "text": "Сейчас я живу в Москве.",
+      "latin": "Seyças ya jivu v Moskve."
+    },
+    {
+      "speaker": "a",
+      "text": "Я врач и работаю в больнице.",
+      "latin": "Ya vraç i rabotayu v bolnitse."
+    },
+    {
+      "speaker": "a",
+      "text": "Я говорю по-русски и немного по-английски.",
+      "latin": "Ya govoryu po-russki i nemnogo po-angliyski."
+    },
+    {
+      "speaker": "a",
+      "text": "Я люблю музыку и чай с лимоном.",
+      "latin": "Ya lyublyu muzıku i çay s limonom."
+    },
+    {
+      "speaker": "a",
+      "text": "А как тебя зовут?",
+      "latin": "A kak tebya zovut?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Anna şimdi nerede yaşıyor?",
+      "options": [
+        "Londra'da",
+        "Moskova'da",
+        "Kazan'da",
+        "Soçi'de"
+      ],
+      "answer": 1,
+      "feedback": "Kazanlı ama şimdi Moskova'da yaşıyor.",
+      "evidence": "Сейчас я живу в Москве.",
+      "evidenceLatin": "Seyças ya jivu v Moskve."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "15",
+        "25",
+        "20",
+        "35"
+      ],
+      "answer": 1,
+      "feedback": "\"Двадцать пять\" yirmi beş.",
+      "evidence": "Мне двадцать пять лет.",
+      "evidenceLatin": "Mne dvadtsat pyat let."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Öğretmen",
+        "Müzisyen",
+        "Doktor",
+        "Çevirmen"
+      ],
+      "answer": 2,
+      "feedback": "\"Врач\" doktor demek.",
+      "evidence": "Я врач и работаю в больнице.",
+      "evidenceLatin": "Ya vraç i rabotayu v bolnitse."
+    }
+  ]
+}

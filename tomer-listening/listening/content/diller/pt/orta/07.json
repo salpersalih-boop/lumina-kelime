@@ -83,11 +83,11 @@
       "prompt": "Paket neden ulaşmadı?",
       "options": [
         "Kaybolmuş",
-        "Adres eksikti",
         "Ödeme yapılmamış",
+        "Adres eksikti",
         "Ürün tükenmiş"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Adres eksikti; daire numarası yoktu.",
       "evidence": "mas o endereço estava incompleto."
     },
@@ -97,10 +97,10 @@
       "options": [
         "Bugün",
         "Yarın",
-        "Perşembe ya da cuma",
-        "Haftaya"
+        "Haftaya",
+        "Perşembe ya da cuma"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Perşembe ya da cuma gelecek.",
       "evidence": "Vai chegar na quinta ou na sexta."
     },
@@ -108,12 +108,12 @@
       "id": "q4",
       "prompt": "Felipe ne alıyor?",
       "options": [
-        "Para iadesi",
         "20 reallik kupon",
+        "Para iadesi",
         "Yeni ürün",
         "Hiçbir şey"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Rahatsızlık için yirmi reallik kupon.",
       "evidence": "vou enviar um cupom de vinte reais pelo transtorno."
     }

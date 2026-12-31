@@ -1,0 +1,129 @@
+{
+  "id": "nl-orta-05",
+  "level": "NL",
+  "sublevel": "orta",
+  "title": "De trein naar Maastricht",
+  "topic": "Yolculuk",
+  "instructions": "İstasyonda bilgi alınıyor. Peron, aktarma ve süreye dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Pardon, gaat deze trein naar Maastricht?"
+    },
+    {
+      "speaker": "m",
+      "text": "Nee, meneer, deze gaat naar Rotterdam. U moet op spoor zeven zijn."
+    },
+    {
+      "speaker": "r",
+      "text": "O jee! Hoe laat vertrekt die trein?"
+    },
+    {
+      "speaker": "m",
+      "text": "Om tien over half drie. U hebt nog een kwartier."
+    },
+    {
+      "speaker": "r",
+      "text": "Gelukkig. Moet ik overstappen?"
+    },
+    {
+      "speaker": "m",
+      "text": "Normaal niet, maar vandaag wel, in Eindhoven. Er wordt aan het spoor gewerkt."
+    },
+    {
+      "speaker": "r",
+      "text": "Hoe lang duurt de reis dan?"
+    },
+    {
+      "speaker": "m",
+      "text": "Bijna drie uur in plaats van tweeënhalf."
+    },
+    {
+      "speaker": "r",
+      "text": "Mag mijn fiets mee?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ja, maar niet tussen vier en half zeven, dan is het spits. En u hebt een apart kaartje nodig."
+    },
+    {
+      "speaker": "r",
+      "text": "Waar koop ik dat?"
+    },
+    {
+      "speaker": "m",
+      "text": "Bij de gele automaat, of in de app."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Doğru tren hangi peronda?",
+      "options": [
+        "3",
+        "7",
+        "4",
+        "10"
+      ],
+      "answer": 1,
+      "feedback": "\"Spoor zeven\" yedinci peron.",
+      "evidence": "U moet op spoor zeven zijn."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren kaçta kalkıyor?",
+      "options": [
+        "14.20",
+        "15.40",
+        "14.40",
+        "15.10"
+      ],
+      "answer": 2,
+      "feedback": "\"Tien over half drie\": iki buçuğu on geçe, 14.40.",
+      "evidence": "Om tien over half drie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bugün neden aktarma var?",
+      "options": [
+        "Tren dolu",
+        "Kaza oldu",
+        "Kar yağıyor",
+        "Rayda çalışma var"
+      ],
+      "answer": 3,
+      "feedback": "Normalde aktarmasız.",
+      "evidence": "Er wordt aan het spoor gewerkt."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bisiklet ne zaman götürülemez?",
+      "options": [
+        "16.00-18.30 arası",
+        "Sabahları",
+        "Hafta sonu",
+        "16.00-19.30 arası"
+      ],
+      "answer": 0,
+      "feedback": "\"Half zeven\" 18.30; \"spits\" yoğun saat.",
+      "evidence": "Ja, maar niet tussen vier en half zeven, dan is het spits."
+    }
+  ]
+}

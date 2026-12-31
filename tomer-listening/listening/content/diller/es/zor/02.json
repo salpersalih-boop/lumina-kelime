@@ -54,11 +54,11 @@
       "prompt": "Toplu taşıma kimlere ücretsiz olacak?",
       "options": [
         "Herkese",
-        "16 yaş altına",
         "65 yaş üstüne",
-        "Öğrencilere"
+        "Öğrencilere",
+        "16 yaş altına"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "On altı yaş altına.",
       "evidence": "será gratuito para los menores de dieciséis años."
     },
@@ -92,12 +92,12 @@
       "id": "q4",
       "prompt": "Bugün öğleden sonra hava nasıl?",
       "options": [
+        "Güneşli",
         "Yağmurlu",
         "Fırtınalı",
-        "Güneşli",
         "Karlı"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Sabah hafif yağmur, öğleden sonra güneş.",
       "evidence": "hoy lluvia débil por la mañana y sol por la tarde"
     },
@@ -106,11 +106,11 @@
       "prompt": "Fırtına ne zaman bekleniyor?",
       "options": [
         "Bugün",
-        "Yarın",
         "Hafta sonu",
-        "Gelecek hafta"
+        "Gelecek hafta",
+        "Yarın"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Yarın bütün bölgede şiddetli fırtına.",
       "evidence": "Mañana, en cambio, se esperan tormentas fuertes en toda la región."
     }

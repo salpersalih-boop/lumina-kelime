@@ -1,0 +1,129 @@
+{
+  "id": "it-orta-02",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "Una borsa da cambiare",
+  "topic": "Alışveriş",
+  "instructions": "Çanta mağazasında değişim. Neden ve farka dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Silvia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Buongiorno, posso aiutarla?"
+    },
+    {
+      "speaker": "s",
+      "text": "Sì, mia sorella mi ha regalato questa borsa, ma vorrei cambiarla."
+    },
+    {
+      "speaker": "v",
+      "text": "C'è qualche problema?"
+    },
+    {
+      "speaker": "s",
+      "text": "No, è bella, ma è troppo piccola. Il computer non ci entra."
+    },
+    {
+      "speaker": "v",
+      "text": "Capisco. Ha lo scontrino?"
+    },
+    {
+      "speaker": "s",
+      "text": "Sì, eccolo."
+    },
+    {
+      "speaker": "v",
+      "text": "Bene. Abbiamo questa più grande, in pelle, oppure questo zaino."
+    },
+    {
+      "speaker": "s",
+      "text": "Lo zaino è comodo, ma per l'ufficio preferisco la borsa. C'è anche in marrone?"
+    },
+    {
+      "speaker": "v",
+      "text": "No, solo nera o verde."
+    },
+    {
+      "speaker": "s",
+      "text": "Allora nera. Quanto costa?"
+    },
+    {
+      "speaker": "v",
+      "text": "Ottantacinque euro. La Sua costava settanta, quindi deve aggiungere quindici euro."
+    },
+    {
+      "speaker": "s",
+      "text": "Va bene, nessun problema."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Silvia çantayı neden değiştirmek istiyor?",
+      "options": [
+        "Bilgisayarı sığmıyor",
+        "Aynısından var",
+        "Yırtılmış",
+        "Rengini sevmedi"
+      ],
+      "answer": 0,
+      "feedback": "Güzel ama çok küçük.",
+      "evidence": "Il computer non ci entra."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çanta nereden gelmiş?",
+      "options": [
+        "Kendisi almış",
+        "Annesinin hediyesi",
+        "Kız kardeşinin hediyesi",
+        "İş yerinden"
+      ],
+      "answer": 2,
+      "feedback": "\"Mi ha regalato\": bana hediye etti.",
+      "evidence": "mia sorella mi ha regalato questa borsa"
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi rengi seçiyor?",
+      "options": [
+        "Siyah",
+        "Mavi",
+        "Kahverengi",
+        "Yeşil"
+      ],
+      "answer": 0,
+      "feedback": "Kahverengi yok; siyah ya da yeşilden siyahı seçiyor.",
+      "evidence": "Allora nera."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne kadar fark ödüyor?",
+      "options": [
+        "15 €",
+        "70 €",
+        "50 €",
+        "85 €"
+      ],
+      "answer": 0,
+      "feedback": "85 eksi 70: 15 euro.",
+      "evidence": "quindi deve aggiungere quindici euro."
+    }
+  ]
+}

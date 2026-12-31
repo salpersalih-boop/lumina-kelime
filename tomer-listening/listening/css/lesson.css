@@ -200,6 +200,15 @@ body.light-theme .ls-hint { color: #a16207; }
 .ls-lines li { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: baseline; padding: 8px; border-radius: 10px; line-height: 1.6; transition: background .2s; }
 .ls-lines:not(.is-dialogue) li { grid-template-columns: 1fr; }
 .ls-lines li.is-active { background: color-mix(in srgb, var(--accent-1) 14%, transparent); }
+/* Latin harfleriyle okunuş (Rusça, Arapça, Çince) */
+.ls-text { min-width: 0; }
+.ls-say { display: block; overflow-wrap: anywhere; }
+.ls-latin { display: block; margin-top: 2px; font-size: 0.86rem; line-height: 1.45; color: var(--text-muted); overflow-wrap: anywhere; }
+.ls-fb-quote q { display: block; }
+.ls-lines[lang^="ar"] .ls-say { font-size: 1.22rem; line-height: 1.95; }
+.ls-lines[lang^="ar"] .ls-latin, .ls-fb-quote q[lang^="ar"] + .ls-latin { text-align: right; }
+.ls-lines[lang^="zh"] .ls-say, .ls-lines[lang^="ja"] .ls-say { font-size: 1.14rem; }
+.ls-lines[lang^="ko"] .ls-say { word-break: keep-all; }
 /* Okunan kelime: arka planda işaretlenir (karaoke) */
 .ls-w { border-radius: 5px; transition: background .12s, color .12s; }
 .ls-w.is-now { background: color-mix(in srgb, var(--accent-1) 55%, transparent); color: #fff; box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-1) 55%, transparent); }

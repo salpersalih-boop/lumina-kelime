@@ -1,0 +1,126 @@
+{
+  "id": "fr-zor-07",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Consignes avant l’examen",
+  "topic": "Yönerge",
+  "instructions": "Sınav kuralları. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Gözetmen",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Bonjour à tous. Asseyez-vous et écoutez bien les consignes."
+    },
+    {
+      "speaker": "s",
+      "text": "L’examen dure trois heures. Il y a une pause de dix minutes après la première partie."
+    },
+    {
+      "speaker": "s",
+      "text": "Posez votre carte d’étudiant sur la table, à droite. Votre sac doit rester au fond de la salle."
+    },
+    {
+      "speaker": "s",
+      "text": "Le dictionnaire est autorisé uniquement pour la deuxième partie. Les montres connectées sont interdites, comme les téléphones."
+    },
+    {
+      "speaker": "s",
+      "text": "Écrivez au stylo noir. Si vous vous trompez, barrez le mot, mais n’utilisez pas de correcteur."
+    },
+    {
+      "speaker": "s",
+      "text": "Il y a quatre sujets de rédaction. Vous devez en choisir un seul et écrire environ deux cents mots."
+    },
+    {
+      "speaker": "s",
+      "text": "Vous pouvez garder la feuille des questions, mais vous devez rendre vos brouillons."
+    },
+    {
+      "speaker": "s",
+      "text": "Les étudiants qui arrivent avec plus de vingt minutes de retard ne pourront pas entrer."
+    },
+    {
+      "speaker": "s",
+      "text": "Les résultats seront affichés le quinze juin dans le hall. Bon courage !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mola ne zaman?",
+      "options": [
+        "Mola yok",
+        "Birinci bölümden sonra",
+        "Üç saat sonra",
+        "İkinci bölümden sonra"
+      ],
+      "answer": 1,
+      "feedback": "İlk bölümden sonra on dakika.",
+      "evidence": "Il y a une pause de dix minutes après la première partie."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sözlük ne zaman kullanılabilir?",
+      "options": [
+        "Yalnızca birinci bölümde",
+        "Yalnızca ikinci bölümde",
+        "Hiçbir zaman",
+        "Bütün sınavda"
+      ],
+      "answer": 1,
+      "feedback": "\"Uniquement pour la deuxième partie\".",
+      "evidence": "Le dictionnaire est autorisé uniquement pour la deuxième partie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yanlış yazan ne yapmalı?",
+      "options": [
+        "Silgiyle silmeli",
+        "Yeni kâğıt istemeli",
+        "Düzeltici sürmeli",
+        "Kelimenin üstünü çizmeli"
+      ],
+      "answer": 3,
+      "feedback": "Üstünü çizmek serbest, düzeltici yasak.",
+      "evidence": "barrez le mot, mais n’utilisez pas de correcteur."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç konu hakkında yazılacak?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "feedback": "Dört konudan yalnızca biri seçiliyor.",
+      "evidence": "Vous devez en choisir un seul et écrire environ deux cents mots."
+    },
+    {
+      "id": "q5",
+      "prompt": "Öğrenciler neyi yanlarında götürebilir?",
+      "options": [
+        "Soru kâğıdını",
+        "Müsveddeleri",
+        "Hiçbirini",
+        "Cevap kâğıdını"
+      ],
+      "answer": 0,
+      "feedback": "Soru kâğıdı kalabilir, müsveddeler teslim edilir.",
+      "evidence": "Vous pouvez garder la feuille des questions, mais vous devez rendre vos brouillons."
+    }
+  ]
+}

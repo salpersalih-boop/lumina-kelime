@@ -1,0 +1,165 @@
+{
+  "id": "ru-zor-06",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Жалоба в гостинице",
+  "titleLatin": "Jaloba v gostinitse",
+  "topic": "Şikâyet",
+  "instructions": "Otelde bir şikâyet. Sorunlara ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "g": {
+      "name": "Bay Orlov",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Доброе утро! Как вам у нас?",
+      "latin": "Dobroye utro! Kak vam u nas?"
+    },
+    {
+      "speaker": "g",
+      "text": "Честно говоря, не очень. Я живу в номере триста пять. В номере холодно, батарея почти не греет.",
+      "latin": "Çestno govorya, ne oçen. Ya jivu v nomere trista pyat. V nomere holodno, batareya poçti ne greyet."
+    },
+    {
+      "speaker": "a",
+      "text": "Извините, пожалуйста. Почему вы не позвонили нам ночью?",
+      "latin": "İzvinite, pojaluysta. Poçemu vı ne pozvonili nam noçyu?"
+    },
+    {
+      "speaker": "g",
+      "text": "Я звонил два раза, но никто не ответил.",
+      "latin": "Ya zvonil dva raza, no nikto ne otvetil."
+    },
+    {
+      "speaker": "a",
+      "text": "Странно. Наверное, телефон в номере не работает. Я проверю.",
+      "latin": "Stranno. Navernoye, telefon v nomere ne rabotayet. Ya proveryu."
+    },
+    {
+      "speaker": "g",
+      "text": "И ещё: на сайте написано, что завтрак до одиннадцати. Я пришёл в десять, а всё уже убрали.",
+      "latin": "İ yeşço: na sayte napisano, şto zavtrak do odinnadtsati. Ya prişol v desyat, a vsyo uje ubrali."
+    },
+    {
+      "speaker": "a",
+      "text": "По выходным до одиннадцати, а в будни до половины десятого. Но вы правы, на сайте это написано непонятно.",
+      "latin": "Po vıhodnım do odinnadtsati, a v budni do polovinı desyatovo. No vı pravı, na sayte eto napisano neponyatno."
+    },
+    {
+      "speaker": "g",
+      "text": "Мне ещё две ночи здесь жить. Что вы можете предложить?",
+      "latin": "Mne yeşço dve noçi zdes jit. Şto vı mojete predlojit?"
+    },
+    {
+      "speaker": "a",
+      "text": "Я могу перевести вас в номер четыреста десять. Там тепло и вид на озеро. Он дороже, но вы платить больше не будете.",
+      "latin": "Ya mogu perevesti vas v nomer çetıresta desyat. Tam teplo i vid na ozero. On doroje, no vı platit bolşe ne budete."
+    },
+    {
+      "speaker": "g",
+      "text": "Это уже лучше. А завтрак?",
+      "latin": "Eto uje luçşe. A zavtrak?"
+    },
+    {
+      "speaker": "a",
+      "text": "Сейчас мы принесём вам завтрак прямо в номер. Что вы будете, чай или кофе?",
+      "latin": "Seyças mı prinesyom vam zavtrak pryamo v nomer. Şto vı budete, çay ili kofe?"
+    },
+    {
+      "speaker": "g",
+      "text": "Кофе с молоком. А когда можно переехать?",
+      "latin": "Kofe s molokom. A kogda mojno pereyehat?"
+    },
+    {
+      "speaker": "a",
+      "text": "Номер будет готов в полдень. Вещи можете оставить у меня.",
+      "latin": "Nomer budet gotov v polden. Veşçi mojete ostavit u menya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Odadaki sorun ne?",
+      "options": [
+        "Gürültülü",
+        "Küçük",
+        "Soğuk",
+        "Kirli"
+      ],
+      "answer": 2,
+      "feedback": "\"Батарея почти не греет\": kalorifer neredeyse ısıtmıyor.",
+      "evidence": "В номере холодно, батарея почти не греет.",
+      "evidenceLatin": "V nomere holodno, batareya poçti ne greyet."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece neden yardım gelmedi?",
+      "options": [
+        "Görevli yoktu",
+        "Dil bilmiyordu",
+        "Aramadı",
+        "Telefona cevap verilmedi"
+      ],
+      "answer": 3,
+      "feedback": "İki kez aramış; telefon bozuk olabilir.",
+      "evidence": "Я звонил два раза, но никто не ответил.",
+      "evidenceLatin": "Ya zvonil dva raza, no nikto ne otvetil."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hafta içi kahvaltı kaça kadar?",
+      "options": [
+        "09.30",
+        "10.00",
+        "10.30",
+        "11.00"
+      ],
+      "answer": 0,
+      "feedback": "\"До половины десятого\": 09.30. On bir hafta sonu.",
+      "evidence": "По выходным до одиннадцати, а в будни до половины десятого.",
+      "evidenceLatin": "Po vıhodnım do odinnadtsati, a v budni do polovinı desyatovo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yeni oda hakkında hangisi doğru?",
+      "options": [
+        "Daha ucuz ve küçük",
+        "Göl manzaralı, fark ödenmiyor",
+        "Aynı katta",
+        "Göl manzaralı, fark ödeniyor"
+      ],
+      "answer": 1,
+      "feedback": "Aslında pahalı ama ek ücret yok.",
+      "evidence": "Он дороже, но вы платить больше не будете.",
+      "evidenceLatin": "On doroje, no vı platit bolşe ne budete."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yeni odaya ne zaman geçebilir?",
+      "options": [
+        "Akşam",
+        "Yarın",
+        "Öğlen 12.00",
+        "Hemen"
+      ],
+      "answer": 2,
+      "feedback": "\"В полдень\" öğlen on ikide.",
+      "evidence": "Номер будет готов в полдень.",
+      "evidenceLatin": "Nomer budet gotov v polden."
+    }
+  ]
+}

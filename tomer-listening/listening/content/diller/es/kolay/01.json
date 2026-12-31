@@ -50,11 +50,11 @@
       "prompt": "Lucía kaç yaşında?",
       "options": [
         "18",
-        "19",
         "20",
-        "21"
+        "21",
+        "19"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Lucía on dokuz yaşında olduğunu söylüyor.",
       "evidence": "Tengo diecinueve años."
     },
@@ -62,12 +62,12 @@
       "id": "q2",
       "prompt": "Lucía ne okuyor?",
       "options": [
+        "Tıp",
         "Hukuk",
         "Mimarlık",
-        "Tıp",
         "Müzik"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "\"Estudio medicina\" tıp okuduğunu anlatıyor.",
       "evidence": "Estudio medicina en la universidad."
     },
@@ -75,12 +75,12 @@
       "id": "q3",
       "prompt": "Lucía kiminle yaşıyor?",
       "options": [
-        "Annesi ve küçük kardeşiyle",
         "Babasıyla",
         "Arkadaşlarıyla",
+        "Annesi ve küçük kardeşiyle",
         "Tek başına"
       ],
-      "answer": 0,
+      "answer": 2,
       "feedback": "Annesi ve küçük erkek kardeşiyle yaşıyor.",
       "evidence": "Vivo con mi madre y mi hermano pequeño."
     }

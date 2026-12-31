@@ -73,12 +73,12 @@
       "id": "q1",
       "prompt": "Parti nerede olacak?",
       "options": [
-        "Barda",
         "Evde",
+        "Barda",
         "Sinemada",
         "Restoranda"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Evde, daha ucuz.",
       "evidence": "En casa, es más barato."
     },
@@ -87,11 +87,11 @@
       "prompt": "Teo ne alacak?",
       "options": [
         "Yemek",
-        "Hediye",
         "İçecekler ve pasta",
+        "Hediye",
         "Balonlar"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Teo içecekleri ve pastayı alacak.",
       "evidence": "Entonces yo compro las bebidas y la tarta."
     },
@@ -100,11 +100,11 @@
       "prompt": "Pasta neden kuruyemişsiz olmalı?",
       "options": [
         "Ana sevmiyor",
-        "Ana alerjik",
         "Çok pahalı",
+        "Ana alerjik",
         "Bulunmuyor"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Ana kuruyemişe alerjik.",
       "evidence": "Y sin frutos secos, Ana es alérgica."
     },
@@ -113,11 +113,11 @@
       "prompt": "Konuklar saat kaçta gelmeli?",
       "options": [
         "Sekiz",
-        "Sekiz buçuk",
         "Dokuz",
-        "Dokuz buçuk"
+        "Dokuz buçuk",
+        "Sekiz buçuk"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Ana dokuzda dönüyor; herkes sekiz buçukta gelmeli.",
       "evidence": "Entonces todos aquí a las ocho y media, con las luces apagadas."
     }

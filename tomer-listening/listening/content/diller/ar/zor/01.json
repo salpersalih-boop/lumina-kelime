@@ -1,0 +1,146 @@
+{
+  "id": "ar-zor-01",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "إِعْلَان فِي الْمَطَار",
+  "titleLatin": "İʿlân fî al-maṭâr",
+  "topic": "Duyuru",
+  "instructions": "Havaalanı duyurusu. Yeni saat ve kapıya dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "أَيُّهَا الْمُسَافِرُون الْكِرَام، اِنْتَبِهُوا مِنْ فَضْلِكُمْ.",
+      "latin": "Ayyuhâ al-musâfirûn al-kirâm, intabihû min faḍlikum."
+    },
+    {
+      "speaker": "a",
+      "text": "الرِّحْلَة رَقْم خَمْسمِائَة وَثَلَاثَة إِلَى تُونِس سَتَتَأَخَّر بِسَبَب عَاصِفَة رَمْلِيَّة.",
+      "latin": "Ar-riḥla raqm khamsmi'a wathalâtha ilâ tûnis satata'akhkhar bisabab ʿâṣifa ramliyya."
+    },
+    {
+      "speaker": "a",
+      "text": "مَوْعِد الْإِقْلَاع الْجَدِيد هُوَ السَّاعَة الرَّابِعَة وَالنِّصْف بَعْدَ الظُّهْر.",
+      "latin": "Mawʿid al-iqlâʿ al-cadîd huwa as-sâʿa ar-râbiʿa wan-niṣf baʿda aẓ-ẓuhr."
+    },
+    {
+      "speaker": "a",
+      "text": "وَالْبَوَّابَة أَيْضًا تَغَيَّرَتْ: لَيْسَتِ الْبَوَّابَة التَّاسِعَة، بَلِ الْبَوَّابَة السَّابِعَة.",
+      "latin": "Wal-bawwâba ayḍan taghayyarat: laysati al-bawwâba at-tâsiʿa, bali al-bawwâba as-sâbiʿa."
+    },
+    {
+      "speaker": "a",
+      "text": "سَيَبْدَأ الصُّعُود إِلَى الطَّائِرَة قَبْلَ الْإِقْلَاع بِسَاعَة وَاحِدَة.",
+      "latin": "Sayabda' aṣ-ṣuʿûd ilâ aṭ-ṭâ'ira qabla al-iqlâʿ bisâʿa wâḥida."
+    },
+    {
+      "speaker": "a",
+      "text": "يُمْكِنُكُمُ الْحُصُول عَلَى وَجْبَة مَجَّانِيَّة فِي الْمَطْعَم الْمَوْجُود فِي الطَّابِق الْأَوَّل.",
+      "latin": "Yumkinukumu al-ḥuṣûl ʿalâ wacba maccâniyya fî al-maṭʿam al-mawcûd fî aṭ-ṭâbiq al-awwal."
+    },
+    {
+      "speaker": "a",
+      "text": "أَظْهِرُوا بِطَاقَةَ الصُّعُود لِلْمُوَظَّف.",
+      "latin": "Aẓhirû biṭâqata aṣ-ṣuʿûd lil-muwaẓẓaf."
+    },
+    {
+      "speaker": "a",
+      "text": "الْعَائِلَات الَّتِي مَعَهَا أَطْفَال تَدْخُل أَوَّلًا.",
+      "latin": "Al-ʿâ'ilât allatî maʿahâ aṭfâl tadkhul awwalan."
+    },
+    {
+      "speaker": "a",
+      "text": "مَنْ عِنْدَهُ رِحْلَة أُخْرَى مِنْ تُونِس، فَلْيَذْهَبْ إِلَى مَكْتَب الْمَعْلُومَات.",
+      "latin": "Man ʿindahu riḥla ukhrâ min tûnis, falyadhhab ilâ maktab al-maʿlûmât."
+    },
+    {
+      "speaker": "a",
+      "text": "نَعْتَذِر عَنِ التَّأْخِير، وَشُكْرًا لِصَبْرِكُمْ.",
+      "latin": "Naʿtadhir ʿani at-ta'khîr, waşukran liṣabrikum."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Uçuş neden gecikiyor?",
+      "options": [
+        "Kum fırtınası var",
+        "Pilot gecikti",
+        "Sis var",
+        "Uçak arızalı"
+      ],
+      "answer": 0,
+      "feedback": "\"ʿÂṣifa ramliyya\" kum fırtınası.",
+      "evidence": "سَتَتَأَخَّر بِسَبَب عَاصِفَة رَمْلِيَّة.",
+      "evidenceLatin": "Satata'akhkhar bisabab ʿâṣifa ramliyya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni kalkış saati kaç?",
+      "options": [
+        "07.30",
+        "14.30",
+        "16.30",
+        "16.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Ar-râbiʿa wan-niṣf\": dört buçuk.",
+      "evidence": "هُوَ السَّاعَة الرَّابِعَة وَالنِّصْف بَعْدَ الظُّهْر.",
+      "evidenceLatin": "Huwa as-sâʿa ar-râbiʿa wan-niṣf baʿda aẓ-ẓuhr."
+    },
+    {
+      "id": "q3",
+      "prompt": "Biniş hangi kapıdan?",
+      "options": [
+        "7",
+        "3",
+        "9",
+        "4"
+      ],
+      "answer": 0,
+      "feedback": "Dokuz (tâsiʿa) değil, yedi (sâbiʿa).",
+      "evidence": "لَيْسَتِ الْبَوَّابَة التَّاسِعَة، بَلِ الْبَوَّابَة السَّابِعَة.",
+      "evidenceLatin": "Laysati al-bawwâba at-tâsiʿa, bali al-bawwâba as-sâbiʿa."
+    },
+    {
+      "id": "q4",
+      "prompt": "Biniş kaçta başlıyor?",
+      "options": [
+        "15.30",
+        "16.30",
+        "17.30",
+        "16.00"
+      ],
+      "answer": 0,
+      "feedback": "16.30'dan bir saat önce.",
+      "evidence": "سَيَبْدَأ الصُّعُود إِلَى الطَّائِرَة قَبْلَ الْإِقْلَاع بِسَاعَة وَاحِدَة.",
+      "evidenceLatin": "Sayabda' aṣ-ṣuʿûd ilâ aṭ-ṭâ'ira qabla al-iqlâʿ bisâʿa wâḥida."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kimler uçağa ilk girecek?",
+      "options": [
+        "Aktarmalı yolcular",
+        "Bagajı olmayanlar",
+        "Yaşlılar",
+        "Çocuklu aileler"
+      ],
+      "answer": 3,
+      "feedback": "\"Aṭfâl\" çocuklar.",
+      "evidence": "الْعَائِلَات الَّتِي مَعَهَا أَطْفَال تَدْخُل أَوَّلًا.",
+      "evidenceLatin": "Al-ʿâ'ilât allatî maʿahâ aṭfâl tadkhul awwalan."
+    }
+  ]
+}

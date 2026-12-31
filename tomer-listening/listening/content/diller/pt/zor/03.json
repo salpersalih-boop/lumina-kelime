@@ -53,12 +53,12 @@
       "id": "q1",
       "prompt": "Neden ilk restorana gitmiyorlar?",
       "options": [
-        "Çok pahalı",
         "Tadilat için kapalı",
+        "Çok pahalı",
         "Yer yok",
         "Uzak"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Rua Augusta’daki restoran tadilat nedeniyle kapalı.",
       "evidence": "está fechado para reforma"
     },
@@ -80,11 +80,11 @@
       "prompt": "Kaç kişi olacaklar?",
       "options": [
         "Dört",
-        "Beş",
         "Altı",
-        "Yedi"
+        "Yedi",
+        "Beş"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Beş kişi; Carol gelmiyor.",
       "evidence": "Somos cinco, não seis"
     },
@@ -93,11 +93,11 @@
       "prompt": "Carol neden gelmiyor?",
       "options": [
         "Hasta",
-        "Cuma günü sınavı var",
         "Çalışıyor",
+        "Cuma günü sınavı var",
         "Seyahatte"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Cuma günü sınavı var.",
       "evidence": "ela tem prova na sexta."
     },
@@ -105,12 +105,12 @@
       "id": "q5",
       "prompt": "Hediye kimde?",
       "options": [
+        "Isabela’nın erkek kardeşinde",
         "Isabela’da",
         "Bruno’da",
-        "Isabela’nın erkek kardeşinde",
         "Carol’da"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Hediye Isabela’nın erkek kardeşinde.",
       "evidence": "Está com o meu irmão."
     }

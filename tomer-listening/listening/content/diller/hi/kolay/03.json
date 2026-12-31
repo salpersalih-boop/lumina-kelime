@@ -1,0 +1,112 @@
+{
+  "id": "hi-kolay-03",
+  "level": "HI",
+  "sublevel": "kolay",
+  "title": "चाय की दुकान पर",
+  "titleLatin": "Çây kî dukân par",
+  "topic": "Sipariş",
+  "instructions": "Çaycıda kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Çaycı",
+      "voice": "male"
+    },
+    "g": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "नमस्ते! क्या चाहिए?",
+      "latin": "Namaste! Kyâ çâhie?"
+    },
+    {
+      "speaker": "g",
+      "text": "दो चाय दीजिए।",
+      "latin": "Do çây dîcie."
+    },
+    {
+      "speaker": "d",
+      "text": "चीनी के साथ?",
+      "latin": "Çînî ke sâth?"
+    },
+    {
+      "speaker": "g",
+      "text": "एक में चीनी, एक बिना चीनी के।",
+      "latin": "Ek meñ çînî, ek binâ çînî ke."
+    },
+    {
+      "speaker": "d",
+      "text": "और समोसा?",
+      "latin": "Aur samosâ?"
+    },
+    {
+      "speaker": "g",
+      "text": "हाँ, तीन समोसे।",
+      "latin": "Hâñ, tîn samose."
+    },
+    {
+      "speaker": "d",
+      "text": "अस्सी रुपये।",
+      "latin": "Assî rupye."
+    },
+    {
+      "speaker": "g",
+      "text": "लीजिए, धन्यवाद!",
+      "latin": "Lîcie, dhanyavâd!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç çay istiyor?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "feedback": "\"Do\" iki.",
+      "evidence": "दो चाय दीजिए।",
+      "evidenceLatin": "Do çây dîcie."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çaylar nasıl olacak?",
+      "options": [
+        "Biri sütlü, biri sütsüz",
+        "İkisi de şekersiz",
+        "Biri şekerli, biri şekersiz",
+        "İkisi de şekerli"
+      ],
+      "answer": 2,
+      "feedback": "\"Binâ çînî ke\" şekersiz.",
+      "evidence": "एक में चीनी, एक बिना चीनी के।",
+      "evidenceLatin": "Ek meñ çînî, ek binâ çînî ke."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "18 rupi",
+        "80 rupi",
+        "8 rupi",
+        "60 rupi"
+      ],
+      "answer": 1,
+      "feedback": "\"Assî\" seksen.",
+      "evidence": "अस्सी रुपये।",
+      "evidenceLatin": "Assî rupye."
+    }
+  ]
+}

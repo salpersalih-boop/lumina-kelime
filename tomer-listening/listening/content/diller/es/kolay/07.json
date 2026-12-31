@@ -75,11 +75,11 @@
       "prompt": "Eczane neyin yanında?",
       "options": [
         "Okulun",
-        "Bankanın",
         "Restoranın",
-        "Otelin"
+        "Otelin",
+        "Bankanın"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Eczane bankanın yanında, metro istasyonunun karşısında.",
       "evidence": "La farmacia está al lado del banco, enfrente de la estación de metro."
     },

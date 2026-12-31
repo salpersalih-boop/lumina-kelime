@@ -78,11 +78,11 @@
       "prompt": "Inés ne okuyor?",
       "options": [
         "Tıp",
-        "Mimarlık",
         "Müzik",
+        "Mimarlık",
         "Sinema"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Mimarlık okuyor ve çok iyi çizim yapıyor.",
       "evidence": "Estudia arquitectura y dibuja muy bien."
     },
@@ -91,11 +91,11 @@
       "prompt": "Inés hangi filmleri seviyor?",
       "options": [
         "Komedi",
-        "Aşk filmleri",
         "Korku filmleri",
+        "Aşk filmleri",
         "Belgesel"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Inés korku filmlerini seviyor, Javier sevmiyor.",
       "evidence": "A ella le gustan las películas de miedo, pero a mí no."
     },
@@ -103,12 +103,12 @@
       "id": "q3",
       "prompt": "Yazın nereye gitmek istiyorlar?",
       "options": [
-        "Fransa’ya uçakla",
         "Portekiz’e trenle",
+        "Fransa’ya uçakla",
         "İtalya’ya arabayla",
         "Galicia’ya otobüsle"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Trenle Portekiz’e gitmek istiyorlar.",
       "evidence": "En verano queremos viajar a Portugal en tren."
     }

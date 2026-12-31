@@ -1,0 +1,121 @@
+{
+  "id": "zh-orta-03",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "周末做什么？",
+  "titleLatin": "Zhōu mò zuò shén me?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş hafta sonu planı yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Meili",
+      "voice": "female"
+    },
+    "h": {
+      "name": "Haoran",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "星期六我们去爬山，好吗？",
+      "latin": "Xīng qī liù wǒ men qù pá shān, hǎo ma?"
+    },
+    {
+      "speaker": "h",
+      "text": "星期六我要上班。星期天行吗？",
+      "latin": "Xīng qī liù wǒ yào shàng bān. Xīng qī tiān xíng ma?"
+    },
+    {
+      "speaker": "m",
+      "text": "行。早上八点怎么样？",
+      "latin": "Xíng. Zǎo shang bā diǎn zěn me yàng?"
+    },
+    {
+      "speaker": "h",
+      "text": "太早了，九点吧。",
+      "latin": "Tài zǎo le, jiǔ diǎn ba."
+    },
+    {
+      "speaker": "m",
+      "text": "好。我带水果和水。",
+      "latin": "Hǎo. Wǒ dài shuǐ guǒ hé shuǐ."
+    },
+    {
+      "speaker": "h",
+      "text": "那我带面包。在哪儿见？",
+      "latin": "Nà wǒ dài miàn bāo. Zài nǎr jiàn?"
+    },
+    {
+      "speaker": "m",
+      "text": "在学校门口见。",
+      "latin": "Zài xué xiào mén kǒu jiàn."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Haoran cumartesi neden gelemiyor?",
+      "options": [
+        "Çalışacak",
+        "Erken kalkamıyor",
+        "Hasta",
+        "Sınavı var"
+      ],
+      "answer": 0,
+      "feedback": "\"我要上班\": işe gideceğim.",
+      "evidence": "星期六我要上班。",
+      "evidenceLatin": "Xīng qī liù wǒ yào shàng bān."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Dağa tırmanacaklar",
+        "Ders çalışacaklar",
+        "Sinemaya gidecekler",
+        "Yüzecekler"
+      ],
+      "answer": 0,
+      "feedback": "\"爬山\" dağa tırmanmak, yürüyüş.",
+      "evidence": "星期六我们去爬山，好吗？",
+      "evidenceLatin": "Xīng qī liù wǒ men qù pá shān, hǎo ma?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Saat kaçta buluşacaklar?",
+      "options": [
+        "08.00",
+        "09.00",
+        "19.00",
+        "10.00"
+      ],
+      "answer": 1,
+      "feedback": "Sekiz erken geliyor, dokuzda anlaşıyorlar.",
+      "evidence": "太早了，九点吧。",
+      "evidenceLatin": "Tài zǎo le, jiǔ diǎn ba."
+    },
+    {
+      "id": "q4",
+      "prompt": "Haoran ne getirecek?",
+      "options": [
+        "Ekmek",
+        "Su",
+        "Meyve",
+        "Hiçbir şey"
+      ],
+      "answer": 0,
+      "feedback": "Meyve ve suyu Meili getiriyor.",
+      "evidence": "那我带面包。",
+      "evidenceLatin": "Nà wǒ dài miàn bāo."
+    }
+  ]
+}

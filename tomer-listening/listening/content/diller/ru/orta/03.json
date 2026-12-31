@@ -1,0 +1,126 @@
+{
+  "id": "ru-orta-03",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Каток или кино?",
+  "titleLatin": "Katok ili kino?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Vika",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Pavel",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Паша, пойдём сегодня на каток?",
+      "latin": "Paşa, poydyom sevodnya na katok?"
+    },
+    {
+      "speaker": "p",
+      "text": "Не могу, болит нога.",
+      "latin": "Ne mogu, bolit noga."
+    },
+    {
+      "speaker": "v",
+      "text": "Жаль. Тогда в кино?",
+      "latin": "Jal. Togda v kino?"
+    },
+    {
+      "speaker": "p",
+      "text": "Давай! Только завтра, сегодня я хочу отдохнуть.",
+      "latin": "Davay! Tolko zavtra, sevodnya ya hoçu otdohnut."
+    },
+    {
+      "speaker": "v",
+      "text": "Хорошо. Завтра в четыре?",
+      "latin": "Horoşo. Zavtra v çetıre?"
+    },
+    {
+      "speaker": "p",
+      "text": "Лучше в пять. Где встретимся?",
+      "latin": "Luçşe v pyat. Gde vstretimsya?"
+    },
+    {
+      "speaker": "v",
+      "text": "У входа в метро.",
+      "latin": "U vhoda v metro."
+    },
+    {
+      "speaker": "p",
+      "text": "Договорились!",
+      "latin": "Dogovorilis!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pavel neden paten kaymaya gitmiyor?",
+      "options": [
+        "Çok soğuk",
+        "Kaymayı bilmiyor",
+        "Parası yok",
+        "Bacağı ağrıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Болит нога\": bacağım ağrıyor.",
+      "evidence": "Не могу, болит нога.",
+      "evidenceLatin": "Ne mogu, bolit noga."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Paten kayacaklar",
+        "Evde kalacaklar",
+        "Sinemaya gidecekler",
+        "Kafeye gidecekler"
+      ],
+      "answer": 2,
+      "feedback": "Paten olmayınca sinemada anlaşıyorlar.",
+      "evidence": "Тогда в кино?",
+      "evidenceLatin": "Togda v kino?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne zaman buluşacaklar?",
+      "options": [
+        "Bugün 17.00'de",
+        "Bugün 16.00'da",
+        "Yarın 17.00'de",
+        "Yarın 16.00'da"
+      ],
+      "answer": 2,
+      "feedback": "Bugün değil yarın; dört değil beş.",
+      "evidence": "Лучше в пять.",
+      "evidenceLatin": "Luçşe v pyat."
+    },
+    {
+      "id": "q4",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Sinemada",
+        "Metro girişinde",
+        "Vika'nın evinde",
+        "Paten pistinde"
+      ],
+      "answer": 1,
+      "feedback": "\"У входа в метро\": metronun girişinde.",
+      "evidence": "У входа в метро.",
+      "evidenceLatin": "U vhoda v metro."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "de-zor-02",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Nachrichten am Morgen",
+  "topic": "Haberler",
+  "instructions": "Sabah haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Es ist sieben Uhr. Die Nachrichten."
+    },
+    {
+      "speaker": "n",
+      "text": "In Freiburg müssen Studierende ab Oktober keine Tickets mehr für Bus und Bahn kaufen. Die Stadt bezahlt dafür vier Millionen Euro pro Jahr. Das Projekt läuft zunächst zwei Jahre."
+    },
+    {
+      "speaker": "n",
+      "text": "In einem Dorf bei Bremen hat ein Hund eine Familie gerettet. In der Nacht brannte die Küche, und der Hund bellte so laut, dass alle aufwachten. Verletzt wurde niemand."
+    },
+    {
+      "speaker": "n",
+      "text": "Die Preise für Butter sind im letzten Monat gesunken, Eier dagegen sind teurer geworden."
+    },
+    {
+      "speaker": "n",
+      "text": "Zum Sport: Die deutschen Handballer haben gegen Dänemark unentschieden gespielt. Trotzdem sind sie in der nächsten Runde."
+    },
+    {
+      "speaker": "n",
+      "text": "Und das Wetter: Am Vormittag Nebel, später Sonne bei maximal zwölf Grad."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Freiburg'da kimler ücretsiz yolculuk edecek?",
+      "options": [
+        "Üniversite öğrencileri",
+        "Çocuklar",
+        "Emekliler",
+        "Herkes"
+      ],
+      "answer": 0,
+      "feedback": "\"Studierende\" üniversite öğrencileri.",
+      "evidence": "müssen Studierende ab Oktober keine Tickets mehr für Bus und Bahn kaufen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Aileyi ne uyandırdı?",
+      "options": [
+        "İtfaiye",
+        "Köpeğin havlaması",
+        "Duman alarmı",
+        "Komşular"
+      ],
+      "answer": 1,
+      "feedback": "Mutfak yanarken köpek yüksek sesle havlamış.",
+      "evidence": "der Hund bellte so laut, dass alle aufwachten."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi ürün pahalandı?",
+      "options": [
+        "Yumurta",
+        "Süt",
+        "Ekmek",
+        "Tereyağı"
+      ],
+      "answer": 0,
+      "feedback": "Tereyağı ucuzladı, yumurta pahalandı.",
+      "evidence": "Eier dagegen sind teurer geworden."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hentbol maçı nasıl bitti?",
+      "options": [
+        "Berabere, elendiler",
+        "Yenildiler ve elendiler",
+        "Yendiler ve tur atladılar",
+        "Berabere, ama tur atladılar"
+      ],
+      "answer": 3,
+      "feedback": "\"Unentschieden\" berabere; yine de bir üst turdalar.",
+      "evidence": "Trotzdem sind sie in der nächsten Runde."
+    },
+    {
+      "id": "q5",
+      "prompt": "Sabah hava nasıl olacak?",
+      "options": [
+        "Yağmurlu",
+        "Sisli",
+        "Karlı",
+        "Güneşli"
+      ],
+      "answer": 1,
+      "feedback": "Öğleden önce sis, sonra güneş.",
+      "evidence": "Am Vormittag Nebel, später Sonne"
+    }
+  ]
+}

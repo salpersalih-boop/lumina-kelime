@@ -1,0 +1,133 @@
+{
+  "id": "nl-orta-04",
+  "level": "NL",
+  "sublevel": "orta",
+  "title": "Bij de huisarts",
+  "topic": "Sağlık",
+  "instructions": "Aile hekiminde. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Goedemorgen, wat kan ik voor u doen?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ik heb al een week last van mijn knie, dokter."
+    },
+    {
+      "speaker": "d",
+      "text": "Bent u gevallen?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ja, van de fiets. Er lag een blad op de weg en ik gleed uit."
+    },
+    {
+      "speaker": "d",
+      "text": "Doet het pijn als ik hier druk?"
+    },
+    {
+      "speaker": "p",
+      "text": "Au! Ja, precies daar."
+    },
+    {
+      "speaker": "d",
+      "text": "Er is niets gebroken, maar de knie is wel dik."
+    },
+    {
+      "speaker": "p",
+      "text": "Moet ik een foto laten maken?"
+    },
+    {
+      "speaker": "d",
+      "text": "Nee, dat is niet nodig. Leg er twee keer per dag ijs op en loop niet te veel."
+    },
+    {
+      "speaker": "p",
+      "text": "En fietsen?"
+    },
+    {
+      "speaker": "d",
+      "text": "Over twee weken weer. Zwemmen mag wel, dat is juist goed."
+    },
+    {
+      "speaker": "p",
+      "text": "En als het pijn blijft doen?"
+    },
+    {
+      "speaker": "d",
+      "text": "Dan neemt u een paracetamol. Lees wel eerst de bijsluiter. Wordt het erger, bel me dan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastaya ne olmuş?",
+      "options": [
+        "Merdivenden düşmüş",
+        "Bisikletten düşmüş",
+        "Yüzerken incinmiş",
+        "Koşarken burkmuş"
+      ],
+      "answer": 1,
+      "feedback": "Yoldaki yaprakta kaymış.",
+      "evidence": "Ja, van de fiets."
+    },
+    {
+      "id": "q2",
+      "prompt": "Doktor ne tespit ediyor?",
+      "options": [
+        "Kırık var",
+        "Hiçbir şey yok",
+        "Kırık yok ama şiş",
+        "Ameliyat gerekli"
+      ],
+      "answer": 2,
+      "feedback": "\"Gebroken\" kırık, \"dik\" burada şiş.",
+      "evidence": "Er is niets gebroken, maar de knie is wel dik."
+    },
+    {
+      "id": "q3",
+      "prompt": "Günde kaç kez buz koyacak?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "\"Twee keer per dag\".",
+      "evidence": "Leg er twee keer per dag ijs op"
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangi spor serbest?",
+      "options": [
+        "Yüzme",
+        "Hiçbiri",
+        "Bisiklet",
+        "Koşu"
+      ],
+      "answer": 0,
+      "feedback": "Bisiklet iki hafta sonra; yüzmek iyi gelir.",
+      "evidence": "Zwemmen mag wel, dat is juist goed."
+    }
+  ]
+}

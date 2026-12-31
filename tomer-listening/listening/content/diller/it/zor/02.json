@@ -1,0 +1,114 @@
+{
+  "id": "it-zor-02",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Notizie della sera",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Buonasera, ecco le notizie principali."
+    },
+    {
+      "speaker": "g",
+      "text": "A Bologna una scuola ha vietato i cellulari anche durante la pausa. Gli studenti hanno protestato, ma dopo un mese molti dicono di parlare di più tra loro."
+    },
+    {
+      "speaker": "g",
+      "text": "A Venezia il biglietto d'ingresso per i turisti di un giorno aumenta da cinque a otto euro. Chi dorme in città continua a non pagare."
+    },
+    {
+      "speaker": "g",
+      "text": "Un agricoltore siciliano ha trovato una statua romana mentre piantava dei limoni. La statua andrà al museo di Siracusa, e lui riceverà un premio."
+    },
+    {
+      "speaker": "g",
+      "text": "Nel calcio, la Fiorentina ha vinto tre a due con un gol all'ultimo minuto, segnato da un ragazzo di diciassette anni."
+    },
+    {
+      "speaker": "g",
+      "text": "Infine il tempo: domani neve sulle Alpi e pioggia leggera al centro. Al sud, sole."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Okuldaki yasağın sonucu ne oldu?",
+      "options": [
+        "Öğrenciler okulu bıraktı",
+        "Yasak kaldırıldı",
+        "Notlar düştü",
+        "Öğrenciler daha çok konuşuyor"
+      ],
+      "answer": 3,
+      "feedback": "Önce protesto etmişler, sonra daha çok sohbet eder olmuşlar.",
+      "evidence": "dopo un mese molti dicono di parlare di più tra loro."
+    },
+    {
+      "id": "q2",
+      "prompt": "Venedik'te kim ücret ödemiyor?",
+      "options": [
+        "Çocuklar",
+        "Günübirlik gelenler",
+        "Şehirde konaklayanlar",
+        "Hiç kimse"
+      ],
+      "answer": 2,
+      "feedback": "Ücret günübirlik turistler için.",
+      "evidence": "Chi dorme in città continua a non pagare."
+    },
+    {
+      "id": "q3",
+      "prompt": "Heykel nasıl bulundu?",
+      "options": [
+        "Denizde yüzerken",
+        "Müze onarılırken",
+        "Yol yapılırken",
+        "Limon dikilirken"
+      ],
+      "answer": 3,
+      "feedback": "Çiftçi limon ağacı dikerken bulmuş.",
+      "evidence": "mentre piantava dei limoni."
+    },
+    {
+      "id": "q4",
+      "prompt": "Son golü kim attı?",
+      "options": [
+        "Kaleci",
+        "27 yaşında bir oyuncu",
+        "17 yaşında bir oyuncu",
+        "Takımın kaptanı"
+      ],
+      "answer": 2,
+      "feedback": "\"Diciassette\" on yedi.",
+      "evidence": "segnato da un ragazzo di diciassette anni."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın güneyde hava nasıl?",
+      "options": [
+        "Yağmurlu",
+        "Rüzgârlı",
+        "Karlı",
+        "Güneşli"
+      ],
+      "answer": 3,
+      "feedback": "Alplerde kar, ortada yağmur, güneyde güneş.",
+      "evidence": "Al sud, sole."
+    }
+  ]
+}

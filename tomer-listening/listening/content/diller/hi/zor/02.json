@@ -1,0 +1,131 @@
+{
+  "id": "hi-zor-02",
+  "level": "HI",
+  "sublevel": "zor",
+  "title": "आज के समाचार",
+  "titleLatin": "Âc ke samâçâr",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Spiker",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "नमस्कार, आज के मुख्य समाचार।",
+      "latin": "Namaskâr, âc ke mukhya samâçâr."
+    },
+    {
+      "speaker": "s",
+      "text": "केरल में एक नया पुस्तकालय खुला है, जो नाव पर है। यह नाव हर दिन एक नए गाँव जाती है, और बच्चे मुफ़्त में किताबें ले सकते हैं।",
+      "latin": "Keral meñ ek nayâ pustakâlay khulâ hai, co nâv par hai. Yah nâv har din ek nae gâñv câtî hai, aur baççe muft meñ kitâbeñ le sakte haiñ."
+    },
+    {
+      "speaker": "s",
+      "text": "मुंबई में भारी बारिश के कारण आज स्कूल बंद रहे।",
+      "latin": "Mumbaî meñ bhârî bâriş ke kâraṇ âc skûl band rahe."
+    },
+    {
+      "speaker": "s",
+      "text": "एक ऑटो चालक ने सोने से भरा बैग पुलिस को लौटा दिया। बैग की मालकिन ने उसकी बेटी की पढ़ाई का ख़र्च उठाने का वादा किया है।",
+      "latin": "Ek oṭo çâlak ne sone se bharâ baig pulis ko lauṭâ diyâ. Baig kî mâlkin ne uskî beṭî kî paṛhâî kâ kharç uṭhâne kâ vâdâ kiyâ hai."
+    },
+    {
+      "speaker": "s",
+      "text": "प्याज़ के दाम बढ़ गए हैं, लेकिन टमाटर सस्ते हुए हैं।",
+      "latin": "Pyâz ke dâm baṛh gae haiñ, lekin ṭamâṭar saste hue haiñ."
+    },
+    {
+      "speaker": "s",
+      "text": "खेल में, भारत की महिला टीम ने ऑस्ट्रेलिया को पाँच रन से हराया।",
+      "latin": "Khel meñ, bhârat kî mahilâ ṭîm ne osṭreliyâ ko pâñç ran se harâyâ."
+    },
+    {
+      "speaker": "s",
+      "text": "और मौसम: उत्तर भारत में कल सुबह घना कोहरा होगा, इसलिए गाड़ी धीरे चलाएँ। धन्यवाद।",
+      "latin": "Aur mausam: uttar bhârat meñ kal subah ghanâ kohrâ hogâ, islie gâṛî dhîre çalâeñ. Dhanyavâd."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yeni kütüphanenin özelliği ne?",
+      "options": [
+        "Teknede",
+        "Trende",
+        "Yalnızca yetişkinlere",
+        "Yer altında"
+      ],
+      "answer": 0,
+      "feedback": "Her gün başka bir köye gidiyor.",
+      "evidence": "केरल में एक नया पुस्तकालय खुला है, जो नाव पर है।",
+      "evidenceLatin": "Keral meñ ek nayâ pustakâlay khulâ hai, co nâv par hai."
+    },
+    {
+      "id": "q2",
+      "prompt": "Mumbai'de okullar neden kapalıydı?",
+      "options": [
+        "Grev",
+        "Şiddetli yağmur",
+        "Bayram",
+        "Sis"
+      ],
+      "answer": 1,
+      "feedback": "\"Bhârî bâriş\" şiddetli yağmur.",
+      "evidence": "मुंबई में भारी बारिश के कारण आज स्कूल बंद रहे।",
+      "evidenceLatin": "Mumbaî meñ bhârî bâriş ke kâraṇ âc skûl band rahe."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çantanın sahibi ne söz verdi?",
+      "options": [
+        "Bir ev",
+        "Altınların yarısını",
+        "Yeni bir araç",
+        "Şoförün kızının okul masrafını"
+      ],
+      "answer": 3,
+      "feedback": "\"Paṛhâî kâ kharç\" eğitim masrafı.",
+      "evidence": "उसकी बेटी की पढ़ाई का ख़र्च उठाने का वादा किया है।",
+      "evidenceLatin": "Uskî beṭî kî paṛhâî kâ kharç uṭhâne kâ vâdâ kiyâ hai."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Süt",
+        "Domates",
+        "Soğan",
+        "Pirinç"
+      ],
+      "answer": 2,
+      "feedback": "\"Pyâz\" soğan; domates ucuzladı.",
+      "evidence": "प्याज़ के दाम बढ़ गए हैं",
+      "evidenceLatin": "Pyâz ke dâm baṛh gae haiñ"
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın sabah kuzeyde ne olacak?",
+      "options": [
+        "Fırtına",
+        "Yağmur",
+        "Yoğun sis",
+        "Kar"
+      ],
+      "answer": 2,
+      "feedback": "\"Kohrâ\" sis.",
+      "evidence": "उत्तर भारत में कल सुबह घना कोहरा होगा",
+      "evidenceLatin": "Uttar bhârat meñ kal subah ghanâ kohrâ hogâ"
+    }
+  ]
+}
