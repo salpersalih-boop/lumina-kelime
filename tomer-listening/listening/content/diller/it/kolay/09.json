@@ -1,0 +1,88 @@
+{
+  "id": "it-kolay-09",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "Un messaggio per Luca",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Alınacaklara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Chiara",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "Ciao Luca, sono Chiara."
+    },
+    {
+      "speaker": "c",
+      "text": "Stasera cucino io."
+    },
+    {
+      "speaker": "c",
+      "text": "Puoi comprare il pane e sei uova?"
+    },
+    {
+      "speaker": "c",
+      "text": "Il vino non serve, ce l'ho già."
+    },
+    {
+      "speaker": "c",
+      "text": "Ti aspetto alle otto."
+    },
+    {
+      "speaker": "c",
+      "text": "A dopo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bu akşam yemeği kim yapıyor?",
+      "options": [
+        "Restoran",
+        "Chiara",
+        "Luca",
+        "Birlikte"
+      ],
+      "answer": 1,
+      "feedback": "\"Stasera cucino io\": bu akşam ben pişiriyorum.",
+      "evidence": "Stasera cucino io."
+    },
+    {
+      "id": "q2",
+      "prompt": "Luca kaç yumurta alacak?",
+      "options": [
+        "7",
+        "12",
+        "8",
+        "6"
+      ],
+      "answer": 3,
+      "feedback": "\"Sei uova\" altı yumurta.",
+      "evidence": "Puoi comprare il pane e sei uova?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne almasına gerek yok?",
+      "options": [
+        "Şarap",
+        "Yumurta",
+        "Su",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "Şarap zaten var.",
+      "evidence": "Il vino non serve, ce l'ho già."
+    }
+  ]
+}

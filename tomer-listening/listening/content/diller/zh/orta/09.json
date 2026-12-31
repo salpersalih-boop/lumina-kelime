@@ -1,0 +1,151 @@
+{
+  "id": "zh-orta-09",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "去长城怎么走？",
+  "titleLatin": "Qù Cháng chéng zěn me zǒu?",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist Çin Seddi'ne gitmek istiyor. Adımları takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "q": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "你好，请问去长城怎么走？",
+      "latin": "Nǐ hǎo, qǐng wèn qù Cháng chéng zěn me zǒu?"
+    },
+    {
+      "speaker": "q",
+      "text": "您可以坐公共汽车，也可以坐火车。",
+      "latin": "Nín kě yǐ zuò gōng gòng qì chē, yě kě yǐ zuò huǒ chē."
+    },
+    {
+      "speaker": "y",
+      "text": "哪个更快？",
+      "latin": "Nǎ gè gèng kuài?"
+    },
+    {
+      "speaker": "q",
+      "text": "今天是星期天，路上车很多，坐火车更快。",
+      "latin": "Jīn tiān shì xīng qī tiān, lù shàng chē hěn duō, zuò huǒ chē gèng kuài."
+    },
+    {
+      "speaker": "y",
+      "text": "火车站在哪儿？",
+      "latin": "Huǒ chē zhàn zài nǎr?"
+    },
+    {
+      "speaker": "q",
+      "text": "先坐地铁十三号线，坐五站，在北站下车。火车站就在旁边。",
+      "latin": "Xiān zuò dì tiě shí sān hào xiàn, zuò wǔ zhàn, zài běi zhàn xià chē. Huǒ chē zhàn jiù zài páng biān."
+    },
+    {
+      "speaker": "y",
+      "text": "火车要多长时间？",
+      "latin": "Huǒ chē yào duō cháng shí jiān?"
+    },
+    {
+      "speaker": "q",
+      "text": "大概一个小时。下了火车以后，再坐十分钟的小公共汽车。",
+      "latin": "Dà gài yī gè xiǎo shí. Xià le huǒ chē yǐ hòu, zài zuò shí fēn zhōng de xiǎo gōng gòng qì chē."
+    },
+    {
+      "speaker": "y",
+      "text": "门票多少钱？",
+      "latin": "Mén piào duō shǎo qián?"
+    },
+    {
+      "speaker": "q",
+      "text": "四十块，学生二十块。您最好在网上买，那里人太多了。",
+      "latin": "Sì shí kuài, xué sheng èr shí kuài. Nín zuì hǎo zài wǎng shàng mǎi, nà lǐ rén tài duō le."
+    },
+    {
+      "speaker": "y",
+      "text": "我还要带什么？",
+      "latin": "Wǒ hái yào dài shén me?"
+    },
+    {
+      "speaker": "q",
+      "text": "带水和帽子，山上没有树，太阳很大。",
+      "latin": "Dài shuǐ hé mào zi, shān shàng méi yǒu shù, tài yáng hěn dà."
+    },
+    {
+      "speaker": "y",
+      "text": "太谢谢你了！",
+      "latin": "Tài xiè xie nǐ le!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Görevli neden treni öneriyor?",
+      "options": [
+        "Pazar günü trafik çok",
+        "Daha rahat",
+        "Otobüs yok",
+        "Daha ucuz"
+      ],
+      "answer": 0,
+      "feedback": "Yolda çok araba var, tren daha hızlı.",
+      "evidence": "今天是星期天，路上车很多，坐火车更快。",
+      "evidenceLatin": "Jīn tiān shì xīng qī tiān, lù shàng chē hěn duō, zuò huǒ chē gèng kuài."
+    },
+    {
+      "id": "q2",
+      "prompt": "Metroda kaç durak gidecek?",
+      "options": [
+        "13",
+        "1",
+        "10",
+        "5"
+      ],
+      "answer": 3,
+      "feedback": "On üç hattın numarası; beş durak gidecek.",
+      "evidence": "先坐地铁十三号线，坐五站，在北站下车。",
+      "evidenceLatin": "Xiān zuò dì tiě shí sān hào xiàn, zuò wǔ zhàn, zài běi zhàn xià chē."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğrenci bileti ne kadar?",
+      "options": [
+        "14 yuan",
+        "10 yuan",
+        "20 yuan",
+        "40 yuan"
+      ],
+      "answer": 2,
+      "feedback": "Normal 40, öğrenci 20.",
+      "evidence": "四十块，学生二十块。",
+      "evidenceLatin": "Sì shí kuài, xué sheng èr shí kuài."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden şapka götürmeli?",
+      "options": [
+        "Çok soğuk",
+        "Gölge yok, güneş kuvvetli",
+        "Kural böyle",
+        "Yağmur yağıyor"
+      ],
+      "answer": 1,
+      "feedback": "Dağda ağaç yok, güneş çok.",
+      "evidence": "带水和帽子，山上没有树，太阳很大。",
+      "evidenceLatin": "Dài shuǐ hé mào zi, shān shàng méi yǒu shù, tài yáng hěn dà."
+    }
+  ]
+}

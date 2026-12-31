@@ -1,0 +1,133 @@
+{
+  "id": "en-orta-08",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "A chat about a part-time job",
+  "topic": "İş görüşmesi",
+  "instructions": "Kısa bir iş görüşmesi. Deneyim, günler ve ücret.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Müdür",
+      "voice": "female"
+    },
+    "d": {
+      "name": "Daniel",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Hello Daniel, please sit down. So, why do you want to work in our bakery?"
+    },
+    {
+      "speaker": "d",
+      "text": "I love baking, and I live just around the corner."
+    },
+    {
+      "speaker": "m",
+      "text": "Good! Have you worked in a shop before?"
+    },
+    {
+      "speaker": "d",
+      "text": "Not in a shop, but I worked in a hotel kitchen for two summers."
+    },
+    {
+      "speaker": "m",
+      "text": "That's useful. This job is mostly with customers, though, not in the kitchen."
+    },
+    {
+      "speaker": "d",
+      "text": "That's fine. I like talking to people."
+    },
+    {
+      "speaker": "m",
+      "text": "Which days can you work?"
+    },
+    {
+      "speaker": "d",
+      "text": "I have classes from Monday to Wednesday, so Thursday to Sunday is possible."
+    },
+    {
+      "speaker": "m",
+      "text": "We need someone on Fridays and Saturdays. We open at seven, so you have to be here at half past six."
+    },
+    {
+      "speaker": "d",
+      "text": "No problem, I'm an early bird."
+    },
+    {
+      "speaker": "m",
+      "text": "The pay is eleven pounds an hour, and you can take some bread home every day."
+    },
+    {
+      "speaker": "d",
+      "text": "That sounds great! When would I start?"
+    },
+    {
+      "speaker": "m",
+      "text": "Come this Friday and try it for one day. If we're both happy, the job is yours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Daniel'ın hangi deneyimi var?",
+      "options": [
+        "Mağazada çalıştı",
+        "Fırında çalıştı",
+        "Hiç çalışmadı",
+        "Otel mutfağında çalıştı"
+      ],
+      "answer": 3,
+      "feedback": "Mağazada değil, iki yaz otel mutfağında çalışmış.",
+      "evidence": "I worked in a hotel kitchen for two summers."
+    },
+    {
+      "id": "q2",
+      "prompt": "İş daha çok neyle ilgili?",
+      "options": [
+        "Müşterilerle ilgilenmek",
+        "Ekmek pişirmek",
+        "Temizlik",
+        "Dağıtım"
+      ],
+      "answer": 0,
+      "feedback": "Mutfakta değil, müşterilerle.",
+      "evidence": "This job is mostly with customers, though, not in the kitchen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi günler çalışacak?",
+      "options": [
+        "Cumartesi ve pazar",
+        "Perşembe ve pazar",
+        "Cuma ve cumartesi",
+        "Pazartesi ve salı"
+      ],
+      "answer": 2,
+      "feedback": "Perşembeden pazara müsait ama ihtiyaç cuma ve cumartesi.",
+      "evidence": "We need someone on Fridays and Saturdays."
+    },
+    {
+      "id": "q4",
+      "prompt": "Cuma günü ne olacak?",
+      "options": [
+        "Eğitim kursu",
+        "Bir günlük deneme",
+        "Sözleşme imzası",
+        "İkinci görüşme"
+      ],
+      "answer": 1,
+      "feedback": "Önce bir gün denenecek.",
+      "evidence": "Come this Friday and try it for one day."
+    }
+  ]
+}

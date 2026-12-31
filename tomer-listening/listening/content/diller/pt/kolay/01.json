@@ -50,11 +50,11 @@
       "prompt": "Beatriz kaç yaşında?",
       "options": [
         "20",
-        "21",
         "22",
+        "21",
         "23"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Yirmi iki yaşında.",
       "evidence": "Tenho vinte e dois anos."
     },
@@ -63,11 +63,11 @@
       "prompt": "Beatriz ne okuyor?",
       "options": [
         "Tıp",
-        "Mühendislik",
         "Hukuk",
-        "Müzik"
+        "Müzik",
+        "Mühendislik"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "\"Engenharia\" mühendislik demek.",
       "evidence": "Estudo engenharia na universidade."
     },
@@ -76,11 +76,11 @@
       "prompt": "Beatriz kiminle yaşıyor?",
       "options": [
         "Annesi ve babasıyla",
-        "Büyükannesi ve erkek kardeşiyle",
         "Arkadaşlarıyla",
+        "Büyükannesi ve erkek kardeşiyle",
         "Tek başına"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Büyükannesi ve erkek kardeşiyle yaşıyor.",
       "evidence": "Moro com minha avó e meu irmão."
     }

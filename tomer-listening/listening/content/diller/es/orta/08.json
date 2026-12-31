@@ -85,12 +85,12 @@
       "id": "q1",
       "prompt": "Clara daha önce nerede çalıştı?",
       "options": [
-        "Granada’da bir kafede",
         "Madrid’de bir otelde",
         "Bir restoranda",
+        "Granada’da bir kafede",
         "Hiç çalışmadı"
       ],
-      "answer": 0,
+      "answer": 2,
       "feedback": "Granada’da bir yıl kafede çalışmış.",
       "evidence": "trabajé un año en una cafetería en Granada mientras estudiaba."
     },
@@ -98,12 +98,12 @@
       "id": "q2",
       "prompt": "Çalışma saatleri ne?",
       "options": [
-        "Sabah 8–14",
         "Öğleden sonra 16–22",
+        "Sabah 8–14",
         "Gece 22–04",
         "Tam gün"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Öğleden sonra dörtten ona kadar.",
       "evidence": "de cuatro a diez."
     },
@@ -112,11 +112,11 @@
       "prompt": "Kafe hangi günler kapalı?",
       "options": [
         "Cumartesi ve pazar",
-        "Sadece pazar",
         "Pazar ve pazartesi",
+        "Sadece pazar",
         "Hiçbir gün"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Pazar ve pazartesi kapalı.",
       "evidence": "Domingo y lunes cerramos."
     },
@@ -125,11 +125,11 @@
       "prompt": "İlk gün saat kaçta gelmeli?",
       "options": [
         "Üç",
-        "Üç buçuk",
         "Dört",
-        "Dört buçuk"
+        "Dört buçuk",
+        "Üç buçuk"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Ekibi tanımak için yarım saat erken, üç buçukta.",
       "evidence": "Ven a las tres y media, media hora antes, para conocer al equipo."
     }

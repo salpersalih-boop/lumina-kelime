@@ -1,0 +1,96 @@
+{
+  "id": "en-kolay-07",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "Where is the bookshop?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "w": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Excuse me, where is the bookshop?"
+    },
+    {
+      "speaker": "w",
+      "text": "Go straight and turn left at the bank."
+    },
+    {
+      "speaker": "m",
+      "text": "Left at the bank. OK."
+    },
+    {
+      "speaker": "w",
+      "text": "The bookshop is next to the cinema."
+    },
+    {
+      "speaker": "m",
+      "text": "Is it far?"
+    },
+    {
+      "speaker": "w",
+      "text": "No, it's only five minutes on foot."
+    },
+    {
+      "speaker": "m",
+      "text": "Thank you very much!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Adam nereyi arıyor?",
+      "options": [
+        "Kitapçıyı",
+        "Kütüphaneyi",
+        "Bankayı",
+        "Sinemayı"
+      ],
+      "answer": 0,
+      "feedback": "\"Bookshop\" kitapçıdır; kütüphane \"library\" olur.",
+      "evidence": "Excuse me, where is the bookshop?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Bankadan hangi yöne dönecek?",
+      "options": [
+        "Sağa",
+        "Sola",
+        "Geri",
+        "Dönmeyecek"
+      ],
+      "answer": 1,
+      "feedback": "\"Turn left\" sola dön demek.",
+      "evidence": "Go straight and turn left at the bank."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yürüyerek kaç dakika sürüyor?",
+      "options": [
+        "20",
+        "5",
+        "10",
+        "15"
+      ],
+      "answer": 1,
+      "feedback": "\"Only five minutes on foot\": yürüyerek yalnızca beş dakika.",
+      "evidence": "it's only five minutes on foot."
+    }
+  ]
+}

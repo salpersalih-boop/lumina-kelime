@@ -1,0 +1,106 @@
+{
+  "id": "de-zor-09",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Hinweis: die Bücherei schließt früher",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Liebe Gäste, die Bücherei schließt heute schon um sechzehn Uhr, nicht um achtzehn Uhr."
+    },
+    {
+      "speaker": "a",
+      "text": "Grund ist eine Lesung im großen Saal."
+    },
+    {
+      "speaker": "a",
+      "text": "Bücher können Sie jederzeit in den Kasten am Eingang werfen."
+    },
+    {
+      "speaker": "a",
+      "text": "Die Computer schalten wir in zehn Minuten aus."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kütüphane bugün kaçta kapanıyor?",
+      "options": [
+        "18.00",
+        "16.00",
+        "17.00",
+        "10.00"
+      ],
+      "answer": 1,
+      "feedback": "Normalde altıda, bugün dörtte.",
+      "evidence": "schließt heute schon um sechzehn Uhr, nicht um achtzehn Uhr."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden erken kapanıyor?",
+      "options": [
+        "Tadilat var",
+        "Okuma etkinliği var",
+        "Tatil",
+        "Temizlik var"
+      ],
+      "answer": 1,
+      "feedback": "\"Lesung\" bir yazarın okuma etkinliği.",
+      "evidence": "Grund ist eine Lesung im großen Saal."
+    },
+    {
+      "id": "q3",
+      "prompt": "Etkinlik nerede?",
+      "options": [
+        "Bilgisayar odasında",
+        "Girişte",
+        "Büyük salonda",
+        "Bahçede"
+      ],
+      "answer": 2,
+      "feedback": "\"Im großen Saal\" büyük salonda.",
+      "evidence": "im großen Saal."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kitaplar nereye bırakılabilir?",
+      "options": [
+        "Bankoya",
+        "Salona",
+        "Raflara",
+        "Girişteki kutuya"
+      ],
+      "answer": 3,
+      "feedback": "Girişteki kutu her zaman açık.",
+      "evidence": "in den Kasten am Eingang werfen."
+    },
+    {
+      "id": "q5",
+      "prompt": "On dakika sonra ne olacak?",
+      "options": [
+        "Bilgisayarlar kapatılacak",
+        "Kapılar kilitlenecek",
+        "Işıklar sönecek",
+        "Etkinlik başlayacak"
+      ],
+      "answer": 0,
+      "feedback": "\"Ausschalten\" kapatmak.",
+      "evidence": "Die Computer schalten wir in zehn Minuten aus."
+    }
+  ]
+}

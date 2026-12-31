@@ -1,0 +1,180 @@
+{
+  "id": "ja-zor-05",
+  "level": "JA",
+  "sublevel": "zor",
+  "title": "海女さんに聞く",
+  "titleLatin": "Ama san ni kiku",
+  "topic": "Röportaj",
+  "instructions": "Genç bir dalgıç kadınla (ama) röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "q": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Minami",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "q",
+      "text": "今日のお客様は、海女のみなみさんです。二十九歳です。みなみさん、海女はどんな仕事ですか。",
+      "latin": "Kyō no okyakusama wa, ama no Minami san desu. Nijūkyūsai desu. Minami san, ama wa donna shigoto desu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "海にもぐって、貝や海草を取る仕事です。空気のボンベは使いません。",
+      "latin": "Umi ni mogutte, kai ya kaisō o toru shigoto desu. Kūki no bonbe wa tsukaimasen."
+    },
+    {
+      "speaker": "q",
+      "text": "使わないんですか！何分もぐれますか。",
+      "latin": "Tsukawanai n desu ka! Nanpun moguremasu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "だいたい一分です。上手な人は二分です。私の先生は七十四歳ですが、私より長いです。",
+      "latin": "Daitai ippun desu. Jōzu na hito wa ni-fun desu. Watashi no sensei wa nanajūyonsai desu ga, watashi yori nagai desu."
+    },
+    {
+      "speaker": "q",
+      "text": "どうして海女になりましたか。",
+      "latin": "Dōshite ama ni narimashita ka."
+    },
+    {
+      "speaker": "m",
+      "text": "前は東京でデザイナーをしていました。毎日パソコンの前に座っていて、ある日、空の色を三日見ていないことに気がつきました。",
+      "latin": "Mae wa Tōkyō de dezainā o shite imashita. Mainichi pasokon no mae ni suwatte ite, aru hi, sora no iro o mikka mite inai koto ni ki ga tsukimashita."
+    },
+    {
+      "speaker": "q",
+      "text": "それで海へ？",
+      "latin": "Sorede umi e?"
+    },
+    {
+      "speaker": "m",
+      "text": "はい。旅行でこの村に来て、海女さんたちが火のまわりで笑っているのを見ました。その笑い声が忘れられませんでした。",
+      "latin": "Hai. Ryokō de kono mura ni kite, ama san tachi ga hi no mawari de waratte iru no o mimashita. Sono waraigoe ga wasureraremasen deshita."
+    },
+    {
+      "speaker": "q",
+      "text": "最初は大変でしたか。",
+      "latin": "Saisho wa taihen deshita ka."
+    },
+    {
+      "speaker": "m",
+      "text": "最初の一か月は、貝を一つも取れませんでした。先生は「海は急ぐ人がきらいだ」と言いました。",
+      "latin": "Saisho no ikkagetsu wa, kai o hitotsu mo toremasen deshita. Sensei wa “Umi wa isogu hito ga kirai da” to iimashita."
+    },
+    {
+      "speaker": "q",
+      "text": "こわいこともありますか。",
+      "latin": "Kowai koto mo arimasu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "欲張ることが一番こわいです。「もう一つ」と思うと、息が足りなくなります。",
+      "latin": "Yokubaru koto ga ichiban kowai desu. “Mō hitotsu” to omō to, iki ga tarinaku narimasu."
+    },
+    {
+      "speaker": "q",
+      "text": "デザインの仕事はもうしていませんか。",
+      "latin": "Dezain no shigoto wa mō shite imasen ka."
+    },
+    {
+      "speaker": "m",
+      "text": "冬は海が冷たいので、村のお土産のデザインをしています。",
+      "latin": "Fuyu wa umi ga tsumetai node, mura no omiyage no dezain o shite imasu."
+    },
+    {
+      "speaker": "q",
+      "text": "これからの夢は何ですか。",
+      "latin": "Korekara no yume wa nani desu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "今、村の海女は十二人だけです。若い人に来てもらいたいです。だから、夏に子どもの教室を始めます。",
+      "latin": "Ima, mura no ama wa jūni-nin dake desu. Wakai hito ni kite moraitai desu. Dakara, natsu ni kodomo no kyōshitsu o hajimemasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Minami ne kullanmadan dalıyor?",
+      "options": [
+        "Gözlük",
+        "Oksijen tüpü",
+        "İp",
+        "Eldiven"
+      ],
+      "answer": 1,
+      "feedback": "\"Kūki no bonbe\" hava tüpü.",
+      "evidence": "空気のボンベは使いません。",
+      "evidenceLatin": "Kūki no bonbe wa tsukaimasen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tokyo'daki işini neden bıraktı?",
+      "options": [
+        "Üç gündür gökyüzünü görmediğini fark etti",
+        "İşten çıkarıldı",
+        "Ailesi çağırdı",
+        "Hastalandı"
+      ],
+      "answer": 0,
+      "feedback": "Sonra köydeki kadınların kahkahasını unutamamış.",
+      "evidence": "空の色を三日見ていないことに気がつきました。",
+      "evidenceLatin": "Sora no iro o mikka mite inai koto ni ki ga tsukimashita."
+    },
+    {
+      "id": "q3",
+      "prompt": "İlk ay ne oldu?",
+      "options": [
+        "Çok midye çıkardı",
+        "Denizden korktu",
+        "Hiç midye çıkaramadı",
+        "Hocasını buldu"
+      ],
+      "answer": 2,
+      "feedback": "\"Hitotsu mo\" bir tane bile.",
+      "evidence": "貝を一つも取れませんでした。",
+      "evidenceLatin": "Kai o hitotsu mo toremasen deshita."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ona göre en tehlikeli şey ne?",
+      "options": [
+        "Açgözlülük",
+        "Dalgalar",
+        "Soğuk",
+        "Köpekbalıkları"
+      ],
+      "answer": 0,
+      "feedback": "\"Bir tane daha\" derken nefes yetmez.",
+      "evidence": "欲張ることが一番こわいです。",
+      "evidenceLatin": "Yokubaru koto ga ichiban kowai desu."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yazın ne başlatacak?",
+      "options": [
+        "Tasarım şirketi",
+        "Otel",
+        "Restoran",
+        "Çocuklar için kurs"
+      ],
+      "answer": 3,
+      "feedback": "Köyde yalnızca on iki ama kalmış.",
+      "evidence": "だから、夏に子どもの教室を始めます。",
+      "evidenceLatin": "Dakara, natsu ni kodomo no kyōshitsu o hajimemasu."
+    }
+  ]
+}

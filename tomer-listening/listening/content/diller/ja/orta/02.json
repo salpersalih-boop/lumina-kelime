@@ -1,0 +1,121 @@
+{
+  "id": "ja-orta-02",
+  "level": "JA",
+  "sublevel": "orta",
+  "title": "花見に行こう",
+  "titleLatin": "Hanami ni ikō",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Aoi",
+      "voice": "female"
+    },
+    "r": {
+      "name": "Ren",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "日曜日、花見に行きませんか。",
+      "latin": "Nichiyōbi, hanami ni ikimasen ka."
+    },
+    {
+      "speaker": "r",
+      "text": "日曜日は雨ですよ。",
+      "latin": "Nichiyōbi wa ame desu yo."
+    },
+    {
+      "speaker": "a",
+      "text": "じゃあ、土曜日は？",
+      "latin": "Jā, doyōbi wa?"
+    },
+    {
+      "speaker": "r",
+      "text": "いいですね！何時に会いましょうか。",
+      "latin": "Ii desu ne! Nanji ni aimashō ka."
+    },
+    {
+      "speaker": "a",
+      "text": "十一時に公園の入口で。",
+      "latin": "Jūichi-ji ni kōen no iriguchi de."
+    },
+    {
+      "speaker": "r",
+      "text": "私はお弁当を作ります。",
+      "latin": "Watashi wa obentō o tsukurimasu."
+    },
+    {
+      "speaker": "a",
+      "text": "ありがとう！私はお茶を持って行きます。",
+      "latin": "Arigatō! Watashi wa ocha o motte ikimasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden pazar gitmiyorlar?",
+      "options": [
+        "Ren çalışıyor",
+        "Park kapalı",
+        "Yağmur yağacak",
+        "Çiçekler bitti"
+      ],
+      "answer": 2,
+      "feedback": "\"Ame\" yağmur.",
+      "evidence": "日曜日は雨ですよ。",
+      "evidenceLatin": "Nichiyōbi wa ame desu yo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "10.00",
+        "01.00",
+        "12.00",
+        "11.00"
+      ],
+      "answer": 3,
+      "feedback": "\"Jūichi-ji\" on bir.",
+      "evidence": "十一時に公園の入口で。",
+      "evidenceLatin": "Jūichi-ji ni kōen no iriguchi de."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Parkın girişinde",
+        "Ren'in evinde",
+        "İstasyonda",
+        "Kafede"
+      ],
+      "answer": 0,
+      "feedback": "\"Iriguchi\" giriş.",
+      "evidence": "十一時に公園の入口で。",
+      "evidenceLatin": "Jūichi-ji ni kōen no iriguchi de."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yemeği kim hazırlıyor?",
+      "options": [
+        "Ren",
+        "Aoi",
+        "İkisi birlikte",
+        "Dışarıdan alacaklar"
+      ],
+      "answer": 0,
+      "feedback": "Ren kutu yemeği (bentō), Aoi çay.",
+      "evidence": "私はお弁当を作ります。",
+      "evidenceLatin": "Watashi wa obentō o tsukurimasu."
+    }
+  ]
+}

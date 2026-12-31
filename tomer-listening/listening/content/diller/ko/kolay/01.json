@@ -1,0 +1,98 @@
+{
+  "id": "ko-kolay-01",
+  "level": "KO",
+  "sublevel": "kolay",
+  "title": "안녕하세요, 저는 지우예요",
+  "titleLatin": "Annyeonghaseyo, jeoneun jiuyeyo",
+  "topic": "Tanışma",
+  "instructions": "Jiu kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Jiu",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "안녕하세요! 저는 지우예요.",
+      "latin": "Annyeonghaseyo! Jeoneun jiuyeyo."
+    },
+    {
+      "speaker": "j",
+      "text": "스물네 살이에요.",
+      "latin": "Seumulle sarieyo."
+    },
+    {
+      "speaker": "j",
+      "text": "부산에서 왔어요. 지금은 서울에 살아요.",
+      "latin": "Busaneseo wasseoyo. Jigeumeun seoure sarayo."
+    },
+    {
+      "speaker": "j",
+      "text": "저는 간호사예요. 큰 병원에서 일해요.",
+      "latin": "Jeoneun ganhosayeyo. Keun byeongwoneseo ilhaeyo."
+    },
+    {
+      "speaker": "j",
+      "text": "등산을 좋아해요. 그런데 수영은 못해요.",
+      "latin": "Deungsaneul joahaeyo. Geureonde suyeongeun motaeyo."
+    },
+    {
+      "speaker": "j",
+      "text": "만나서 반가워요!",
+      "latin": "Mannaseo bangawoyo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Jiu şimdi nerede yaşıyor?",
+      "options": [
+        "Daegu'da",
+        "Busan'da",
+        "Incheon'da",
+        "Seul'de"
+      ],
+      "answer": 3,
+      "feedback": "Busanlı ama şimdi Seul'de.",
+      "evidence": "지금은 서울에 살아요.",
+      "evidenceLatin": "Jigeumeun seoure sarayo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Dağ rehberi",
+        "Doktor",
+        "Hemşire",
+        "Öğretmen"
+      ],
+      "answer": 2,
+      "feedback": "\"Ganhosa\" hemşire.",
+      "evidence": "저는 간호사예요.",
+      "evidenceLatin": "Jeoneun ganhosayeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neyi yapamıyor?",
+      "options": [
+        "Yüzmeyi",
+        "Dağ yürüyüşünü",
+        "Yemek yapmayı",
+        "Araba kullanmayı"
+      ],
+      "answer": 0,
+      "feedback": "\"Mot-haeyo\" yapamam, bilmem.",
+      "evidence": "그런데 수영은 못해요.",
+      "evidenceLatin": "Geureonde suyeongeun motaeyo."
+    }
+  ]
+}

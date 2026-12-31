@@ -1,0 +1,108 @@
+{
+  "id": "de-kolay-10",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Mein Kollege Herr Schulz",
+  "topic": "İnsanlar",
+  "instructions": "Bir iş arkadaşı anlatılıyor. Görünüşüne ve alışkanlıklarına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Katrin",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Ich arbeite in einem Büro, und mein Kollege heißt Herr Schulz."
+    },
+    {
+      "speaker": "k",
+      "text": "Er ist neunundfünfzig Jahre alt und sehr groß."
+    },
+    {
+      "speaker": "k",
+      "text": "Er hat keine Haare, aber einen dicken grauen Schnurrbart."
+    },
+    {
+      "speaker": "k",
+      "text": "Jeden Tag trägt er eine andere Krawatte. Ich glaube, er hat über hundert!"
+    },
+    {
+      "speaker": "k",
+      "text": "Herr Schulz kommt immer als Erster ins Büro und kocht Kaffee für alle."
+    },
+    {
+      "speaker": "k",
+      "text": "Er selbst trinkt aber nur Tee."
+    },
+    {
+      "speaker": "k",
+      "text": "In der Pause löst er Kreuzworträtsel. Dann darf man nicht mit ihm sprechen!"
+    },
+    {
+      "speaker": "k",
+      "text": "Am Freitag bringt er immer Kuchen mit. Seine Frau hat eine kleine Bäckerei."
+    },
+    {
+      "speaker": "k",
+      "text": "Er hat zwei Söhne. Der eine lebt in Kanada, der andere studiert in München."
+    },
+    {
+      "speaker": "k",
+      "text": "Im Sommer möchte er nach Kanada fliegen, aber er hat ein bisschen Angst vor dem Flugzeug."
+    },
+    {
+      "speaker": "k",
+      "text": "Nächstes Jahr hört er auf zu arbeiten. Dann wird es im Büro sehr ruhig sein."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Herr Schulz ne içiyor?",
+      "options": [
+        "Çay",
+        "Meyve suyu",
+        "Su",
+        "Kahve"
+      ],
+      "answer": 0,
+      "feedback": "Kahveyi başkaları için yapıyor, kendisi çay içiyor.",
+      "evidence": "Er selbst trinkt aber nur Tee."
+    },
+    {
+      "id": "q2",
+      "prompt": "Cuma günleri ne getiriyor?",
+      "options": [
+        "Kek",
+        "Bulmaca",
+        "Çiçek",
+        "Kahve"
+      ],
+      "answer": 0,
+      "feedback": "Karısının küçük bir fırını var, cumaları kek getiriyor.",
+      "evidence": "Am Freitag bringt er immer Kuchen mit."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden biraz korkuyor?",
+      "options": [
+        "Yalnızlıktan",
+        "Emeklilikten",
+        "Soğuktan",
+        "Uçaktan"
+      ],
+      "answer": 3,
+      "feedback": "Kanada'ya gitmek istiyor ama uçaktan biraz korkuyor.",
+      "evidence": "er hat ein bisschen Angst vor dem Flugzeug."
+    }
+  ]
+}

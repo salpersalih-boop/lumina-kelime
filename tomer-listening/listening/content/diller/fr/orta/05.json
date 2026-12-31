@@ -1,0 +1,137 @@
+{
+  "id": "fr-orta-05",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "La colocation",
+  "topic": "Ev arama",
+  "instructions": "Ev arkadaşı aranıyor. Kira, kurallar ve tarihler.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Élodie",
+      "voice": "female"
+    },
+    "n": {
+      "name": "Nicolas",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Salut, tu dois être Nicolas ! Entre. Voici l’appartement."
+    },
+    {
+      "speaker": "n",
+      "text": "Merci. C’est grand ! Vous êtes combien ici ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Nous sommes deux : moi et Farid. On cherche une troisième personne."
+    },
+    {
+      "speaker": "n",
+      "text": "Et la chambre libre, elle est où ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Au bout du couloir. Elle est petite, mais elle est calme, parce qu’elle donne sur la cour."
+    },
+    {
+      "speaker": "n",
+      "text": "Ça me va, je dors mal quand il y a du bruit. Le loyer est de combien ?"
+    },
+    {
+      "speaker": "e",
+      "text": "Quatre cent trente euros, avec l’eau et l’électricité. Internet, c’est dix euros en plus."
+    },
+    {
+      "speaker": "n",
+      "text": "D’accord. Il y a des règles ?"
+    },
+    {
+      "speaker": "e",
+      "text": "On fait le ménage à tour de rôle, une semaine chacun. Et pas de cigarettes dans l’appartement."
+    },
+    {
+      "speaker": "n",
+      "text": "Je ne fume pas. Par contre, je joue de la guitare."
+    },
+    {
+      "speaker": "e",
+      "text": "Pas de problème, mais pas après vingt-deux heures. Farid se lève très tôt."
+    },
+    {
+      "speaker": "n",
+      "text": "Bien sûr. La chambre est libre quand ?"
+    },
+    {
+      "speaker": "e",
+      "text": "À partir du premier octobre. Tu peux nous donner une réponse avant dimanche ?"
+    },
+    {
+      "speaker": "n",
+      "text": "Oui, je vous appelle vendredi."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Boş oda nasıl?",
+      "options": [
+        "Büyük ve aydınlık",
+        "Küçük ve karanlık",
+        "Küçük ama sessiz",
+        "Büyük ama gürültülü"
+      ],
+      "answer": 2,
+      "feedback": "Avluya baktığı için sessiz.",
+      "evidence": "Elle est petite, mais elle est calme"
+    },
+    {
+      "id": "q2",
+      "prompt": "İnternet dahil aylık ne kadar?",
+      "options": [
+        "440 €",
+        "410 €",
+        "430 €",
+        "420 €"
+      ],
+      "answer": 0,
+      "feedback": "Kira 430, internet için 10 euro daha: 440.",
+      "evidence": "Internet, c’est dix euros en plus."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nicolas gitarı ne zaman çalamaz?",
+      "options": [
+        "Hiçbir zaman",
+        "Sabahları",
+        "22.00'den sonra",
+        "Hafta sonu"
+      ],
+      "answer": 2,
+      "feedback": "Farid çok erken kalkıyor.",
+      "evidence": "Pas de problème, mais pas après vingt-deux heures."
+    },
+    {
+      "id": "q4",
+      "prompt": "Nicolas ne zaman arayacak?",
+      "options": [
+        "Cuma",
+        "Pazar",
+        "Yarın",
+        "1 Ekim"
+      ],
+      "answer": 0,
+      "feedback": "Pazardan önce cevap isteniyor, o cuma arayacağını söylüyor.",
+      "evidence": "Oui, je vous appelle vendredi."
+    }
+  ]
+}

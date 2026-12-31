@@ -1,0 +1,133 @@
+{
+  "id": "pl-orta-04",
+  "level": "PL",
+  "sublevel": "orta",
+  "title": "U dentysty",
+  "topic": "Sağlık",
+  "instructions": "Dişçide. Sorun ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dişçi",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Dzień dobry, proszę usiąść. Co się dzieje?"
+    },
+    {
+      "speaker": "p",
+      "text": "Boli mnie ząb, tu na górze, po lewej stronie."
+    },
+    {
+      "speaker": "d",
+      "text": "Od kiedy?"
+    },
+    {
+      "speaker": "p",
+      "text": "Od wtorku. Najbardziej boli, kiedy piję coś zimnego."
+    },
+    {
+      "speaker": "d",
+      "text": "Proszę otworzyć usta. Tak, widzę małą dziurę."
+    },
+    {
+      "speaker": "p",
+      "text": "Trzeba wyrwać ten ząb?"
+    },
+    {
+      "speaker": "d",
+      "text": "Nie, spokojnie! Wystarczy plomba. To potrwa dwadzieścia minut."
+    },
+    {
+      "speaker": "p",
+      "text": "Czy to będzie bolało? Trochę się boję."
+    },
+    {
+      "speaker": "d",
+      "text": "Dam panu znieczulenie, nic pan nie poczuje."
+    },
+    {
+      "speaker": "p",
+      "text": "A kiedy mogę jeść?"
+    },
+    {
+      "speaker": "d",
+      "text": "Za dwie godziny. I dziś nic twardego, żadnych orzechów."
+    },
+    {
+      "speaker": "p",
+      "text": "Dobrze. Kiedy mam przyjść znowu?"
+    },
+    {
+      "speaker": "d",
+      "text": "Za pół roku, na kontrolę. I proszę jeść mniej cukierków!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ağrı ne zaman artıyor?",
+      "options": [
+        "Konuşunca",
+        "Sıcak içince",
+        "Soğuk içince",
+        "Yatınca"
+      ],
+      "answer": 2,
+      "feedback": "\"Coś zimnego\" soğuk bir şey.",
+      "evidence": "Najbardziej boli, kiedy piję coś zimnego."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dişçi ne yapacak?",
+      "options": [
+        "Dolgu",
+        "Temizlik",
+        "Diş çekimi",
+        "Röntgen"
+      ],
+      "answer": 0,
+      "feedback": "\"Plomba\" dolgu; çekmeye gerek yok.",
+      "evidence": "Wystarczy plomba."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne zaman yemek yiyebilir?",
+      "options": [
+        "Hemen",
+        "2 saat sonra",
+        "Yarın",
+        "20 dakika sonra"
+      ],
+      "answer": 1,
+      "feedback": "Yirmi dakika işlemin süresi.",
+      "evidence": "Za dwie godziny."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kontrole ne zaman gelecek?",
+      "options": [
+        "6 ay sonra",
+        "Salı",
+        "2 hafta sonra",
+        "1 yıl sonra"
+      ],
+      "answer": 0,
+      "feedback": "\"Za pół roku\" yarım yıl sonra.",
+      "evidence": "Za pół roku, na kontrolę."
+    }
+  ]
+}

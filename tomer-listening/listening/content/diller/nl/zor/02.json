@@ -1,0 +1,118 @@
+{
+  "id": "nl-zor-02",
+  "level": "NL",
+  "sublevel": "zor",
+  "title": "Het nieuws van acht uur",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Goedenavond, dit is het nieuws van acht uur."
+    },
+    {
+      "speaker": "n",
+      "text": "In Rotterdam is vandaag een drijvende boerderij uitgebreid. Er staan nu zestig koeien op het water."
+    },
+    {
+      "speaker": "n",
+      "text": "De NS wil 's nachts meer treinen laten rijden, maar alleen in het weekend."
+    },
+    {
+      "speaker": "n",
+      "text": "Een vrouw uit Zwolle heeft haar trouwring terug. Ze verloor hem elf jaar geleden in de tuin. Haar buurjongen vond hem aan een wortel die hij uit de grond trok."
+    },
+    {
+      "speaker": "n",
+      "text": "De prijs van fietsen is voor het eerst in jaren gedaald. Elektrische fietsen blijven wel duur."
+    },
+    {
+      "speaker": "n",
+      "text": "Dan sport: de schaatsster Femke Bos won zilver. Ze miste het goud door een halve seconde."
+    },
+    {
+      "speaker": "n",
+      "text": "Het weer: vannacht mist, morgen in de middag zon."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Çiftliğin özelliği ne?",
+      "options": [
+        "Müze olmuş",
+        "Yer altında",
+        "Su üstünde yüzüyor",
+        "Çatıda kurulu"
+      ],
+      "answer": 2,
+      "feedback": "\"Drijvende\" yüzen.",
+      "evidence": "In Rotterdam is vandaag een drijvende boerderij uitgebreid."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece trenleri ne zaman artacak?",
+      "options": [
+        "Her gece",
+        "Yalnızca hafta sonu",
+        "Bayramlarda",
+        "Yazın"
+      ],
+      "answer": 1,
+      "feedback": "\"Alleen in het weekend\".",
+      "evidence": "maar alleen in het weekend."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yüzük nerede bulundu?",
+      "options": [
+        "Bir balığın içinde",
+        "Mutfakta",
+        "Bir havucun üstünde",
+        "Denizde"
+      ],
+      "answer": 2,
+      "feedback": "\"Wortel\" havuç (kök anlamı da var).",
+      "evidence": "Haar buurjongen vond hem aan een wortel die hij uit de grond trok."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangi bisikletler hâlâ pahalı?",
+      "options": [
+        "Kiralık",
+        "Dağ",
+        "Elektrikli",
+        "Çocuk"
+      ],
+      "answer": 2,
+      "feedback": "Diğerlerinin fiyatı düşmüş.",
+      "evidence": "Elektrische fietsen blijven wel duur."
+    },
+    {
+      "id": "q5",
+      "prompt": "Femke Bos hangi madalyayı aldı?",
+      "options": [
+        "Bronz",
+        "Gümüş",
+        "Hiçbiri",
+        "Altın"
+      ],
+      "answer": 1,
+      "feedback": "\"Zilver\" gümüş; altını yarım saniyeyle kaçırmış.",
+      "evidence": "de schaatsster Femke Bos won zilver."
+    }
+  ]
+}

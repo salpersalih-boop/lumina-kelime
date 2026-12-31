@@ -1,0 +1,125 @@
+{
+  "id": "en-orta-10",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "Planning Nina's farewell",
+  "topic": "Organizasyon",
+  "instructions": "Bir veda partisi planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Karen",
+      "voice": "female"
+    },
+    "o": {
+      "name": "Oscar",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Nina's last day is the thirtieth. We should have a little party."
+    },
+    {
+      "speaker": "o",
+      "text": "Good idea. In the office or in a restaurant?"
+    },
+    {
+      "speaker": "k",
+      "text": "A restaurant is expensive. What about the garden behind the office?"
+    },
+    {
+      "speaker": "o",
+      "text": "Nice, if it doesn't rain. Let's keep the meeting room free, just in case."
+    },
+    {
+      "speaker": "k",
+      "text": "OK. I'll make a chocolate cake."
+    },
+    {
+      "speaker": "o",
+      "text": "Nina is allergic to nuts, remember."
+    },
+    {
+      "speaker": "k",
+      "text": "Right, no nuts. Can you get the drinks?"
+    },
+    {
+      "speaker": "o",
+      "text": "Sure. And the present? Maybe a book?"
+    },
+    {
+      "speaker": "k",
+      "text": "She already has hundreds. She's moving to Norway, so how about a warm scarf?"
+    },
+    {
+      "speaker": "o",
+      "text": "Perfect. I'll ask everyone for five euros."
+    },
+    {
+      "speaker": "k",
+      "text": "And please don't tell her. It's a surprise!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Parti nerede yapılacak?",
+      "options": [
+        "Kafede",
+        "Restoranda",
+        "Karen'ın evinde",
+        "Ofisin arkasındaki bahçede"
+      ],
+      "answer": 3,
+      "feedback": "Restoran pahalı; toplantı odası yalnızca yağmur yağarsa.",
+      "evidence": "What about the garden behind the office?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Kekte ne olmamalı?",
+      "options": [
+        "Süt",
+        "Çikolata",
+        "Kuruyemiş",
+        "Şeker"
+      ],
+      "answer": 2,
+      "feedback": "Nina'nın kuruyemiş alerjisi var.",
+      "evidence": "Nina is allergic to nuts, remember."
+    },
+    {
+      "id": "q3",
+      "prompt": "İçecekleri kim alacak?",
+      "options": [
+        "Karen",
+        "Oscar",
+        "Nina",
+        "Herkes kendisi"
+      ],
+      "answer": 1,
+      "feedback": "Karen istiyor, Oscar kabul ediyor.",
+      "evidence": "Can you get the drinks?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Hediye ne olacak?",
+      "options": [
+        "Para",
+        "Kek",
+        "Kitap",
+        "Atkı"
+      ],
+      "answer": 3,
+      "feedback": "Kitabı çok; Norveç'e taşındığı için sıcak bir atkı.",
+      "evidence": "so how about a warm scarf?"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "ar-zor-08",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "مُكَالَمَة مِنَ الْمُصَوِّر",
+  "titleLatin": "Mukâlama mina al-muṣawwir",
+  "topic": "Telefon",
+  "instructions": "Fotoğrafçıdan telefon. Sorunu, günü ve fiyatı ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Fotoğrafçı",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Bayan Samiya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "أَلُو، هَلْ أَنْتِ السَّيِّدَة سَامِيَة؟ أَنَا وَلِيد، مِنْ مَحَلّ التَّصْوِير.",
+      "latin": "Alû, hal anti as-sayyida sâmiya? Anâ walîd, min maḥall at-taṣwîr."
+    },
+    {
+      "speaker": "s",
+      "text": "أَهْلًا يَا أُسْتَاذ وَلِيد! هَلْ صُوَر الْعُرْس جَاهِزَة؟",
+      "latin": "Ahlan yâ ustâdh walîd! Hal ṣuwar al-ʿurs câhiza?"
+    },
+    {
+      "speaker": "m",
+      "text": "الصُّوَر جَاهِزَة، وَلٰكِنْ عِنْدِي سُؤَال عَنِ الصُّورَة الْقَدِيمَة، صُورَةِ جَدِّكِ.",
+      "latin": "Aṣ-ṣuwar câhiza, walâkin ʿindî su'âl ʿani aṣ-ṣûra al-qadîma, ṣûrati caddiki."
+    },
+    {
+      "speaker": "s",
+      "text": "هَلْ حَدَثَ شَيْء؟",
+      "latin": "Hal ḥadatha şay'?"
+    },
+    {
+      "speaker": "m",
+      "text": "لَا تَقْلَقِي. طَلَبْتِ مِنِّي أَنْ أُصْلِحَهَا، وَلٰكِنَّ جُزْءًا مِنَ الْوَجْه غَيْر وَاضِح. هَلْ عِنْدَكِ صُورَة أُخْرَى لَهُ؟",
+      "latin": "Lâ taqlaqî. Ṭalabti minnî an uṣliḥahâ, walâkinna cuz'an mina al-wac·h ghayr wâḍiḥ. Hal ʿindaki ṣûra ukhrâ lahu?"
+    },
+    {
+      "speaker": "s",
+      "text": "أَظُنّ أَنَّ خَالَتِي عِنْدَهَا صُورَة. سَأُرْسِلُهَا إِلَيْكَ اللَّيْلَة.",
+      "latin": "Aẓunn anna khâlatî ʿindahâ ṣûra. Sa'ursiluhâ ilayka al-layla."
+    },
+    {
+      "speaker": "m",
+      "text": "مُمْتَاز. هَلْ تُرِيدِينَهَا بِالْأَلْوَان؟",
+      "latin": "Mumtâz. Hal turîdînahâ bil-alwân?"
+    },
+    {
+      "speaker": "s",
+      "text": "لَا، اُتْرُكْهَا بِالْأَبْيَض وَالْأَسْوَد. هٰكَذَا نَعْرِفُهَا.",
+      "latin": "Lâ, utruk·hâ bil-abyaḍ wal-aswad. Hâkadhâ naʿrifuhâ."
+    },
+    {
+      "speaker": "m",
+      "text": "كَمَا تُحِبِّين. مَتَى تَحْتَاجِين إِلَيْهَا؟",
+      "latin": "Kamâ tuḥibbîn. Matâ taḥtâcîn ilayhâ?"
+    },
+    {
+      "speaker": "s",
+      "text": "عِيد مِيلَاد أُمِّي يَوْم الْأَرْبِعَاء. إِنَّهَا هَدِيَّة لَهَا.",
+      "latin": "ʿÎd mîlâd ummî yawm al-arbiʿâ'. İnnahâ hadiyya lahâ."
+    },
+    {
+      "speaker": "m",
+      "text": "إِذَنْ سَتَكُون جَاهِزَة يَوْم الثُّلَاثَاء، بَعْدَ الْعَصْر.",
+      "latin": "İdhan satakûn câhiza yawm ath-thulâthâ', baʿda al-ʿaṣr."
+    },
+    {
+      "speaker": "s",
+      "text": "وَكَمِ الْحِسَاب؟",
+      "latin": "Wakami al-ḥisâb?"
+    },
+    {
+      "speaker": "m",
+      "text": "صُوَر الْعُرْس بِسِتِّمِائَة، وَالصُّورَة الْقَدِيمَة بِمِائَة وَخَمْسِين. دَفَعْتِ مِائَتَيْنِ مِنْ قَبْل.",
+      "latin": "Ṣuwar al-ʿurs bisittimi'a, waṣ-ṣûra al-qadîma bimi'a wakhamsîn. Dafaʿti mi'atayni min qabl."
+    },
+    {
+      "speaker": "s",
+      "text": "صَحِيح. سَأَدْفَع الْبَاقِي يَوْم الثُّلَاثَاء. وَهَلْ عِنْدَكَ إِطَار جَمِيل؟",
+      "latin": "Ṣaḥîḥ. Sa'adfaʿ al-bâqî yawm ath-thulâthâ'. Wahal ʿindaka iṭâr camîl?"
+    },
+    {
+      "speaker": "m",
+      "text": "عِنْدِي إِطَار خَشَبِيّ. هُوَ هَدِيَّة مِنِّي لِأُمِّكِ!",
+      "latin": "ʿİndî iṭâr khaşabiyy. Huwa hadiyya minnî li'ummiki!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fotoğrafçı neden arıyor?",
+      "options": [
+        "Ödeme yapılmadı",
+        "Eski fotoğraf için bir sorusu var",
+        "Düğün fotoğrafları kayboldu",
+        "Dükkân kapanıyor"
+      ],
+      "answer": 1,
+      "feedback": "Düğün fotoğrafları hazır; soru dedenin fotoğrafıyla ilgili.",
+      "evidence": "وَلٰكِنْ عِنْدِي سُؤَال عَنِ الصُّورَة الْقَدِيمَة، صُورَةِ جَدِّكِ.",
+      "evidenceLatin": "Walâkin ʿindî su'âl ʿani aṣ-ṣûra al-qadîma, ṣûrati caddiki."
+    },
+    {
+      "id": "q2",
+      "prompt": "Eski fotoğraftaki sorun ne?",
+      "options": [
+        "Çok küçük",
+        "Yüzün bir kısmı belirsiz",
+        "Yırtılmış",
+        "Rengi solmuş"
+      ],
+      "answer": 1,
+      "feedback": "\"Ghayr wâḍiḥ\" net değil.",
+      "evidence": "وَلٰكِنَّ جُزْءًا مِنَ الْوَجْه غَيْر وَاضِح.",
+      "evidenceLatin": "Walâkinna cuz'an mina al-wac·h ghayr wâḍiḥ."
+    },
+    {
+      "id": "q3",
+      "prompt": "Fotoğraf nasıl olacak?",
+      "options": [
+        "Siyah beyaz",
+        "Renkli",
+        "İki kopya",
+        "Çok büyük"
+      ],
+      "answer": 0,
+      "feedback": "\"Biz onu böyle biliyoruz\" diyor.",
+      "evidence": "لَا، اُتْرُكْهَا بِالْأَبْيَض وَالْأَسْوَد.",
+      "evidenceLatin": "Lâ, utruk·hâ bil-abyaḍ wal-aswad."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman hazır olacak?",
+      "options": [
+        "Pazar",
+        "Salı",
+        "Çarşamba",
+        "Bu gece"
+      ],
+      "answer": 1,
+      "feedback": "Doğum günü çarşamba; bir gün önce hazır.",
+      "evidence": "إِذَنْ سَتَكُون جَاهِزَة يَوْم الثُّلَاثَاء، بَعْدَ الْعَصْر.",
+      "evidenceLatin": "İdhan satakûn câhiza yawm ath-thulâthâ', baʿda al-ʿaṣr."
+    },
+    {
+      "id": "q5",
+      "prompt": "Salı günü ne kadar ödeyecek?",
+      "options": [
+        "550",
+        "600",
+        "350",
+        "750"
+      ],
+      "answer": 0,
+      "feedback": "600 + 150 = 750; 200'ünü önceden ödemiş, kalan 550.",
+      "evidence": "دَفَعْتِ مِائَتَيْنِ مِنْ قَبْل.",
+      "evidenceLatin": "Dafaʿti mi'atayni min qabl."
+    }
+  ]
+}

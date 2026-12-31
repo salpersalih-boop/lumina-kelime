@@ -1,0 +1,141 @@
+{
+  "id": "nl-orta-03",
+  "level": "NL",
+  "sublevel": "orta",
+  "title": "Een kamer in Leiden",
+  "topic": "Ev arama",
+  "instructions": "Öğrenci evinde oda geziliyor. Kira, kurallar ve ev arkadaşları.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Esra",
+      "voice": "female"
+    },
+    "j": {
+      "name": "Jeroen",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Hoi Esra, kom binnen! Pas op, de trap is heel steil."
+    },
+    {
+      "speaker": "e",
+      "text": "Dat zie ik! Hoeveel mensen wonen hier?"
+    },
+    {
+      "speaker": "j",
+      "text": "Vier, en jij bent dan nummer vijf. Dit is de kamer."
+    },
+    {
+      "speaker": "e",
+      "text": "Leuk, en zo licht! Staan er meubels in?"
+    },
+    {
+      "speaker": "j",
+      "text": "Het bed en de kast blijven staan. Het bureau neemt Sofie mee."
+    },
+    {
+      "speaker": "e",
+      "text": "Geen probleem, ik heb zelf een bureau. Hoeveel is de huur?"
+    },
+    {
+      "speaker": "j",
+      "text": "Vierhonderdvijftig euro per maand. Gas, water en licht zijn inbegrepen, maar internet niet. Dat is tien euro extra."
+    },
+    {
+      "speaker": "e",
+      "text": "En hoe werkt het met de keuken?"
+    },
+    {
+      "speaker": "j",
+      "text": "Die delen we. Iedereen kookt één keer per week voor het hele huis. Kun je koken?"
+    },
+    {
+      "speaker": "e",
+      "text": "Jazeker, ik maak heel goede linzensoep."
+    },
+    {
+      "speaker": "j",
+      "text": "Perfect, want Tim maakt altijd pannenkoeken! We hebben ook een schoonmaakrooster. Deze week moet ik de wc doen."
+    },
+    {
+      "speaker": "e",
+      "text": "Mag ik een kat meenemen?"
+    },
+    {
+      "speaker": "j",
+      "text": "Helaas niet, Tim is allergisch."
+    },
+    {
+      "speaker": "e",
+      "text": "Jammer, dan blijft ze bij mijn ouders. Wanneer kan ik erin?"
+    },
+    {
+      "speaker": "j",
+      "text": "Sofie vertrekt op dertig januari, dus vanaf één februari."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi eşya gidiyor?",
+      "options": [
+        "Çalışma masası",
+        "Yatak",
+        "Dolap",
+        "Buzdolabı"
+      ],
+      "answer": 0,
+      "feedback": "\"Bureau\" çalışma masası; Sofie götürüyor.",
+      "evidence": "Het bureau neemt Sofie mee."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ayrıca ne için ödeniyor?",
+      "options": [
+        "İnternet",
+        "Gaz",
+        "Elektrik",
+        "Su"
+      ],
+      "answer": 0,
+      "feedback": "Diğerleri kiraya dahil, internet on euro.",
+      "evidence": "maar internet niet. Dat is tien euro extra."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mutfak düzeni nasıl?",
+      "options": [
+        "Mutfak kullanılmıyor",
+        "Herkes kendine pişiriyor",
+        "Herkes haftada bir herkese pişiriyor",
+        "Hep Tim pişiriyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Eén keer per week voor het hele huis\".",
+      "evidence": "Iedereen kookt één keer per week voor het hele huis."
+    },
+    {
+      "id": "q4",
+      "prompt": "Esra neden kedisini getiremiyor?",
+      "options": [
+        "Ev sahibi yasaklıyor",
+        "Oda küçük",
+        "Merdiven dik",
+        "Tim'in alerjisi var"
+      ],
+      "answer": 3,
+      "feedback": "Kedi anne babasında kalacak.",
+      "evidence": "Helaas niet, Tim is allergisch."
+    }
+  ]
+}

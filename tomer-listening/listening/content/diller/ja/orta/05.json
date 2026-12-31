@@ -1,0 +1,146 @@
+{
+  "id": "ja-orta-05",
+  "level": "JA",
+  "sublevel": "orta",
+  "title": "忘れ物の電話",
+  "titleLatin": "Wasuremono no denwa",
+  "topic": "Kayıp eşya",
+  "instructions": "Trende unutulan eşya için telefon. Eşyayı ve yeri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "İstasyon",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Mai",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "はい、忘れ物センターです。",
+      "latin": "Hai, wasuremono sentā desu."
+    },
+    {
+      "speaker": "m",
+      "text": "すみません、電車にかばんを忘れました。",
+      "latin": "Sumimasen, densha ni kaban o wasuremashita."
+    },
+    {
+      "speaker": "e",
+      "text": "どの電車ですか。",
+      "latin": "Dono densha desu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "八時十分の大阪行きです。いちばん前の車両に乗りました。",
+      "latin": "Hachi-ji juppun no Ōsaka iki desu. Ichiban mae no sharyō ni norimashita."
+    },
+    {
+      "speaker": "e",
+      "text": "どんなかばんですか。",
+      "latin": "Donna kaban desu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "青くて、四角いかばんです。小さい魚の人形がついています。",
+      "latin": "Aokute, shikakui kaban desu. Chīsai sakana no ningyō ga tsuite imasu."
+    },
+    {
+      "speaker": "e",
+      "text": "中に何が入っていますか。",
+      "latin": "Naka ni nani ga haitte imasu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "財布とノートと、祖母の誕生日のプレゼントです。",
+      "latin": "Saifu to nōto to, sobo no tanjōbi no purezento desu."
+    },
+    {
+      "speaker": "e",
+      "text": "少々お待ちください……。はい、ありますよ！魚の人形もついています。",
+      "latin": "Shōshō omachi kudasai……. Hai, arimasu yo! Sakana no ningyō mo tsuite imasu."
+    },
+    {
+      "speaker": "m",
+      "text": "よかった！今日取りに行ってもいいですか。",
+      "latin": "Yokatta! Kyō tori ni itte mo ii desu ka."
+    },
+    {
+      "speaker": "e",
+      "text": "夜九時まで開いています。名前がわかるものを持って来てください。",
+      "latin": "Yoru ku-ji made aite imasu. Namae ga wakaru mono o motte kite kudasai."
+    },
+    {
+      "speaker": "m",
+      "text": "はい。本当にありがとうございます！",
+      "latin": "Hai. Hontō ni arigatō gozaimasu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Çanta nasıl?",
+      "options": [
+        "Siyah ve yuvarlak",
+        "Mavi ve köşeli",
+        "Kırmızı ve küçük",
+        "Yeşil ve köşeli"
+      ],
+      "answer": 1,
+      "feedback": "\"Aokute\" mavi, \"shikakui\" köşeli.",
+      "evidence": "青くて、四角いかばんです。",
+      "evidenceLatin": "Aokute, shikakui kaban desu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çantada asılı olan ne?",
+      "options": [
+        "Anahtar",
+        "Çiçek",
+        "Kedi bebeği",
+        "Balık bebeği"
+      ],
+      "answer": 3,
+      "feedback": "\"Sakana\" balık.",
+      "evidence": "小さい魚の人形がついています。",
+      "evidenceLatin": "Chīsai sakana no ningyō ga tsuite imasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çantada kimin hediyesi var?",
+      "options": [
+        "Büyükannesinin",
+        "Annesinin",
+        "Arkadaşının",
+        "Kendisinin"
+      ],
+      "answer": 0,
+      "feedback": "\"Sobo\" büyükanne.",
+      "evidence": "財布とノートと、祖母の誕生日のプレゼントです。",
+      "evidenceLatin": "Saifu to nōto to, sobo no tanjōbi no purezento desu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Merkez kaça kadar açık?",
+      "options": [
+        "20.10",
+        "18.00",
+        "21.00",
+        "09.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Yoru ku-ji\" akşam dokuz.",
+      "evidence": "夜九時まで開いています。",
+      "evidenceLatin": "Yoru ku-ji made aite imasu."
+    }
+  ]
+}

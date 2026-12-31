@@ -1,0 +1,146 @@
+{
+  "id": "zh-zor-01",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "机场广播",
+  "titleLatin": "Jī chǎng guǎng bō",
+  "topic": "Duyuru",
+  "instructions": "Havaalanı duyurusu. Yeni saat ve kapıya dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "各位旅客请注意。",
+      "latin": "Gè wèi lǚ kè qǐng zhù yì."
+    },
+    {
+      "speaker": "g",
+      "text": "去成都的三零六次航班，因为大雾，不能按时起飞。",
+      "latin": "Qù Chéng dū de sān líng liù cì háng bān, yīn wèi dà wù, bù néng àn shí qǐ fēi."
+    },
+    {
+      "speaker": "g",
+      "text": "新的起飞时间是下午四点四十分。",
+      "latin": "Xīn de qǐ fēi shí jiān shì xià wǔ sì diǎn sì shí fēn."
+    },
+    {
+      "speaker": "g",
+      "text": "登机口也有变化，不是十四号，是四号。",
+      "latin": "Dēng jī kǒu yě yǒu biàn huà, bù shì shí sì hào, shì sì hào."
+    },
+    {
+      "speaker": "g",
+      "text": "登机时间是起飞以前半个小时。",
+      "latin": "Dēng jī shí jiān shì qǐ fēi yǐ qián bàn gè xiǎo shí."
+    },
+    {
+      "speaker": "g",
+      "text": "等飞机的时候，您可以去二楼的餐厅吃饭，不用付钱，请带着您的登机牌。",
+      "latin": "Děng fēi jī de shí hou, nín kě yǐ qù èr lóu de cān tīng chī fàn, bù yòng fù qián, qǐng dài zhe nín de dēng jī pái."
+    },
+    {
+      "speaker": "g",
+      "text": "带孩子的旅客可以先上飞机。",
+      "latin": "Dài hái zi de lǚ kè kě yǐ xiān shàng fēi jī."
+    },
+    {
+      "speaker": "g",
+      "text": "如果您不想等了，可以去服务台退票，我们会还给您全部的钱。",
+      "latin": "Rú guǒ nín bù xiǎng děng le, kě yǐ qù fú wù tái tuì piào, wǒ men huì huán gěi nín quán bù de qián."
+    },
+    {
+      "speaker": "g",
+      "text": "机场里不能抽烟，谢谢您的合作。",
+      "latin": "Jī chǎng lǐ bù néng chōu yān, xiè xie nín de hé zuò."
+    },
+    {
+      "speaker": "g",
+      "text": "很抱歉给您带来不便。",
+      "latin": "Hěn bào qiàn gěi nín dài lái bù biàn."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Uçuş neden gecikiyor?",
+      "options": [
+        "Uçak arızalı",
+        "Kar yağıyor",
+        "Yoğun sis var",
+        "Yolcular gecikti"
+      ],
+      "answer": 2,
+      "feedback": "\"大雾\" yoğun sis.",
+      "evidence": "因为大雾，不能按时起飞。",
+      "evidenceLatin": "Yīn wèi dà wù, bù néng àn shí qǐ fēi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Biniş hangi kapıdan?",
+      "options": [
+        "40",
+        "4",
+        "2",
+        "14"
+      ],
+      "answer": 1,
+      "feedback": "On dört (十四) değil, dört (四).",
+      "evidence": "登机口也有变化，不是十四号，是四号。",
+      "evidenceLatin": "Dēng jī kǒu yě yǒu biàn huà, bù shì shí sì hào, shì sì hào."
+    },
+    {
+      "id": "q3",
+      "prompt": "Biniş kaçta başlıyor?",
+      "options": [
+        "16.10",
+        "16.30",
+        "17.10",
+        "16.40"
+      ],
+      "answer": 0,
+      "feedback": "16.40'tan yarım saat önce.",
+      "evidence": "登机时间是起飞以前半个小时。",
+      "evidenceLatin": "Dēng jī shí jiān shì qǐ fēi yǐ qián bàn gè xiǎo shí."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ücretsiz yemek için ne gerekli?",
+      "options": [
+        "Pasaport",
+        "Para",
+        "Bagaj fişi",
+        "Biniş kartı"
+      ],
+      "answer": 3,
+      "feedback": "\"登机牌\" biniş kartı.",
+      "evidence": "不用付钱，请带着您的登机牌。",
+      "evidenceLatin": "Bù yòng fù qián, qǐng dài zhe nín de dēng jī pái."
+    },
+    {
+      "id": "q5",
+      "prompt": "Beklemek istemeyenler ne yapabilir?",
+      "options": [
+        "Paranın yarısını geri alabilir",
+        "Paranın tamamını geri alabilir",
+        "Hiçbir şey",
+        "Trene binebilir"
+      ],
+      "answer": 1,
+      "feedback": "\"全部的钱\": paranın tamamı.",
+      "evidence": "我们会还给您全部的钱。",
+      "evidenceLatin": "Wǒ men huì huán gěi nín quán bù de qián."
+    }
+  ]
+}

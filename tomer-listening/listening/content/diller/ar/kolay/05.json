@@ -1,0 +1,118 @@
+{
+  "id": "ar-kolay-05",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "عَائِلَتِي",
+  "titleLatin": "ʿÂ'ilatî",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Leyla",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "اِسْمِي لَيْلَى، وَهٰذِهِ عَائِلَتِي.",
+      "latin": "İsmî laylâ, wahâdhihi ʿâ'ilatî."
+    },
+    {
+      "speaker": "l",
+      "text": "أَبِي اِسْمُهُ يُوسُف، وَهُوَ مُهَنْدِس.",
+      "latin": "Abî ismuhu yûsuf, wahuwa muhandis."
+    },
+    {
+      "speaker": "l",
+      "text": "أُمِّي مُدَرِّسَة، وَهِيَ تُدَرِّس اللُّغَة الْعَرَبِيَّة.",
+      "latin": "Ummî mudarrisa, wahiya tudarris al-lugha al-ʿarabiyya."
+    },
+    {
+      "speaker": "l",
+      "text": "عِنْدِي أَخ كَبِير وَأُخْت صَغِيرَة.",
+      "latin": "ʿİndî akh kabîr wa'ukht ṣaghîra."
+    },
+    {
+      "speaker": "l",
+      "text": "أَخِي طَالِب فِي الْجَامِعَة، وَيَدْرُس الطِّبّ.",
+      "latin": "Akhî ṭâlib fî al-câmiʿa, wayadrus aṭ-ṭibb."
+    },
+    {
+      "speaker": "l",
+      "text": "أُخْتِي عُمْرُهَا سِتّ سَنَوَات، وَهِيَ تُحِبّ الرَّسْم.",
+      "latin": "Ukhtî ʿumruhâ sitt sanawât, wahiya tuḥibb ar-rasm."
+    },
+    {
+      "speaker": "l",
+      "text": "جَدِّي وَجَدَّتِي يَسْكُنَانِ فِي قَرْيَة صَغِيرَة.",
+      "latin": "Caddî wacaddatî yaskunâni fî qarya ṣaghîra."
+    },
+    {
+      "speaker": "l",
+      "text": "عِنْدَهُمَا بَقَرَة وَعَشْر دَجَاجَات.",
+      "latin": "ʿİndahumâ baqara waʿaşr dacâcât."
+    },
+    {
+      "speaker": "l",
+      "text": "نَزُورُهُمَا كُلّ يَوْم جُمْعَة، وَنَأْكُل مَعًا.",
+      "latin": "Nazûruhumâ kull yawm cumʿa, wana'kul maʿan."
+    },
+    {
+      "speaker": "l",
+      "text": "أَنَا أُحِبّ عَائِلَتِي.",
+      "latin": "Anâ uḥibb ʿâ'ilatî."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Anne ne iş yapıyor?",
+      "options": [
+        "Mühendis",
+        "Ressam",
+        "Arapça öğretmeni",
+        "Doktor"
+      ],
+      "answer": 2,
+      "feedback": "Baba mühendis, anne öğretmen.",
+      "evidence": "أُمِّي مُدَرِّسَة، وَهِيَ تُدَرِّس اللُّغَة الْعَرَبِيَّة.",
+      "evidenceLatin": "Ummî mudarrisa, wahiya tudarris al-lugha al-ʿarabiyya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ağabeyi ne okuyor?",
+      "options": [
+        "Mühendislik",
+        "Tıp",
+        "Resim",
+        "Arapça"
+      ],
+      "answer": 1,
+      "feedback": "\"Aṭ-ṭibb\" tıp.",
+      "evidence": "أَخِي طَالِب فِي الْجَامِعَة، وَيَدْرُس الطِّبّ.",
+      "evidenceLatin": "Akhî ṭâlib fî al-câmiʿa, wayadrus aṭ-ṭibb."
+    },
+    {
+      "id": "q3",
+      "prompt": "Dede ve nineyi ne zaman ziyaret ediyorlar?",
+      "options": [
+        "Her gün",
+        "Her pazar",
+        "Yazın",
+        "Her cuma"
+      ],
+      "answer": 3,
+      "feedback": "\"Yawm cumʿa\" cuma günü.",
+      "evidence": "نَزُورُهُمَا كُلّ يَوْم جُمْعَة",
+      "evidenceLatin": "Nazûruhumâ kull yawm cumʿa"
+    }
+  ]
+}

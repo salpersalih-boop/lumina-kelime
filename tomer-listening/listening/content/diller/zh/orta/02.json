@@ -1,0 +1,161 @@
+{
+  "id": "zh-orta-02",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "买一件毛衣",
+  "titleLatin": "Mǎi yī jiàn máo yī",
+  "topic": "Alışveriş",
+  "instructions": "Mağazada kazak alışverişi. Beden, renk ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "x": {
+      "name": "Xiaoyu",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "您好！您想买什么？",
+      "latin": "Nín hǎo! Nín xiǎng mǎi shén me?"
+    },
+    {
+      "speaker": "x",
+      "text": "我想买一件毛衣，送给我爷爷。",
+      "latin": "Wǒ xiǎng mǎi yī jiàn máo yī, sòng gěi wǒ yé ye."
+    },
+    {
+      "speaker": "d",
+      "text": "这件怎么样？是羊毛的，很暖和。",
+      "latin": "Zhè jiàn zěn me yàng? Shì yáng máo de, hěn nuǎn huo."
+    },
+    {
+      "speaker": "x",
+      "text": "颜色太亮了，他喜欢深色的。",
+      "latin": "Yán sè tài liàng le, tā xǐ huan shēn sè de."
+    },
+    {
+      "speaker": "d",
+      "text": "那这件深蓝色的呢？",
+      "latin": "Nà zhè jiàn shēn lán sè de ne?"
+    },
+    {
+      "speaker": "x",
+      "text": "这件不错。有大号的吗？",
+      "latin": "Zhè jiàn bù cuò. Yǒu dà hào de ma?"
+    },
+    {
+      "speaker": "d",
+      "text": "有。您爷爷多高？",
+      "latin": "Yǒu. Nín yé ye duō gāo?"
+    },
+    {
+      "speaker": "x",
+      "text": "一米七五，有点儿胖。",
+      "latin": "Yī mǐ qī wǔ, yǒu diǎnr pàng."
+    },
+    {
+      "speaker": "d",
+      "text": "那大号正合适。",
+      "latin": "Nà dà hào zhèng hé shì."
+    },
+    {
+      "speaker": "x",
+      "text": "多少钱？",
+      "latin": "Duō shǎo qián?"
+    },
+    {
+      "speaker": "d",
+      "text": "四百块。今天打八折，三百二。",
+      "latin": "Sì bǎi kuài. Jīn tiān dǎ bā zhé, sān bǎi èr."
+    },
+    {
+      "speaker": "x",
+      "text": "能不能再便宜一点儿？",
+      "latin": "Néng bù néng zài pián yi yī diǎnr?"
+    },
+    {
+      "speaker": "d",
+      "text": "好吧，三百块，不能再少了。",
+      "latin": "Hǎo ba, sān bǎi kuài, bù néng zài shǎo le."
+    },
+    {
+      "speaker": "x",
+      "text": "行，我买了。要是不合适，可以换吗？",
+      "latin": "Xíng, wǒ mǎi le. Yào shì bù hé shì, kě yǐ huàn ma?"
+    },
+    {
+      "speaker": "d",
+      "text": "可以，一个星期之内都可以换。",
+      "latin": "Kě yǐ, yī gè xīng qī zhī nèi dōu kě yǐ huàn."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kazak kimin için?",
+      "options": [
+        "Dedesi",
+        "Kendisi",
+        "Erkek kardeşi",
+        "Babası"
+      ],
+      "answer": 0,
+      "feedback": "\"爷爷\" dede (babanın babası).",
+      "evidence": "我想买一件毛衣，送给我爷爷。",
+      "evidenceLatin": "Wǒ xiǎng mǎi yī jiàn máo yī, sòng gěi wǒ yé ye."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk kazağı neden almıyor?",
+      "options": [
+        "Rengi çok parlak",
+        "Çok küçük",
+        "Çok pahalı",
+        "Yün değil"
+      ],
+      "answer": 0,
+      "feedback": "Dedesi koyu renk seviyor.",
+      "evidence": "颜色太亮了，他喜欢深色的。",
+      "evidenceLatin": "Yán sè tài liàng le, tā xǐ huan shēn sè de."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sonunda ne kadar ödüyor?",
+      "options": [
+        "320 yuan",
+        "400 yuan",
+        "200 yuan",
+        "300 yuan"
+      ],
+      "answer": 3,
+      "feedback": "400'den 320'ye, pazarlıkla 300'e iniyor.",
+      "evidence": "好吧，三百块，不能再少了。",
+      "evidenceLatin": "Hǎo ba, sān bǎi kuài, bù néng zài shǎo le."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç gün içinde değiştirilebilir?",
+      "options": [
+        "3 gün",
+        "Değiştirilemez",
+        "30 gün",
+        "7 gün"
+      ],
+      "answer": 3,
+      "feedback": "\"一个星期之内\": bir hafta içinde.",
+      "evidence": "可以，一个星期之内都可以换。",
+      "evidenceLatin": "Kě yǐ, yī gè xīng qī zhī nèi dōu kě yǐ huàn."
+    }
+  ]
+}

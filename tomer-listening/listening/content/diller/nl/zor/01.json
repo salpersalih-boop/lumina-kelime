@@ -1,0 +1,106 @@
+{
+  "id": "nl-zor-01",
+  "level": "NL",
+  "sublevel": "zor",
+  "title": "Omroep in de bibliotheek",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "o": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Beste bezoekers, de bibliotheek sluit over een kwartier."
+    },
+    {
+      "speaker": "o",
+      "text": "Boeken lenen kan nog tot vijf voor zes bij de automaat."
+    },
+    {
+      "speaker": "o",
+      "text": "Morgen zijn we dicht vanwege Koningsdag."
+    },
+    {
+      "speaker": "o",
+      "text": "Bent u een blauwe kinderjas kwijt? Die ligt bij de balie."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kütüphane ne zaman kapanıyor?",
+      "options": [
+        "Kapandı",
+        "15 dakika sonra",
+        "5 dakika sonra",
+        "1 saat sonra"
+      ],
+      "answer": 1,
+      "feedback": "\"Een kwartier\" çeyrek saat.",
+      "evidence": "de bibliotheek sluit over een kwartier."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ödünç alma kaçta bitiyor?",
+      "options": [
+        "17.45",
+        "18.05",
+        "18.00",
+        "17.55"
+      ],
+      "answer": 3,
+      "feedback": "\"Vijf voor zes\": altıya beş kala.",
+      "evidence": "Boeken lenen kan nog tot vijf voor zes bij de automaat."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın neden kapalı?",
+      "options": [
+        "Kral Günü",
+        "Pazar günü",
+        "Tadilat",
+        "Personel eksik"
+      ],
+      "answer": 0,
+      "feedback": "\"Koningsdag\" Hollanda'nın ulusal bayramı.",
+      "evidence": "Morgen zijn we dicht vanwege Koningsdag."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne bulunmuş?",
+      "options": [
+        "Çocuk montu",
+        "Kitap",
+        "Mavi çanta",
+        "Oyuncak"
+      ],
+      "answer": 0,
+      "feedback": "\"Kinderjas\" çocuk montu.",
+      "evidence": "Bent u een blauwe kinderjas kwijt?"
+    },
+    {
+      "id": "q5",
+      "prompt": "Bulunan eşya nerede?",
+      "options": [
+        "Danışmada",
+        "Çocuk bölümünde",
+        "Kapıda",
+        "Otomatın yanında"
+      ],
+      "answer": 0,
+      "feedback": "\"Balie\" danışma bankosu.",
+      "evidence": "Die ligt bij de balie."
+    }
+  ]
+}

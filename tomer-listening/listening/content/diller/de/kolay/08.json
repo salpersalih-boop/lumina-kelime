@@ -1,0 +1,96 @@
+{
+  "id": "de-kolay-08",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Eine Woche in den Bergen",
+  "topic": "Tatil",
+  "instructions": "Bir kış tatili. Nerede kaldılar, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Anna",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Im Januar waren wir eine Woche in den Bergen."
+    },
+    {
+      "speaker": "a",
+      "text": "Wir haben in einer kleinen Pension gewohnt. Das Frühstück war fantastisch!"
+    },
+    {
+      "speaker": "a",
+      "text": "Mein Mann ist jeden Tag Ski gefahren."
+    },
+    {
+      "speaker": "a",
+      "text": "Ich kann nicht Ski fahren, also bin ich viel spazieren gegangen."
+    },
+    {
+      "speaker": "a",
+      "text": "Am Mittwoch hat es so stark geschneit, dass wir im Haus geblieben sind."
+    },
+    {
+      "speaker": "a",
+      "text": "Wir haben Karten gespielt und heiße Schokolade getrunken."
+    },
+    {
+      "speaker": "a",
+      "text": "Am letzten Tag haben wir einen Schneemann gebaut."
+    },
+    {
+      "speaker": "a",
+      "text": "Es war kalt, aber wunderschön."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tatil hangi aydaydı?",
+      "options": [
+        "Aralık",
+        "Şubat",
+        "Ocak",
+        "Haziran"
+      ],
+      "answer": 2,
+      "feedback": "\"Im Januar\" ocakta.",
+      "evidence": "Im Januar waren wir eine Woche in den Bergen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Anna her gün ne yaptı?",
+      "options": [
+        "Yürüyüş",
+        "Yüzme",
+        "Kayak",
+        "Alışveriş"
+      ],
+      "answer": 0,
+      "feedback": "Kayak yapan kocası; Anna kayak bilmiyor.",
+      "evidence": "Ich kann nicht Ski fahren, also bin ich viel spazieren gegangen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çarşamba neden evde kaldılar?",
+      "options": [
+        "Araba bozuldu",
+        "Yoruldular",
+        "Hastalandılar",
+        "Çok kar yağdı"
+      ],
+      "answer": 3,
+      "feedback": "O kadar çok kar yağdı ki dışarı çıkamadılar.",
+      "evidence": "Am Mittwoch hat es so stark geschneit, dass wir im Haus geblieben sind."
+    }
+  ]
+}

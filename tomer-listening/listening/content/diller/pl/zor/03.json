@@ -1,0 +1,130 @@
+{
+  "id": "pl-zor-03",
+  "level": "PL",
+  "sublevel": "zor",
+  "title": "Podcast: sto listów",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "i": {
+      "name": "Igor",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Cześć, tu Igor, a to jest podcast „Powoli”."
+    },
+    {
+      "speaker": "i",
+      "text": "Dwa lata temu znalazłem na strychu pudełko. W środku były listy mojego dziadka do babci. Pisał do niej codziennie z wojska."
+    },
+    {
+      "speaker": "i",
+      "text": "Pomyślałem wtedy, że ja nigdy nie napisałem prawdziwego listu. Ani jednego! Postanowiłem więc napisać sto listów w ciągu roku."
+    },
+    {
+      "speaker": "i",
+      "text": "Pierwszy problem: nie znałem żadnego adresu. Znałem tylko numery telefonów. Musiałem do wszystkich dzwonić i pytać, a oni myśleli, że to żart."
+    },
+    {
+      "speaker": "i",
+      "text": "Drugi problem: mój charakter pisma. Moja ciocia odpisała: „Dziękuję za list, co w nim było?”"
+    },
+    {
+      "speaker": "i",
+      "text": "Myślałem, że nikt mi nie odpowie. A jednak dostałem sześćdziesiąt trzy odpowiedzi. Mój listonosz mówi, że jestem jego ulubionym klientem."
+    },
+    {
+      "speaker": "i",
+      "text": "Najważniejszy był list numer czterdzieści. Napisałem go do przyjaciela, z którym nie rozmawiałem pięć lat, bo pokłóciliśmy się o pieniądze. Przyjechał tydzień później, bez zapowiedzi, z ciastem."
+    },
+    {
+      "speaker": "i",
+      "text": "Czy było drogo? Znaczki kosztowały mnie około czterystu złotych. To mniej niż abonament za mój telefon."
+    },
+    {
+      "speaker": "i",
+      "text": "Teraz piszę już tylko dwa listy w miesiącu."
+    },
+    {
+      "speaker": "i",
+      "text": "Moja rada: nie zaczynajcie od długich listów. Wystarczy pocztówka i trzy zdania."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fikir nereden çıktı?",
+      "options": [
+        "Bir kitap okudu",
+        "Postacıyla konuştu",
+        "Dedesinin mektuplarını buldu",
+        "Telefonu bozuldu"
+      ],
+      "answer": 2,
+      "feedback": "Tavan arasındaki kutuda mektuplar varmış.",
+      "evidence": "W środku były listy mojego dziadka do babci."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk sorun neydi?",
+      "options": [
+        "Zamanı yoktu",
+        "Kâğıt pahalıydı",
+        "Pul bulamadı",
+        "Kimsenin adresini bilmiyordu"
+      ],
+      "answer": 3,
+      "feedback": "Yalnızca telefon numaralarını biliyormuş.",
+      "evidence": "nie znałem żadnego adresu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Teyzesi neden öyle yazdı?",
+      "options": [
+        "Yazısını okuyamadı",
+        "Yanlış adrese gitti",
+        "Mektup boştu",
+        "Mektup ıslanmıştı"
+      ],
+      "answer": 0,
+      "feedback": "\"Charakter pisma\" el yazısı.",
+      "evidence": "mój charakter pisma."
+    },
+    {
+      "id": "q4",
+      "prompt": "40. mektuptan sonra ne oldu?",
+      "options": [
+        "Borcu ödendi",
+        "Teyzesi aradı",
+        "Küs arkadaşı ziyarete geldi",
+        "Cevap gelmedi"
+      ],
+      "answer": 2,
+      "feedback": "Beş yıldır konuşmuyorlarmış.",
+      "evidence": "Przyjechał tydzień później, bez zapowiedzi, z ciastem."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Her gün yazmayı",
+        "Uzun mektup yazmayı",
+        "Telefonu bırakmayı",
+        "Kartpostala üç cümle yazmayı"
+      ],
+      "answer": 3,
+      "feedback": "\"Pocztówka\" kartpostal.",
+      "evidence": "Wystarczy pocztówka i trzy zdania."
+    }
+  ]
+}

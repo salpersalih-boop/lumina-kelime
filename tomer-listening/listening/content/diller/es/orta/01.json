@@ -78,11 +78,11 @@
       "prompt": "Rezervasyon hangi gün için?",
       "options": [
         "Cuma",
-        "Cumartesi",
         "Pazar",
-        "Pazartesi"
+        "Pazartesi",
+        "Cumartesi"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Cumartesi için masa istiyor.",
       "evidence": "quería reservar una mesa para el sábado."
     },
@@ -90,12 +90,12 @@
       "id": "q2",
       "prompt": "Kaç kişi gelecek?",
       "options": [
+        "Yedi",
         "Beş",
         "Altı",
-        "Yedi",
         "Sekiz"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Önce altı diyor, sonra kız kardeşiyle yedi kişi oluyorlar.",
       "evidence": "Somos seis. Bueno, siete, viene también mi hermana."
     },
@@ -117,11 +117,11 @@
       "prompt": "Luis en son ne soruyor?",
       "options": [
         "Park yeri var mı",
-        "Vejetaryen menü var mı",
         "Kartla ödeme olur mu",
+        "Vejetaryen menü var mı",
         "Çocuk sandalyesi var mı"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Vejetaryen menü olup olmadığını soruyor.",
       "evidence": "¿tienen menú vegetariano?"
     }

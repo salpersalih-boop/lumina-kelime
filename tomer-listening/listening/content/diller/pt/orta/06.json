@@ -70,11 +70,11 @@
       "prompt": "Yolcu nereye gidiyor?",
       "options": [
         "São Paulo",
-        "Campinas",
         "Santos",
-        "Rio"
+        "Rio",
+        "Campinas"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Campinas’a bilet istiyor.",
       "evidence": "eu queria uma passagem para Campinas."
     },
@@ -82,12 +82,12 @@
       "id": "q2",
       "prompt": "Neden 10:15 otobüsüne binemiyor?",
       "options": [
-        "İptal edildi",
         "Dolu",
+        "İptal edildi",
         "Çok pahalı",
         "Geç kaldı"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "On on beş otobüsü dolu.",
       "evidence": "O próximo sai às dez e quinze, mas está lotado."
     },

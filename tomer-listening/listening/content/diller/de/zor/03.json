@@ -1,0 +1,122 @@
+{
+  "id": "de-zor-03",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Sprachnachricht: der Umzug",
+  "topic": "Sesli mesaj",
+  "instructions": "Taşınma günü değişiyor. Eski ve yeni planı karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Miriam",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Hi Jan, hier ist Miriam. Es geht um meinen Umzug am Wochenende."
+    },
+    {
+      "speaker": "m",
+      "text": "Ich hatte ja gesagt, dass wir am Samstag um acht anfangen. Leider bekomme ich den Transporter erst am Sonntag."
+    },
+    {
+      "speaker": "m",
+      "text": "Kannst du auch am Sonntag? Wir treffen uns um neun in der alten Wohnung, nicht in der neuen."
+    },
+    {
+      "speaker": "m",
+      "text": "Die schweren Möbel trägt mein Onkel mit seinen Freunden. Du musst also nur Kisten schleppen, versprochen!"
+    },
+    {
+      "speaker": "m",
+      "text": "Es wäre toll, wenn du deine Bohrmaschine mitbringen könntest. Meine ist kaputt."
+    },
+    {
+      "speaker": "m",
+      "text": "Essen brauchst du nicht mitzubringen. Ich bestelle mittags Pizza für alle."
+    },
+    {
+      "speaker": "m",
+      "text": "Ach ja, und zieh keine guten Sachen an. Im Keller ist es ziemlich schmutzig."
+    },
+    {
+      "speaker": "m",
+      "text": "Schreib mir bitte bis Freitag, ob es klappt. Sonst frage ich meinen Nachbarn. Tschüss!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Taşınma neden ertelendi?",
+      "options": [
+        "Hava kötü",
+        "Miriam çalışıyor",
+        "Yeni ev hazır değil",
+        "Araç pazar günü geliyor"
+      ],
+      "answer": 3,
+      "feedback": "Kamyoneti ancak pazar günü alabiliyor.",
+      "evidence": "Leider bekomme ich den Transporter erst am Sonntag."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede ve kaçta buluşacaklar?",
+      "options": [
+        "Yeni evde, 08.00'de",
+        "Eski evde, 09.00'da",
+        "Eski evde, 08.00'de",
+        "Yeni evde, 09.00'da"
+      ],
+      "answer": 1,
+      "feedback": "Dokuzda eski dairede; sekiz eski planın saatiydi.",
+      "evidence": "Wir treffen uns um neun in der alten Wohnung, nicht in der neuen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Jan ne taşıyacak?",
+      "options": [
+        "Ağır mobilyaları",
+        "Hiçbir şey",
+        "Yalnızca kolileri",
+        "Piyanoyu"
+      ],
+      "answer": 2,
+      "feedback": "Ağır mobilyaları dayısı ve arkadaşları taşıyor.",
+      "evidence": "Du musst also nur Kisten schleppen, versprochen!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Jan ne getirmeli?",
+      "options": [
+        "Pizza",
+        "Koli",
+        "Araba",
+        "Matkap"
+      ],
+      "answer": 3,
+      "feedback": "\"Bohrmaschine\" matkap; yemek getirmesine gerek yok.",
+      "evidence": "wenn du deine Bohrmaschine mitbringen könntest."
+    },
+    {
+      "id": "q5",
+      "prompt": "Jan cumaya kadar yazmazsa ne olacak?",
+      "options": [
+        "Taşınma iptal olacak",
+        "Komşusuna soracak",
+        "Tek başına taşıyacak",
+        "Onu arayacak"
+      ],
+      "answer": 1,
+      "feedback": "\"Sonst frage ich meinen Nachbarn\": yoksa komşuma sorarım.",
+      "evidence": "Sonst frage ich meinen Nachbarn."
+    }
+  ]
+}

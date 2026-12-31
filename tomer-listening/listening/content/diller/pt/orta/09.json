@@ -69,12 +69,12 @@
       "id": "q1",
       "prompt": "Hangi VLT hattını kullanmalı?",
       "options": [
-        "Hat 1",
         "Hat 2",
         "Hat 3",
+        "Hat 1",
         "Hat 23"
       ],
-      "answer": 0,
+      "answer": 2,
       "feedback": "Bir numaralı hat, Praça Mauá’ya kadar.",
       "evidence": "Pegue a linha um até a Praça Mauá."
     },
@@ -83,11 +83,11 @@
       "prompt": "VLT ile yolculuk ne kadar sürüyor?",
       "options": [
         "Beş dakika",
-        "On beş dakika",
         "Kırk dakika",
-        "Bir saat"
+        "Bir saat",
+        "On beş dakika"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Beş durak, yaklaşık on beş dakika.",
       "evidence": "São cinco paradas, uns quinze minutos."
     },
@@ -95,12 +95,12 @@
       "id": "q3",
       "prompt": "Otobüsün dezavantajı ne?",
       "options": [
-        "Pahalı",
         "Trafik yüzünden yavaş",
+        "Pahalı",
         "Müzeye gitmiyor",
         "Kalabalık"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Trafikle kırk dakika sürüyor.",
       "evidence": "mas com o trânsito leva quarenta minutos."
     },

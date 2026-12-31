@@ -46,11 +46,11 @@
       "prompt": "Kütüphane hangi tarihlerde kapalı?",
       "options": [
         "1–14 Ağustos",
-        "15–28 Ağustos",
         "15–28 Eylül",
-        "Bütün ağustos"
+        "Bütün ağustos",
+        "15–28 Ağustos"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "On beş–yirmi sekiz ağustos arası.",
       "evidence": "del quince al veintiocho de agosto."
     },
@@ -58,12 +58,12 @@
       "id": "q2",
       "prompt": "Ödünç alınan kitaplar için ne yapmak gerekiyor?",
       "options": [
-        "Hemen iade etmek",
         "Hiçbir şey, süre kendiliğinden uzuyor",
+        "Hemen iade etmek",
         "Telefonla yenilemek",
         "Ceza ödemek"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Süreler kendiliğinden uzuyor.",
       "evidence": "Los préstamos se amplían solos."
     },
@@ -72,11 +72,11 @@
       "prompt": "Çalışma salonu hangi günler açık?",
       "options": [
         "Her gün",
-        "Sadece hafta sonu",
         "Pazartesi–cuma",
+        "Sadece hafta sonu",
         "Kapalı"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Yalnızca pazartesiden cumaya.",
       "evidence": "abre solo de lunes a viernes."
     },
@@ -84,12 +84,12 @@
       "id": "q4",
       "prompt": "Kitaplar nereye iade edilmeli?",
       "options": [
-        "Girişteki kutuya",
         "Birinci kata",
+        "Girişteki kutuya",
         "Postaya",
         "Başka bir kütüphaneye"
       ],
-      "answer": 0,
+      "answer": 1,
       "feedback": "Girişteki kutuya.",
       "evidence": "Devuelvan los libros en el buzón de la entrada."
     },
@@ -99,10 +99,10 @@
       "options": [
         "Tamamen kapalı",
         "Sadece öğleden sonra açık",
-        "Normal saatlerde",
-        "Sadece sabah açık"
+        "Sadece sabah açık",
+        "Normal saatlerde"
       ],
-      "answer": 3,
+      "answer": 2,
       "feedback": "Cumartesileri yalnızca sabah açık.",
       "evidence": "excepto los sábados: solo por la mañana."
     }

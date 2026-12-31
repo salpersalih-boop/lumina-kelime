@@ -1,0 +1,148 @@
+{
+  "id": "ar-kolay-10",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "جَارِي الْعَمّ حَسَن",
+  "titleLatin": "Cârî al-ʿamm ḥasan",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Nadia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "فِي بِنَايَتِنَا يَسْكُن رَجُل عَجُوز. نُسَمِّيهِ الْعَمّ حَسَن.",
+      "latin": "Fî binâyatinâ yaskun racul ʿacûz. Nusammîhi al-ʿamm ḥasan."
+    },
+    {
+      "speaker": "n",
+      "text": "عُمْرُهُ سَبْعُون سَنَة، وَهُوَ طَوِيل وَلَهُ شَارِب أَبْيَض.",
+      "latin": "ʿUmruhu sabʿûn sana, wahuwa ṭawîl walahu şârib abyaḍ."
+    },
+    {
+      "speaker": "n",
+      "text": "فِي الْمَاضِي كَانَ طَبَّاخًا عَلَى سَفِينَة كَبِيرَة.",
+      "latin": "Fî al-mâḍî kâna ṭabbâkhan ʿalâ safîna kabîra."
+    },
+    {
+      "speaker": "n",
+      "text": "زَارَ بِلَادًا كَثِيرَة، وَيَتَكَلَّم أَرْبَع لُغَات.",
+      "latin": "Zâra bilâdan kathîra, wayatakallam arbaʿ lughât."
+    },
+    {
+      "speaker": "n",
+      "text": "الْآن هُوَ لَا يَعْمَل، وَلٰكِنَّهُ لَيْسَ كَسْلَان.",
+      "latin": "Al-ân huwa lâ yaʿmal, walâkinnahu laysa kaslân."
+    },
+    {
+      "speaker": "n",
+      "text": "كُلّ صَبَاح يَسْقِي الْأَزْهَار أَمَامَ الْبِنَايَة.",
+      "latin": "Kull ṣabâḥ yasqî al-az·hâr amâma al-binâya."
+    },
+    {
+      "speaker": "n",
+      "text": "بَعْدَ ذٰلِكَ يَذْهَب إِلَى السُّوق وَيَشْتَرِي السَّمَك.",
+      "latin": "Baʿda dhâlika yadhhab ilâ as-sûq wayaştarî as-samak."
+    },
+    {
+      "speaker": "n",
+      "text": "لَيْسَ عِنْدَهُ سَيَّارَة، عِنْدَهُ دَرَّاجَة حَمْرَاء قَدِيمَة.",
+      "latin": "Laysa ʿindahu sayyâra, ʿindahu darrâca ḥamrâ' qadîma."
+    },
+    {
+      "speaker": "n",
+      "text": "يَوْم الْخَمِيس يَطْبُخ الْحَسَاء لِكُلّ الْجِيرَان.",
+      "latin": "Yawm al-khamîs yaṭbukh al-ḥasâ' likull al-cîrân."
+    },
+    {
+      "speaker": "n",
+      "text": "الْحَسَاء لَذِيذ جِدًّا، وَلٰكِنَّهُ لَا يَقُول لَنَا مَا هُوَ السِّرّ!",
+      "latin": "Al-ḥasâ' ladhîdh ciddan, walâkinnahu lâ yaqûl lanâ mâ huwa as-sirr!"
+    },
+    {
+      "speaker": "n",
+      "text": "عِنْدَهُ بَبَّغَاء تَقُول «صَبَاح الْخَيْر» حَتَّى فِي اللَّيْل.",
+      "latin": "ʿİndahu babbaghâ' taqûl «Ṣabâḥ al-khayr» ḥattâ fî al-layl."
+    },
+    {
+      "speaker": "n",
+      "text": "فِي الشِّتَاء يُصْلِح أَلْعَابَ الْأَطْفَال الْقَدِيمَة.",
+      "latin": "Fî aş-şitâ' yuṣliḥ alʿâba al-aṭfâl al-qadîma."
+    },
+    {
+      "speaker": "n",
+      "text": "الْأَطْفَال يُحِبُّونَهُ، لِأَنَّهُ يَحْكِي لَهُمْ قِصَصًا عَنِ الْبَحْر.",
+      "latin": "Al-aṭfâl yuḥibbûnahu, li'annahu yaḥkî lahum qiṣaṣan ʿani al-baḥr."
+    },
+    {
+      "speaker": "n",
+      "text": "أَبِي يَقُول إِنَّ نِصْف الْقِصَص غَيْر صَحِيح.",
+      "latin": "Abî yaqûl inna niṣf al-qiṣaṣ ghayr ṣaḥîḥ."
+    },
+    {
+      "speaker": "n",
+      "text": "وَلٰكِنِّي أُحِبّ أَنْ أَسْمَعَهَا كُلّ مَرَّة.",
+      "latin": "Walâkinnî uḥibb an asmaʿahâ kull marra."
+    },
+    {
+      "speaker": "n",
+      "text": "الْعَمّ حَسَن أَحْسَن جَار فِي الْعَالَم.",
+      "latin": "Al-ʿamm ḥasan aḥsan câr fî al-ʿâlam."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hasan amca eskiden ne iş yapıyordu?",
+      "options": [
+        "Balıkçı",
+        "Bahçıvan",
+        "Gemide aşçı",
+        "Kaptan"
+      ],
+      "answer": 2,
+      "feedback": "\"Ṭabbâkh\" aşçı, \"safîna\" gemi.",
+      "evidence": "فِي الْمَاضِي كَانَ طَبَّاخًا عَلَى سَفِينَة كَبِيرَة.",
+      "evidenceLatin": "Fî al-mâḍî kâna ṭabbâkhan ʿalâ safîna kabîra."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi aracı var?",
+      "options": [
+        "Bir tekne",
+        "Kırmızı bir bisiklet",
+        "Bir motosiklet",
+        "Eski bir araba"
+      ],
+      "answer": 1,
+      "feedback": "\"Darrâca\" bisiklet; arabası yok.",
+      "evidence": "عِنْدَهُ دَرَّاجَة حَمْرَاء قَدِيمَة.",
+      "evidenceLatin": "ʿİndahu darrâca ḥamrâ' qadîma."
+    },
+    {
+      "id": "q3",
+      "prompt": "Perşembe günü ne yapıyor?",
+      "options": [
+        "Komşulara çorba pişiriyor",
+        "Çiçekleri suluyor",
+        "Balık satıyor",
+        "Hikâye yazıyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Ḥasâ'\" çorba.",
+      "evidence": "يَوْم الْخَمِيس يَطْبُخ الْحَسَاء لِكُلّ الْجِيرَان.",
+      "evidenceLatin": "Yawm al-khamîs yaṭbukh al-ḥasâ' likull al-cîrân."
+    }
+  ]
+}

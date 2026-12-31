@@ -1,0 +1,121 @@
+{
+  "id": "en-orta-02",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "These boots are too tight",
+  "topic": "Alışveriş",
+  "instructions": "Ayakkabı mağazasında. Numara, renk ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Lily",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "How are the boots?"
+    },
+    {
+      "speaker": "l",
+      "text": "They're nice, but they're too tight. Do you have a bigger size?"
+    },
+    {
+      "speaker": "s",
+      "text": "Those are thirty-eight. Let me check... Yes, I have a thirty-nine, but only in brown."
+    },
+    {
+      "speaker": "l",
+      "text": "Oh, I wanted black. Can I try the brown ones anyway?"
+    },
+    {
+      "speaker": "s",
+      "text": "Of course. Here you are."
+    },
+    {
+      "speaker": "l",
+      "text": "These are perfect, and I actually like the colour. How much are they?"
+    },
+    {
+      "speaker": "s",
+      "text": "They were ninety pounds, but this week they're sixty-five."
+    },
+    {
+      "speaker": "l",
+      "text": "Great, I'll take them. Can I pay by card?"
+    },
+    {
+      "speaker": "s",
+      "text": "Yes, of course. Would you like the box?"
+    },
+    {
+      "speaker": "l",
+      "text": "No, just a bag, please."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "İlk çizmenin sorunu ne?",
+      "options": [
+        "Rengi kötü",
+        "Çok büyük",
+        "Çok pahalı",
+        "Çok dar"
+      ],
+      "answer": 3,
+      "feedback": "\"Too tight\" fazla dar demek.",
+      "evidence": "they're too tight."
+    },
+    {
+      "id": "q2",
+      "prompt": "Lily hangi numarayı alıyor?",
+      "options": [
+        "38",
+        "40",
+        "39",
+        "37"
+      ],
+      "answer": 2,
+      "feedback": "38 dar geldi, 39 tam oldu.",
+      "evidence": "I have a thirty-nine, but only in brown."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "60 sterlin",
+        "95 sterlin",
+        "90 sterlin",
+        "65 sterlin"
+      ],
+      "answer": 3,
+      "feedback": "Doksandan altmış beşe inmiş.",
+      "evidence": "They were ninety pounds, but this week they're sixty-five."
+    },
+    {
+      "id": "q4",
+      "prompt": "Lily neyi istemiyor?",
+      "options": [
+        "Kahverengiyi",
+        "Kutuyu",
+        "Kartla ödemeyi",
+        "Poşeti"
+      ],
+      "answer": 1,
+      "feedback": "Kutu istemiyor, yalnızca poşet yeterli.",
+      "evidence": "No, just a bag, please."
+    }
+  ]
+}

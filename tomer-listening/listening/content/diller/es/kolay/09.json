@@ -50,11 +50,11 @@
       "prompt": "Anne saat kaçta geliyor?",
       "options": [
         "Yedide",
-        "Sekizde",
         "Dokuzda",
+        "Sekizde",
         "Onda"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Bugün geç, dokuzda geliyor.",
       "evidence": "Hoy llego tarde a casa, a las nueve."
     },
@@ -63,11 +63,11 @@
       "prompt": "Buzdolabında ne var?",
       "options": [
         "Pizza",
-        "Çorba ve tavuk",
         "Salata",
-        "Balık"
+        "Balık",
+        "Çorba ve tavuk"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Buzdolabında çorba ve tavuk var.",
       "evidence": "hay sopa y pollo."
     },
@@ -75,12 +75,12 @@
       "id": "q3",
       "prompt": "Carlos ne satın almalı?",
       "options": [
-        "Süt",
         "Ekmek",
+        "Süt",
         "Meyve",
         "Peynir"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Köpeği çıkarıp ekmek alması isteniyor.",
       "evidence": "saca al perro y compra pan."
     }

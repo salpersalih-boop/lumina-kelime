@@ -1,0 +1,176 @@
+{
+  "id": "ar-orta-05",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "شَقَّة لِلْإِيجَار",
+  "titleLatin": "Şaqqa lil-îcâr",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "تَفَضَّلْ، هٰذِهِ هِيَ الشَّقَّة.",
+      "latin": "Tafaḍḍal, hâdhihi hiya aş-şaqqa."
+    },
+    {
+      "speaker": "a",
+      "text": "شُكْرًا. كَمْ غُرْفَة فِيهَا؟",
+      "latin": "Şukran. Kam ghurfa fîhâ?"
+    },
+    {
+      "speaker": "s",
+      "text": "ثَلَاث غُرَف وَمَطْبَخ وَشُرْفَة كَبِيرَة.",
+      "latin": "Thalâth ghuraf wamaṭbakh waşurfa kabîra."
+    },
+    {
+      "speaker": "a",
+      "text": "جَمِيل! هَلِ الْأَثَاث مَوْجُود؟",
+      "latin": "Camîl! Hali al-athâth mawcûd?"
+    },
+    {
+      "speaker": "s",
+      "text": "السَّرِير وَالطَّاوِلَة وَالْغَسَّالَة مَوْجُودَة. وَلٰكِنْ لَا تُوجَد ثَلَّاجَة.",
+      "latin": "As-sarîr waṭ-ṭâwila wal-ghassâla mawcûda. Walâkin lâ tûcad thallâca."
+    },
+    {
+      "speaker": "a",
+      "text": "لَا مُشْكِلَة، عِنْدِي ثَلَّاجَة. فِي أَيّ طَابِق نَحْنُ؟",
+      "latin": "Lâ muşkila, ʿindî thallâca. Fî ayy ṭâbiq naḥnu?"
+    },
+    {
+      "speaker": "s",
+      "text": "فِي الطَّابِق الرَّابِع. الْمِصْعَد جَدِيد.",
+      "latin": "Fî aṭ-ṭâbiq ar-râbiʿ. Al-miṣʿad cadîd."
+    },
+    {
+      "speaker": "a",
+      "text": "وَكَمِ الْإِيجَار؟",
+      "latin": "Wakami al-îcâr?"
+    },
+    {
+      "speaker": "s",
+      "text": "أَلْفَانِ فِي الشَّهْر. الْمَاء مَعَ الْإِيجَار، وَلٰكِنْ أَنْتَ تَدْفَع الْكَهْرَبَاء.",
+      "latin": "Alfâni fî aş-şahr. Al-mâ' maʿa al-îcâr, walâkin anta tadfaʿ al-kahrabâ'."
+    },
+    {
+      "speaker": "a",
+      "text": "هَلْ هُنَاكَ مَدْرَسَة قَرِيبَة؟ عِنْدِي وَلَدَانِ.",
+      "latin": "Hal hunâka madrasa qarîba? ʿİndî waladâni."
+    },
+    {
+      "speaker": "s",
+      "text": "نَعَمْ، الْمَدْرَسَة فِي نَفْس الشَّارِع، ثَلَاث دَقَائِق مَشْيًا.",
+      "latin": "Naʿam, al-madrasa fî nafs aş-şâriʿ, thalâth daqâ'iq maşyan."
+    },
+    {
+      "speaker": "a",
+      "text": "مُمْتَاز! وَهَلِ الْجِيرَان هَادِئُون؟",
+      "latin": "Mumtâz! Wahali al-cîrân hâdi'ûn?"
+    },
+    {
+      "speaker": "s",
+      "text": "نَعَمْ، وَلٰكِنْ فَوْقَكَ يَسْكُن مُوسِيقِيّ. يَعْزِف الْعُود كُلّ مَسَاء حَتَّى التَّاسِعَة.",
+      "latin": "Naʿam, walâkin fawqaka yaskun mûsîqiyy. Yaʿzif al-ʿûd kull masâ' ḥattâ at-tâsiʿa."
+    },
+    {
+      "speaker": "a",
+      "text": "أَنَا أُحِبّ الْعُود! هٰذِهِ لَيْسَتْ مُشْكِلَة.",
+      "latin": "Anâ uḥibb al-ʿûd! Hâdhihi laysat muşkila."
+    },
+    {
+      "speaker": "s",
+      "text": "إِذَنْ أَنْتَ الْجَار الْمُنَاسِب! مَتَى تُرِيد أَنْ تَنْتَقِل؟",
+      "latin": "İdhan anta al-câr al-munâsib! Matâ turîd an tantaqil?"
+    },
+    {
+      "speaker": "a",
+      "text": "فِي بِدَايَةِ الشَّهْر الْقَادِم، إِنْ شَاءَ اللَّه.",
+      "latin": "Fî bidâyati aş-şahr al-qâdim, in şâ'a Allâh."
+    },
+    {
+      "speaker": "s",
+      "text": "جَيِّد. تَعَالَ يَوْم الْأَحَد لِتُوَقِّعَ الْعَقْد، وَأَحْضِرْ جَوَاز سَفَرِكَ.",
+      "latin": "Cayyid. Taʿâla yawm al-aḥad lituwaqqiʿa al-ʿaqd, wa'aḥḍir cawâz safarika."
+    },
+    {
+      "speaker": "a",
+      "text": "سَآتِي مَعَ زَوْجَتِي، هِيَ تُرِيد أَنْ تَرَى الشُّرْفَة.",
+      "latin": "Sa'âtî maʿa zawcatî, hiya turîd an tarâ aş-şurfa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dairede ne yok?",
+      "options": [
+        "Masa",
+        "Yatak",
+        "Buzdolabı",
+        "Çamaşır makinesi"
+      ],
+      "answer": 2,
+      "feedback": "\"Thallâca\" buzdolabı; adamın kendisinde var.",
+      "evidence": "وَلٰكِنْ لَا تُوجَد ثَلَّاجَة.",
+      "evidenceLatin": "Walâkin lâ tûcad thallâca."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiracı ayrıca neyi ödeyecek?",
+      "options": [
+        "Hiçbirini",
+        "Suyu",
+        "Asansörü",
+        "Elektriği"
+      ],
+      "answer": 3,
+      "feedback": "\"Kahrabâ'\" elektrik; su kiraya dahil.",
+      "evidence": "وَلٰكِنْ أَنْتَ تَدْفَع الْكَهْرَبَاء.",
+      "evidenceLatin": "Walâkin anta tadfaʿ al-kahrabâ'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Üst komşu hakkında ne öğreniyoruz?",
+      "options": [
+        "Köpeği var",
+        "Her akşam ud çalıyor",
+        "Çok çocuğu var",
+        "Gece çalışıyor"
+      ],
+      "answer": 1,
+      "feedback": "Bir müzisyen; akşam dokuza kadar ud çalıyor.",
+      "evidence": "يَعْزِف الْعُود كُلّ مَسَاء حَتَّى التَّاسِعَة.",
+      "evidenceLatin": "Yaʿzif al-ʿûd kull masâ' ḥattâ at-tâsiʿa."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pazar günü neden gelecek?",
+      "options": [
+        "Sözleşmeyi imzalamak için",
+        "Taşınmak için",
+        "Kirayı ödemek için",
+        "Okulu görmek için"
+      ],
+      "answer": 0,
+      "feedback": "\"Al-ʿaqd\" sözleşme.",
+      "evidence": "تَعَالَ يَوْم الْأَحَد لِتُوَقِّعَ الْعَقْد",
+      "evidenceLatin": "Taʿâla yawm al-aḥad lituwaqqiʿa al-ʿaqd"
+    }
+  ]
+}

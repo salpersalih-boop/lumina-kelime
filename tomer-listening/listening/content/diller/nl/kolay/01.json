@@ -1,0 +1,88 @@
+{
+  "id": "nl-kolay-01",
+  "level": "NL",
+  "sublevel": "kolay",
+  "title": "Hoi, ik ben Sanne",
+  "topic": "Tanışma",
+  "instructions": "Sanne kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sanne",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hoi! Ik ben Sanne."
+    },
+    {
+      "speaker": "s",
+      "text": "Ik ben achtentwintig jaar oud."
+    },
+    {
+      "speaker": "s",
+      "text": "Ik kom uit Groningen, maar ik woon nu in Utrecht."
+    },
+    {
+      "speaker": "s",
+      "text": "Ik werk als kapster."
+    },
+    {
+      "speaker": "s",
+      "text": "In mijn vrije tijd zwem ik graag."
+    },
+    {
+      "speaker": "s",
+      "text": "Ik spreek Nederlands, Engels en een beetje Turks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sanne şimdi nerede yaşıyor?",
+      "options": [
+        "Utrecht'te",
+        "Groningen'de",
+        "Amsterdam'da",
+        "Rotterdam'da"
+      ],
+      "answer": 0,
+      "feedback": "Groningenli ama şimdi Utrecht'te yaşıyor.",
+      "evidence": "maar ik woon nu in Utrecht."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "18",
+        "82",
+        "80",
+        "28"
+      ],
+      "answer": 3,
+      "feedback": "\"Achtentwintig\": önce sekiz, sonra yirmi söylenir; 28.",
+      "evidence": "Ik ben achtentwintig jaar oud."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Aşçı",
+        "Yüzme öğretmeni",
+        "Kuaför",
+        "Çevirmen"
+      ],
+      "answer": 2,
+      "feedback": "\"Kapster\" kadın kuaför.",
+      "evidence": "Ik werk als kapster."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "de-zor-07",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Vor der Fahrprüfung",
+  "topic": "Yönerge",
+  "instructions": "Sürücü sınavı açıklamaları. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Sınav görevlisi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Guten Tag. Bevor wir losfahren, erkläre ich Ihnen kurz den Ablauf."
+    },
+    {
+      "speaker": "p",
+      "text": "Die Prüfung dauert fünfundfünfzig Minuten. Davon fahren wir etwa dreißig Minuten, zuerst in der Stadt und danach auf der Autobahn."
+    },
+    {
+      "speaker": "p",
+      "text": "Ich sitze hinten, Ihr Fahrlehrer sitzt neben Ihnen. Er darf Ihnen aber nicht helfen. Wenn er bremst, ist die Prüfung vorbei."
+    },
+    {
+      "speaker": "p",
+      "text": "Wenn ich nichts sage, fahren Sie bitte immer geradeaus."
+    },
+    {
+      "speaker": "p",
+      "text": "Wenn Sie eine Anweisung nicht verstehen, fragen Sie ruhig nach. Das ist kein Fehler."
+    },
+    {
+      "speaker": "p",
+      "text": "Einmal müssen Sie rückwärts einparken. Dafür haben Sie zwei Versuche."
+    },
+    {
+      "speaker": "p",
+      "text": "Ein kleiner Fehler ist nicht schlimm. Wer aber bei Rot fährt oder jemanden in Gefahr bringt, hat sofort nicht bestanden."
+    },
+    {
+      "speaker": "p",
+      "text": "Das Ergebnis erfahren Sie gleich nach der Fahrt, nicht erst per Post."
+    },
+    {
+      "speaker": "p",
+      "text": "Haben Sie Ihren Ausweis dabei? Gut. Dann stellen Sie bitte den Spiegel ein, und wir fangen an."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sürüş yaklaşık ne kadar sürecek?",
+      "options": [
+        "15 dakika",
+        "50 dakika",
+        "55 dakika",
+        "30 dakika"
+      ],
+      "answer": 3,
+      "feedback": "Sınavın tamamı 55, sürüş kısmı 30 dakika.",
+      "evidence": "Davon fahren wir etwa dreißig Minuten"
+    },
+    {
+      "id": "q2",
+      "prompt": "Eğitmen fren yaparsa ne olur?",
+      "options": [
+        "Bir şey olmaz",
+        "Sınav biter",
+        "Uyarı verilir",
+        "Sınav baştan başlar"
+      ],
+      "answer": 1,
+      "feedback": "\"Wenn er bremst, ist die Prüfung vorbei\".",
+      "evidence": "Wenn er bremst, ist die Prüfung vorbei."
+    },
+    {
+      "id": "q3",
+      "prompt": "Görevli bir şey söylemezse ne yapılmalı?",
+      "options": [
+        "Sağa dönülmeli",
+        "Düz gidilmeli",
+        "Durulmalı",
+        "Sorulmalı"
+      ],
+      "answer": 1,
+      "feedback": "Yönlendirme yoksa dümdüz devam.",
+      "evidence": "Wenn ich nichts sage, fahren Sie bitte immer geradeaus."
+    },
+    {
+      "id": "q4",
+      "prompt": "Geri park için kaç deneme hakkı var?",
+      "options": [
+        "2",
+        "1",
+        "Sınırsız",
+        "3"
+      ],
+      "answer": 0,
+      "feedback": "Bir kez park edilecek, iki deneme hakkı var.",
+      "evidence": "Dafür haben Sie zwei Versuche."
+    },
+    {
+      "id": "q5",
+      "prompt": "Sonuç ne zaman öğreniliyor?",
+      "options": [
+        "Ertesi gün",
+        "Postayla",
+        "Sürüşten hemen sonra",
+        "Bir hafta sonra"
+      ],
+      "answer": 2,
+      "feedback": "Postayla değil, hemen.",
+      "evidence": "Das Ergebnis erfahren Sie gleich nach der Fahrt, nicht erst per Post."
+    }
+  ]
+}

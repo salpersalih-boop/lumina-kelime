@@ -1,0 +1,146 @@
+{
+  "id": "en-zor-06",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Complaint about a repair",
+  "topic": "Şikâyet",
+  "instructions": "Tamirden dönen bir bilgisayar. Tarihlere ve ücrete dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Teknisyen",
+      "voice": "male"
+    },
+    "v": {
+      "name": "Vera",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Good morning, how can I help?"
+    },
+    {
+      "speaker": "v",
+      "text": "I picked up my laptop here on Tuesday, and it's still not working properly."
+    },
+    {
+      "speaker": "t",
+      "text": "I'm sorry. What was the original problem?"
+    },
+    {
+      "speaker": "v",
+      "text": "The battery. It died after half an hour. You changed it, and the battery is fine now, but the keyboard isn't. Three keys don't work."
+    },
+    {
+      "speaker": "t",
+      "text": "And they worked before you brought it in?"
+    },
+    {
+      "speaker": "v",
+      "text": "Yes, definitely. I wrote a ten-page report the night before."
+    },
+    {
+      "speaker": "t",
+      "text": "Let me look... You're right. A small cable is loose. It probably happened when we opened it."
+    },
+    {
+      "speaker": "v",
+      "text": "So I won't have to pay again, will I?"
+    },
+    {
+      "speaker": "t",
+      "text": "Of course not. It was our fault. In fact, I'll give you back twenty of the eighty pounds you paid."
+    },
+    {
+      "speaker": "v",
+      "text": "Thank you. How long will it take? Last time you said two days, and it took five."
+    },
+    {
+      "speaker": "t",
+      "text": "I can do it while you wait. Give me about twenty-five minutes."
+    },
+    {
+      "speaker": "v",
+      "text": "Good. I have to be at the university at noon."
+    },
+    {
+      "speaker": "t",
+      "text": "It's only ten past eleven, so you'll have plenty of time."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bilgisayarın şimdiki sorunu ne?",
+      "options": [
+        "Bazı tuşlar çalışmıyor",
+        "Açılmıyor",
+        "Ekranı kırık",
+        "Pili çabuk bitiyor"
+      ],
+      "answer": 0,
+      "feedback": "Pil ilk sorundu ve düzeldi; şimdi üç tuş çalışmıyor.",
+      "evidence": "Three keys don't work."
+    },
+    {
+      "id": "q2",
+      "prompt": "Vera tuşların önceden çalıştığını nasıl biliyor?",
+      "options": [
+        "Bir gece önce rapor yazmıştı",
+        "Bilgisayar yeniydi",
+        "Video çekmişti",
+        "Teknisyen söylemişti"
+      ],
+      "answer": 0,
+      "feedback": "Getirmeden bir gece önce on sayfalık rapor yazmış.",
+      "evidence": "I wrote a ten-page report the night before."
+    },
+    {
+      "id": "q3",
+      "prompt": "Vera sonuçta toplam ne kadar ödemiş oluyor?",
+      "options": [
+        "100 sterlin",
+        "80 sterlin",
+        "60 sterlin",
+        "20 sterlin"
+      ],
+      "answer": 2,
+      "feedback": "Seksen ödemişti, yirmisi geri veriliyor: 60.",
+      "evidence": "I'll give you back twenty of the eighty pounds you paid."
+    },
+    {
+      "id": "q4",
+      "prompt": "İlk tamir aslında kaç gün sürmüştü?",
+      "options": [
+        "10",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "feedback": "İki gün denmiş ama beş gün sürmüş.",
+      "evidence": "Last time you said two days, and it took five."
+    },
+    {
+      "id": "q5",
+      "prompt": "Bu kez ne kadar bekleyecek?",
+      "options": [
+        "Yaklaşık 25 dakika",
+        "50 dakika",
+        "Yarım saat",
+        "İki gün"
+      ],
+      "answer": 0,
+      "feedback": "Beklerken yapılacak, yaklaşık 25 dakika.",
+      "evidence": "Give me about twenty-five minutes."
+    }
+  ]
+}

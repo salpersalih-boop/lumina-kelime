@@ -1,0 +1,137 @@
+{
+  "id": "de-orta-05",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Die Wohnung im Altbau",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, kat ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Sandra",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Kommen Sie herein. Das ist der Flur, und hier links ist das Wohnzimmer."
+    },
+    {
+      "speaker": "s",
+      "text": "Oh, die Decken sind aber hoch! Wie alt ist das Haus?"
+    },
+    {
+      "speaker": "v",
+      "text": "Von neunzehnhundertzehn. Aber das Bad haben wir letztes Jahr renoviert."
+    },
+    {
+      "speaker": "s",
+      "text": "Sehr schön. Und wie viel kostet die Wohnung?"
+    },
+    {
+      "speaker": "v",
+      "text": "Sechshundertachtzig Euro kalt. Mit Heizung und Wasser sind es achthundert."
+    },
+    {
+      "speaker": "s",
+      "text": "Gibt es einen Aufzug? Wir sind hier ja im vierten Stock."
+    },
+    {
+      "speaker": "v",
+      "text": "Leider nicht. Dafür haben Sie einen Keller und einen Platz für Ihr Fahrrad."
+    },
+    {
+      "speaker": "s",
+      "text": "Treppen sind gesund! Ist es laut hier?"
+    },
+    {
+      "speaker": "v",
+      "text": "Die Straße ist ruhig. Nur am Donnerstag ist unten ein Markt, da beginnt es schon um fünf Uhr morgens."
+    },
+    {
+      "speaker": "s",
+      "text": "Das stört mich nicht. Ich bin Krankenschwester, ich stehe oft früh auf."
+    },
+    {
+      "speaker": "v",
+      "text": "Ab wann suchen Sie denn?"
+    },
+    {
+      "speaker": "s",
+      "text": "Ab März. Darf ich Klavier spielen?"
+    },
+    {
+      "speaker": "v",
+      "text": "Ja, aber bitte nicht zwischen eins und drei. Da schläft das Baby von nebenan."
+    },
+    {
+      "speaker": "s",
+      "text": "Natürlich. Ich melde mich bis morgen Abend bei Ihnen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Isıtma ve su dahil kira ne kadar?",
+      "options": [
+        "780 €",
+        "680 €",
+        "860 €",
+        "800 €"
+      ],
+      "answer": 3,
+      "feedback": "680 yalnızca kira; ısıtma ve suyla 800.",
+      "evidence": "Mit Heizung und Wasser sind es achthundert."
+    },
+    {
+      "id": "q2",
+      "prompt": "Binada ne yok?",
+      "options": [
+        "Bisiklet yeri",
+        "Yeni banyo",
+        "Asansör",
+        "Bodrum"
+      ],
+      "answer": 2,
+      "feedback": "Dördüncü kat ama asansör yok.",
+      "evidence": "Leider nicht. Dafür haben Sie einen Keller"
+    },
+    {
+      "id": "q3",
+      "prompt": "Perşembe günleri ne oluyor?",
+      "options": [
+        "Bebek ağlıyor",
+        "Temizlik yapılıyor",
+        "Piyano dersi var",
+        "Aşağıda pazar kuruluyor"
+      ],
+      "answer": 3,
+      "feedback": "Perşembe pazarı sabah beşte başlıyor.",
+      "evidence": "Nur am Donnerstag ist unten ein Markt"
+    },
+    {
+      "id": "q4",
+      "prompt": "Sandra ne zaman piyano çalamaz?",
+      "options": [
+        "13.00-15.00 arası",
+        "Perşembeleri",
+        "Sabahları",
+        "17.00'den sonra"
+      ],
+      "answer": 0,
+      "feedback": "\"Zwischen eins und drei\": bir ile üç arası, bebek uyuyor.",
+      "evidence": "Ja, aber bitte nicht zwischen eins und drei."
+    }
+  ]
+}

@@ -62,11 +62,11 @@
       "prompt": "Ülkede çalışanların ne kadarı evden çalışıyor?",
       "options": [
         "Yaklaşık dörtte biri",
-        "Yaklaşık üçte biri",
         "Yarısı",
-        "Hemen hepsi"
+        "Hemen hepsi",
+        "Yaklaşık üçte biri"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Neredeyse üçte biri.",
       "evidence": "algo que já faz quase um terço dos trabalhadores do país."
     },
@@ -75,11 +75,11 @@
       "prompt": "Evden çalışanlar günde ortalama ne kadar zaman kazanıyor?",
       "options": [
         "Yarım saat",
-        "Bir saat",
         "İki saat",
+        "Bir saat",
         "Üç saat"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Yol olmadığı için günde ortalama bir saat.",
       "evidence": "as pessoas ganham em média uma hora por dia."
     },
@@ -88,11 +88,11 @@
       "prompt": "Evden çalışınca hangi gider artıyor?",
       "options": [
         "Ulaşım",
-        "Dışarıda yemek",
         "Elektrik faturası",
+        "Dışarıda yemek",
         "Kira"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Elektrik faturası yükseliyor.",
       "evidence": "embora a conta de luz suba."
     },
@@ -100,12 +100,12 @@
       "id": "q4",
       "prompt": "Psikologlara göre en büyük sorun ne?",
       "options": [
-        "Yorgunluk",
         "Yalnızlık",
+        "Yorgunluk",
         "Gürültü",
         "Düşük maaş"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yorgunluk değil, yalnızlık.",
       "evidence": "não é o cansaço, e sim a solidão."
     },

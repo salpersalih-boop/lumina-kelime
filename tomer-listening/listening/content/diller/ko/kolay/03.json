@@ -1,0 +1,112 @@
+{
+  "id": "ko-kolay-03",
+  "level": "KO",
+  "sublevel": "kolay",
+  "title": "분식집에서",
+  "titleLatin": "Bunsikjibeseo",
+  "topic": "Sipariş",
+  "instructions": "Küçük bir lokantada kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Garson",
+      "voice": "female"
+    },
+    "s": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "어서 오세요! 뭐 드릴까요?",
+      "latin": "Eoseo oseyo! Mwo deurilkkayo?"
+    },
+    {
+      "speaker": "s",
+      "text": "떡볶이 하나하고 김밥 두 줄 주세요.",
+      "latin": "Tteokbokki hanahago gimbap du jul juseyo."
+    },
+    {
+      "speaker": "a",
+      "text": "떡볶이가 매워요. 괜찮아요?",
+      "latin": "Tteokbokkiga maewoyo. Gwaenchanayo?"
+    },
+    {
+      "speaker": "s",
+      "text": "네, 매운 음식을 좋아해요.",
+      "latin": "Ne, maeun eumsigeul joahaeyo."
+    },
+    {
+      "speaker": "a",
+      "text": "음료수는요?",
+      "latin": "Eumnyosuneunyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "물이면 돼요.",
+      "latin": "Murimyeon dwaeyo."
+    },
+    {
+      "speaker": "a",
+      "text": "모두 만 이천 원이에요.",
+      "latin": "Modu man icheon wonieyo."
+    },
+    {
+      "speaker": "s",
+      "text": "여기 있어요. 감사합니다!",
+      "latin": "Yeogi isseoyo. Gamsahamnida!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç rulo gimbap istiyor?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "feedback": "\"Du jul\" iki rulo.",
+      "evidence": "떡볶이 하나하고 김밥 두 줄 주세요.",
+      "evidenceLatin": "Tteokbokki hanahago gimbap du jul juseyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tteokbokki nasıl?",
+      "options": [
+        "Tatlı",
+        "Acı",
+        "Tuzlu",
+        "Soğuk"
+      ],
+      "answer": 1,
+      "feedback": "\"Maewoyo\" acı.",
+      "evidence": "떡볶이가 매워요.",
+      "evidenceLatin": "Tteokbokkiga maewoyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "2.000 won",
+        "21.000 won",
+        "12.000 won",
+        "10.000 won"
+      ],
+      "answer": 2,
+      "feedback": "\"Man icheon\" on iki bin.",
+      "evidence": "모두 만 이천 원이에요.",
+      "evidenceLatin": "Modu man icheon wonieyo."
+    }
+  ]
+}

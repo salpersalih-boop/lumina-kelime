@@ -77,12 +77,12 @@
       "id": "q1",
       "prompt": "Ses nereden geliyordu?",
       "options": [
-        "Frenlerden",
         "Motordan",
         "Tekerleklerden",
-        "Egzozdan"
+        "Egzozdan",
+        "Frenlerden"
       ],
-      "answer": 0,
+      "answer": 3,
       "feedback": "Frenlerden; balatalar aşınmış.",
       "evidence": "El ruido venía de los frenos."
     },
@@ -91,11 +91,11 @@
       "prompt": "Fren balataları ne kadar?",
       "options": [
         "90 €",
-        "120 €",
         "190 €",
+        "120 €",
         "210 €"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "İşçilik dahil yüz yirmi euro.",
       "evidence": "Las pastillas, ciento veinte euros con la mano de obra."
     },
@@ -104,11 +104,11 @@
       "prompt": "İkisi birlikte indirimli ne kadar?",
       "options": [
         "180 €",
-        "200 €",
         "190 €",
+        "200 €",
         "210 €"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Toplam yüz doksan euro.",
       "evidence": "se queda en ciento noventa en total."
     },
@@ -117,11 +117,11 @@
       "prompt": "Araba neden bugün hazır olmuyor?",
       "options": [
         "Tamirci hasta",
-        "Akü yarın geliyor",
         "Çok iş var",
-        "Parça yok"
+        "Parça yok",
+        "Akü yarın geliyor"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Akü yarın sabah geliyor.",
       "evidence": "pero la batería llega mañana por la mañana."
     },
@@ -129,12 +129,12 @@
       "id": "q5",
       "prompt": "Müşteri arabayı ne zaman alacak?",
       "options": [
+        "Yarın 18:30",
         "Yarın 12:00",
         "Cumartesi sabahı",
-        "Bugün 19:00",
-        "Yarın 18:30"
+        "Bugün 19:00"
       ],
-      "answer": 3,
+      "answer": 0,
       "feedback": "Yarın altı buçukta uğrayacak.",
       "evidence": "Pasaré mañana a las seis y media."
     }

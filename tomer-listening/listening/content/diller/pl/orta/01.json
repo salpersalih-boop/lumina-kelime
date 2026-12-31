@@ -1,0 +1,137 @@
+{
+  "id": "pl-orta-01",
+  "level": "PL",
+  "sublevel": "orta",
+  "title": "Bilet do Zakopanego",
+  "topic": "Yolculuk",
+  "instructions": "Otogarda bilet alınıyor. Saat, fiyat ve süreye dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Dzień dobry, poproszę bilet do Zakopanego na piątek."
+    },
+    {
+      "speaker": "k",
+      "text": "O której pani chce jechać?"
+    },
+    {
+      "speaker": "p",
+      "text": "Rano, jeśli można."
+    },
+    {
+      "speaker": "k",
+      "text": "Mam autobus o siódmej piętnaście i o dziesiątej."
+    },
+    {
+      "speaker": "p",
+      "text": "Siódma to za wcześnie. Wezmę ten o dziesiątej."
+    },
+    {
+      "speaker": "k",
+      "text": "W jedną stronę czy powrotny?"
+    },
+    {
+      "speaker": "p",
+      "text": "Powrotny. Wracam w poniedziałek po południu."
+    },
+    {
+      "speaker": "k",
+      "text": "Dobrze. Jest pani studentką?"
+    },
+    {
+      "speaker": "p",
+      "text": "Nie, już pracuję."
+    },
+    {
+      "speaker": "k",
+      "text": "Więc razem siedemdziesiąt złotych."
+    },
+    {
+      "speaker": "p",
+      "text": "Jak długo się jedzie?"
+    },
+    {
+      "speaker": "k",
+      "text": "Normalnie dwie godziny, ale w piątki są korki. Proszę liczyć trzy."
+    },
+    {
+      "speaker": "p",
+      "text": "Rozumiem. Mogę zabrać narty?"
+    },
+    {
+      "speaker": "k",
+      "text": "Tak, narty jadą za darmo, w bagażniku."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi otobüse biniyor?",
+      "options": [
+        "07.00",
+        "10.00",
+        "07.15",
+        "17.15"
+      ],
+      "answer": 1,
+      "feedback": "Yedi çok erken geliyor.",
+      "evidence": "Wezmę ten o dziesiątej."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne zaman dönüyor?",
+      "options": [
+        "Cuma",
+        "Pazartesi sabahı",
+        "Pazar akşamı",
+        "Pazartesi öğleden sonra"
+      ],
+      "answer": 3,
+      "feedback": "\"Po południu\" öğleden sonra.",
+      "evidence": "Wracam w poniedziałek po południu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cuma günü yol neden uzun?",
+      "options": [
+        "Otobüs eski",
+        "Trafik var",
+        "Kar yağıyor",
+        "Yol çalışması var"
+      ],
+      "answer": 1,
+      "feedback": "\"Korki\" trafik sıkışıklığı.",
+      "evidence": "ale w piątki są korki."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kayaklar için ne kadar ödüyor?",
+      "options": [
+        "Hiçbir şey",
+        "10 zloti",
+        "70 zloti",
+        "20 zloti"
+      ],
+      "answer": 0,
+      "feedback": "\"Za darmo\" bedava.",
+      "evidence": "Tak, narty jadą za darmo, w bagażniku."
+    }
+  ]
+}

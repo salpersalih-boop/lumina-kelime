@@ -1,0 +1,180 @@
+{
+  "id": "el-zor-05",
+  "level": "EL",
+  "sublevel": "zor",
+  "title": "Συνέντευξη με μία δασκάλα",
+  "titleLatin": "Sinéndefksi me mía dhaskála",
+  "topic": "Röportaj",
+  "instructions": "Küçük bir adada tek öğrencili okulun öğretmeniyle röportaj. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "i": {
+      "name": "İro",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Σήμερα έχουμε μαζί μας την Ηρώ Βασιλείου. Είναι είκοσι εφτά χρονών και είναι δασκάλα σε ένα πολύ μικρό νησί. Ηρώ, πόσους μαθητές έχεις;",
+      "latin": "Símera éhume mazí mas tin İró Vasilíu. Íne íkosi eftá hronón ke íne dhaskála se éna polí mikró nisí. İró, pósus mathités éhis?"
+    },
+    {
+      "speaker": "i",
+      "text": "Έναν! Τον λένε Μάνο και είναι εννιά χρονών.",
+      "latin": "Énan! Ton léne Máno ke íne enyá hronón."
+    },
+    {
+      "speaker": "d",
+      "text": "Έναν μόνο; Και πώς κάνετε μάθημα;",
+      "latin": "Énan móno? Ke pós kánete máthima?"
+    },
+    {
+      "speaker": "i",
+      "text": "Όπως όλοι. Χτυπάω το κουδούνι στις οχτώ, και ο Μάνος σηκώνει το χέρι του για να μιλήσει. Το θέλει ο ίδιος!",
+      "latin": "Ópos óli. Htipáo to kudhúni stis ohtó, ke o Mános sikóni to héri tu ya na milísi. To théli o ídhyos!"
+    },
+    {
+      "speaker": "d",
+      "text": "Εσύ γιατί διάλεξες αυτό το νησί;",
+      "latin": "Esí yatí dhyálekses aftó to nisí?"
+    },
+    {
+      "speaker": "i",
+      "text": "Δεν το διάλεξα. Το υπουργείο με έστειλε για έναν χρόνο. Έκλαιγα μέσα στο πλοίο. Αυτό έγινε πριν από τέσσερα χρόνια.",
+      "latin": "Dhen to dhyáleksa. To ipuryío me éstile ya énan hróno. Éklega mésa sto plío. Aftó éyine prin apó tésera hrónya."
+    },
+    {
+      "speaker": "d",
+      "text": "Και γιατί έμεινες;",
+      "latin": "Ke yatí émines?"
+    },
+    {
+      "speaker": "i",
+      "text": "Την πρώτη νύχτα κόπηκε το ρεύμα. Σε πέντε λεπτά είχα στην πόρτα μου έξι ανθρώπους με κεριά και φαγητό.",
+      "latin": "Tin próti níhta kópike to révma. Se pénde leptá íha stin pórta mu éksi anthrópus me keriá ke fayitó."
+    },
+    {
+      "speaker": "d",
+      "text": "Τι σου λείπει περισσότερο;",
+      "latin": "Ti su lípi perisótero?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ο κινηματογράφος. Γι' αυτό κάθε Παρασκευή δείχνουμε ταινίες στον τοίχο του σχολείου. Έρχεται όλο το νησί, δηλαδή σαράντα άτομα και μία κατσίκα.",
+      "latin": "O kinimatográfos. Yi' aftó káthe Paraskeví dhíhnume teníes ston tího tu sholíu. Érhete ólo to nisí, dhiladhí saránda átoma ke mía katsíka."
+    },
+    {
+      "speaker": "d",
+      "text": "Παίζει ο Μάνος με άλλα παιδιά;",
+      "latin": "Pézi o Mános me ála pedhyá?"
+    },
+    {
+      "speaker": "i",
+      "text": "Κάθε Τετάρτη κάνουμε μάθημα από τον υπολογιστή με ένα σχολείο στην Πάτρα. Το καλοκαίρι ήρθαν όλοι εδώ.",
+      "latin": "Káthe Tetárti kánume máthima apó ton ipoloyistí me éna sholío stin Pátra. To kalokéri írthan óli edhó."
+    },
+    {
+      "speaker": "d",
+      "text": "Τι θα γίνει όταν ο Μάνος πάει στο γυμνάσιο;",
+      "latin": "Ti tha yíni ótan o Mános pái sto yimnásio?"
+    },
+    {
+      "speaker": "i",
+      "text": "Φοβόμουν ότι το σχολείο θα κλείσει. Αλλά τον Σεπτέμβριο έρχεται μία οικογένεια με τρία παιδιά!",
+      "latin": "Fovómun óti to sholío tha klísi. Alá ton Septémvrio érhete mía ikoyénia me tría pedhyá!"
+    },
+    {
+      "speaker": "d",
+      "text": "Τι έμαθες εσύ από τον μαθητή σου;",
+      "latin": "Ti émathes esí apó ton mathití su?"
+    },
+    {
+      "speaker": "i",
+      "text": "Να ψαρεύω. Είναι πολύ αυστηρός δάσκαλος!",
+      "latin": "Na psarévo. Íne polí afstirós dháskalos!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "İro adaya neden gitti?",
+      "options": [
+        "Tatil için",
+        "Bakanlık gönderdi",
+        "Ailesi orada",
+        "Kendisi seçti"
+      ],
+      "answer": 1,
+      "feedback": "Gemide ağlamış.",
+      "evidence": "Το υπουργείο με έστειλε για έναν χρόνο.",
+      "evidenceLatin": "To ipuryío me éstile ya énan hróno."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden kalmaya karar verdi?",
+      "options": [
+        "Gemi gelmedi",
+        "Ev satın aldı",
+        "Elektrik kesilince ada halkı yardıma koştu",
+        "Maaşı arttı"
+      ],
+      "answer": 2,
+      "feedback": "Beş dakikada altı kişi mum ve yemekle gelmiş.",
+      "evidence": "Σε πέντε λεπτά είχα στην πόρτα μου έξι ανθρώπους με κεριά και φαγητό.",
+      "evidenceLatin": "Se pénde leptá íha stin pórta mu éksi anthrópus me keriá ke fayitó."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cuma günleri ne yapıyorlar?",
+      "options": [
+        "Balık tutuyorlar",
+        "Dans ediyorlar",
+        "Patras'la ders yapıyorlar",
+        "Okul duvarında film gösteriyorlar"
+      ],
+      "answer": 3,
+      "feedback": "\"Tenía\" film, \"tíhos\" duvar.",
+      "evidence": "κάθε Παρασκευή δείχνουμε ταινίες στον τοίχο του σχολείου.",
+      "evidenceLatin": "káthe Paraskeví dhíhnume teníes ston tího tu sholíu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Okul neden kapanmayacak?",
+      "options": [
+        "Üç çocuklu bir aile geliyor",
+        "Bakanlık para verdi",
+        "Manos sınıfta kaldı",
+        "Turistler geliyor"
+      ],
+      "answer": 0,
+      "feedback": "Aile eylülde geliyor.",
+      "evidence": "Αλλά τον Σεπτέμβριο έρχεται μία οικογένεια με τρία παιδιά!",
+      "evidenceLatin": "Alá ton Septémvrio érhete mía ikoyénia me tría pedhyá!"
+    },
+    {
+      "id": "q5",
+      "prompt": "İro öğrencisinden ne öğrendi?",
+      "options": [
+        "Yemek yapmayı",
+        "Bilgisayarı",
+        "Balık tutmayı",
+        "Yüzmeyi"
+      ],
+      "answer": 2,
+      "feedback": "\"Psarévo\" balık tutuyorum.",
+      "evidence": "Να ψαρεύω. Είναι πολύ αυστηρός δάσκαλος!",
+      "evidenceLatin": "Na psarévo. Íne polí afstirós dháskalos!"
+    }
+  ]
+}

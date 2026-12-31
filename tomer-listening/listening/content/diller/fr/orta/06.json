@@ -1,0 +1,129 @@
+{
+  "id": "fr-orta-06",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Au guichet de la gare",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, sınıf ve perona dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "e": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Bonjour, un billet pour Marseille, s’il vous plaît."
+    },
+    {
+      "speaker": "e",
+      "text": "Pour aujourd’hui ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Non, pour demain matin."
+    },
+    {
+      "speaker": "e",
+      "text": "Il y a un train à huit heures dix et un autre à neuf heures quarante."
+    },
+    {
+      "speaker": "v",
+      "text": "Le premier est trop tôt pour moi. Je prends le deuxième."
+    },
+    {
+      "speaker": "e",
+      "text": "Aller simple ou aller-retour ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Aller simple. Je rentre en voiture avec une amie."
+    },
+    {
+      "speaker": "e",
+      "text": "Première ou deuxième classe ?"
+    },
+    {
+      "speaker": "v",
+      "text": "Deuxième classe. À côté de la fenêtre, si possible."
+    },
+    {
+      "speaker": "e",
+      "text": "Il reste seulement une place côté couloir."
+    },
+    {
+      "speaker": "v",
+      "text": "Tant pis, ça ira."
+    },
+    {
+      "speaker": "e",
+      "text": "Ça fait cinquante-cinq euros. Le train part de la voie sept."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu hangi treni seçiyor?",
+      "options": [
+        "08.10",
+        "19.40",
+        "10.20",
+        "09.40"
+      ],
+      "answer": 3,
+      "feedback": "İlki ona göre çok erken, ikincisini alıyor.",
+      "evidence": "Je prends le deuxième."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden yalnızca gidiş bileti alıyor?",
+      "options": [
+        "Dönüş tarihi belli değil",
+        "Dönüş çok pahalı",
+        "Marseille'de yaşıyor",
+        "Arabayla dönecek"
+      ],
+      "answer": 3,
+      "feedback": "Bir arkadaşıyla arabayla dönüyor.",
+      "evidence": "Je rentre en voiture avec une amie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Koltuğu nerede?",
+      "options": [
+        "Birinci sınıfta",
+        "Koridor tarafında",
+        "Pencere kenarında",
+        "Kapının yanında"
+      ],
+      "answer": 1,
+      "feedback": "Pencere kenarı istedi ama yalnızca koridor kalmış.",
+      "evidence": "Il reste seulement une place côté couloir."
+    },
+    {
+      "id": "q4",
+      "prompt": "Tren hangi perondan kalkıyor?",
+      "options": [
+        "7",
+        "2",
+        "16",
+        "10"
+      ],
+      "answer": 0,
+      "feedback": "\"La voie sept\" yedinci peron.",
+      "evidence": "Le train part de la voie sept."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "hi-orta-03",
+  "level": "HI",
+  "sublevel": "orta",
+  "title": "डॉक्टर के पास",
+  "titleLatin": "Ḍokṭar ke pâs",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "आइए, बैठिए। क्या तकलीफ़ है?",
+      "latin": "Âie, baiṭhie. Kyâ taklîf hai?"
+    },
+    {
+      "speaker": "m",
+      "text": "डॉक्टर साहब, मेरे सिर में दर्द है और आँखें लाल हैं।",
+      "latin": "Ḍokṭar sâhab, mere sir meñ dard hai aur âñkheñ lâl haiñ."
+    },
+    {
+      "speaker": "d",
+      "text": "कब से?",
+      "latin": "Kab se?"
+    },
+    {
+      "speaker": "m",
+      "text": "चार दिन से।",
+      "latin": "Çâr din se."
+    },
+    {
+      "speaker": "d",
+      "text": "बुख़ार है?",
+      "latin": "Bukhâr hai?"
+    },
+    {
+      "speaker": "m",
+      "text": "नहीं, बुख़ार नहीं है।",
+      "latin": "Nahîñ, bukhâr nahîñ hai."
+    },
+    {
+      "speaker": "d",
+      "text": "आप क्या काम करते हैं?",
+      "latin": "Âp kyâ kâm karte haiñ?"
+    },
+    {
+      "speaker": "m",
+      "text": "मैं कंप्यूटर पर काम करता हूँ, रोज़ बारह घंटे।",
+      "latin": "Maiñ kampyûṭar par kâm kartâ hûñ, roz bârah ghanṭe."
+    },
+    {
+      "speaker": "d",
+      "text": "अच्छा, अब समझी! और रात को कितना सोते हैं?",
+      "latin": "Aççhâ, ab samchî! Aur rât ko kitnâ sote haiñ?"
+    },
+    {
+      "speaker": "m",
+      "text": "पाँच घंटे।",
+      "latin": "Pâñç ghanṭe."
+    },
+    {
+      "speaker": "d",
+      "text": "यह बहुत कम है। आपको दवा की नहीं, आराम की ज़रूरत है।",
+      "latin": "Yah bahut kam hai. Âpko davâ kî nahîñ, ârâm kî zarûrat hai."
+    },
+    {
+      "speaker": "m",
+      "text": "तो मैं क्या करूँ?",
+      "latin": "To maiñ kyâ karûñ?"
+    },
+    {
+      "speaker": "d",
+      "text": "हर घंटे पाँच मिनट के लिए बाहर देखिए। ख़ूब पानी पीजिए और जल्दी सोइए।",
+      "latin": "Har ghanṭe pâñç minaṭ ke lie bâhar dekhie. Khûb pânî pîcie aur caldî soie."
+    },
+    {
+      "speaker": "m",
+      "text": "और अगर दर्द कम न हो?",
+      "latin": "Aur agar dard kam na ho?"
+    },
+    {
+      "speaker": "d",
+      "text": "तो अगले सोमवार को फिर आइए। हम आँखों की जाँच करेंगे।",
+      "latin": "To agle somvâr ko phir âie. Ham âñkhoñ kî câñç karenge."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın şikâyeti ne?",
+      "options": [
+        "Sırt ağrısı",
+        "Ateş ve öksürük",
+        "Baş ağrısı ve kızarık gözler",
+        "Karın ağrısı"
+      ],
+      "answer": 2,
+      "feedback": "\"Sir\" baş, \"âñkheñ\" gözler.",
+      "evidence": "मेरे सिर में दर्द है और आँखें लाल हैं।",
+      "evidenceLatin": "Mere sir meñ dard hai aur âñkheñ lâl haiñ."
+    },
+    {
+      "id": "q2",
+      "prompt": "Günde kaç saat bilgisayar başında?",
+      "options": [
+        "12",
+        "4",
+        "5",
+        "10"
+      ],
+      "answer": 0,
+      "feedback": "\"Bârah ghanṭe\" on iki saat; beş saat uyuyor.",
+      "evidence": "मैं कंप्यूटर पर काम करता हूँ, रोज़ बारह घंटे।",
+      "evidenceLatin": "Maiñ kampyûṭar par kâm kartâ hûñ, roz bârah ghanṭe."
+    },
+    {
+      "id": "q3",
+      "prompt": "Doktora göre neye ihtiyacı var?",
+      "options": [
+        "Ameliyata",
+        "Dinlenmeye",
+        "Gözlüğe",
+        "İlaca"
+      ],
+      "answer": 1,
+      "feedback": "\"Davâ\" ilaç, \"ârâm\" dinlenme.",
+      "evidence": "आपको दवा की नहीं, आराम की ज़रूरत है।",
+      "evidenceLatin": "Âpko davâ kî nahîñ, ârâm kî zarûrat hai."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ağrı geçmezse ne olacak?",
+      "options": [
+        "İşi bırakacak",
+        "Pazartesi göz muayenesi",
+        "Hemen hastane",
+        "İlaç değişecek"
+      ],
+      "answer": 1,
+      "feedback": "\"Somvâr\" pazartesi.",
+      "evidence": "तो अगले सोमवार को फिर आइए।",
+      "evidenceLatin": "To agle somvâr ko phir âie."
+    }
+  ]
+}

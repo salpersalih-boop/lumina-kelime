@@ -1,0 +1,150 @@
+{
+  "id": "fr-zor-08",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "L’appel du plombier",
+  "topic": "Telefon",
+  "instructions": "Tesisatçıyla konuşma. Arızaya, saate ve ücrete dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Tesisatçı",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Bayan Garnier",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Allô, madame Garnier ? C’est le plombier. Vous m’avez laissé un message ?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ah oui, merci de me rappeler ! Il y a de l’eau partout dans ma cuisine."
+    },
+    {
+      "speaker": "p",
+      "text": "Ça vient du robinet ?"
+    },
+    {
+      "speaker": "m",
+      "text": "Je le croyais, mais non. C’est la machine à laver. Le tuyau est cassé, je pense."
+    },
+    {
+      "speaker": "p",
+      "text": "D’accord. Avez-vous coupé l’eau ?"
+    },
+    {
+      "speaker": "m",
+      "text": "Oui, tout de suite. Du coup, je ne peux même pas faire un café !"
+    },
+    {
+      "speaker": "p",
+      "text": "Je suis chez un autre client jusqu’à quinze heures. Je peux être chez vous vers seize heures."
+    },
+    {
+      "speaker": "m",
+      "text": "Je dois chercher ma fille à l’école à seize heures trente. Ça va prendre longtemps ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Une heure à peu près. Vous n’avez pas quelqu’un qui peut rester ?"
+    },
+    {
+      "speaker": "m",
+      "text": "Si, mon voisin est à la retraite. Je vais lui demander."
+    },
+    {
+      "speaker": "p",
+      "text": "Parfait. Le déplacement coûte quarante euros, et le tuyau, environ vingt-cinq."
+    },
+    {
+      "speaker": "m",
+      "text": "Je peux payer par carte ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Non, seulement en espèces ou par chèque."
+    },
+    {
+      "speaker": "m",
+      "text": "Bon, je laisserai un chèque à mon voisin. C’est au troisième, la porte de gauche. Et ne sonnez pas trop fort, le bébé d’en face dort !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Su nereden geliyor?",
+      "options": [
+        "Çamaşır makinesinden",
+        "Musluktan",
+        "Üst kattan",
+        "Buzdolabından"
+      ],
+      "answer": 0,
+      "feedback": "Musluk sanmıştı ama çamaşır makinesinin hortumu.",
+      "evidence": "C’est la machine à laver."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tesisatçı ne zaman gelecek?",
+      "options": [
+        "15.00",
+        "16.00 civarı",
+        "Yarın",
+        "16.30"
+      ],
+      "answer": 1,
+      "feedback": "15.00'e kadar başka müşteride; 16.30 okul saati.",
+      "evidence": "Je peux être chez vous vers seize heures."
+    },
+    {
+      "id": "q3",
+      "prompt": "Tesisatçı gelince evde kim kalacak?",
+      "options": [
+        "Eşi",
+        "Kızı",
+        "Emekli komşusu",
+        "Hiç kimse"
+      ],
+      "answer": 2,
+      "feedback": "Bayan Garnier kızını almaya gidiyor, komşusundan rica edecek.",
+      "evidence": "mon voisin est à la retraite."
+    },
+    {
+      "id": "q4",
+      "prompt": "Toplam ne kadar tutacak?",
+      "options": [
+        "Yaklaşık 65 €",
+        "Yaklaşık 85 €",
+        "Yaklaşık 25 €",
+        "Yaklaşık 40 €"
+      ],
+      "answer": 0,
+      "feedback": "Gelme ücreti 40, hortum yaklaşık 25: 65.",
+      "evidence": "Le déplacement coûte quarante euros, et le tuyau, environ vingt-cinq."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ödeme nasıl yapılacak?",
+      "options": [
+        "Havaleyle",
+        "Kartla",
+        "Çekle",
+        "Nakit"
+      ],
+      "answer": 2,
+      "feedback": "Kart geçmiyor; komşuya çek bırakacak.",
+      "evidence": "je laisserai un chèque à mon voisin."
+    }
+  ]
+}

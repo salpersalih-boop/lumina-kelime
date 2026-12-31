@@ -1,0 +1,141 @@
+{
+  "id": "ar-zor-04",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "جَوْلَة فِي مَصْنَع الصَّابُون",
+  "titleLatin": "Cawla fî maṣnaʿ aṣ-ṣâbûn",
+  "topic": "Rehberli gezi",
+  "instructions": "Halep sabunu atölyesinde tur. Sayılara ve kurallara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Rehber",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "أَهْلًا بِكُمْ فِي مَصْنَع الصَّابُون! أَنَا اِسْمِي نَبِيل، وَالْجَوْلَة خَمْس وَأَرْبَعُون دَقِيقَة.",
+      "latin": "Ahlan bikum fî maṣnaʿ aṣ-ṣâbûn! Anâ ismî nabîl, wal-cawla khams wa'arbaʿûn daqîqa."
+    },
+    {
+      "speaker": "d",
+      "text": "هٰذَا الْمَصْنَع لِعَائِلَتِي مُنْذُ مِائَتَيْ سَنَة. وَلٰكِنَّ الْبِنَايَة أَقْدَم. فِي الْبِدَايَة كَانَتْ فُنْدُقًا لِلتُّجَّار.",
+      "latin": "Hâdhâ al-maṣnaʿ liʿâ'ilatî mundhu mi'atay sana. Walâkinna al-binâya aqdam. Fî al-bidâya kânat funduqan lit-tuccâr."
+    },
+    {
+      "speaker": "d",
+      "text": "نَحْنُ نَصْنَع الصَّابُون مِنْ شَيْئَيْنِ فَقَطْ: زَيْت الزَّيْتُون وَزَيْت الْغَار.",
+      "latin": "Naḥnu naṣnaʿ aṣ-ṣâbûn min şay'ayni faqaṭ: zayt az-zaytûn wazayt al-ghâr."
+    },
+    {
+      "speaker": "d",
+      "text": "نَطْبُخ الزَّيْت فِي هٰذَا الْقِدْر الْكَبِير ثَلَاثَةَ أَيَّام. ثُمَّ نَضَعُهُ عَلَى الْأَرْض، وَنَنْتَظِر حَتَّى يَبْرُد.",
+      "latin": "Naṭbukh az-zayt fî hâdhâ al-qidr al-kabîr thalâthata ayyâm. Thumma naḍaʿuhu ʿalâ al-arḍ, wanantaẓir ḥattâ yabrud."
+    },
+    {
+      "speaker": "d",
+      "text": "وَالْآن سُؤَال: كَمْ وَقْتًا يَحْتَاج الصَّابُون لِيَجِفّ؟ أُسْبُوعًا؟ شَهْرًا؟ لَا، تِسْعَةَ أَشْهُر!",
+      "latin": "Wal-ân su'âl: kam waqtan yaḥtâc aṣ-ṣâbûn liyaciff? Usbûʿan? Şahran? Lâ, tisʿata aşhur!"
+    },
+    {
+      "speaker": "d",
+      "text": "فِي الْبِدَايَة لَوْنُهُ أَخْضَر، ثُمَّ يُصْبِح أَصْفَر مِنَ الْخَارِج. وَلٰكِنْ إِذَا قَطَعْتُمُوهُ، تَجِدُون اللَّوْن الْأَخْضَر فِي الدَّاخِل.",
+      "latin": "Fî al-bidâya lawnuhu akhḍar, thumma yuṣbiḥ aṣfar mina al-khâric. Walâkin idhâ qaṭaʿtumûhu, tacidûn al-lawn al-akhḍar fî ad-dâkhil."
+    },
+    {
+      "speaker": "d",
+      "text": "نَصْنَع الصَّابُون فِي الشِّتَاء فَقَطْ، لِأَنَّ الْحَرَارَة فِي الصَّيْف عَالِيَة.",
+      "latin": "Naṣnaʿ aṣ-ṣâbûn fî aş-şitâ' faqaṭ, li'anna al-ḥarâra fî aṣ-ṣayf ʿâliya."
+    },
+    {
+      "speaker": "d",
+      "text": "يُمْكِنُكُمُ التَّصْوِير، وَلٰكِنْ لَا تَمْشُوا عَلَى الْأَرْض الْخَضْرَاء، فَهٰذَا صَابُون!",
+      "latin": "Yumkinukumu at-taṣwîr, walâkin lâ tamşû ʿalâ al-arḍ al-khaḍrâ', fahâdhâ ṣâbûn!"
+    },
+    {
+      "speaker": "d",
+      "text": "فِي نِهَايَةِ الْجَوْلَة سَنُعْطِي كُلّ زَائِر قِطْعَة صَغِيرَة هَدِيَّة.",
+      "latin": "Fî nihâyati al-cawla sanuʿṭî kull zâ'ir qiṭʿa ṣaghîra hadiyya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bina ilk olarak neydi?",
+      "options": [
+        "Saray",
+        "Okul",
+        "Sabun atölyesi",
+        "Tüccarlar için bir han"
+      ],
+      "answer": 3,
+      "feedback": "\"Funduq lit-tuccâr\" tüccarların kaldığı yer.",
+      "evidence": "فِي الْبِدَايَة كَانَتْ فُنْدُقًا لِلتُّجَّار.",
+      "evidenceLatin": "Fî al-bidâya kânat funduqan lit-tuccâr."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sabun kaç malzemeden yapılıyor?",
+      "options": [
+        "4",
+        "9",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "Zeytinyağı ve defne yağı.",
+      "evidence": "نَحْنُ نَصْنَع الصَّابُون مِنْ شَيْئَيْنِ فَقَطْ",
+      "evidenceLatin": "Naḥnu naṣnaʿ aṣ-ṣâbûn min şay'ayni faqaṭ"
+    },
+    {
+      "id": "q3",
+      "prompt": "Sabunun kuruması ne kadar sürüyor?",
+      "options": [
+        "1 ay",
+        "9 ay",
+        "1 hafta",
+        "3 gün"
+      ],
+      "answer": 1,
+      "feedback": "Üç gün pişme süresi; kuruma dokuz ay.",
+      "evidence": "لَا، تِسْعَةَ أَشْهُر!",
+      "evidenceLatin": "Lâ, tisʿata aşhur!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden yalnızca kışın üretiliyor?",
+      "options": [
+        "Yazın işçi yok",
+        "Yazın çok sıcak",
+        "Yazın turist çok",
+        "Zeytin kışın çıkıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Al-ḥarâra ʿâliya\": sıcaklık yüksek.",
+      "evidence": "لِأَنَّ الْحَرَارَة فِي الصَّيْف عَالِيَة.",
+      "evidenceLatin": "Li'anna al-ḥarâra fî aṣ-ṣayf ʿâliya."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ziyaretçiler ne yapmamalı?",
+      "options": [
+        "Sabun almak",
+        "Soru sormak",
+        "Yeşil zemine basmak",
+        "Fotoğraf çekmek"
+      ],
+      "answer": 2,
+      "feedback": "Yerdeki yeşil şey sabunun kendisi.",
+      "evidence": "وَلٰكِنْ لَا تَمْشُوا عَلَى الْأَرْض الْخَضْرَاء، فَهٰذَا صَابُون!",
+      "evidenceLatin": "Walâkin lâ tamşû ʿalâ al-arḍ al-khaḍrâ', fahâdhâ ṣâbûn!"
+    }
+  ]
+}

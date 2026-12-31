@@ -1,0 +1,114 @@
+{
+  "id": "en-zor-02",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "City news at eight",
+  "topic": "Haberler",
+  "instructions": "Şehir haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "It's eight o'clock and here is the city news."
+    },
+    {
+      "speaker": "n",
+      "text": "The main bridge will be closed for three weeks from next Monday. Drivers should use the tunnel, but cyclists and people on foot can still cross."
+    },
+    {
+      "speaker": "n",
+      "text": "The city library has bought two thousand new books with money from local businesses."
+    },
+    {
+      "speaker": "n",
+      "text": "A twelve-year-old girl has won the national chess competition. Maya Reed, who only started playing three years ago, beat players twice her age."
+    },
+    {
+      "speaker": "n",
+      "text": "In sport, the City Lions lost two one last night, although they scored first. Their next match is on Saturday."
+    },
+    {
+      "speaker": "n",
+      "text": "And finally, the weather: a dry morning, but expect storms after four o'clock."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Köprü kapalıyken kimler geçebilecek?",
+      "options": [
+        "Otobüsler",
+        "Yayalar ve bisikletliler",
+        "Hiç kimse",
+        "Yalnızca taksiler"
+      ],
+      "answer": 1,
+      "feedback": "Arabalar tüneli kullanacak, yayalar ve bisikletliler geçebilecek.",
+      "evidence": "cyclists and people on foot can still cross."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kitapların parası nereden geldi?",
+      "options": [
+        "Üniversiteden",
+        "Devletten",
+        "Yerel işletmelerden",
+        "Okurlardan"
+      ],
+      "answer": 2,
+      "feedback": "Para yerel işletmelerden gelmiş.",
+      "evidence": "with money from local businesses."
+    },
+    {
+      "id": "q3",
+      "prompt": "Maya satranca kaç yaşında başladı?",
+      "options": [
+        "9",
+        "3",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "feedback": "12 yaşında ve üç yıl önce başlamış: 12 − 3 = 9.",
+      "evidence": "who only started playing three years ago"
+    },
+    {
+      "id": "q4",
+      "prompt": "Maçta ne oldu?",
+      "options": [
+        "Hiç gol atamadılar",
+        "Berabere kaldılar",
+        "Geriden gelip kazandılar",
+        "İlk golü attılar ama kaybettiler"
+      ],
+      "answer": 3,
+      "feedback": "2-1 kaybettiler, oysa ilk golü onlar atmıştı.",
+      "evidence": "the City Lions lost two one last night, although they scored first."
+    },
+    {
+      "id": "q5",
+      "prompt": "Hava ne zaman bozacak?",
+      "options": [
+        "Sabah",
+        "Cumartesi",
+        "Gece yarısı",
+        "Saat dörtten sonra"
+      ],
+      "answer": 3,
+      "feedback": "Sabah kuru, dörtten sonra fırtına.",
+      "evidence": "expect storms after four o'clock."
+    }
+  ]
+}

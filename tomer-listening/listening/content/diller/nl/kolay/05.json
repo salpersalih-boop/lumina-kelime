@@ -1,0 +1,104 @@
+{
+  "id": "nl-kolay-05",
+  "level": "NL",
+  "sublevel": "kolay",
+  "title": "Opa Kees en zijn fietsen",
+  "topic": "İnsanlar",
+  "instructions": "Bir dede anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Lotte",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Mijn opa heet Kees. Hij is negenenzeventig jaar en hij woont in een klein dorp bij de zee."
+    },
+    {
+      "speaker": "l",
+      "text": "Vroeger was hij postbode. Hij bracht alle brieven met de fiets."
+    },
+    {
+      "speaker": "l",
+      "text": "Nu werkt hij niet meer, maar hij fietst nog steeds elke dag."
+    },
+    {
+      "speaker": "l",
+      "text": "Opa heeft acht fietsen in zijn schuur. Oma zegt dat het er zeven te veel zijn."
+    },
+    {
+      "speaker": "l",
+      "text": "De oudste fiets is van zijn vader. Die is meer dan negentig jaar oud en hij rijdt nog goed."
+    },
+    {
+      "speaker": "l",
+      "text": "Opa repareert ook fietsen van kinderen uit het dorp. Hij vraagt geen geld, maar hij wil wel een tekening."
+    },
+    {
+      "speaker": "l",
+      "text": "De muur van de schuur hangt nu vol met tekeningen."
+    },
+    {
+      "speaker": "l",
+      "text": "Op zondag fiets ik met hem langs het strand. Ik ben twintig, maar hij is altijd sneller!"
+    },
+    {
+      "speaker": "l",
+      "text": "Na afloop eten we haring met uitjes."
+    },
+    {
+      "speaker": "l",
+      "text": "Later wil ik net zo worden als opa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kees dede eskiden ne iş yapıyordu?",
+      "options": [
+        "Ressam",
+        "Postacı",
+        "Balıkçı",
+        "Bisiklet satıcısı"
+      ],
+      "answer": 1,
+      "feedback": "\"Postbode\" postacı.",
+      "evidence": "Vroeger was hij postbode."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tamir karşılığında çocuklardan ne istiyor?",
+      "options": [
+        "Para",
+        "Bir resim",
+        "Balık",
+        "Hiçbir şey"
+      ],
+      "answer": 1,
+      "feedback": "\"Tekening\" çizim, resim.",
+      "evidence": "Hij vraagt geen geld, maar hij wil wel een tekening."
+    },
+    {
+      "id": "q3",
+      "prompt": "En eski bisiklet kimindi?",
+      "options": [
+        "Lotte'nin",
+        "Büyükannenin",
+        "Komşunun",
+        "Babasının"
+      ],
+      "answer": 3,
+      "feedback": "\"Van zijn vader\": babasının.",
+      "evidence": "De oudste fiets is van zijn vader."
+    }
+  ]
+}

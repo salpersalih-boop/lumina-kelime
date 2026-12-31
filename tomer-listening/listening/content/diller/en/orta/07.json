@@ -1,0 +1,125 @@
+{
+  "id": "en-orta-07",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "The wrong lamp",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Yanlış gelen bir sipariş. Çözüm ne oluyor?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Destek",
+      "voice": "female"
+    },
+    "r": {
+      "name": "Ryan",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Customer service, good morning."
+    },
+    {
+      "speaker": "r",
+      "text": "Hi, I ordered a lamp last week. It came yesterday, but it's the wrong one."
+    },
+    {
+      "speaker": "h",
+      "text": "I'm sorry about that. Can you give me your order number?"
+    },
+    {
+      "speaker": "r",
+      "text": "Yes, it's four seven one nine."
+    },
+    {
+      "speaker": "h",
+      "text": "Thank you. You ordered the small white desk lamp, right?"
+    },
+    {
+      "speaker": "r",
+      "text": "Exactly, but I got a big black one."
+    },
+    {
+      "speaker": "h",
+      "text": "I see. We can send you the right lamp tomorrow, or give you your money back."
+    },
+    {
+      "speaker": "r",
+      "text": "I'd like the lamp, please. I need it for my desk."
+    },
+    {
+      "speaker": "h",
+      "text": "No problem. Please keep the black lamp in its box. The driver will take it when he comes."
+    },
+    {
+      "speaker": "r",
+      "text": "Do I have to pay anything?"
+    },
+    {
+      "speaker": "h",
+      "text": "No, it's our mistake. We'll also give you ten percent off your next order."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ryan aslında ne sipariş etmişti?",
+      "options": [
+        "Küçük beyaz lamba",
+        "Küçük siyah lamba",
+        "Beyaz masa",
+        "Büyük siyah lamba"
+      ],
+      "answer": 0,
+      "feedback": "Küçük beyaz masa lambası istemişti, büyük siyah geldi.",
+      "evidence": "You ordered the small white desk lamp, right?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Ryan hangi çözümü seçiyor?",
+      "options": [
+        "Mağazaya gitmeyi",
+        "Para iadesini",
+        "Doğru lambanın gönderilmesini",
+        "Siyah lambayı tutmayı"
+      ],
+      "answer": 2,
+      "feedback": "Parasını değil, doğru lambayı istiyor.",
+      "evidence": "I'd like the lamp, please."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yanlış lamba ne olacak?",
+      "options": [
+        "Ryan'da kalacak",
+        "Şoför gelip alacak",
+        "Ryan postalayacak",
+        "Çöpe atılacak"
+      ],
+      "answer": 1,
+      "feedback": "Kutusunda bekleyecek, şoför gelince alacak.",
+      "evidence": "The driver will take it when he comes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Şirket ek olarak ne veriyor?",
+      "options": [
+        "Ücretsiz kargo",
+        "Yüzde 10 indirim",
+        "Ücretsiz bir lamba",
+        "Hediye çeki"
+      ],
+      "answer": 1,
+      "feedback": "Bir sonraki siparişte yüzde on indirim.",
+      "evidence": "We'll also give you ten percent off your next order."
+    }
+  ]
+}

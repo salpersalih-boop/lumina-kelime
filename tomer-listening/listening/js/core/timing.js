@@ -6,9 +6,17 @@
 /** 1x hızda ortalama İngilizce seslendirme hızı (karakter/saniye). */
 export const CHARS_PER_SECOND = 14;
 
-export function estimateSeconds(chars, rate = 1) {
+/**
+ * Yazısı farklı diller: Çince, Japonca ve Korecede her karakter yaklaşık bir hecedir
+ * (saniyede çok daha az karakter), harekeli Arapçada ise harekeler de karakter sayılır.
+ */
+const CHARS_PER_SECOND_BY_LANG = Object.freeze({ zh: 5, ja: 7, ko: 7, ar: 20 });
+
+/** @param {string} [lang] ör. "zh-CN"; verilmezse Latin/Kiril yazı varsayılır */
+export function estimateSeconds(chars, rate = 1, lang = '') {
   if (chars <= 0 || rate <= 0) return 0;
-  return chars / (CHARS_PER_SECOND * rate);
+  const perSecond = CHARS_PER_SECOND_BY_LANG[lang.slice(0, 2).toLowerCase()] ?? CHARS_PER_SECOND;
+  return chars / (perSecond * rate);
 }
 
 /** 75 → "1:15" */

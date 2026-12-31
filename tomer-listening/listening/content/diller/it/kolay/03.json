@@ -1,0 +1,96 @@
+{
+  "id": "it-kolay-03",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "La giornata di Marco",
+  "topic": "Günlük hayat",
+  "instructions": "Marco'nun bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Marco si alza alle sei e mezza."
+    },
+    {
+      "speaker": "n",
+      "text": "Fa colazione con latte e biscotti."
+    },
+    {
+      "speaker": "n",
+      "text": "Alle otto meno un quarto prende la metropolitana."
+    },
+    {
+      "speaker": "n",
+      "text": "Marco lavora in un museo. È una guida."
+    },
+    {
+      "speaker": "n",
+      "text": "A mezzogiorno mangia un panino al parco."
+    },
+    {
+      "speaker": "n",
+      "text": "Finisce di lavorare alle cinque."
+    },
+    {
+      "speaker": "n",
+      "text": "Il martedì e il giovedì gioca a tennis con suo fratello."
+    },
+    {
+      "speaker": "n",
+      "text": "Va a letto presto, alle dieci e mezza."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Marco metroya kaçta biniyor?",
+      "options": [
+        "08.45",
+        "08.15",
+        "06.30",
+        "07.45"
+      ],
+      "answer": 3,
+      "feedback": "\"Otto meno un quarto\": sekize çeyrek var, 07.45.",
+      "evidence": "Alle otto meno un quarto prende la metropolitana."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Garson",
+        "Metro sürücüsü",
+        "Müze rehberi",
+        "Tenis hocası"
+      ],
+      "answer": 2,
+      "feedback": "Bir müzede rehber.",
+      "evidence": "Marco lavora in un museo. È una guida."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi gün tenis oynuyor?",
+      "options": [
+        "Salı",
+        "Çarşamba",
+        "Cuma",
+        "Pazartesi"
+      ],
+      "answer": 0,
+      "feedback": "\"Martedì e giovedì\": salı ve perşembe.",
+      "evidence": "Il martedì e il giovedì gioca a tennis con suo fratello."
+    }
+  ]
+}

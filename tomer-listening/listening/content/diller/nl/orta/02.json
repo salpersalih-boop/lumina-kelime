@@ -1,0 +1,113 @@
+{
+  "id": "nl-orta-02",
+  "level": "NL",
+  "sublevel": "orta",
+  "title": "Schaatsen of taart?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Iris",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Bram",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Bram, het ijs is dik genoeg! Ga je mee schaatsen?"
+    },
+    {
+      "speaker": "b",
+      "text": "Nu? Ik moet tot drie uur werken."
+    },
+    {
+      "speaker": "i",
+      "text": "En morgen?"
+    },
+    {
+      "speaker": "b",
+      "text": "Morgen gaat het dooien, zeggen ze."
+    },
+    {
+      "speaker": "i",
+      "text": "Dan vandaag om vier uur?"
+    },
+    {
+      "speaker": "b",
+      "text": "Goed. Maar ik heb geen schaatsen."
+    },
+    {
+      "speaker": "i",
+      "text": "Je mag die van mijn broer lenen."
+    },
+    {
+      "speaker": "b",
+      "text": "Super! Dan trakteer ik op warme chocolademelk."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bram neden şimdi gidemiyor?",
+      "options": [
+        "Hasta",
+        "Üşüyor",
+        "Çalışıyor",
+        "Kaymayı bilmiyor"
+      ],
+      "answer": 2,
+      "feedback": "Saat üçe kadar çalışması gerekiyor.",
+      "evidence": "Ik moet tot drie uur werken."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden yarın olmaz?",
+      "options": [
+        "Kar yağacak",
+        "Iris çalışıyor",
+        "Buz eriyecek",
+        "Çok soğuk olacak"
+      ],
+      "answer": 2,
+      "feedback": "\"Dooien\" buzların çözülmesi.",
+      "evidence": "Morgen gaat het dooien, zeggen ze."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bram patenleri kimden alıyor?",
+      "options": [
+        "Iris'in erkek kardeşinden",
+        "Babasından",
+        "Iris'ten",
+        "Dükkândan"
+      ],
+      "answer": 0,
+      "feedback": "\"Lenen\" ödünç almak.",
+      "evidence": "Je mag die van mijn broer lenen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bram ne ısmarlıyor?",
+      "options": [
+        "Kahve",
+        "Pasta",
+        "Sıcak çikolata",
+        "Çorba"
+      ],
+      "answer": 2,
+      "feedback": "\"Trakteren\" ısmarlamak.",
+      "evidence": "Dan trakteer ik op warme chocolademelk."
+    }
+  ]
+}

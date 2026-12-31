@@ -1,0 +1,151 @@
+{
+  "id": "ar-orta-02",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "فِي سُوق الْمَلَابِس",
+  "titleLatin": "Fî sûq al-malâbis",
+  "topic": "Alışveriş",
+  "instructions": "Çarşıda ceket pazarlığı. Beden, renk ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Selma",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "أَهْلًا وَسَهْلًا! كَيْفَ أُسَاعِدُكِ؟",
+      "latin": "Ahlan wasahlan! Kayfa usâʿiduki?"
+    },
+    {
+      "speaker": "s",
+      "text": "أُرِيد سُتْرَة لِابْنِي. سَيُسَافِر إِلَى أَلْمَانْيَا.",
+      "latin": "Urîd sutra libnî. Sayusâfir ilâ almânyâ."
+    },
+    {
+      "speaker": "b",
+      "text": "هٰذِهِ سُتْرَة دَافِئَة جِدًّا.",
+      "latin": "Hâdhihi sutra dâfi'a ciddan."
+    },
+    {
+      "speaker": "s",
+      "text": "جَمِيلَة، وَلٰكِنَّهُ لَا يُحِبّ اللَّوْن الْأَحْمَر.",
+      "latin": "Camîla, walâkinnahu lâ yuḥibb al-lawn al-aḥmar."
+    },
+    {
+      "speaker": "b",
+      "text": "عِنْدِي نَفْس السُّتْرَة بِاللَّوْن الْأَسْوَد وَالْأَخْضَر.",
+      "latin": "ʿİndî nafs as-sutra bil-lawn al-aswad wal-akhḍar."
+    },
+    {
+      "speaker": "s",
+      "text": "السَّوْدَاء أَفْضَل. هَلْ عِنْدَكَ مَقَاس كَبِير؟",
+      "latin": "As-sawdâ' afḍal. Hal ʿindaka maqâs kabîr?"
+    },
+    {
+      "speaker": "b",
+      "text": "نَعَمْ، تَفَضَّلِي.",
+      "latin": "Naʿam, tafaḍḍalî."
+    },
+    {
+      "speaker": "s",
+      "text": "بِكَمْ هٰذِهِ؟",
+      "latin": "Bikam hâdhihi?"
+    },
+    {
+      "speaker": "b",
+      "text": "بِأَرْبَعمِائَة دِرْهَم.",
+      "latin": "Bi'arbaʿmi'a dirham."
+    },
+    {
+      "speaker": "s",
+      "text": "هٰذَا غَالٍ! ثَلَاثمِائَة؟",
+      "latin": "Hâdhâ ghâlin! Thalâthmi'a?"
+    },
+    {
+      "speaker": "b",
+      "text": "ثَلَاثمِائَة وَخَمْسُون، وَهٰذَا آخِر سِعْر.",
+      "latin": "Thalâthmi'a wakhamsûn, wahâdhâ âkhir siʿr."
+    },
+    {
+      "speaker": "s",
+      "text": "طَيِّب، سَآخُذُهَا. وَإِذَا كَانَتْ صَغِيرَة؟",
+      "latin": "Ṭayyib, sa'âkhudhuhâ. Wa'idhâ kânat ṣaghîra?"
+    },
+    {
+      "speaker": "b",
+      "text": "يُمْكِن أَنْ تُبَدِّلِيهَا خِلَالَ أُسْبُوع. اِحْفَظِي الْفَاتُورَة.",
+      "latin": "Yumkin an tubaddilîhâ khilâla usbûʿ. İḥfaẓî al-fâtûra."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ceket kimin için?",
+      "options": [
+        "Kardeşi",
+        "Kendisi",
+        "Eşi",
+        "Oğlu"
+      ],
+      "answer": 3,
+      "feedback": "\"Li-bnî\" oğlum için.",
+      "evidence": "أُرِيد سُتْرَة لِابْنِي.",
+      "evidenceLatin": "Urîd sutra libnî."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi rengi alıyor?",
+      "options": [
+        "Yeşil",
+        "Siyah",
+        "Mavi",
+        "Kırmızı"
+      ],
+      "answer": 1,
+      "feedback": "Oğlu kırmızı sevmiyor; siyah daha iyi diyor.",
+      "evidence": "السَّوْدَاء أَفْضَل.",
+      "evidenceLatin": "As-sawdâ' afḍal."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sonunda fiyat ne oluyor?",
+      "options": [
+        "250 dirhem",
+        "300 dirhem",
+        "350 dirhem",
+        "400 dirhem"
+      ],
+      "answer": 2,
+      "feedback": "400 istiyor, 300 teklif ediliyor, 350'de anlaşıyorlar.",
+      "evidence": "ثَلَاثمِائَة وَخَمْسُون، وَهٰذَا آخِر سِعْر.",
+      "evidenceLatin": "Thalâthmi'a wakhamsûn, wahâdhâ âkhir siʿr."
+    },
+    {
+      "id": "q4",
+      "prompt": "Değiştirmek için ne gerekli?",
+      "options": [
+        "Değiştirilemez",
+        "Bir hafta içinde fişle gelmek",
+        "Bir ay içinde gelmek",
+        "Ek ücret ödemek"
+      ],
+      "answer": 1,
+      "feedback": "\"Khilâla usbûʿ\" bir hafta içinde; fiş saklanmalı.",
+      "evidence": "يُمْكِن أَنْ تُبَدِّلِيهَا خِلَالَ أُسْبُوع. اِحْفَظِي الْفَاتُورَة.",
+      "evidenceLatin": "Yumkin an tubaddilîhâ khilâla usbûʿ. İḥfaẓî al-fâtûra."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "pl-orta-03",
+  "level": "PL",
+  "sublevel": "orta",
+  "title": "Mieszkanie z balkonem",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "w": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "d": {
+      "name": "Damian",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "w",
+      "text": "Dzień dobry, proszę wejść. Winda dziś nie działa, przepraszam za schody."
+    },
+    {
+      "speaker": "d",
+      "text": "Nic nie szkodzi, to dobry sport! Które to piętro?"
+    },
+    {
+      "speaker": "w",
+      "text": "Czwarte. Windę naprawią w środę. Tu jest salon, a tam sypialnia."
+    },
+    {
+      "speaker": "d",
+      "text": "Bardzo ładny widok. Czy meble zostają?"
+    },
+    {
+      "speaker": "w",
+      "text": "Kanapa, łóżko i stół tak. Pralkę musi pan kupić."
+    },
+    {
+      "speaker": "d",
+      "text": "Mam pralkę. A ile wynosi czynsz?"
+    },
+    {
+      "speaker": "w",
+      "text": "Dwa tysiące trzysta złotych miesięcznie. W tym jest woda i ogrzewanie."
+    },
+    {
+      "speaker": "d",
+      "text": "A prąd?"
+    },
+    {
+      "speaker": "w",
+      "text": "Prąd i internet płaci pan osobno."
+    },
+    {
+      "speaker": "d",
+      "text": "Jest miejsce do parkowania?"
+    },
+    {
+      "speaker": "w",
+      "text": "Na podwórku, ale trzeba przyjechać przed szóstą, potem wszystko jest zajęte."
+    },
+    {
+      "speaker": "d",
+      "text": "Nie mam samochodu, mam tylko motocykl."
+    },
+    {
+      "speaker": "w",
+      "text": "To świetnie, motocykl może stać w garażu mojego męża."
+    },
+    {
+      "speaker": "d",
+      "text": "Dziękuję! Gram na trąbce, czy to problem?"
+    },
+    {
+      "speaker": "w",
+      "text": "Na trąbce? Hm... Na dole mieszka pan Nowak, on słabo słyszy. A na górze nikt nie mieszka. Tylko nie w nocy, dobrze?"
+    },
+    {
+      "speaker": "d",
+      "text": "Oczywiście, ćwiczę tylko po południu."
+    },
+    {
+      "speaker": "w",
+      "text": "W takim razie może się pan wprowadzić pierwszego marca."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Asansör ne zaman çalışacak?",
+      "options": [
+        "Çarşamba",
+        "Bugün",
+        "1 Mart",
+        "Cuma"
+      ],
+      "answer": 0,
+      "feedback": "\"W środę\" çarşamba günü.",
+      "evidence": "Windę naprawią w środę."
+    },
+    {
+      "id": "q2",
+      "prompt": "Damian'ın kendisinde ne var?",
+      "options": [
+        "Araba",
+        "Masa",
+        "Çamaşır makinesi",
+        "Kanepe"
+      ],
+      "answer": 2,
+      "feedback": "\"Pralka\" çamaşır makinesi.",
+      "evidence": "Mam pralkę."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kiraya ne dahil?",
+      "options": [
+        "Hiçbir şey",
+        "İnternet",
+        "Elektrik",
+        "Su ve ısıtma"
+      ],
+      "answer": 3,
+      "feedback": "Elektrik ve internet ayrı.",
+      "evidence": "W tym jest woda i ogrzewanie."
+    },
+    {
+      "id": "q4",
+      "prompt": "Trompet neden sorun olmuyor?",
+      "options": [
+        "Duvarlar kalın",
+        "Ev sahibi müzisyen",
+        "Trompet çalmıyor",
+        "Alt komşu iyi duymuyor"
+      ],
+      "answer": 3,
+      "feedback": "Üst katta da kimse yok.",
+      "evidence": "Na dole mieszka pan Nowak, on słabo słyszy."
+    }
+  ]
+}

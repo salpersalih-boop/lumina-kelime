@@ -1,0 +1,112 @@
+{
+  "id": "zh-kolay-04",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "在茶馆",
+  "titleLatin": "Zài chá guǎn",
+  "topic": "Sipariş",
+  "instructions": "Çay evinde kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Garson",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "您好！您喝什么？",
+      "latin": "Nín hǎo! Nín hē shén me?"
+    },
+    {
+      "speaker": "k",
+      "text": "我要一杯绿茶。",
+      "latin": "Wǒ yào yī bēi lǜ chá."
+    },
+    {
+      "speaker": "f",
+      "text": "热的还是冰的？",
+      "latin": "Rè de hái shi bīng de?"
+    },
+    {
+      "speaker": "k",
+      "text": "热的，谢谢。",
+      "latin": "Rè de, xiè xie."
+    },
+    {
+      "speaker": "f",
+      "text": "要吃点儿什么吗？",
+      "latin": "Yào chī diǎnr shén me ma?"
+    },
+    {
+      "speaker": "k",
+      "text": "要一块蛋糕。",
+      "latin": "Yào yī kuài dàn gāo."
+    },
+    {
+      "speaker": "f",
+      "text": "一共三十五块。",
+      "latin": "Yī gòng sān shí wǔ kuài."
+    },
+    {
+      "speaker": "k",
+      "text": "给你钱。",
+      "latin": "Gěi nǐ qián."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri ne içiyor?",
+      "options": [
+        "Yeşil çay",
+        "Kahve",
+        "Siyah çay",
+        "Su"
+      ],
+      "answer": 0,
+      "feedback": "\"绿茶\" yeşil çay.",
+      "evidence": "我要一杯绿茶。",
+      "evidenceLatin": "Wǒ yào yī bēi lǜ chá."
+    },
+    {
+      "id": "q2",
+      "prompt": "İçeceği nasıl istiyor?",
+      "options": [
+        "Buzlu",
+        "Sıcak",
+        "Sütlü",
+        "Şekerli"
+      ],
+      "answer": 1,
+      "feedback": "\"热的\" sıcak, \"冰的\" buzlu.",
+      "evidence": "热的，谢谢。",
+      "evidenceLatin": "Rè de, xiè xie."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "25 yuan",
+        "53 yuan",
+        "30 yuan",
+        "35 yuan"
+      ],
+      "answer": 3,
+      "feedback": "\"三十五块\": otuz beş yuan.",
+      "evidence": "一共三十五块。",
+      "evidenceLatin": "Yī gòng sān shí wǔ kuài."
+    }
+  ]
+}

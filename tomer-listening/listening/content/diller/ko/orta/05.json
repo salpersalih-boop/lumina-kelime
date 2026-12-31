@@ -1,0 +1,151 @@
+{
+  "id": "ko-orta-05",
+  "level": "KO",
+  "sublevel": "orta",
+  "title": "제주도 가는 비행기",
+  "titleLatin": "Jejudo ganeun bihaenggi",
+  "topic": "Yolculuk",
+  "instructions": "Uçak bileti değiştiriliyor. Tarih, saat ve ücrete dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Görevli",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Yolcu",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "네, 하늘항공입니다. 무엇을 도와드릴까요?",
+      "latin": "Ne, haneulhanggongimnida. Mueoseul dowadeurilkkayo?"
+    },
+    {
+      "speaker": "p",
+      "text": "제주도 비행기 표를 바꾸고 싶어요. 내일 표인데 회의가 생겼어요.",
+      "latin": "Jejudo bihaenggi pyoreul bakkugo sipeoyo. Naeil pyoinde hoeuiga saenggyeosseoyo."
+    },
+    {
+      "speaker": "j",
+      "text": "예약 번호를 말씀해 주세요.",
+      "latin": "Yeyak beonhoreul malsseumhae juseyo."
+    },
+    {
+      "speaker": "p",
+      "text": "사 칠 공 이예요.",
+      "latin": "Sa chil gong iyeyo."
+    },
+    {
+      "speaker": "j",
+      "text": "네, 확인했습니다. 언제로 바꾸시겠어요?",
+      "latin": "Ne, hwaginhaetseumnida. Eonjero bakkusigesseoyo?"
+    },
+    {
+      "speaker": "p",
+      "text": "모레 아침 비행기가 있어요?",
+      "latin": "More achim bihaenggiga isseoyo?"
+    },
+    {
+      "speaker": "j",
+      "text": "아침 비행기는 자리가 없어요. 오후 한 시하고 네 시 반이 있어요.",
+      "latin": "Achim bihaenggineun jariga eopsseoyo. Ohu han sihago ne si bani isseoyo."
+    },
+    {
+      "speaker": "p",
+      "text": "한 시로 할게요. 빨리 바다를 보고 싶어요!",
+      "latin": "Han siro halgeyo. Ppalli badareul bogo sipeoyo!"
+    },
+    {
+      "speaker": "j",
+      "text": "수수료가 만 원 있어요. 괜찮으세요?",
+      "latin": "Susuryoga man won isseoyo. Gwaenchaneuseyo?"
+    },
+    {
+      "speaker": "p",
+      "text": "네, 괜찮아요. 창가 자리도 부탁해요.",
+      "latin": "Ne, gwaenchanayo. Changga jarido butakaeyo."
+    },
+    {
+      "speaker": "j",
+      "text": "왼쪽 창가로 드릴게요. 날씨가 좋으면 한라산이 보여요.",
+      "latin": "Oenjjok changgaro deurilgeyo. Nalssiga joeumyeon hallasani boyeoyo."
+    },
+    {
+      "speaker": "p",
+      "text": "정말요? 좋네요! 돌아오는 표는 안 바꿔도 돼요?",
+      "latin": "Jeongmaryo? Jonneyo! Doraoneun pyoneun an bakkwodo dwaeyo?"
+    },
+    {
+      "speaker": "j",
+      "text": "네, 일요일 저녁 표는 그대로예요. 공항에는 한 시간 전에 오세요.",
+      "latin": "Ne, iryoil jeonyeok pyoneun geudaeroyeyo. Gonghangeneun han sigan jeone oseyo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu bileti neden değiştiriyor?",
+      "options": [
+        "Hava kötü",
+        "Toplantısı çıktı",
+        "Arkadaşı gelemiyor",
+        "Hasta"
+      ],
+      "answer": 1,
+      "feedback": "\"Hoeui\" toplantı.",
+      "evidence": "내일 표인데 회의가 생겼어요.",
+      "evidenceLatin": "Naeil pyoinde hoeuiga saenggyeosseoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni uçuş ne zaman?",
+      "options": [
+        "Öbür gün 16.30",
+        "Yarın 13.00",
+        "Öbür gün 13.00",
+        "Pazar akşamı"
+      ],
+      "answer": 2,
+      "feedback": "\"More\" öbür gün; sabah uçağında yer yok.",
+      "evidence": "한 시로 할게요.",
+      "evidenceLatin": "Han siro halgeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Değişiklik ücreti ne kadar?",
+      "options": [
+        "Ücretsiz",
+        "47.000 won",
+        "10.000 won",
+        "1.000 won"
+      ],
+      "answer": 2,
+      "feedback": "\"Man won\" on bin won.",
+      "evidence": "수수료가 만 원 있어요.",
+      "evidenceLatin": "Susuryoga man won isseoyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sol pencereden ne görünecek?",
+      "options": [
+        "Seul",
+        "Han Nehri",
+        "Liman",
+        "Halla Dağı"
+      ],
+      "answer": 3,
+      "feedback": "\"Hallasan\" Jeju'daki dağ.",
+      "evidence": "날씨가 좋으면 한라산이 보여요.",
+      "evidenceLatin": "Nalssiga joeumyeon hallasani boyeoyo."
+    }
+  ]
+}

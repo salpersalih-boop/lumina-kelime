@@ -18,9 +18,23 @@ export function setPathOf(level, sub, n) {
   return `${level.toLowerCase()}/${sub}/${pad(n)}.json`;
 }
 
-/** Bir metnin kelime sayısı (konuşmacı adları hariç). Aksanlı harfler de kelimeye dahildir (está, ação). */
+/** Çince ve Japonca yazıda boşluk yoktur; kelime sayısı karakterden tahmin edilir. */
+const CJK = /[\u3005\u3040-\u30ff\u3400-\u9fff]/g;
+const KANA = /[\u3040-\u30ff]/;
+const CHARS_PER_WORD = { zh: 1.6, ja: 2.2 };
+
+/**
+ * Bir metnin kelime sayısı (konuşmacı adları hariç). Aksanlı harfler (está, ação)
+ * ve Arapça/Hintçe işaretler kelimeye dahildir; Çince ve Japoncada karakterden tahmin edilir.
+ */
 export function wordCount(script) {
-  return script.reduce((sum, line) => sum + (line.text.match(/[\p{L}\p{N}'’]+/gu)?.length ?? 0), 0);
+  let chars = 0;
+  const words = script.reduce((sum, { text }) => {
+    chars += text.match(CJK)?.length ?? 0;
+    return sum + (text.replace(CJK, ' ').match(/[\p{L}\p{M}\p{N}'’]+/gu)?.length ?? 0);
+  }, 0);
+  const kana = script.some(l => KANA.test(l.text));
+  return words + Math.round(chars / (kana ? CHARS_PER_WORD.ja : CHARS_PER_WORD.zh));
 }
 
 /**

@@ -1,0 +1,180 @@
+{
+  "id": "el-zor-04",
+  "level": "EL",
+  "sublevel": "zor",
+  "title": "Η λάθος βαλίτσα",
+  "titleLatin": "İ láthos valítsa",
+  "topic": "Telefon",
+  "instructions": "Bavullar karışmış. Kim, nerede, nasıl buluşacak? Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Bayan Mina",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Bay Petros",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Παρακαλώ;",
+      "latin": "Parakaló?"
+    },
+    {
+      "speaker": "p",
+      "text": "Καλησπέρα σας, η κυρία Μίνα; Με λένε Πέτρο. Νομίζω ότι έχω τη βαλίτσα σας.",
+      "latin": "Kalispéra sas, i kiría Mína? Me léne Pétro. Nomízo óti ého ti valítsa sas."
+    },
+    {
+      "speaker": "m",
+      "text": "Επιτέλους! Και εγώ έχω μία μαύρη βαλίτσα που δεν είναι δική μου. Μέσα έχει δώδεκα γραβάτες!",
+      "latin": "Epitélus! Ke egó ého mía mávri valítsa pu dhen íne dhikí mu. Mésa éhi dhódheka gravátes!"
+    },
+    {
+      "speaker": "p",
+      "text": "Ναι, είναι οι δικές μου. Πουλάω γραβάτες. Στη δική σας βρήκα το τηλέφωνό σας, πάνω σε ένα βιβλίο.",
+      "latin": "Ne, íne i dhikés mu. Puláo gravátes. Sti dhikí sas vríka to tiléfonó sas, páno se éna vivlío."
+    },
+    {
+      "speaker": "m",
+      "text": "Ευτυχώς που γράφω το όνομά μου παντού. Πού είστε τώρα;",
+      "latin": "Eftihós pu gráfo to ónomá mu pandú. Pú íste tóra?"
+    },
+    {
+      "speaker": "p",
+      "text": "Στον Βόλο. Εσείς;",
+      "latin": "Ston Vólo. Esís?"
+    },
+    {
+      "speaker": "m",
+      "text": "Στη Λάρισα. Μία ώρα δρόμος.",
+      "latin": "Sti Lárisa. Mía óra dhrómos."
+    },
+    {
+      "speaker": "p",
+      "text": "Μπορώ να έρθω αύριο το πρωί;",
+      "latin": "Boró na értho ávrio to proí?"
+    },
+    {
+      "speaker": "m",
+      "text": "Αύριο το πρωί είμαι στο δικαστήριο. Είμαι δικηγόρος, και η ρόμπα μου είναι στη βαλίτσα!",
+      "latin": "Ávrio to proí íme sto dhikastírio. Íme dhikigóros, ke i rómba mu íne sti valítsa!"
+    },
+    {
+      "speaker": "p",
+      "text": "Τότε έρχομαι απόψε. Θα είμαι εκεί στις εννιά.",
+      "latin": "Tóte érhome apópse. Tha íme ekí stis enyá."
+    },
+    {
+      "speaker": "m",
+      "text": "Είστε πολύ ευγενικός. Να βρεθούμε στον σταθμό;",
+      "latin": "Íste polí evyenikós. Na vrethúme ston stathmó?"
+    },
+    {
+      "speaker": "p",
+      "text": "Καλύτερα στην πλατεία, στον σταθμό δεν μπορώ να παρκάρω.",
+      "latin": "Kalítera stin platía, ston stathmó dhen boró na parkáro."
+    },
+    {
+      "speaker": "m",
+      "text": "Εντάξει, μπροστά στο ρολόι. Πώς θα σας γνωρίσω;",
+      "latin": "Endáksi, brostá sto rolói. Pós tha sas gnoríso?"
+    },
+    {
+      "speaker": "p",
+      "text": "Θα φοράω μία κίτρινη γραβάτα με πάπιες.",
+      "latin": "Tha foráo mía kítrini graváta me pápyes."
+    },
+    {
+      "speaker": "m",
+      "text": "Ωραία! Και σας χρωστάω ένα δείπνο.",
+      "latin": "Oréa! Ke sas hrostáo éna dhípno."
+    },
+    {
+      "speaker": "p",
+      "text": "Δεν λέω όχι. Αλλά την άλλη φορά, βάλτε μία κόκκινη κορδέλα στη βαλίτσα σας!",
+      "latin": "Dhen léo óhi. Alá tin áli forá, válte mía kókini kordhéla sti valítsa sas!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Petros'un bavulunda ne var?",
+      "options": [
+        "Kitaplar",
+        "Cüppe",
+        "Ayakkabılar",
+        "Kravatlar"
+      ],
+      "answer": 3,
+      "feedback": "\"Ghravátes\" kravatlar; onları satıyor.",
+      "evidence": "Μέσα έχει δώδεκα γραβάτες!",
+      "evidenceLatin": "Mésa éhi dhódheka gravátes!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Petros Mina'nın numarasını nereden buldu?",
+      "options": [
+        "Havaalanından",
+        "Bir kitabın üstünden",
+        "İnternetten",
+        "Bavulun etiketinden"
+      ],
+      "answer": 1,
+      "feedback": "Mina adını her yere yazıyor.",
+      "evidence": "Στη δική σας βρήκα το τηλέφωνό σας, πάνω σε ένα βιβλίο.",
+      "evidenceLatin": "Sti dhikí sas vríka to tiléfonó sas, páno se éna vivlío."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mina bavula neden acil ihtiyaç duyuyor?",
+      "options": [
+        "Yarın mahkemesi var",
+        "Uçağı var",
+        "İlacı içinde",
+        "Düğünü var"
+      ],
+      "answer": 0,
+      "feedback": "Avukat; cüppesi bavulda.",
+      "evidence": "Αύριο το πρωί είμαι στο δικαστήριο.",
+      "evidenceLatin": "Ávrio to proí íme sto dhikastírio."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden istasyonda buluşmuyorlar?",
+      "options": [
+        "Orada park edilemiyor",
+        "Çok uzak",
+        "Çok kalabalık",
+        "İstasyon kapalı"
+      ],
+      "answer": 0,
+      "feedback": "Meydanda, saatin önünde buluşacaklar.",
+      "evidence": "στον σταθμό δεν μπορώ να παρκάρω.",
+      "evidenceLatin": "ston stathmó dhen boró na parkáro."
+    },
+    {
+      "id": "q5",
+      "prompt": "Mina Petros'u nasıl tanıyacak?",
+      "options": [
+        "Siyah bavulundan",
+        "Ördekli sarı kravatından",
+        "Şapkasından",
+        "Kırmızı kurdelesinden"
+      ],
+      "answer": 1,
+      "feedback": "\"Pápyes\" ördekler.",
+      "evidence": "Θα φοράω μία κίτρινη γραβάτα με πάπιες.",
+      "evidenceLatin": "Tha foráo mía kítrini graváta me pápyes."
+    }
+  ]
+}

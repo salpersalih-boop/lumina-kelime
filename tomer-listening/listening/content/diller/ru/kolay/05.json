@@ -1,0 +1,108 @@
+{
+  "id": "ru-kolay-05",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Моя семья",
+  "titleLatin": "Moya semya",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Katya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Меня зовут Катя, и это моя семья.",
+      "latin": "Menya zovut Katya, i eto moya semya."
+    },
+    {
+      "speaker": "k",
+      "text": "Мой папа инженер. Его зовут Сергей.",
+      "latin": "Moy papa injener. Yevo zovut Sergey."
+    },
+    {
+      "speaker": "k",
+      "text": "Мама работает в школе. Она учитель математики.",
+      "latin": "Mama rabotayet v şkole. Ona uçitel matematiki."
+    },
+    {
+      "speaker": "k",
+      "text": "У меня есть старший брат. Его зовут Антон, ему двадцать лет.",
+      "latin": "U menya yest starşiy brat. Yevo zovut Anton, yemu dvadtsat let."
+    },
+    {
+      "speaker": "k",
+      "text": "Антон студент. Он живёт в другом городе.",
+      "latin": "Anton student. On jivyot v drugom gorode."
+    },
+    {
+      "speaker": "k",
+      "text": "У нас есть бабушка. Она живёт в деревне.",
+      "latin": "U nas yest babuşka. Ona jivyot v derevne."
+    },
+    {
+      "speaker": "k",
+      "text": "Летом мы ездим к бабушке. Она готовит самые вкусные блины!",
+      "latin": "Letom mı yezdim k babuşke. Ona gotovit samıye vkusnıye blinı!"
+    },
+    {
+      "speaker": "k",
+      "text": "Ещё у нас есть старый кот. Его зовут Барсик.",
+      "latin": "Yeşço u nas yest starıy kot. Yevo zovut Barsik."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Katya'nın annesi ne iş yapıyor?",
+      "options": [
+        "Matematik öğretmeni",
+        "Doktor",
+        "Aşçı",
+        "Mühendis"
+      ],
+      "answer": 0,
+      "feedback": "Anne okulda öğretmen, baba mühendis.",
+      "evidence": "Она учитель математики.",
+      "evidenceLatin": "Ona uçitel matematiki."
+    },
+    {
+      "id": "q2",
+      "prompt": "Anton kim?",
+      "options": [
+        "Babası",
+        "Ağabeyi",
+        "Küçük kardeşi",
+        "Kedisi"
+      ],
+      "answer": 1,
+      "feedback": "\"Старший брат\" ağabey.",
+      "evidence": "У меня есть старший брат.",
+      "evidenceLatin": "U menya yest starşiy brat."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyükannesi nerede yaşıyor?",
+      "options": [
+        "Köyde",
+        "Başka şehirde",
+        "Aynı evde",
+        "Moskova'da"
+      ],
+      "answer": 0,
+      "feedback": "\"В деревне\" köyde. Başka şehirde yaşayan Anton.",
+      "evidence": "Она живёт в деревне.",
+      "evidenceLatin": "Ona jivyot v derevne."
+    }
+  ]
+}

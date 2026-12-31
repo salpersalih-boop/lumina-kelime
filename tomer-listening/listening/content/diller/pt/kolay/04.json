@@ -57,12 +57,12 @@
       "id": "q1",
       "prompt": "Müşteri ne sipariş ediyor?",
       "options": [
-        "Çay ve kek",
         "Peynirli ekmek ve sütlü kahve",
+        "Çay ve kek",
         "Portakal suyu",
         "Sade kahve"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Pão de queijo ve sütlü kahve.",
       "evidence": "Um pão de queijo e um café com leite, por favor."
     },
@@ -71,11 +71,11 @@
       "prompt": "Kahve nasıl?",
       "options": [
         "Küçük, şekerli",
-        "Büyük, şekersiz",
         "Küçük, şekersiz",
+        "Büyük, şekersiz",
         "Büyük, şekerli"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Büyük ve şekersiz.",
       "evidence": "Grande, sem açúcar."
     },
@@ -84,11 +84,11 @@
       "prompt": "Hesap ne kadar?",
       "options": [
         "7 real",
-        "8 real",
         "9 real",
+        "8 real",
         "10 real"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Dokuz real.",
       "evidence": "São nove reais."
     }

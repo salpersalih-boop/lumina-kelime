@@ -1,0 +1,151 @@
+{
+  "id": "ko-zor-03",
+  "level": "KO",
+  "sublevel": "zor",
+  "title": "팟캐스트: 할아버지의 라디오",
+  "titleLatin": "Patkaeseuteu: harabeojiui radio",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Seoyeon",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "안녕하세요, 팟캐스트 “천천히”의 서연입니다. 오늘은 제가 라디오를 고친 이야기를 할게요.",
+      "latin": "Annyeonghaseyo, patkaeseuteu “Cheoncheonhi”ui seoyeonimnida. Oneureun jega radioreul gochin iyagireul halgeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "작년 가을에 할아버지가 돌아가셨어요. 할아버지 방에는 오래된 라디오가 있었어요. 오십 년이나 된 라디오예요.",
+      "latin": "Jangnyeon gaeure harabeojiga doragasyeosseoyo. Harabeoji bangeneun oraedoen radioga isseosseoyo. Osip nyeonina doen radioyeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "가족들은 버리자고 했어요. 소리가 안 나왔거든요. 하지만 저는 버릴 수 없었어요. 그래서 집으로 가져왔어요.",
+      "latin": "Gajokdeureun beorijago haesseoyo. Soriga an nawatgeodeunyo. Hajiman jeoneun beoril su eopsseosseoyo. Geuraeseo jibeuro gajyeowasseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "저는 기계를 전혀 몰라요. 회사에서 회계 일을 해요. 처음에는 유튜브를 보고 라디오를 열었어요. 그리고 십 분 만에 더 고장 냈어요!",
+      "latin": "Jeoneun gigyereul jeonhyeo mollayo. Hoesaeseo hoegye ireul haeyo. Cheoeumeneun yutyubeureul bogo radioreul yeoreosseoyo. Geurigo sip bun mane deo gojang naesseoyo!"
+    },
+    {
+      "speaker": "s",
+      "text": "그래서 청계천에 있는 작은 수리점에 갔어요. 주인아저씨는 여든 살이었어요. 저는 아저씨가 고쳐 줄 거라고 생각했어요.",
+      "latin": "Geuraeseo cheonggyecheone inneun jageun surijeome gasseoyo. Juinajeossineun yeodeun sarieosseoyo. Jeoneun ajeossiga gochyeo jul georago saenggakaesseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "그런데 아저씨는 라디오를 안 받았어요. “고쳐 주지 않을 거예요. 가르쳐 줄게요.” 이렇게 말했어요.",
+      "latin": "Geureonde ajeossineun radioreul an badasseoyo. “Gochyeo juji aneul geoyeyo. Gareuchyeo julgeyo.” Ireoke malhaesseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "그날부터 석 달 동안 토요일마다 수리점에 갔어요. 손을 다친 적도 있고, 화가 나서 그냥 집에 온 적도 있어요.",
+      "latin": "Geunalbuteo seok dal dongan toyoilmada surijeome gasseoyo. Soneul dachin jeokdo itgo, hwaga naseo geunyang jibe on jeokdo isseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "그리고 십이월의 어느 토요일, 갑자기 소리가 나왔어요. 옛날 노래였어요. 저는 거기 앉아서 한참 울었어요. 아저씨는 조용히 차를 만들어 주셨어요.",
+      "latin": "Geurigo sibiworui eoneu toyoil, gapjagi soriga nawasseoyo. Yennal noraeyeosseoyo. Jeoneun geogi anjaseo hancham ureosseoyo. Ajeossineun joyonghi chareul mandeureo jusyeosseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "지금 그 라디오는 우리 집 부엌에 있어요. 할머니가 오시면 항상 먼저 라디오를 켜세요.",
+      "latin": "Jigeum geu radioneun uri jip bueoke isseoyo. Halmeoniga osimyeon hangsang meonjeo radioreul kyeoseyo."
+    },
+    {
+      "speaker": "s",
+      "text": "저는 지금도 수리점에 가요. 이제는 다른 사람들의 물건을 고쳐요. 지난주에는 선풍기를 고쳤어요.",
+      "latin": "Jeoneun jigeumdo surijeome gayo. Ijeneun dareun saramdeurui mulgeoneul gochyeoyo. Jinanjueneun seonpunggireul gochyeosseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "여러분께 말하고 싶어요. 고장 난 물건을 바로 버리지 마세요. 물건 안에는 이야기가 있어요. 그리고 못 고쳐도 괜찮아요. 배우는 시간이 남으니까요.",
+      "latin": "Yeoreobunkke malhago sipeoyo. Gojang nan mulgeoneul baro beoriji maseyo. Mulgeon aneneun iyagiga isseoyo. Geurigo mot gochyeodo gwaenchanayo. Baeuneun sigani nameunikkayo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ailesi radyoyu neden atmak istedi?",
+      "options": [
+        "Çok büyüktü",
+        "Yenisini almışlardı",
+        "Kötü anıları vardı",
+        "Ses çıkmıyordu"
+      ],
+      "answer": 3,
+      "feedback": "\"Beorida\" atmak.",
+      "evidence": "소리가 안 나왔거든요.",
+      "evidenceLatin": "Soriga an nawatgeodeunyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Seoyeon ilk denemesinde ne yaptı?",
+      "options": [
+        "Daha çok bozdu",
+        "Vazgeçti",
+        "Tamir etti",
+        "Sattı"
+      ],
+      "answer": 0,
+      "feedback": "Videoya bakıp açmış, on dakikada daha çok bozmuş.",
+      "evidence": "그리고 십 분 만에 더 고장 냈어요!",
+      "evidenceLatin": "Geurigo sip bun mane deo gojang naesseoyo!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Tamirci ne dedi?",
+      "options": [
+        "Öğreteceğini",
+        "Radyoyu satın alacağını",
+        "Tamir edilemeyeceğini",
+        "Para istediğini"
+      ],
+      "answer": 0,
+      "feedback": "\"Gareuchyeo julgeyo\" öğreteyim.",
+      "evidence": "고쳐 주지 않을 거예요. 가르쳐 줄게요.",
+      "evidenceLatin": "Gochyeo juji aneul geoyeyo. Gareuchyeo julgeyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Radyo şimdi nerede?",
+      "options": [
+        "Evin mutfağında",
+        "Tamircide",
+        "Müzede",
+        "Büyükannede"
+      ],
+      "answer": 0,
+      "feedback": "\"Bueok\" mutfak.",
+      "evidence": "지금 그 라디오는 우리 집 부엌에 있어요.",
+      "evidenceLatin": "Jigeum geu radioneun uri jip bueoke isseoyo."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne söylüyor?",
+      "options": [
+        "Her şeyi tamirciye götürün",
+        "Bozulan eşyayı hemen atmayın",
+        "Radyo dinleyin",
+        "Eski eşya biriktirmeyin"
+      ],
+      "answer": 1,
+      "feedback": "Tamir edilemese de öğrenmek kalır.",
+      "evidence": "고장 난 물건을 바로 버리지 마세요.",
+      "evidenceLatin": "Gojang nan mulgeoneul baro beoriji maseyo."
+    }
+  ]
+}

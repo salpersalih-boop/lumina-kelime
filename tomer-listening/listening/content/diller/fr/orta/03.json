@@ -1,0 +1,113 @@
+{
+  "id": "fr-orta-03",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Un ciné ce soir ?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş akşam planı yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Manon",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Karim",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "On va au ciné ce soir ?"
+    },
+    {
+      "speaker": "k",
+      "text": "Désolé, ce soir, je travaille."
+    },
+    {
+      "speaker": "m",
+      "text": "Et demain ?"
+    },
+    {
+      "speaker": "k",
+      "text": "Demain, d’accord. On voit quoi ?"
+    },
+    {
+      "speaker": "m",
+      "text": "Le nouveau film policier ?"
+    },
+    {
+      "speaker": "k",
+      "text": "Je préfère la comédie."
+    },
+    {
+      "speaker": "m",
+      "text": "Bon, d’accord ! À dix-huit heures ?"
+    },
+    {
+      "speaker": "k",
+      "text": "Parfait. J’achète les billets."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Karim bu akşam neden gelemiyor?",
+      "options": [
+        "Yorgun",
+        "Parası yok",
+        "Hasta",
+        "Çalışıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Ce soir, je travaille\": bu akşam çalışıyorum.",
+      "evidence": "Désolé, ce soir, je travaille."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne zaman gidecekler?",
+      "options": [
+        "Bu akşam",
+        "Yarın",
+        "Gelecek hafta",
+        "Hafta sonu"
+      ],
+      "answer": 1,
+      "feedback": "Bu akşam değil, yarın.",
+      "evidence": "Demain, d’accord."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi türde film izleyecekler?",
+      "options": [
+        "Romantik",
+        "Polisiye",
+        "Komedi",
+        "Korku"
+      ],
+      "answer": 2,
+      "feedback": "Manon polisiye istiyor ama komedide anlaşıyorlar.",
+      "evidence": "Je préfère la comédie."
+    },
+    {
+      "id": "q4",
+      "prompt": "Biletleri kim alacak?",
+      "options": [
+        "Karim",
+        "Herkes kendisi",
+        "Manon",
+        "Gişeden alacaklar"
+      ],
+      "answer": 0,
+      "feedback": "Karim \"biletleri ben alıyorum\" diyor.",
+      "evidence": "J’achète les billets."
+    }
+  ]
+}

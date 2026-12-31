@@ -1,0 +1,125 @@
+{
+  "id": "de-orta-02",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Das karierte Hemd",
+  "topic": "Alışveriş",
+  "instructions": "Giyim mağazasında. Neden ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "d": {
+      "name": "Dennis",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Kann ich Ihnen helfen?"
+    },
+    {
+      "speaker": "d",
+      "text": "Ja, ich suche ein Hemd für eine Hochzeit."
+    },
+    {
+      "speaker": "v",
+      "text": "Wie gefällt Ihnen dieses weiße hier?"
+    },
+    {
+      "speaker": "d",
+      "text": "Weiß habe ich schon. Ich finde das karierte schöner."
+    },
+    {
+      "speaker": "v",
+      "text": "Das ist aber eher für den Alltag. Für eine Hochzeit empfehle ich das hellblaue."
+    },
+    {
+      "speaker": "d",
+      "text": "Stimmt, das sieht gut aus. Haben Sie es in Größe L?"
+    },
+    {
+      "speaker": "v",
+      "text": "In L ist es leider ausverkauft. Aber es fällt groß aus. Probieren Sie doch mal M."
+    },
+    {
+      "speaker": "d",
+      "text": "Oh ja, M passt genau. Was kostet es?"
+    },
+    {
+      "speaker": "v",
+      "text": "Neununddreißig Euro. Wenn Sie zwei nehmen, kostet das zweite nur die Hälfte."
+    },
+    {
+      "speaker": "d",
+      "text": "Nein danke, eins reicht. Aber ich brauche noch eine Krawatte."
+    },
+    {
+      "speaker": "v",
+      "text": "Die finden Sie im Untergeschoss."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dennis gömleği ne için arıyor?",
+      "options": [
+        "İş için",
+        "Düğün için",
+        "Günlük giymek için",
+        "Hediye için"
+      ],
+      "answer": 1,
+      "feedback": "\"Hochzeit\" düğün demek.",
+      "evidence": "ich suche ein Hemd für eine Hochzeit."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi gömleği alıyor?",
+      "options": [
+        "Kareli",
+        "Beyaz",
+        "Açık mavi",
+        "Siyah"
+      ],
+      "answer": 2,
+      "feedback": "Beyazı var, kareli günlük; satıcının önerdiği açık maviyi alıyor.",
+      "evidence": "Für eine Hochzeit empfehle ich das hellblaue."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi beden oluyor?",
+      "options": [
+        "M",
+        "S",
+        "XL",
+        "L"
+      ],
+      "answer": 0,
+      "feedback": "L tükenmiş, kalıbı büyük olduğu için M tam geliyor.",
+      "evidence": "Oh ja, M passt genau."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kravatlar nerede?",
+      "options": [
+        "Kasanın yanında",
+        "Başka mağazada",
+        "Bodrum katta",
+        "Üst katta"
+      ],
+      "answer": 2,
+      "feedback": "\"Untergeschoss\" alt kat, bodrum.",
+      "evidence": "Die finden Sie im Untergeschoss."
+    }
+  ]
+}

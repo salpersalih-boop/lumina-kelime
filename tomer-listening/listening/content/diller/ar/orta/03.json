@@ -1,0 +1,121 @@
+{
+  "id": "ar-orta-03",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "مَاذَا نَفْعَل الْيَوْم؟",
+  "titleLatin": "Mâdhâ nafʿal al-yawm?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Rana",
+      "voice": "female"
+    },
+    "f": {
+      "name": "Faris",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "هَلْ نَذْهَب إِلَى السِّينِمَا الْيَوْم؟",
+      "latin": "Hal nadhhab ilâ as-sînimâ al-yawm?"
+    },
+    {
+      "speaker": "f",
+      "text": "لَا أَسْتَطِيع، عِنْدِي اِمْتِحَان غَدًا.",
+      "latin": "Lâ astaṭîʿ, ʿindî imtiḥân ghadan."
+    },
+    {
+      "speaker": "r",
+      "text": "إِذَنْ يَوْم السَّبْت؟",
+      "latin": "İdhan yawm as-sabt?"
+    },
+    {
+      "speaker": "f",
+      "text": "مُمْتَاز! وَلٰكِنْ أُفَضِّل الشَّاطِئ.",
+      "latin": "Mumtâz! Walâkin ufaḍḍil aş-şâṭi'."
+    },
+    {
+      "speaker": "r",
+      "text": "فِكْرَة جَمِيلَة. فِي الْعَاشِرَة؟",
+      "latin": "Fikra camîla. Fî al-ʿâşira?"
+    },
+    {
+      "speaker": "f",
+      "text": "نَعَمْ. سَآتِي بِالسَّيَّارَة.",
+      "latin": "Naʿam. Sa'âtî bis-sayyâra."
+    },
+    {
+      "speaker": "r",
+      "text": "وَأَنَا سَأُحْضِر الطَّعَام.",
+      "latin": "Wa'anâ sa'uḥḍir aṭ-ṭaʿâm."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Faris bugün neden gelemiyor?",
+      "options": [
+        "Yarın sınavı var",
+        "Hasta",
+        "Parası yok",
+        "Çalışıyor"
+      ],
+      "answer": 0,
+      "feedback": "\"İmtiḥân\" sınav.",
+      "evidence": "لَا أَسْتَطِيع، عِنْدِي اِمْتِحَان غَدًا.",
+      "evidenceLatin": "Lâ astaṭîʿ, ʿindî imtiḥân ghadan."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sonunda nereye gidecekler?",
+      "options": [
+        "Parka",
+        "Sinemaya",
+        "Plaja",
+        "Lokantaya"
+      ],
+      "answer": 2,
+      "feedback": "Faris sinemadansa plajı tercih ediyor.",
+      "evidence": "وَلٰكِنْ أُفَضِّل الشَّاطِئ.",
+      "evidenceLatin": "Walâkin ufaḍḍil aş-şâṭi'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi gün?",
+      "options": [
+        "Bugün",
+        "Cumartesi",
+        "Pazar",
+        "Yarın"
+      ],
+      "answer": 1,
+      "feedback": "\"Yawm as-sabt\" cumartesi.",
+      "evidence": "إِذَنْ يَوْم السَّبْت؟",
+      "evidenceLatin": "İdhan yawm as-sabt?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Yemeği kim getirecek?",
+      "options": [
+        "Faris",
+        "Hiç kimse",
+        "İkisi de",
+        "Rana"
+      ],
+      "answer": 3,
+      "feedback": "Faris arabayla gelecek, yemek Rana'dan.",
+      "evidence": "وَأَنَا سَأُحْضِر الطَّعَام.",
+      "evidenceLatin": "Wa'anâ sa'uḥḍir aṭ-ṭaʿâm."
+    }
+  ]
+}

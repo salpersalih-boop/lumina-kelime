@@ -1,0 +1,151 @@
+{
+  "id": "el-orta-05",
+  "level": "EL",
+  "sublevel": "orta",
+  "title": "Στον γιατρό",
+  "titleLatin": "Ston yatró",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "g": {
+      "name": "Doktor",
+      "voice": "male"
+    },
+    "a": {
+      "name": "Hasta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Καθίστε. Τι έχετε;",
+      "latin": "Kathíste. Ti éhete?"
+    },
+    {
+      "speaker": "a",
+      "text": "Με πονάει το αυτί μου, γιατρέ.",
+      "latin": "Me ponái to aftí mu, yatré."
+    },
+    {
+      "speaker": "g",
+      "text": "Το δεξί ή το αριστερό;",
+      "latin": "To dheksí í to aristeró?"
+    },
+    {
+      "speaker": "a",
+      "text": "Το δεξί. Και δεν ακούω καλά.",
+      "latin": "To dheksí. Ke dhen akúo kalá."
+    },
+    {
+      "speaker": "g",
+      "text": "Από πότε;",
+      "latin": "Apó póte?"
+    },
+    {
+      "speaker": "a",
+      "text": "Από την Κυριακή. Κολυμπάω κάθε μέρα.",
+      "latin": "Apó tin Kiriakí. Kolimbáo káthe méra."
+    },
+    {
+      "speaker": "g",
+      "text": "Για να δω... Α, έχετε νερό στο αυτί, και είναι λίγο κόκκινο.",
+      "latin": "Ya na dho... A, éhete neró sto aftí, ke íne lígo kókino."
+    },
+    {
+      "speaker": "a",
+      "text": "Είναι σοβαρό;",
+      "latin": "Íne sovaró?"
+    },
+    {
+      "speaker": "g",
+      "text": "Όχι. Θα σας δώσω σταγόνες. Τρεις το πρωί και τρεις το βράδυ, για μία εβδομάδα.",
+      "latin": "Óhi. Tha sas dhóso stagónes. Tris to proí ke tris to vrádhi, ya mía evdhomádha."
+    },
+    {
+      "speaker": "a",
+      "text": "Μπορώ να κολυμπάω;",
+      "latin": "Boró na kolimbáo?"
+    },
+    {
+      "speaker": "g",
+      "text": "Όχι για δέκα μέρες.",
+      "latin": "Óhi ya dhéka méres."
+    },
+    {
+      "speaker": "a",
+      "text": "Μα είμαι σε διακοπές!",
+      "latin": "Ma íme se dhyakopés!"
+    },
+    {
+      "speaker": "g",
+      "text": "Μπορείτε να κάθεστε στην παραλία με ένα βιβλίο. Και μη βάζετε τίποτα μέσα στο αυτί.",
+      "latin": "Boríte na kátheste stin paralía me éna vivlío. Ke mi vázete típota mésa sto aftí."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın neresi ağrıyor?",
+      "options": [
+        "Gözü",
+        "Başı",
+        "Sol kulağı",
+        "Sağ kulağı"
+      ],
+      "answer": 3,
+      "feedback": "\"Dheksí\" sağ, \"aristeró\" sol.",
+      "evidence": "Το δεξί. Και δεν ακούω καλά.",
+      "evidenceLatin": "To dheksí. Ke dhen akúo kalá."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sorunun nedeni ne?",
+      "options": [
+        "Çok yüksek ses",
+        "Kulağına su kaçmış",
+        "Soğuk almış",
+        "Güneş çarpmış"
+      ],
+      "answer": 1,
+      "feedback": "Her gün yüzüyor.",
+      "evidence": "έχετε νερό στο αυτί",
+      "evidenceLatin": "éhete neró sto aftí"
+    },
+    {
+      "id": "q3",
+      "prompt": "Damla nasıl kullanılacak?",
+      "options": [
+        "Sabah 1, akşam 1",
+        "Sabah 3, akşam 3",
+        "Yalnızca akşam 3",
+        "Günde 3"
+      ],
+      "answer": 1,
+      "feedback": "\"To proí\" sabah, \"to vrádhi\" akşam.",
+      "evidence": "Τρεις το πρωί και τρεις το βράδυ, για μία εβδομάδα.",
+      "evidenceLatin": "Tris to proí ke tris to vrádhi, ya mía evdhomádha."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç gün yüzmemeli?",
+      "options": [
+        "10",
+        "1",
+        "3",
+        "7"
+      ],
+      "answer": 0,
+      "feedback": "Damla bir hafta, yüzme yasağı on gün.",
+      "evidence": "Όχι για δέκα μέρες.",
+      "evidenceLatin": "Óhi ya dhéka méres."
+    }
+  ]
+}

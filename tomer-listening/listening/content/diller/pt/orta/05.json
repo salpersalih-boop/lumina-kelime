@@ -78,11 +78,11 @@
       "prompt": "İlk dairenin kirası ne kadar?",
       "options": [
         "1.500 real",
-        "1.800 real",
         "2.000 real",
-        "2.200 real"
+        "2.200 real",
+        "1.800 real"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Bin sekiz yüz real; su ve aidat dahil.",
       "evidence": "Mil e oitocentos reais por mês, com água e condomínio incluídos."
     },
@@ -104,11 +104,11 @@
       "prompt": "Camila ilk daireyi neden istemiyor?",
       "options": [
         "Çok pahalı",
-        "Asansör yok",
         "Hayvan kabul edilmiyor",
+        "Asansör yok",
         "Merkeze uzak"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Ev sahibi hayvan kabul etmiyor; Camila’nın köpeği var.",
       "evidence": "o proprietário não aceita animais."
     },
@@ -116,12 +116,12 @@
       "id": "q4",
       "prompt": "İkinci daireyi ne zaman görecek?",
       "options": [
-        "Bugün sabah",
         "Yarın öğleden sonra saat dörtte",
+        "Bugün sabah",
         "Cumartesi",
         "Haftaya"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yarın öğleden sonra dörtte, kapıcı girişinde.",
       "evidence": "Claro, às quatro na portaria."
     }

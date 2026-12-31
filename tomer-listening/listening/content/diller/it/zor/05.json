@@ -1,0 +1,130 @@
+{
+  "id": "it-zor-05",
+  "level": "IT",
+  "sublevel": "zor",
+  "title": "Podcast: imparare a cucinare a trent'anni",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Valentina",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Ciao a tutti, sono Valentina. Oggi vi racconto una cosa un po' imbarazzante: fino a trent'anni non sapevo cucinare neanche un uovo."
+    },
+    {
+      "speaker": "v",
+      "text": "Vivevo di surgelati e di pizza. Mia madre, che cucina benissimo, non mi lasciava mai entrare in cucina, perché facevo troppo disordine."
+    },
+    {
+      "speaker": "v",
+      "text": "Poi, un anno fa, ho perso il lavoro. Mangiare fuori costava troppo, e così ho cominciato."
+    },
+    {
+      "speaker": "v",
+      "text": "Il primo piatto è stato un disastro. Ho messo lo zucchero al posto del sale nella pasta!"
+    },
+    {
+      "speaker": "v",
+      "text": "Non ho seguito un corso. Ho chiamato mia nonna ogni domenica in videochiamata, e lei mi ha insegnato una ricetta alla volta."
+    },
+    {
+      "speaker": "v",
+      "text": "La cosa più difficile non è stata cucinare, ma fare la spesa. Compravo sempre troppo e buttavo via metà delle verdure."
+    },
+    {
+      "speaker": "v",
+      "text": "Adesso scrivo un menù per tutta la settimana e spendo la metà."
+    },
+    {
+      "speaker": "v",
+      "text": "Ho ritrovato un lavoro, ma continuo a cucinare. Per me è come una meditazione: per un'ora non penso a niente."
+    },
+    {
+      "speaker": "v",
+      "text": "Se volete cominciare, il mio consiglio è questo: imparate bene tre piatti, non trenta. E invitate gli amici, anche se il risultato non è perfetto."
+    },
+    {
+      "speaker": "v",
+      "text": "La settimana prossima parleremo di pane fatto in casa."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Valentina yemek yapmaya neden başladı?",
+      "options": [
+        "Hasta olunca",
+        "Annesi isteyince",
+        "Evlenince",
+        "İşini kaybedince"
+      ],
+      "answer": 3,
+      "feedback": "İşsiz kalınca dışarıda yemek pahalı gelmiş.",
+      "evidence": "Mangiare fuori costava troppo, e così ho cominciato."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk yemekte ne hata yaptı?",
+      "options": [
+        "Suyu unuttu",
+        "Makarnayı yaktı",
+        "Tuz yerine şeker koydu",
+        "Çok tuz koydu"
+      ],
+      "answer": 2,
+      "feedback": "\"Lo zucchero al posto del sale\".",
+      "evidence": "Ho messo lo zucchero al posto del sale nella pasta!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ona kim öğretti?",
+      "options": [
+        "Büyükannesi",
+        "Annesi",
+        "Bir arkadaşı",
+        "Kurs hocası"
+      ],
+      "answer": 0,
+      "feedback": "Annesi mutfağa sokmuyormuş; büyükannesi görüntülü aramayla öğretmiş.",
+      "evidence": "lei mi ha insegnato una ricetta alla volta."
+    },
+    {
+      "id": "q4",
+      "prompt": "En zor olan neydi?",
+      "options": [
+        "Tarif bulmak",
+        "Yemek pişirmek",
+        "Bulaşık yıkamak",
+        "Alışveriş yapmak"
+      ],
+      "answer": 3,
+      "feedback": "Hep fazla alıp sebzelerin yarısını atıyormuş.",
+      "evidence": "La cosa più difficile non è stata cucinare, ma fare la spesa."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Üç yemeği iyi öğrenmelerini",
+        "Otuz tarif denemelerini",
+        "Kursa gitmelerini",
+        "Yalnız yemelerini"
+      ],
+      "answer": 0,
+      "feedback": "Az ama iyi: üç yemek, otuz değil.",
+      "evidence": "imparate bene tre piatti, non trenta."
+    }
+  ]
+}

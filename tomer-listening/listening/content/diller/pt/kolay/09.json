@@ -50,11 +50,11 @@
       "prompt": "Baba saat kaçta geliyor?",
       "options": [
         "Yedide",
-        "Sekizde",
         "Dokuzda",
-        "Onda"
+        "Onda",
+        "Sekizde"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Sekizde geliyor.",
       "evidence": "Hoje eu chego em casa às oito."
     },
@@ -75,12 +75,12 @@
       "id": "q3",
       "prompt": "Pedro ne satın almalı?",
       "options": [
-        "Ekmek",
         "Süt",
+        "Ekmek",
         "Meyve",
         "Peynir"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Çöpü çıkarıp süt alması isteniyor.",
       "evidence": "leva o lixo para fora e compra leite."
     }

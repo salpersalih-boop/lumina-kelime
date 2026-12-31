@@ -1,0 +1,88 @@
+{
+  "id": "en-kolay-01",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "Hi, I'm Olivia",
+  "topic": "Tanışma",
+  "instructions": "Olivia kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Olivia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Hi! My name is Olivia."
+    },
+    {
+      "speaker": "o",
+      "text": "I'm twenty-six years old and I'm from Canada."
+    },
+    {
+      "speaker": "o",
+      "text": "Now I live in Dublin."
+    },
+    {
+      "speaker": "o",
+      "text": "I'm a nurse and I work in a small hospital."
+    },
+    {
+      "speaker": "o",
+      "text": "I speak English and a little French."
+    },
+    {
+      "speaker": "o",
+      "text": "In my free time, I like cooking and swimming."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Olivia nereli?",
+      "options": [
+        "Fransız",
+        "İrlandalı",
+        "Kanadalı",
+        "Amerikalı"
+      ],
+      "answer": 2,
+      "feedback": "Kanadalı; Dublin şu an yaşadığı şehir.",
+      "evidence": "I'm from Canada."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Doktor",
+        "Yüzme öğretmeni",
+        "Aşçı",
+        "Hemşire"
+      ],
+      "answer": 3,
+      "feedback": "\"Nurse\" hemşire demek. Yemek yapmak ve yüzmek hobileri.",
+      "evidence": "I'm a nurse and I work in a small hospital."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi dili biraz konuşuyor?",
+      "options": [
+        "İspanyolca",
+        "Almanca",
+        "Fransızca",
+        "İtalyanca"
+      ],
+      "answer": 2,
+      "feedback": "\"A little French\": biraz Fransızca.",
+      "evidence": "I speak English and a little French."
+    }
+  ]
+}

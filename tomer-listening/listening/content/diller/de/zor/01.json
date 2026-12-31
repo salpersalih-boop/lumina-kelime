@@ -1,0 +1,118 @@
+{
+  "id": "de-zor-01",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Durchsage am Bahnsteig",
+  "topic": "Duyuru",
+  "instructions": "Peron duyurusu. Yeni saat ve perona dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Achtung an Gleis sieben. Der Zug nach Leipzig, Abfahrt vierzehn Uhr zwanzig, hat heute etwa fünfunddreißig Minuten Verspätung."
+    },
+    {
+      "speaker": "a",
+      "text": "Grund dafür ist ein technisches Problem an einer Tür."
+    },
+    {
+      "speaker": "a",
+      "text": "Bitte beachten Sie: Der Zug fährt heute von Gleis zwei ab."
+    },
+    {
+      "speaker": "a",
+      "text": "Reisende nach Halle können den Regionalzug um vierzehn Uhr vierzig von Gleis fünf nehmen. Ihre Fahrkarte ist auch dort gültig."
+    },
+    {
+      "speaker": "a",
+      "text": "Die Wagen der ersten Klasse befinden sich heute am Ende des Zuges, nicht am Anfang."
+    },
+    {
+      "speaker": "a",
+      "text": "Das Restaurant im Zug bleibt leider geschlossen. Getränke bekommen Sie kostenlos bei unserem Personal."
+    },
+    {
+      "speaker": "a",
+      "text": "Wir bitten um Entschuldigung."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gecikmenin nedeni ne?",
+      "options": [
+        "Kötü hava",
+        "Personel eksikliği",
+        "Raydaki ağaç",
+        "Bir kapı arızası"
+      ],
+      "answer": 3,
+      "feedback": "Kapıda teknik bir sorun var.",
+      "evidence": "Grund dafür ist ein technisches Problem an einer Tür."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren yaklaşık kaçta kalkacak?",
+      "options": [
+        "15.35",
+        "14.40",
+        "14.55",
+        "14.20"
+      ],
+      "answer": 2,
+      "feedback": "14.20 artı 35 dakika: 14.55.",
+      "evidence": "hat heute etwa fünfunddreißig Minuten Verspätung."
+    },
+    {
+      "id": "q3",
+      "prompt": "Leipzig treni bugün hangi perondan kalkıyor?",
+      "options": [
+        "4",
+        "7",
+        "2",
+        "5"
+      ],
+      "answer": 2,
+      "feedback": "Normalde yedi, bugün iki. Beş Halle treninin.",
+      "evidence": "Der Zug fährt heute von Gleis zwei ab."
+    },
+    {
+      "id": "q4",
+      "prompt": "Halle yolcuları ne yapabilir?",
+      "options": [
+        "Yeni bilet almalı",
+        "Yarını beklemeli",
+        "Aynı biletle başka trene binebilir",
+        "Otobüse binmeli"
+      ],
+      "answer": 2,
+      "feedback": "Biletleri bölgesel trende de geçerli.",
+      "evidence": "Ihre Fahrkarte ist auch dort gültig."
+    },
+    {
+      "id": "q5",
+      "prompt": "Birinci sınıf vagonlar nerede?",
+      "options": [
+        "Trenin sonunda",
+        "Trenin başında",
+        "Bugün yok",
+        "Ortada"
+      ],
+      "answer": 0,
+      "feedback": "Bugün başta değil, sonda.",
+      "evidence": "befinden sich heute am Ende des Zuges, nicht am Anfang."
+    }
+  ]
+}

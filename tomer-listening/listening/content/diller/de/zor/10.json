@@ -1,0 +1,158 @@
+{
+  "id": "de-zor-10",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Interview mit einer Lokführerin",
+  "topic": "Röportaj",
+  "instructions": "Genç bir makinistle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "i": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "c": {
+      "name": "Clara",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Heute spreche ich mit Clara Neumann. Sie ist siebenundzwanzig und fährt Züge mit bis zu achthundert Menschen. Clara, war das schon immer Ihr Traum?"
+    },
+    {
+      "speaker": "c",
+      "text": "Überhaupt nicht! Als Kind wollte ich Tierärztin werden. Nach der Schule habe ich dann in einem Reisebüro gearbeitet."
+    },
+    {
+      "speaker": "i",
+      "text": "Und wie sind Sie in den Führerstand gekommen?"
+    },
+    {
+      "speaker": "c",
+      "text": "Das Reisebüro musste schließen. Auf dem Weg zum Arbeitsamt habe ich am Bahnhof ein Plakat gesehen: Lokführer gesucht. Ich habe noch am selben Tag angerufen."
+    },
+    {
+      "speaker": "i",
+      "text": "Wie lange dauert die Ausbildung?"
+    },
+    {
+      "speaker": "c",
+      "text": "Bei mir waren es elf Monate, weil ich schon einen anderen Beruf hatte. Normalerweise dauert sie drei Jahre."
+    },
+    {
+      "speaker": "i",
+      "text": "Gab es Leute, die gesagt haben: Das ist doch nichts für Frauen?"
+    },
+    {
+      "speaker": "c",
+      "text": "Ja, aber interessanterweise nicht die Kollegen. Es war meine Tante. Heute fährt sie nur noch mit meinem Zug!"
+    },
+    {
+      "speaker": "i",
+      "text": "Was ist das Schönste an Ihrem Beruf?"
+    },
+    {
+      "speaker": "c",
+      "text": "Der Sonnenaufgang. Ich sitze ganz vorn, und niemand hat eine bessere Aussicht."
+    },
+    {
+      "speaker": "i",
+      "text": "Und was ist schwierig?"
+    },
+    {
+      "speaker": "c",
+      "text": "Nicht die Verantwortung, daran gewöhnt man sich. Schwierig sind die Arbeitszeiten. Ich habe oft am Wochenende Dienst, wenn meine Freunde feiern."
+    },
+    {
+      "speaker": "i",
+      "text": "Haben Sie einen Trick gegen Müdigkeit?"
+    },
+    {
+      "speaker": "c",
+      "text": "Kaffee hilft mir nicht. Ich schlafe vor der Nachtschicht genau zwanzig Minuten. Nicht mehr, sonst wird es schlimmer."
+    },
+    {
+      "speaker": "i",
+      "text": "Was wünschen Sie sich von den Fahrgästen?"
+    },
+    {
+      "speaker": "c",
+      "text": "Dass sie ab und zu winken. Wir sehen das, und wir freuen uns wirklich!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Clara çocukken ne olmak istiyordu?",
+      "options": [
+        "Makinist",
+        "Seyahat acentesi",
+        "Öğretmen",
+        "Veteriner"
+      ],
+      "answer": 3,
+      "feedback": "\"Tierärztin\" veteriner. Seyahat acentesinde sonradan çalışmış.",
+      "evidence": "Als Kind wollte ich Tierärztin werden."
+    },
+    {
+      "id": "q2",
+      "prompt": "İşi nasıl buldu?",
+      "options": [
+        "Garda bir afiş görerek",
+        "Teyzesi söyleyerek",
+        "İnternetten",
+        "İş kurumunda"
+      ],
+      "answer": 0,
+      "feedback": "İş kurumuna giderken garda afişi görmüş.",
+      "evidence": "habe ich am Bahnhof ein Plakat gesehen: Lokführer gesucht."
+    },
+    {
+      "id": "q3",
+      "prompt": "Eğitimi neden kısa sürdü?",
+      "options": [
+        "Üniversite okumuştu",
+        "Personel açığı vardı",
+        "Zaten bir mesleği vardı",
+        "Çok yetenekliydi"
+      ],
+      "answer": 2,
+      "feedback": "Normalde üç yıl; başka mesleği olduğu için on bir ay.",
+      "evidence": "weil ich schon einen anderen Beruf hatte."
+    },
+    {
+      "id": "q4",
+      "prompt": "İşin zor yanı ne?",
+      "options": [
+        "Gürültü",
+        "Sorumluluk",
+        "İş arkadaşları",
+        "Çalışma saatleri"
+      ],
+      "answer": 3,
+      "feedback": "Sorumluluğa alışılıyor; zor olan hafta sonu çalışmak.",
+      "evidence": "Schwierig sind die Arbeitszeiten."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yorgunluğa karşı ne yapıyor?",
+      "options": [
+        "20 dakika uyuyor",
+        "Kahve içiyor",
+        "Müzik dinliyor",
+        "Spor yapıyor"
+      ],
+      "answer": 0,
+      "feedback": "Kahve işe yaramıyor; tam yirmi dakika uyuyor.",
+      "evidence": "Ich schlafe vor der Nachtschicht genau zwanzig Minuten."
+    }
+  ]
+}

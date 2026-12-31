@@ -1,0 +1,141 @@
+{
+  "id": "ar-orta-10",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "مُفَاجَأَة لِأَبِي",
+  "titleLatin": "Mufâca'a li'abî",
+  "topic": "Organizasyon",
+  "instructions": "Babaya sürpriz planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sara",
+      "voice": "female"
+    },
+    "y": {
+      "name": "Yusuf",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "يَا يُوسُف، أَبِي سَيَرْجِع مِنَ السَّفَر يَوْم الْجُمْعَة. مَا رَأْيُكَ فِي مُفَاجَأَة؟",
+      "latin": "Yâ yûsuf, abî sayarciʿ mina as-safar yawm al-cumʿa. Mâ ra'yuka fî mufâca'a?"
+    },
+    {
+      "speaker": "y",
+      "text": "فِكْرَة رَائِعَة! هَلْ نَذْهَب إِلَى مَطْعَم؟",
+      "latin": "Fikra râ'iʿa! Hal nadhhab ilâ maṭʿam?"
+    },
+    {
+      "speaker": "s",
+      "text": "لَا، سَيَكُون مُتْعَبًا. الْبَيْت أَفْضَل.",
+      "latin": "Lâ, sayakûn mutʿaban. Al-bayt afḍal."
+    },
+    {
+      "speaker": "y",
+      "text": "صَحِيح. أَنَا سَأَطْبُخ السَّمَك، هُوَ يُحِبُّهُ.",
+      "latin": "Ṣaḥîḥ. Anâ sa'aṭbukh as-samak, huwa yuḥibbuhu."
+    },
+    {
+      "speaker": "s",
+      "text": "وَأَنَا سَأُنَظِّف الْبَيْت وَأَشْتَرِي الْأَزْهَار.",
+      "latin": "Wa'anâ sa'unaẓẓif al-bayt wa'aştarî al-az·hâr."
+    },
+    {
+      "speaker": "y",
+      "text": "وَمَنْ يَصْنَع الْحَلْوَى؟",
+      "latin": "Waman yaṣnaʿ al-ḥalwâ?"
+    },
+    {
+      "speaker": "s",
+      "text": "جَدَّتِي. الْكُنَافَة مِنْ يَدِهَا هِيَ الْأَفْضَل.",
+      "latin": "Caddatî. Al-kunâfa min yadihâ hiya al-afḍal."
+    },
+    {
+      "speaker": "y",
+      "text": "وَالْهَدِيَّة؟",
+      "latin": "Wal-hadiyya?"
+    },
+    {
+      "speaker": "s",
+      "text": "سَاعَتُهُ الْقَدِيمَة لَا تَعْمَل. أَخَذْتُهَا إِلَى الْمُصَلِّح، وَالْآن هِيَ مِثْل الْجَدِيدَة.",
+      "latin": "Sâʿatuhu al-qadîma lâ taʿmal. Akhadhtuhâ ilâ al-muṣalliḥ, wal-ân hiya mithl al-cadîda."
+    },
+    {
+      "speaker": "y",
+      "text": "سَيَفْرَح كَثِيرًا! مَنْ سَيَذْهَب إِلَى الْمَطَار؟",
+      "latin": "Sayafraḥ kathîran! Man sayadhhab ilâ al-maṭâr?"
+    },
+    {
+      "speaker": "s",
+      "text": "عَمِّي. وَسَيَتَّصِل بِنَا قَبْلَ الْوُصُول.",
+      "latin": "ʿAmmî. Wasayattaṣil binâ qabla al-wuṣûl."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden lokantaya gitmiyorlar?",
+      "options": [
+        "Lokanta kapalı",
+        "Yer yok",
+        "Lokanta pahalı",
+        "Babaları yorgun olacak"
+      ],
+      "answer": 3,
+      "feedback": "\"Mutʿab\" yorgun.",
+      "evidence": "لَا، سَيَكُون مُتْعَبًا. الْبَيْت أَفْضَل.",
+      "evidenceLatin": "Lâ, sayakûn mutʿaban. Al-bayt afḍal."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tatlıyı kim yapacak?",
+      "options": [
+        "Sara",
+        "Amcaları",
+        "Yusuf",
+        "Büyükanneleri"
+      ],
+      "answer": 3,
+      "feedback": "Künefenin en iyisi onun elinden.",
+      "evidence": "جَدَّتِي. الْكُنَافَة مِنْ يَدِهَا هِيَ الْأَفْضَل.",
+      "evidenceLatin": "Caddatî. Al-kunâfa min yadihâ hiya al-afḍal."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hediye ne?",
+      "options": [
+        "Çanta",
+        "Çiçek",
+        "Tamir edilen eski saati",
+        "Yeni bir saat"
+      ],
+      "answer": 2,
+      "feedback": "\"Al-muṣalliḥ\" tamirci.",
+      "evidence": "سَاعَتُهُ الْقَدِيمَة لَا تَعْمَل. أَخَذْتُهَا إِلَى الْمُصَلِّح",
+      "evidenceLatin": "Sâʿatuhu al-qadîma lâ taʿmal. Akhadhtuhâ ilâ al-muṣalliḥ"
+    },
+    {
+      "id": "q4",
+      "prompt": "Havaalanına kim gidecek?",
+      "options": [
+        "Amcaları",
+        "Yusuf",
+        "Sara",
+        "Büyükanneleri"
+      ],
+      "answer": 0,
+      "feedback": "Gelmeden önce arayacak.",
+      "evidence": "عَمِّي. وَسَيَتَّصِل بِنَا قَبْلَ الْوُصُول.",
+      "evidenceLatin": "ʿAmmî. Wasayattaṣil binâ qabla al-wuṣûl."
+    }
+  ]
+}

@@ -41,12 +41,12 @@
       "id": "q1",
       "prompt": "Madrid’de hava nasıl?",
       "options": [
-        "Yağmurlu",
         "Güneşli",
+        "Yağmurlu",
         "Bulutlu",
         "Karlı"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Madrid’de güneşli, 22 derece.",
       "evidence": "Hoy en Madrid hace sol y la temperatura es de veintidós grados."
     },
@@ -68,11 +68,11 @@
       "prompt": "Málaga’da sıcaklık kaç derece?",
       "options": [
         "22",
-        "25",
         "30",
+        "25",
         "35"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Málaga’da otuz derece.",
       "evidence": "En Málaga hace calor: treinta grados y cielo azul."
     }

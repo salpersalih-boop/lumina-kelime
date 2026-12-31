@@ -1,0 +1,150 @@
+{
+  "id": "de-zor-08",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Anruf aus der Fahrradwerkstatt",
+  "topic": "Telefon",
+  "instructions": "Bisikletçiden telefon. Neyin gerekli olduğunu ve fiyatı ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "w": {
+      "name": "Tamirci",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Bayan Lang",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "w",
+      "text": "Guten Tag, Frau Lang. Hier ist die Fahrradwerkstatt Berger."
+    },
+    {
+      "speaker": "l",
+      "text": "Ah, hallo! Ist mein Fahrrad fertig?"
+    },
+    {
+      "speaker": "w",
+      "text": "Fast. Sie wollten ja nur einen neuen Reifen. Aber mir ist noch etwas aufgefallen."
+    },
+    {
+      "speaker": "l",
+      "text": "Oh nein, was denn?"
+    },
+    {
+      "speaker": "w",
+      "text": "Die Kette ist sehr alt. Sie kann jeden Moment reißen."
+    },
+    {
+      "speaker": "l",
+      "text": "Muss ich sie wirklich wechseln?"
+    },
+    {
+      "speaker": "w",
+      "text": "Ich würde es empfehlen, besonders wenn Sie jeden Tag damit fahren. Das Licht hinten ging auch nicht, aber das habe ich schon repariert, kostenlos."
+    },
+    {
+      "speaker": "l",
+      "text": "Das ist nett. Was kostet das alles zusammen?"
+    },
+    {
+      "speaker": "w",
+      "text": "Der Reifen dreißig Euro, die Kette fünfundzwanzig, plus zwanzig Euro Arbeit."
+    },
+    {
+      "speaker": "l",
+      "text": "Gut, machen Sie das. Wann kann ich es holen? Am Samstag mache ich nämlich eine Tour."
+    },
+    {
+      "speaker": "w",
+      "text": "Morgen haben wir geschlossen, aber am Freitag ab zehn ist es fertig."
+    },
+    {
+      "speaker": "l",
+      "text": "Perfekt. Können Sie auch die Klingel wechseln? Meine hört niemand!"
+    },
+    {
+      "speaker": "w",
+      "text": "Klar. Die lauteste, die ich habe, kostet sechs Euro."
+    },
+    {
+      "speaker": "l",
+      "text": "Die nehme ich!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bayan Lang başta ne yaptırmak istemişti?",
+      "options": [
+        "Lastik değişimi",
+        "Işık tamiri",
+        "Zil değişimi",
+        "Zincir değişimi"
+      ],
+      "answer": 0,
+      "feedback": "Yalnızca yeni lastik istemişti.",
+      "evidence": "Sie wollten ja nur einen neuen Reifen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tamirci neyi ücretsiz yaptı?",
+      "options": [
+        "Arka ışığı",
+        "Zili",
+        "Zinciri",
+        "Lastiği"
+      ],
+      "answer": 0,
+      "feedback": "Arka ışığı para almadan onarmış.",
+      "evidence": "aber das habe ich schon repariert, kostenlos."
+    },
+    {
+      "id": "q3",
+      "prompt": "Zil dahil toplam ne kadar?",
+      "options": [
+        "75 €",
+        "81 €",
+        "61 €",
+        "55 €"
+      ],
+      "answer": 1,
+      "feedback": "30 + 25 + 20 = 75, zil 6 euro: 81.",
+      "evidence": "Der Reifen dreißig Euro, die Kette fünfundzwanzig, plus zwanzig Euro Arbeit."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bisikleti ne zaman alabilir?",
+      "options": [
+        "Yarın",
+        "Cuma, 10.00’dan sonra",
+        "Cumartesi",
+        "Bugün akşam"
+      ],
+      "answer": 1,
+      "feedback": "Yarın kapalılar, cuma ondan itibaren hazır.",
+      "evidence": "am Freitag ab zehn ist es fertig."
+    },
+    {
+      "id": "q5",
+      "prompt": "Neden yeni zil istiyor?",
+      "options": [
+        "Eskisi çalındı",
+        "Eskisi kırıldı",
+        "Eskisini kimse duymuyor",
+        "Eskisi çok yüksek"
+      ],
+      "answer": 2,
+      "feedback": "\"Meine hört niemand\": benimkini kimse duymuyor.",
+      "evidence": "Meine hört niemand!"
+    }
+  ]
+}

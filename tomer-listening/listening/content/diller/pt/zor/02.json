@@ -54,11 +54,11 @@
       "prompt": "Toplu taşıma kimlere ücretsiz olacak?",
       "options": [
         "Herkese",
-        "16 yaş altına",
         "65 yaş üstüne",
+        "16 yaş altına",
         "Öğrencilere"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "On altı yaş altına.",
       "evidence": "será gratuito para menores de dezesseis anos."
     },
@@ -66,12 +66,12 @@
       "id": "q2",
       "prompt": "Uygulama ne zaman başlıyor?",
       "options": [
+        "Gelecek pazartesi",
         "Bugün",
         "Yarın",
-        "Gelecek pazartesi",
         "Gelecek ay"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Gelecek pazartesiden itibaren.",
       "evidence": "a partir da próxima segunda-feira"
     },
@@ -80,11 +80,11 @@
       "prompt": "Maç kaç kaç bitti?",
       "options": [
         "1-3",
-        "3-1",
         "2-1",
-        "3-0"
+        "3-0",
+        "3-1"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Üçe bir kazandılar.",
       "evidence": "venceu ontem por três a um"
     },
@@ -93,11 +93,11 @@
       "prompt": "Bugün öğleden sonra hava nasıl?",
       "options": [
         "Yağmurlu",
-        "Fırtınalı",
         "Güneşli",
+        "Fırtınalı",
         "Karlı"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Sabah hafif yağmur, öğleden sonra güneş.",
       "evidence": "hoje chuva fraca pela manhã e sol à tarde"
     },
@@ -106,11 +106,11 @@
       "prompt": "Fırtına ne zaman bekleniyor?",
       "options": [
         "Bugün",
-        "Yarın",
         "Hafta sonu",
-        "Gelecek hafta"
+        "Gelecek hafta",
+        "Yarın"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Yarın bütün bölgede şiddetli fırtına.",
       "evidence": "Amanhã, porém, são esperadas tempestades fortes em toda a região."
     }

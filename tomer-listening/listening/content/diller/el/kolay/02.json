@@ -1,0 +1,108 @@
+{
+  "id": "el-kolay-02",
+  "level": "EL",
+  "sublevel": "kolay",
+  "title": "Το σπίτι στο νησί",
+  "titleLatin": "To spíti sto nisí",
+  "topic": "Ev",
+  "instructions": "Bir ada evi anlatılıyor. Renklere ve eşyalara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Eleni",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Η γιαγιά μου έχει ένα σπίτι σε ένα μικρό νησί.",
+      "latin": "İ yayá mu éhi éna spíti se éna mikró nisí."
+    },
+    {
+      "speaker": "e",
+      "text": "Το σπίτι είναι άσπρο και οι πόρτες είναι μπλε.",
+      "latin": "To spíti íne áspro ke i pórtes íne ble."
+    },
+    {
+      "speaker": "e",
+      "text": "Έχει δύο δωμάτια, μία κουζίνα και μία μεγάλη αυλή.",
+      "latin": "Éhi dhío dhomátya, mía kuzína ke mía megáli avlí."
+    },
+    {
+      "speaker": "e",
+      "text": "Στην αυλή υπάρχει μία λεμονιά και ένα παλιό τραπέζι.",
+      "latin": "Stin avlí ipárhi mía lemonyá ke éna palyó trapézi."
+    },
+    {
+      "speaker": "e",
+      "text": "Δεν έχει τηλεόραση, αλλά έχει ραδιόφωνο.",
+      "latin": "Dhen éhi tileórasi, alá éhi radhyófono."
+    },
+    {
+      "speaker": "e",
+      "text": "Από το παράθυρο βλέπω τη θάλασσα και τα καράβια.",
+      "latin": "Apó to paráthiro vlépo ti thálasa ke ta karávya."
+    },
+    {
+      "speaker": "e",
+      "text": "Η γιαγιά έχει τρεις γάτες. Κοιμούνται πάντα πάνω στις καρέκλες!",
+      "latin": "İ yayá éhi tris gátes. Kimúnde pánda páno stis karékles!"
+    },
+    {
+      "speaker": "e",
+      "text": "Κάθε καλοκαίρι μένω εκεί έναν μήνα.",
+      "latin": "Káthe kalokéri méno ekí énan mína."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kapılar ne renk?",
+      "options": [
+        "Beyaz",
+        "Mavi",
+        "Yeşil",
+        "Sarı"
+      ],
+      "answer": 1,
+      "feedback": "Ev beyaz (áspro), kapılar mavi (ble).",
+      "evidence": "Το σπίτι είναι άσπρο και οι πόρτες είναι μπλε.",
+      "evidenceLatin": "To spíti íne áspro ke i pórtes íne ble."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Mutfak",
+        "Radyo",
+        "Masa",
+        "Televizyon"
+      ],
+      "answer": 3,
+      "feedback": "\"Dhen éhi\" yok demek.",
+      "evidence": "Δεν έχει τηλεόραση, αλλά έχει ραδιόφωνο.",
+      "evidenceLatin": "Dhen éhi tileórasi, alá éhi radhyófono."
+    },
+    {
+      "id": "q3",
+      "prompt": "Eleni orada ne kadar kalıyor?",
+      "options": [
+        "Bütün yaz",
+        "Bir hafta",
+        "Her hafta sonu",
+        "Her yaz bir ay"
+      ],
+      "answer": 3,
+      "feedback": "\"Énan mína\" bir ay.",
+      "evidence": "Κάθε καλοκαίρι μένω εκεί έναν μήνα.",
+      "evidenceLatin": "Káthe kalokéri méno ekí énan mína."
+    }
+  ]
+}

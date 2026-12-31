@@ -1,0 +1,156 @@
+{
+  "id": "ru-orta-02",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Тёплая куртка",
+  "titleLatin": "Tyoplaya kurtka",
+  "topic": "Alışveriş",
+  "instructions": "Mağazada mont alışverişi. Beden, renk ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Artyom",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Добрый день! Вам помочь?",
+      "latin": "Dobrıy den! Vam pomoç?"
+    },
+    {
+      "speaker": "a",
+      "text": "Да, мне нужна тёплая куртка. Я еду в Сибирь.",
+      "latin": "Da, mne nujna tyoplaya kurtka. Ya yedu v Sibir."
+    },
+    {
+      "speaker": "p",
+      "text": "Тогда смотрите эту. Она очень тёплая, до минус тридцати.",
+      "latin": "Togda smotrite etu. Ona oçen tyoplaya, do minus tridtsati."
+    },
+    {
+      "speaker": "a",
+      "text": "Хорошая. А есть чёрная?",
+      "latin": "Horoşaya. A yest çornaya?"
+    },
+    {
+      "speaker": "p",
+      "text": "Чёрных уже нет. Есть серая и зелёная.",
+      "latin": "Çornıh uje net. Yest seraya i zelyonaya."
+    },
+    {
+      "speaker": "a",
+      "text": "Давайте серую. Можно примерить?",
+      "latin": "Davayte seruyu. Mojno primerit?"
+    },
+    {
+      "speaker": "p",
+      "text": "Конечно. Какой у вас размер?",
+      "latin": "Koneşno. Kakoy u vas razmer?"
+    },
+    {
+      "speaker": "a",
+      "text": "Пятидесятый.",
+      "latin": "Pyatidesyatıy."
+    },
+    {
+      "speaker": "p",
+      "text": "Вот, пожалуйста... Ну как?",
+      "latin": "Vot, pojaluysta... Nu kak?"
+    },
+    {
+      "speaker": "a",
+      "text": "Рукава короткие. Есть пятьдесят второй?",
+      "latin": "Rukava korotkiye. Yest pyatdesyat vtoroy?"
+    },
+    {
+      "speaker": "p",
+      "text": "Да, возьмите. Эта вам хорошо!",
+      "latin": "Da, vozmite. Eta vam horoşo!"
+    },
+    {
+      "speaker": "a",
+      "text": "Согласен. Сколько она стоит?",
+      "latin": "Soglasen. Skolko ona stoit?"
+    },
+    {
+      "speaker": "p",
+      "text": "Девять тысяч рублей. А если купите шапку, скидка на шапку пятьдесят процентов.",
+      "latin": "Devyat tısyaç rubley. A yesli kupite şapku, skidka na şapku pyatdesyat protsentov."
+    },
+    {
+      "speaker": "a",
+      "text": "Шапка у меня есть. Только куртку, пожалуйста.",
+      "latin": "Şapka u menya yest. Tolko kurtku, pojaluysta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Artyom'a neden mont lazım?",
+      "options": [
+        "Eskisi yırtıldı",
+        "Hediye alacak",
+        "Sibirya'ya gidiyor",
+        "Kayağa gidiyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Я еду в Сибирь\": Sibirya'ya gidiyorum.",
+      "evidence": "Я еду в Сибирь.",
+      "evidenceLatin": "Ya yedu v Sibir."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi rengi alıyor?",
+      "options": [
+        "Gri",
+        "Yeşil",
+        "Siyah",
+        "Mavi"
+      ],
+      "answer": 0,
+      "feedback": "Siyah kalmamış; griyi seçiyor.",
+      "evidence": "Давайте серую.",
+      "evidenceLatin": "Davayte seruyu."
+    },
+    {
+      "id": "q3",
+      "prompt": "50 bedenin sorunu ne?",
+      "options": [
+        "Çok geniş",
+        "Kolları kısa",
+        "Rengi soluk",
+        "Çok ağır"
+      ],
+      "answer": 1,
+      "feedback": "\"Рукава короткие\": kolları kısa.",
+      "evidence": "Рукава короткие.",
+      "evidenceLatin": "Rukava korotkiye."
+    },
+    {
+      "id": "q4",
+      "prompt": "Şapkayı neden almıyor?",
+      "options": [
+        "Zaten var",
+        "Pahalı",
+        "Beğenmedi",
+        "Kalmamış"
+      ],
+      "answer": 0,
+      "feedback": "İndirim var ama şapkası varmış.",
+      "evidence": "Шапка у меня есть.",
+      "evidenceLatin": "Şapka u menya yest."
+    }
+  ]
+}

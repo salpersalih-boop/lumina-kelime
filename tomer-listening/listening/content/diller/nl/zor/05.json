@@ -1,0 +1,158 @@
+{
+  "id": "nl-zor-05",
+  "level": "NL",
+  "sublevel": "zor",
+  "title": "Gesprek met een dijkwachter",
+  "topic": "Röportaj",
+  "instructions": "Bir set gönüllüsüyle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "h": {
+      "name": "Hidde",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Vandaag praat ik met Hidde Postma. Hij is vierendertig en vrijwillig dijkwachter in Friesland. Hidde, wat doet een dijkwachter?"
+    },
+    {
+      "speaker": "h",
+      "text": "Als het water hoog staat, lopen wij over de dijk en zoeken we naar zwakke plekken. Een gat van een mol kan al gevaarlijk zijn."
+    },
+    {
+      "speaker": "v",
+      "text": "Een mol? Dat kleine beestje?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ja! Water vindt elk gaatje. Eerst komt er een beetje door, en een uur later heb je een groot probleem."
+    },
+    {
+      "speaker": "v",
+      "text": "Hoe ben je hiermee begonnen?"
+    },
+    {
+      "speaker": "h",
+      "text": "Mijn overgrootvader verloor zijn boerderij bij de overstroming van negentienhonderddrieënvijftig. In onze familie praten we daar nog altijd over."
+    },
+    {
+      "speaker": "v",
+      "text": "Wat is je gewone werk?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ik ben bakker. Dat komt goed uit, want ik ben toch al wakker om drie uur 's nachts."
+    },
+    {
+      "speaker": "v",
+      "text": "Wat was je spannendste nacht?"
+    },
+    {
+      "speaker": "h",
+      "text": "Twee jaar geleden. We liepen met z'n tweeën in de storm en mijn zaklamp ging kapot. Toen hoorde ik water, maar ik zag niets. We hebben gebeld en binnen twintig minuten waren er dertig mensen met zandzakken."
+    },
+    {
+      "speaker": "v",
+      "text": "En het gat?"
+    },
+    {
+      "speaker": "h",
+      "text": "Dat was zo groot als een voetbal. De volgende ochtend heb ik voor iedereen gratis brood gebakken."
+    },
+    {
+      "speaker": "v",
+      "text": "Doen er genoeg jonge mensen mee?"
+    },
+    {
+      "speaker": "h",
+      "text": "Helaas niet. De meesten zijn boven de zestig. Daarom ga ik nu langs scholen."
+    },
+    {
+      "speaker": "v",
+      "text": "Wat vertel je de kinderen?"
+    },
+    {
+      "speaker": "h",
+      "text": "Dat ze op de bodem van de zee wonen. Dan zijn ze meteen stil!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Set neden bir köstebek yüzünden tehlikeye girer?",
+      "options": [
+        "Köstebek suyu kirletir",
+        "Su açtığı delikten sızar",
+        "Toprağı kurutur",
+        "İnsanları korkutur"
+      ],
+      "answer": 1,
+      "feedback": "\"Mol\" köstebek; küçük delik büyür.",
+      "evidence": "Een gat van een mol kan al gevaarlijk zijn."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hidde bu işe neden ilgi duyuyor?",
+      "options": [
+        "Maaşı yüksek",
+        "Okulda öğrenmiş",
+        "Babası mühendis",
+        "Ailesi selde çiftliğini kaybetmiş"
+      ],
+      "answer": 3,
+      "feedback": "1953 selinde büyük dedesinin çiftliği gitmiş.",
+      "evidence": "Mijn overgrootvader verloor zijn boerderij"
+    },
+    {
+      "id": "q3",
+      "prompt": "Asıl mesleği ne?",
+      "options": [
+        "Çiftçi",
+        "Futbolcu",
+        "Öğretmen",
+        "Fırıncı"
+      ],
+      "answer": 3,
+      "feedback": "Zaten gece üçte uyanık.",
+      "evidence": "Ik ben bakker."
+    },
+    {
+      "id": "q4",
+      "prompt": "Fırtınada deliği nasıl fark etti?",
+      "options": [
+        "Fenerle gördü",
+        "Biri aradı",
+        "Sabah buldu",
+        "Suyun sesini duydu"
+      ],
+      "answer": 3,
+      "feedback": "Feneri bozulmuş, yalnızca duymuş.",
+      "evidence": "Toen hoorde ik water, maar ik zag niets."
+    },
+    {
+      "id": "q5",
+      "prompt": "Neden okullara gidiyor?",
+      "options": [
+        "Ders kitabı yazıyor",
+        "Genç gönüllü az",
+        "Ekmek satmak için",
+        "Çocuğu orada okuyor"
+      ],
+      "answer": 1,
+      "feedback": "Çoğu gönüllü altmışın üstünde.",
+      "evidence": "Helaas niet. De meesten zijn boven de zestig."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "el-orta-01",
+  "level": "EL",
+  "sublevel": "orta",
+  "title": "Τραπέζι δίπλα στη θάλασσα",
+  "titleLatin": "Trapézi dhípla sti thálasa",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Taverna",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Bay Kostas",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Ταβέρνα «Ο Γλάρος», καλησπέρα!",
+      "latin": "Tavérna «O Gláros», kalispéra!"
+    },
+    {
+      "speaker": "k",
+      "text": "Καλησπέρα, θέλω να κλείσω ένα τραπέζι για την Κυριακή.",
+      "latin": "Kalispéra, thélo na klíso éna trapézi ya tin Kiriakí."
+    },
+    {
+      "speaker": "t",
+      "text": "Για πόσα άτομα;",
+      "latin": "Ya pósa átoma?"
+    },
+    {
+      "speaker": "k",
+      "text": "Για τρία. Όχι, συγγνώμη, για πέντε. Θα έρθουν και οι γονείς μου.",
+      "latin": "Ya tría. Óhi, singnómi, ya pénde. Tha érthun ke i gonís mu."
+    },
+    {
+      "speaker": "t",
+      "text": "Τι ώρα;",
+      "latin": "Ti óra?"
+    },
+    {
+      "speaker": "k",
+      "text": "Στις δύο το μεσημέρι.",
+      "latin": "Stis dhío to mesiméri."
+    },
+    {
+      "speaker": "t",
+      "text": "Στις δύο είμαστε γεμάτοι. Μπορείτε στις τρεις και μισή;",
+      "latin": "Stis dhío ímaste yemáti. Boríte stis tris ke misí?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ναι, δεν πειράζει. Θέλουμε ένα τραπέζι δίπλα στη θάλασσα.",
+      "latin": "Ne, dhen pirázi. Thélume éna trapézi dhípla sti thálasa."
+    },
+    {
+      "speaker": "t",
+      "text": "Αν δεν φυσάει πολύ, βεβαίως. Αλλιώς θα καθίσετε μέσα.",
+      "latin": "An dhen fisái polí, vevéos. Alyós tha kathísete mésa."
+    },
+    {
+      "speaker": "k",
+      "text": "Εντάξει. Έχετε φρέσκο ψάρι;",
+      "latin": "Endáksi. Éhete frésko psári?"
+    },
+    {
+      "speaker": "t",
+      "text": "Κάθε μέρα! Ο αδερφός μου είναι ψαράς.",
+      "latin": "Káthe méra! O adherfós mu íne psarás."
+    },
+    {
+      "speaker": "k",
+      "text": "Τέλεια. Η μητέρα μου δεν τρώει αλάτι, είναι πρόβλημα;",
+      "latin": "Télia. İ mitéra mu dhen trói aláti, íne próvlima?"
+    },
+    {
+      "speaker": "t",
+      "text": "Καθόλου, θα το πω στον μάγειρα.",
+      "latin": "Kathólu, tha to po ston máyira."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "2"
+      ],
+      "answer": 2,
+      "feedback": "Önce üç diyor, anne babasıyla beş oluyor.",
+      "evidence": "Όχι, συγγνώμη, για πέντε.",
+      "evidenceLatin": "Óhi, singnómi, ya pénde."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "14.00",
+        "15.00",
+        "15.30",
+        "13.30"
+      ],
+      "answer": 2,
+      "feedback": "İkide yer yok; \"tris ke misí\" üç buçuk.",
+      "evidence": "Μπορείτε στις τρεις και μισή;",
+      "evidenceLatin": "Boríte stis tris ke misí?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi durumda içeride oturacaklar?",
+      "options": [
+        "Yağmur yağarsa",
+        "Geç kalırlarsa",
+        "Çok sıcak olursa",
+        "Çok rüzgâr olursa"
+      ],
+      "answer": 3,
+      "feedback": "\"Fisái\" rüzgâr esiyor.",
+      "evidence": "Αν δεν φυσάει πολύ, βεβαίως.",
+      "evidenceLatin": "An dhen fisái polí, vevéos."
+    },
+    {
+      "id": "q4",
+      "prompt": "Annesi ne yemiyor?",
+      "options": [
+        "Tuz",
+        "Balık",
+        "Ekmek",
+        "Et"
+      ],
+      "answer": 0,
+      "feedback": "\"Aláti\" tuz.",
+      "evidence": "Η μητέρα μου δεν τρώει αλάτι, είναι πρόβλημα;",
+      "evidenceLatin": "İ mitéra mu dhen trói aláti, íne próvlima?"
+    }
+  ]
+}

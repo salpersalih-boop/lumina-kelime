@@ -1,0 +1,93 @@
+{
+  "id": "ar-kolay-06",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "الطَّقْس الْيَوْم",
+  "titleLatin": "Aṭ-ṭaqs al-yawm",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Şehirleri ve günleri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Sunucu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "صَبَاح الْخَيْر! هٰذَا هُوَ الطَّقْس الْيَوْم.",
+      "latin": "Ṣabâḥ al-khayr! Hâdhâ huwa aṭ-ṭaqs al-yawm."
+    },
+    {
+      "speaker": "k",
+      "text": "فِي الْقَاهِرَة الْجَوّ حَارّ وَمُشْمِس، ثَلَاثُون دَرَجَة.",
+      "latin": "Fî al-qâhira al-caww ḥârr wamuşmis, thalâthûn daraca."
+    },
+    {
+      "speaker": "k",
+      "text": "فِي بَيْرُوت مَطَر خَفِيف.",
+      "latin": "Fî bayrût maṭar khafîf."
+    },
+    {
+      "speaker": "k",
+      "text": "فِي عَمَّان الْجَوّ بَارِد، عَشْر دَرَجَات فَقَطْ.",
+      "latin": "Fî ʿammân al-caww bârid, ʿaşr daracât faqaṭ."
+    },
+    {
+      "speaker": "k",
+      "text": "غَدًا فِي الْقَاهِرَة رِيَاح قَوِيَّة. إِلَى اللِّقَاء!",
+      "latin": "Ghadan fî al-qâhira riyâḥ qawiyya. İlâ al-liqâ'!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün Kahire'de hava nasıl?",
+      "options": [
+        "Sıcak ve güneşli",
+        "Rüzgârlı",
+        "Soğuk",
+        "Yağmurlu"
+      ],
+      "answer": 0,
+      "feedback": "\"Ḥârr\" sıcak, \"muşmis\" güneşli.",
+      "evidence": "فِي الْقَاهِرَة الْجَوّ حَارّ وَمُشْمِس",
+      "evidenceLatin": "Fî al-qâhira al-caww ḥârr wamuşmis"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi şehirde yağmur var?",
+      "options": [
+        "Beyrut",
+        "Şam",
+        "Kahire",
+        "Amman"
+      ],
+      "answer": 0,
+      "feedback": "\"Maṭar\" yağmur.",
+      "evidence": "فِي بَيْرُوت مَطَر خَفِيف.",
+      "evidenceLatin": "Fî bayrût maṭar khafîf."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın Kahire'de ne olacak?",
+      "options": [
+        "Hafif yağmur",
+        "Kar",
+        "Sis",
+        "Kuvvetli rüzgâr"
+      ],
+      "answer": 3,
+      "feedback": "\"Riyâḥ qawiyya\" kuvvetli rüzgâr.",
+      "evidence": "غَدًا فِي الْقَاهِرَة رِيَاح قَوِيَّة.",
+      "evidenceLatin": "Ghadan fî al-qâhira riyâḥ qawiyya."
+    }
+  ]
+}

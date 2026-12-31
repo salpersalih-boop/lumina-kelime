@@ -83,11 +83,11 @@
       "prompt": "Metroyla yolculuk ne kadar sürüyor?",
       "options": [
         "Beş dakika",
-        "On dakika",
         "Yarım saat",
-        "Bir saat"
+        "Bir saat",
+        "On dakika"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Dört durak, yaklaşık on dakika.",
       "evidence": "Son cuatro paradas, unos diez minutos."
     },
@@ -95,12 +95,12 @@
       "id": "q3",
       "prompt": "Otobüsün dezavantajı ne?",
       "options": [
-        "Pahalı",
         "Trafik yüzünden yavaş",
+        "Pahalı",
         "Müzeye gitmiyor",
         "Kalabalık"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Trafikle yarım saat sürüyor.",
       "evidence": "pero con el tráfico tarda media hora."
     },

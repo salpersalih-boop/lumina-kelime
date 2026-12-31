@@ -1,0 +1,96 @@
+{
+  "id": "de-kolay-02",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Mein WG-Zimmer",
+  "topic": "Ev",
+  "instructions": "Paylaşımlı bir evdeki oda anlatılıyor. Eşyalara ve kişilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Paula",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Ich wohne mit zwei Freundinnen in einer Wohnung."
+    },
+    {
+      "speaker": "p",
+      "text": "Mein Zimmer ist klein, aber sehr hell."
+    },
+    {
+      "speaker": "p",
+      "text": "Ich habe ein Bett, einen Schreibtisch und einen gelben Stuhl."
+    },
+    {
+      "speaker": "p",
+      "text": "Der Schrank ist alt. Er ist von meiner Oma."
+    },
+    {
+      "speaker": "p",
+      "text": "Die Küche ist groß, und wir kochen oft zusammen."
+    },
+    {
+      "speaker": "p",
+      "text": "Leider haben wir nur ein Bad."
+    },
+    {
+      "speaker": "p",
+      "text": "Am Morgen muss ich manchmal lange warten!"
+    },
+    {
+      "speaker": "p",
+      "text": "Die Wohnung liegt im ersten Stock, direkt neben einem Café."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evde kaç kişi yaşıyor?",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "feedback": "Paula ve iki arkadaşı: üç kişi.",
+      "evidence": "Ich wohne mit zwei Freundinnen in einer Wohnung."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dolap kimden kalma?",
+      "options": [
+        "Annesinden",
+        "Arkadaşından",
+        "Komşusundan",
+        "Büyükannesinden"
+      ],
+      "answer": 3,
+      "feedback": "\"Oma\" büyükanne demek.",
+      "evidence": "Er ist von meiner Oma."
+    },
+    {
+      "id": "q3",
+      "prompt": "Paula sabahları neden bekliyor?",
+      "options": [
+        "Kafe kalabalık",
+        "Mutfak küçük",
+        "Asansör yok",
+        "Tek banyo var"
+      ],
+      "answer": 3,
+      "feedback": "Üç kişiye tek banyo düşüyor.",
+      "evidence": "Leider haben wir nur ein Bad."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "ru-kolay-09",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Сообщение для Саши",
+  "titleLatin": "Soobşçeniye dlya Saşi",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Buluşma bilgilerine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Maksim",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Саша, привет! Это Максим.",
+      "latin": "Saşa, privet! Eto Maksim."
+    },
+    {
+      "speaker": "m",
+      "text": "Сегодня мы играем в футбол.",
+      "latin": "Sevodnya mı igrayem v futbol."
+    },
+    {
+      "speaker": "m",
+      "text": "Начало в пять часов.",
+      "latin": "Naçalo v pyat çasov."
+    },
+    {
+      "speaker": "m",
+      "text": "Стадион около школы.",
+      "latin": "Stadion okolo şkolı."
+    },
+    {
+      "speaker": "m",
+      "text": "У меня есть мяч, но нет воды.",
+      "latin": "U menya yest myaç, no net vodı."
+    },
+    {
+      "speaker": "m",
+      "text": "Купи, пожалуйста, две бутылки.",
+      "latin": "Kupi, pojaluysta, dve butılki."
+    },
+    {
+      "speaker": "m",
+      "text": "Не опаздывай! Пока!",
+      "latin": "Ne opazdıvay! Poka!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün ne yapacaklar?",
+      "options": [
+        "Alışverişe gidecekler",
+        "Ders çalışacaklar",
+        "Futbol oynayacaklar",
+        "Maç izleyecekler"
+      ],
+      "answer": 2,
+      "feedback": "\"Играем в футбол\": futbol oynuyoruz.",
+      "evidence": "Сегодня мы играем в футбол.",
+      "evidenceLatin": "Sevodnya mı igrayem v futbol."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat kaçta başlıyor?",
+      "options": [
+        "17.00",
+        "15.00",
+        "18.00",
+        "16.00"
+      ],
+      "answer": 0,
+      "feedback": "\"В пять часов\" beşte.",
+      "evidence": "Начало в пять часов.",
+      "evidenceLatin": "Naçalo v pyat çasov."
+    },
+    {
+      "id": "q3",
+      "prompt": "Saşa ne getirecek?",
+      "options": [
+        "Forma",
+        "Ekmek",
+        "Top",
+        "Su"
+      ],
+      "answer": 3,
+      "feedback": "Top var, su yok: iki şişe su.",
+      "evidence": "У меня есть мяч, но нет воды.",
+      "evidenceLatin": "U menya yest myaç, no net vodı."
+    }
+  ]
+}

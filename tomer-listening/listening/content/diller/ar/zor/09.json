@@ -1,0 +1,121 @@
+{
+  "id": "ar-zor-09",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "إِعْلَان فِي الْبِنَايَة",
+  "titleLatin": "İʿlân fî al-binâya",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "أَيُّهَا السُّكَّان، الْمَاء سَيَنْقَطِع غَدًا مِنَ التَّاسِعَة إِلَى الثَّانِيَة عَشْرَة.",
+      "latin": "Ayyuhâ as-sukkân, al-mâ' sayanqaṭiʿ ghadan mina at-tâsiʿa ilâ ath-thâniya ʿaşra."
+    },
+    {
+      "speaker": "a",
+      "text": "الْكَهْرَبَاء لَنْ تَنْقَطِعَ.",
+      "latin": "Al-kahrabâ' lan tanqaṭiʿa."
+    },
+    {
+      "speaker": "a",
+      "text": "اِمْلَؤُوا الزُّجَاجَات اللَّيْلَة.",
+      "latin": "İmla'û az-zucâcât al-layla."
+    },
+    {
+      "speaker": "a",
+      "text": "الْمِصْعَد يَعْمَل، وَلٰكِنَّ بَاب الْمَوْقِف مُغْلَق.",
+      "latin": "Al-miṣʿad yaʿmal, walâkinna bâb al-mawqif mughlaq."
+    },
+    {
+      "speaker": "a",
+      "text": "لِلْأَسْئِلَة: الشَّقَّة رَقْم اِثْنَيْنِ. شُكْرًا.",
+      "latin": "Lil-as'ila: aş-şaqqa raqm ithnayni. Şukran."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yarın ne kesilecek?",
+      "options": [
+        "Gaz",
+        "İnternet",
+        "Su",
+        "Elektrik"
+      ],
+      "answer": 2,
+      "feedback": "Elektrik kesilmeyecek, su kesilecek.",
+      "evidence": "الْمَاء سَيَنْقَطِع غَدًا",
+      "evidenceLatin": "Al-mâ' sayanqaṭiʿ ghadan"
+    },
+    {
+      "id": "q2",
+      "prompt": "Kesinti kaçta bitiyor?",
+      "options": [
+        "10.00",
+        "09.00",
+        "12.00",
+        "02.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Ath-thâniya ʿaşra\" on iki. Yalnız \"ath-thâniya\" iki olurdu.",
+      "evidence": "مِنَ التَّاسِعَة إِلَى الثَّانِيَة عَشْرَة.",
+      "evidenceLatin": "Mina at-tâsiʿa ilâ ath-thâniya ʿaşra."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bu gece ne yapmalı?",
+      "options": [
+        "Işıkları kapatmalı",
+        "Arabayı çekmeli",
+        "Kapıyı kilitlemeli",
+        "Şişeleri doldurmalı"
+      ],
+      "answer": 3,
+      "feedback": "\"Zucâcât\" şişeler.",
+      "evidence": "اِمْلَؤُوا الزُّجَاجَات اللَّيْلَة.",
+      "evidenceLatin": "İmla'û az-zucâcât al-layla."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne kapalı?",
+      "options": [
+        "Çatı",
+        "Ana kapı",
+        "Asansör",
+        "Otopark kapısı"
+      ],
+      "answer": 3,
+      "feedback": "Asansör çalışıyor.",
+      "evidence": "وَلٰكِنَّ بَاب الْمَوْقِف مُغْلَق.",
+      "evidenceLatin": "Walâkinna bâb al-mawqif mughlaq."
+    },
+    {
+      "id": "q5",
+      "prompt": "Sorusu olan nereye gitmeli?",
+      "options": [
+        "12 numaralı daireye",
+        "2 numaralı daireye",
+        "Kapıcıya",
+        "Otoparka"
+      ],
+      "answer": 1,
+      "feedback": "\"İthnayni\" iki.",
+      "evidence": "لِلْأَسْئِلَة: الشَّقَّة رَقْم اِثْنَيْنِ.",
+      "evidenceLatin": "Lil-as'ila: aş-şaqqa raqm ithnayni."
+    }
+  ]
+}

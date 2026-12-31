@@ -1,0 +1,88 @@
+{
+  "id": "de-kolay-01",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Ich heiße Jonas",
+  "topic": "Tanışma",
+  "instructions": "Jonas kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Jonas",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Hallo! Ich heiße Jonas."
+    },
+    {
+      "speaker": "j",
+      "text": "Ich bin einunddreißig Jahre alt und komme aus Österreich."
+    },
+    {
+      "speaker": "j",
+      "text": "Jetzt wohne ich in Berlin."
+    },
+    {
+      "speaker": "j",
+      "text": "Ich bin Koch und arbeite in einem Hotel."
+    },
+    {
+      "speaker": "j",
+      "text": "Ich spreche Deutsch und ein bisschen Italienisch."
+    },
+    {
+      "speaker": "j",
+      "text": "In meiner Freizeit fahre ich gern Fahrrad."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Jonas nereli?",
+      "options": [
+        "Alman",
+        "İsviçreli",
+        "Avusturyalı",
+        "İtalyan"
+      ],
+      "answer": 2,
+      "feedback": "Avusturyalı; Berlin şu an yaşadığı şehir.",
+      "evidence": "Ich bin einunddreißig Jahre alt und komme aus Österreich."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "31",
+        "41",
+        "13",
+        "30"
+      ],
+      "answer": 0,
+      "feedback": "\"Einunddreißig\": bir ve otuz, yani 31. Almancada birler basamağı önce söylenir.",
+      "evidence": "Ich bin einunddreißig Jahre alt"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Aşçı",
+        "Otel müdürü",
+        "Şoför",
+        "Garson"
+      ],
+      "answer": 0,
+      "feedback": "\"Koch\" aşçı demek; otelde çalışıyor.",
+      "evidence": "Ich bin Koch und arbeite in einem Hotel."
+    }
+  ]
+}

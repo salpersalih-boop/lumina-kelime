@@ -1,0 +1,113 @@
+{
+  "id": "el-kolay-04",
+  "level": "EL",
+  "sublevel": "kolay",
+  "title": "Η μέρα της Μαρίας",
+  "titleLatin": "İ méra tis Marías",
+  "topic": "Günlük hayat",
+  "instructions": "Maria'nın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "el-GR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Η Μαρία ξυπνάει στις εφτά το πρωί.",
+      "latin": "İ María ksipnái stis eftá to proí."
+    },
+    {
+      "speaker": "a",
+      "text": "Πίνει έναν ελληνικό καφέ και τρώει ένα κουλούρι.",
+      "latin": "Píni énan elinikó kafé ke trói éna kulúri."
+    },
+    {
+      "speaker": "a",
+      "text": "Στις οχτώ πηγαίνει στη δουλειά με τα πόδια.",
+      "latin": "Stis ohtó piyéni sti dhulyá me ta pódhya."
+    },
+    {
+      "speaker": "a",
+      "text": "Η Μαρία δουλεύει σε ένα φαρμακείο.",
+      "latin": "İ María dhulévi se éna farmakío."
+    },
+    {
+      "speaker": "a",
+      "text": "Το μεσημέρι γυρίζει στο σπίτι και τρώει με τον άντρα της.",
+      "latin": "To mesiméri yirízi sto spíti ke trói me ton ándra tis."
+    },
+    {
+      "speaker": "a",
+      "text": "Το απόγευμα κοιμάται μισή ώρα. Μετά πάει πάλι στη δουλειά.",
+      "latin": "To apóyevma kimáte misí óra. Metá pái páli sti dhulyá."
+    },
+    {
+      "speaker": "a",
+      "text": "Στις εννιά το βράδυ κάνει μάθημα χορού με τις φίλες της.",
+      "latin": "Stis enyá to vrádhi káni máthima horú me tis fíles tis."
+    },
+    {
+      "speaker": "a",
+      "text": "Τρώνε αργά, στις δέκα και μισή.",
+      "latin": "Tróne argá, stis dhéka ke misí."
+    },
+    {
+      "speaker": "a",
+      "text": "Η Μαρία κοιμάται στις δώδεκα.",
+      "latin": "İ María kimáte stis dhódheka."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Maria işe nasıl gidiyor?",
+      "options": [
+        "Arabayla",
+        "Otobüsle",
+        "Yürüyerek",
+        "Metroyla"
+      ],
+      "answer": 2,
+      "feedback": "\"Me ta pódhya\" ayaklarla, yani yürüyerek.",
+      "evidence": "Στις οχτώ πηγαίνει στη δουλειά με τα πόδια.",
+      "evidenceLatin": "Stis ohtó piyéni sti dhulyá me ta pódhya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Dans okulunda",
+        "Hastanede",
+        "Fırında",
+        "Eczanede"
+      ],
+      "answer": 3,
+      "feedback": "\"Farmakío\" eczane.",
+      "evidence": "Η Μαρία δουλεύει σε ένα φαρμακείο.",
+      "evidenceLatin": "İ María dhulévi se éna farmakío."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam yemeği kaçta?",
+      "options": [
+        "24.00",
+        "22.30",
+        "21.00",
+        "10.30"
+      ],
+      "answer": 1,
+      "feedback": "\"Dhéka ke misí\" on buçuk.",
+      "evidence": "Τρώνε αργά, στις δέκα και μισή.",
+      "evidenceLatin": "Tróne argá, stis dhéka ke misí."
+    }
+  ]
+}

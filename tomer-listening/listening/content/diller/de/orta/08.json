@@ -1,0 +1,137 @@
+{
+  "id": "de-orta-08",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Ein Gespräch im Kindergarten",
+  "topic": "İş görüşmesi",
+  "instructions": "Kısa bir iş görüşmesi. Deneyim, saatler ve başlangıç tarihi.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Müdür",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Ben",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Hallo Ben, setzen Sie sich. Sie möchten also bei uns im Kindergarten arbeiten?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ja, ich möchte ein Praktikum machen, bevor ich studiere."
+    },
+    {
+      "speaker": "l",
+      "text": "Haben Sie schon Erfahrung mit Kindern?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ich habe drei kleine Geschwister, und letzten Sommer war ich Betreuer in einem Zeltlager."
+    },
+    {
+      "speaker": "l",
+      "text": "Das klingt gut. Was machen Sie besonders gern?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ich spiele Gitarre und singe mit den Kindern. Basteln kann ich leider nicht so gut."
+    },
+    {
+      "speaker": "l",
+      "text": "Musik ist perfekt, unsere Musiklehrerin ist nämlich gerade in Elternzeit."
+    },
+    {
+      "speaker": "b",
+      "text": "Oh, das passt ja!"
+    },
+    {
+      "speaker": "l",
+      "text": "Die Arbeitszeit ist von halb acht bis zwei Uhr. Am Freitag haben wir schon um zwölf Schluss."
+    },
+    {
+      "speaker": "b",
+      "text": "Bekomme ich auch Geld?"
+    },
+    {
+      "speaker": "l",
+      "text": "Ja, vierhundert Euro im Monat, und das Mittagessen ist frei."
+    },
+    {
+      "speaker": "b",
+      "text": "Wunderbar. Wie lange dauert das Praktikum?"
+    },
+    {
+      "speaker": "l",
+      "text": "Sechs Monate. Wir beginnen am ersten September, aber kommen Sie bitte schon am achtundzwanzigsten August. Da haben wir ein Sommerfest, und Sie können alle kennenlernen."
+    },
+    {
+      "speaker": "b",
+      "text": "Sehr gern! Ich bringe meine Gitarre mit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ben'in hangi deneyimi var?",
+      "options": [
+        "Anaokulunda staj yaptı",
+        "Okulda çalıştı",
+        "Kampta çocuklara baktı",
+        "Müzik dersi verdi"
+      ],
+      "answer": 2,
+      "feedback": "Geçen yaz bir çadır kampında görevliymiş.",
+      "evidence": "letzten Sommer war ich Betreuer in einem Zeltlager."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neyi pek iyi yapamıyor?",
+      "options": [
+        "El işi",
+        "Oyun",
+        "Gitar",
+        "Şarkı"
+      ],
+      "answer": 0,
+      "feedback": "\"Basteln\" el işi yapmak.",
+      "evidence": "Basteln kann ich leider nicht so gut."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cuma günü iş kaçta bitiyor?",
+      "options": [
+        "13.00",
+        "14.00",
+        "07.30",
+        "12.00"
+      ],
+      "answer": 3,
+      "feedback": "Diğer günler ikide, cuma on ikide.",
+      "evidence": "Am Freitag haben wir schon um zwölf Schluss."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ben neden 28 Ağustos'ta gelecek?",
+      "options": [
+        "Sınavı var",
+        "Yaz şenliği var",
+        "Sözleşme imzalanacak",
+        "Staj başlıyor"
+      ],
+      "answer": 1,
+      "feedback": "Staj 1 Eylül'de başlıyor; o gün herkesle tanışacağı şenlik var.",
+      "evidence": "Da haben wir ein Sommerfest, und Sie können alle kennenlernen."
+    }
+  ]
+}

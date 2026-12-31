@@ -1,0 +1,133 @@
+{
+  "id": "fr-orta-07",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Un colis perdu",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Gelmeyen bir kargo. Paket nerede, çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Destek",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Lucie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Service client, bonjour."
+    },
+    {
+      "speaker": "l",
+      "text": "Bonjour, j’attends un colis depuis une semaine, mais je n’ai rien reçu."
+    },
+    {
+      "speaker": "s",
+      "text": "Je vais regarder. Vous avez le numéro ?"
+    },
+    {
+      "speaker": "l",
+      "text": "Oui, c’est le huit cent six."
+    },
+    {
+      "speaker": "s",
+      "text": "Merci. Alors... Le livreur est passé mardi, mais il n’y avait personne."
+    },
+    {
+      "speaker": "l",
+      "text": "C’est impossible, j’étais à la maison toute la journée !"
+    },
+    {
+      "speaker": "s",
+      "text": "Attendez... Vous habitez au douze, rue des Lilas ?"
+    },
+    {
+      "speaker": "l",
+      "text": "Non, au vingt-deux !"
+    },
+    {
+      "speaker": "s",
+      "text": "Ah, voilà le problème. L’adresse est fausse dans notre système. Je la corrige tout de suite."
+    },
+    {
+      "speaker": "l",
+      "text": "Et où est mon colis maintenant ?"
+    },
+    {
+      "speaker": "s",
+      "text": "Il est au bureau de poste. Vous pouvez aller le chercher, ou nous le livrons jeudi."
+    },
+    {
+      "speaker": "l",
+      "text": "Livrez-le jeudi, s’il vous plaît. Je n’ai pas de voiture et il est lourd."
+    },
+    {
+      "speaker": "s",
+      "text": "C’est noté. Vous recevrez un message une heure avant."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Paket neden gelmedi?",
+      "options": [
+        "Adres yanlış kayıtlıydı",
+        "Paket kayboldu",
+        "Lucie evde yoktu",
+        "Kargo ücreti ödenmedi"
+      ],
+      "answer": 0,
+      "feedback": "Sistemde 22 yerine 12 numara yazıyormuş.",
+      "evidence": "L’adresse est fausse dans notre système."
+    },
+    {
+      "id": "q2",
+      "prompt": "Lucie hangi numarada oturuyor?",
+      "options": [
+        "2",
+        "806",
+        "22",
+        "12"
+      ],
+      "answer": 2,
+      "feedback": "12 yanlış kayıt; doğrusu 22.",
+      "evidence": "Non, au vingt-deux !"
+    },
+    {
+      "id": "q3",
+      "prompt": "Paket şu an nerede?",
+      "options": [
+        "Depoda",
+        "Postanede",
+        "Kargo aracında",
+        "Komşuda"
+      ],
+      "answer": 1,
+      "feedback": "\"Au bureau de poste\" postanede.",
+      "evidence": "Il est au bureau de poste."
+    },
+    {
+      "id": "q4",
+      "prompt": "Lucie neden kendisi almıyor?",
+      "options": [
+        "Vakti yok",
+        "Paket ağır, arabası yok",
+        "Hasta",
+        "Postane kapalı"
+      ],
+      "answer": 1,
+      "feedback": "Arabası olmadığı ve paket ağır olduğu için perşembe teslim istiyor.",
+      "evidence": "Je n’ai pas de voiture et il est lourd."
+    }
+  ]
+}

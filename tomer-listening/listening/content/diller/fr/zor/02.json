@@ -1,0 +1,114 @@
+{
+  "id": "fr-zor-02",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Les infos de midi",
+  "topic": "Haberler",
+  "instructions": "Öğle haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "j": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Il est midi, voici les informations."
+    },
+    {
+      "speaker": "j",
+      "text": "À Toulouse, les bus seront gratuits tous les week-ends à partir du mois de mars. La ville espère ainsi réduire le nombre de voitures dans le centre."
+    },
+    {
+      "speaker": "j",
+      "text": "Dans le nord, une boulangerie a vendu un billet de loterie gagnant. Le gagnant a deux mois pour se présenter, mais pour l’instant, personne n’est venu."
+    },
+    {
+      "speaker": "j",
+      "text": "Un musée de Strasbourg a retrouvé un tableau volé il y a trente ans. Il était caché dans le garage d’une maison à vendre."
+    },
+    {
+      "speaker": "j",
+      "text": "En sport, l’équipe de France féminine de handball a gagné vingt-six à vingt-quatre. Elle jouera la finale dimanche."
+    },
+    {
+      "speaker": "j",
+      "text": "Enfin, la météo : du soleil sur toute la côte, mais des orages en montagne. La baignade est déconseillée à cause des vagues."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Toulouse'da otobüsler ne zaman ücretsiz olacak?",
+      "options": [
+        "Hafta içi",
+        "Hafta sonları",
+        "Her gün",
+        "Yalnızca martta"
+      ],
+      "answer": 1,
+      "feedback": "Mart'tan itibaren her hafta sonu.",
+      "evidence": "les bus seront gratuits tous les week-ends à partir du mois de mars."
+    },
+    {
+      "id": "q2",
+      "prompt": "Piyangoyu kazanan kişi hakkında ne biliniyor?",
+      "options": [
+        "Parayı aldı",
+        "Henüz ortaya çıkmadı",
+        "Fırıncıymış",
+        "İki ay önce kazandı"
+      ],
+      "answer": 1,
+      "feedback": "Başvurmak için iki ayı var ama henüz kimse gelmemiş.",
+      "evidence": "pour l’instant, personne n’est venu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çalınan tablo nerede bulundu?",
+      "options": [
+        "Bir fırında",
+        "Bir müzede",
+        "Bir trende",
+        "Bir evin garajında"
+      ],
+      "answer": 3,
+      "feedback": "Satılık bir evin garajında saklıymış.",
+      "evidence": "Il était caché dans le garage d’une maison à vendre."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hentbol takımı ne yaptı?",
+      "options": [
+        "Şampiyon oldu",
+        "Berabere kaldı",
+        "Finale çıktı",
+        "Elendi"
+      ],
+      "answer": 2,
+      "feedback": "Maçı kazandı; final pazar günü.",
+      "evidence": "Elle jouera la finale dimanche."
+    },
+    {
+      "id": "q5",
+      "prompt": "Neden denize girilmesi önerilmiyor?",
+      "options": [
+        "Su soğuk",
+        "Fırtına yüzünden",
+        "Kirlilik yüzünden",
+        "Dalgalar yüzünden"
+      ],
+      "answer": 3,
+      "feedback": "Sahil güneşli ama dalga var; fırtına dağlarda.",
+      "evidence": "La baignade est déconseillée à cause des vagues."
+    }
+  ]
+}

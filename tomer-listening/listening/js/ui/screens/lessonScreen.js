@@ -47,6 +47,7 @@ export async function renderLesson(root, opts) {
           <span class="ls-chip">${set.questions.length} soru</span>
         </div>
         <h1 id="ls-lesson-title" lang="${esc(set.audio.lang)}" tabindex="-1">${esc(set.title)}</h1>
+        ${set.titleLatin ? `<p class="ls-latin">${esc(set.titleLatin)}</p>` : ''}
         ${set.instructions ? `<p class="ls-ins">${esc(set.instructions)}</p>` : ''}
       </header>
 

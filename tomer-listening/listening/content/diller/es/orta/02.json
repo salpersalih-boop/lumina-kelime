@@ -73,12 +73,12 @@
       "id": "q1",
       "prompt": "Müşteri ne arıyor?",
       "options": [
-        "Mavi bir gömlek",
         "Siyah pantolon",
         "Kırmızı ceket",
+        "Mavi bir gömlek",
         "Beyaz tişört"
       ],
-      "answer": 0,
+      "answer": 2,
       "feedback": "Düğün için mavi gömlek arıyor.",
       "evidence": "busco una camisa azul para una boda."
     },
@@ -100,11 +100,11 @@
       "prompt": "Ucuz gömleğin sorunu ne?",
       "options": [
         "Rengi farklı",
-        "Büyük geliyor",
         "Kirli",
-        "Yırtık"
+        "Yırtık",
+        "Büyük geliyor"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Sadece büyük beden var ve büyük geliyor.",
       "evidence": "me queda grande."
     },
@@ -112,12 +112,12 @@
       "id": "q4",
       "prompt": "İlk gömlekte ne kadar indirim var?",
       "options": [
-        "%5",
         "%10",
+        "%5",
         "%20",
         "%50"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Bugün yüzde on indirimli.",
       "evidence": "Hoy tiene un descuento del diez por ciento."
     }

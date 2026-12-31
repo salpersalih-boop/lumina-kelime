@@ -54,11 +54,11 @@
       "prompt": "Juliana saat kaçta uyanıyor?",
       "options": [
         "Altı",
-        "Altı buçuk",
         "Yedi",
-        "Yedi buçuk"
+        "Yedi buçuk",
+        "Altı buçuk"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Altı buçukta uyanıyor.",
       "evidence": "Eu acordo às seis e meia da manhã."
     },

@@ -1,0 +1,126 @@
+{
+  "id": "en-zor-07",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Before the exam begins",
+  "topic": "Yönerge",
+  "instructions": "Sınav kuralları. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Gözetmen",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Good morning, and please listen carefully before we begin."
+    },
+    {
+      "speaker": "t",
+      "text": "The exam has three parts and lasts two and a half hours. There is no break."
+    },
+    {
+      "speaker": "t",
+      "text": "You may write in blue or black pen. Do not use a pencil, except for the drawing in part two."
+    },
+    {
+      "speaker": "t",
+      "text": "Dictionaries are not allowed, but you can use a simple calculator in part three. You can't use the one on your phone."
+    },
+    {
+      "speaker": "t",
+      "text": "Phones must be switched off and left in your bag at the front of the room."
+    },
+    {
+      "speaker": "t",
+      "text": "If you need the bathroom, raise your hand. Nobody may leave in the first thirty minutes or in the last fifteen."
+    },
+    {
+      "speaker": "t",
+      "text": "Write your student number on every page, but do not write your name."
+    },
+    {
+      "speaker": "t",
+      "text": "If you finish early, check your answers. You will get your results by email in three weeks."
+    },
+    {
+      "speaker": "t",
+      "text": "You may turn over your papers now. Good luck!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sınav ne kadar sürüyor?",
+      "options": [
+        "3 saat",
+        "2 saat",
+        "3,5 saat",
+        "2,5 saat"
+      ],
+      "answer": 3,
+      "feedback": "Üç bölüm var ama süre iki buçuk saat.",
+      "evidence": "The exam has three parts and lasts two and a half hours."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kurşun kalem ne zaman kullanılabilir?",
+      "options": [
+        "Hiçbir zaman",
+        "Üçüncü bölümde",
+        "Her zaman",
+        "İkinci bölümdeki çizimde"
+      ],
+      "answer": 3,
+      "feedback": "Yalnızca ikinci bölümdeki çizim için.",
+      "evidence": "Do not use a pencil, except for the drawing in part two."
+    },
+    {
+      "id": "q3",
+      "prompt": "Üçüncü bölümde neye izin var?",
+      "options": [
+        "Sözlüğe",
+        "Basit hesap makinesine",
+        "Telefona",
+        "Ders notuna"
+      ],
+      "answer": 1,
+      "feedback": "Basit hesap makinesi olur, telefondaki olmaz.",
+      "evidence": "you can use a simple calculator in part three."
+    },
+    {
+      "id": "q4",
+      "prompt": "Her sayfaya ne yazılmalı?",
+      "options": [
+        "E-posta",
+        "Öğrenci numarası",
+        "Tarih",
+        "Ad soyad"
+      ],
+      "answer": 1,
+      "feedback": "Numara yazılacak, isim yazılmayacak.",
+      "evidence": "Write your student number on every page, but do not write your name."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ne zaman dışarı çıkılamaz?",
+      "options": [
+        "Sınav boyunca",
+        "Yalnızca son 30 dakikada",
+        "İlk 30 ve son 15 dakikada",
+        "Yalnızca ilk 15 dakikada"
+      ],
+      "answer": 2,
+      "feedback": "İlk otuz ve son on beş dakika yasak.",
+      "evidence": "Nobody may leave in the first thirty minutes or in the last fifteen."
+    }
+  ]
+}

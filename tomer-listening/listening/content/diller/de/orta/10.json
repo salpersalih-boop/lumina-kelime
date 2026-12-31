@@ -1,0 +1,125 @@
+{
+  "id": "de-orta-10",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Das Grillfest",
+  "topic": "Organizasyon",
+  "instructions": "Bir mangal partisi planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "j": {
+      "name": "Julia",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Peter",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Am Samstag machen wir das Grillfest. Wie viele Leute kommen eigentlich?"
+    },
+    {
+      "speaker": "p",
+      "text": "Zwölf haben zugesagt, aber die Müllers kommen doch nicht. Also zehn."
+    },
+    {
+      "speaker": "j",
+      "text": "Gut. Ich kümmere mich um die Salate."
+    },
+    {
+      "speaker": "p",
+      "text": "Und ich kaufe das Fleisch. Isst jemand kein Fleisch?"
+    },
+    {
+      "speaker": "j",
+      "text": "Ja, Lisa und Tom. Für sie grillen wir Gemüse und Käse."
+    },
+    {
+      "speaker": "p",
+      "text": "Wer bringt die Getränke mit?"
+    },
+    {
+      "speaker": "j",
+      "text": "Das macht mein Bruder, er hat ein großes Auto."
+    },
+    {
+      "speaker": "p",
+      "text": "Und wenn es regnet?"
+    },
+    {
+      "speaker": "j",
+      "text": "Dann feiern wir in der Garage. Du musst sie aber vorher aufräumen!"
+    },
+    {
+      "speaker": "p",
+      "text": "Oje, das dauert ja einen ganzen Tag."
+    },
+    {
+      "speaker": "j",
+      "text": "Dann fang am besten schon heute an!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecek?",
+      "options": [
+        "10",
+        "2",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "feedback": "On iki kişi söz vermiş ama Müller çifti gelmiyor: on.",
+      "evidence": "aber die Müllers kommen doch nicht. Also zehn."
+    },
+    {
+      "id": "q2",
+      "prompt": "İçecekleri kim getiriyor?",
+      "options": [
+        "Julia'nın erkek kardeşi",
+        "Peter",
+        "Julia",
+        "Lisa ve Tom"
+      ],
+      "answer": 0,
+      "feedback": "Büyük arabası olduğu için kardeşi getiriyor.",
+      "evidence": "Das macht mein Bruder, er hat ein großes Auto."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yağmur yağarsa ne olacak?",
+      "options": [
+        "İptal edilecek",
+        "Garajda kutlanacak",
+        "Pazara ertelenecek",
+        "Restorana gidilecek"
+      ],
+      "answer": 1,
+      "feedback": "\"Dann feiern wir in der Garage\".",
+      "evidence": "Dann feiern wir in der Garage."
+    },
+    {
+      "id": "q4",
+      "prompt": "Peter'in ayrıca ne yapması gerekiyor?",
+      "options": [
+        "Salata yapması",
+        "Arabayı yıkaması",
+        "Garajı toplaması",
+        "Sebze ızgara yapması"
+      ],
+      "answer": 2,
+      "feedback": "Garajı önceden düzenlemesi lazım.",
+      "evidence": "Du musst sie aber vorher aufräumen!"
+    }
+  ]
+}

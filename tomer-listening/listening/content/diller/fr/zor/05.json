@@ -1,0 +1,126 @@
+{
+  "id": "fr-zor-05",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Podcast : vivre sans voiture",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Romain",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Salut à tous, ici Romain. Aujourd’hui, je vais vous raconter comment j’ai vendu ma voiture il y a exactement un an."
+    },
+    {
+      "speaker": "r",
+      "text": "Au début, ce n’était pas pour la planète. Je vais être honnête : elle est tombée en panne, et la réparation coûtait plus cher que la voiture !"
+    },
+    {
+      "speaker": "r",
+      "text": "Je me suis dit : je vais essayer pendant trois mois, et après, j’en achèterai une autre."
+    },
+    {
+      "speaker": "r",
+      "text": "Le premier mois a été compliqué. Je n’avais pas l’habitude de préparer mes trajets, et je suis arrivé en retard au travail quatre fois."
+    },
+    {
+      "speaker": "r",
+      "text": "Puis j’ai acheté un vélo électrique d’occasion. Et là, tout a changé. Je mets maintenant vingt minutes pour aller au bureau. En voiture, je mettais une demi-heure à cause des embouteillages."
+    },
+    {
+      "speaker": "r",
+      "text": "Je pensais que l’hiver serait le plus difficile. En fait, le froid, ça va. Le vrai problème, c’est la pluie."
+    },
+    {
+      "speaker": "r",
+      "text": "Pour les grosses courses, je me fais livrer. Et pour les vacances, je loue une voiture, deux ou trois fois par an."
+    },
+    {
+      "speaker": "r",
+      "text": "J’ai fait mes calculs : j’ai économisé environ deux mille euros. Avec cet argent, je suis parti au Portugal, en train !"
+    },
+    {
+      "speaker": "r",
+      "text": "Est-ce que tout le monde peut faire comme moi ? Non. À la campagne, sans bus, c’est presque impossible. Mais en ville, essayez au moins une semaine."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Romain arabasını neden sattı?",
+      "options": [
+        "Şehirden taşındı",
+        "Paraya ihtiyacı vardı",
+        "Tamiri arabadan pahalıydı",
+        "Çevreyi korumak için"
+      ],
+      "answer": 2,
+      "feedback": "Dürüstçe söylüyor: sebep çevre değil, pahalı tamir.",
+      "evidence": "la réparation coûtait plus cher que la voiture !"
+    },
+    {
+      "id": "q2",
+      "prompt": "İşe şimdi ne kadar sürede gidiyor?",
+      "options": [
+        "40 dakika",
+        "20 dakika",
+        "30 dakika",
+        "1 saat"
+      ],
+      "answer": 1,
+      "feedback": "Bisikletle yirmi; arabayla yarım saatti.",
+      "evidence": "Je mets maintenant vingt minutes pour aller au bureau."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ona göre asıl zorluk ne?",
+      "options": [
+        "Yağmur",
+        "Soğuk",
+        "Trafik",
+        "Yokuşlar"
+      ],
+      "answer": 0,
+      "feedback": "Kışın soğuğu sandığı kadar kötü değil, sorun yağmur.",
+      "evidence": "Le vrai problème, c’est la pluie."
+    },
+    {
+      "id": "q4",
+      "prompt": "Tatillerde ne yapıyor?",
+      "options": [
+        "Araba kiralıyor",
+        "Uçakla gidiyor",
+        "Evde kalıyor",
+        "Arkadaşının arabasını alıyor"
+      ],
+      "answer": 0,
+      "feedback": "Yılda iki üç kez araba kiralıyor.",
+      "evidence": "pour les vacances, je loue une voiture, deux ou trois fois par an."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kimler için neredeyse imkânsız diyor?",
+      "options": [
+        "Yaşlılar",
+        "Öğrenciler",
+        "Köyde oturanlar",
+        "Çocuklu aileler"
+      ],
+      "answer": 2,
+      "feedback": "Otobüs olmayan kırsal bölgede çok zor.",
+      "evidence": "À la campagne, sans bus, c’est presque impossible."
+    }
+  ]
+}

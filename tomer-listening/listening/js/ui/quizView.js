@@ -94,7 +94,7 @@ export function mountQuiz(root, set, { onGraded, onRetry, next }) {
         <div class="ls-fb ${item.isCorrect ? 'ok' : 'no'}">
           <p class="ls-fb-status">${status}</p>
           <p class="ls-fb-text">${esc(q.feedback)}</p>
-          <p class="ls-fb-quote"><span>Metinde geçen cümle</span><q lang="${esc(set.audio.lang)}">${esc(q.evidence)}</q></p>
+          <p class="ls-fb-quote"><span>Metinde geçen cümle</span><q lang="${esc(set.audio.lang)}" dir="auto">${esc(q.evidence)}</q>${q.evidenceLatin ? `<small class="ls-latin" lang="und-Latn" dir="ltr">${esc(q.evidenceLatin)}</small>` : ''}</p>
         </div>`);
     });
 

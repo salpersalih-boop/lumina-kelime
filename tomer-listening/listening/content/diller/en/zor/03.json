@@ -1,0 +1,122 @@
+{
+  "id": "en-zor-03",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Voicemail: a new plan for Friday",
+  "topic": "Sesli mesaj",
+  "instructions": "Plan değişiyor. Eski ve yeni bilgiyi karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Sophie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hi Mark, it's Sophie. I'm calling about Friday."
+    },
+    {
+      "speaker": "s",
+      "text": "I know we said we'd meet at the theatre at seven, but the show has been cancelled because the main actor is ill."
+    },
+    {
+      "speaker": "s",
+      "text": "They're giving us our money back, so don't worry about that."
+    },
+    {
+      "speaker": "s",
+      "text": "Instead, my cousin is playing in a jazz band at the Green Room. It starts at nine, and it's free."
+    },
+    {
+      "speaker": "s",
+      "text": "I thought we could have dinner first. There's a new Lebanese place nearby, so let's meet there at half past seven."
+    },
+    {
+      "speaker": "s",
+      "text": "I've already asked Hannah, and she's coming too, but Peter can't because he's working."
+    },
+    {
+      "speaker": "s",
+      "text": "Oh, and don't drive, because parking there is impossible. Take the tram to Hill Street."
+    },
+    {
+      "speaker": "s",
+      "text": "Could you send me a message before Thursday? I need to book the table. Bye!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tiyatro neden iptal oldu?",
+      "options": [
+        "Hava kötü",
+        "Bilet satılmadı",
+        "Başrol oyuncusu hasta",
+        "Bina kapandı"
+      ],
+      "answer": 2,
+      "feedback": "Baş oyuncu hastalanmış.",
+      "evidence": "the show has been cancelled because the main actor is ill."
+    },
+    {
+      "id": "q2",
+      "prompt": "Mark ile Sophie saat kaçta buluşacak?",
+      "options": [
+        "20.30",
+        "19.30",
+        "19.00",
+        "21.00"
+      ],
+      "answer": 1,
+      "feedback": "19.00 eski plan, 21.00 konserin başlangıcı.",
+      "evidence": "let's meet there at half past seven."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kim gelemiyor?",
+      "options": [
+        "Kuzeni",
+        "Hannah",
+        "Mark",
+        "Peter"
+      ],
+      "answer": 3,
+      "feedback": "Peter çalışıyor; Hannah geliyor.",
+      "evidence": "Peter can't because he's working."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sophie neden arabayla gelmemesini söylüyor?",
+      "options": [
+        "Park yeri bulunmuyor",
+        "Yol kapalı",
+        "Trafik çok",
+        "Benzin pahalı"
+      ],
+      "answer": 0,
+      "feedback": "\"Parking there is impossible\": park etmek imkânsız.",
+      "evidence": "don't drive, because parking there is impossible."
+    },
+    {
+      "id": "q5",
+      "prompt": "Mark ne yapmalı?",
+      "options": [
+        "Hannah'yı aramalı",
+        "Perşembeden önce mesaj atmalı",
+        "Masa ayırtmalı",
+        "Bilet almalı"
+      ],
+      "answer": 1,
+      "feedback": "Masayı Sophie ayırtacak; Mark yalnızca haber verecek.",
+      "evidence": "Could you send me a message before Thursday?"
+    }
+  ]
+}

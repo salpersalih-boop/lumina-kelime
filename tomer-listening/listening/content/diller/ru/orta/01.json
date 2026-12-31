@@ -1,0 +1,146 @@
+{
+  "id": "ru-orta-01",
+  "level": "RU",
+  "sublevel": "orta",
+  "title": "Столик на пятницу",
+  "titleLatin": "Stolik na pyatnitsu",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "g": {
+      "name": "Bay Volkov",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Ресторан «Берёза», добрый день!",
+      "latin": "Restoran «Beryoza», dobrıy den!"
+    },
+    {
+      "speaker": "g",
+      "text": "Здравствуйте! Я хочу заказать столик на пятницу.",
+      "latin": "Zdravstvuyte! Ya hoçu zakazat stolik na pyatnitsu."
+    },
+    {
+      "speaker": "r",
+      "text": "На сколько человек?",
+      "latin": "Na skolko çelovek?"
+    },
+    {
+      "speaker": "g",
+      "text": "На троих. Ой, нет, на четверых. Мой сын тоже придёт.",
+      "latin": "Na troih. Oy, net, na çetverıh. Moy sın toje pridyot."
+    },
+    {
+      "speaker": "r",
+      "text": "Хорошо. На какое время?",
+      "latin": "Horoşo. Na kakoye vremya?"
+    },
+    {
+      "speaker": "g",
+      "text": "На семь часов вечера.",
+      "latin": "Na sem çasov veçera."
+    },
+    {
+      "speaker": "r",
+      "text": "К сожалению, в семь всё занято. Можно в шесть или в восемь.",
+      "latin": "K sojaleniyu, v sem vsyo zanyato. Mojno v şest ili v vosem."
+    },
+    {
+      "speaker": "g",
+      "text": "Тогда в восемь. А у вас есть живая музыка?",
+      "latin": "Togda v vosem. A u vas yest jivaya muzıka?"
+    },
+    {
+      "speaker": "r",
+      "text": "Да, по пятницам играет пианист.",
+      "latin": "Da, po pyatnitsam igrayet pianist."
+    },
+    {
+      "speaker": "g",
+      "text": "Отлично! Только мы хотим сидеть далеко от музыки, моя мама плохо слышит.",
+      "latin": "Otliçno! Tolko mı hotim sidet daleko ot muzıki, moya mama ploho slışit."
+    },
+    {
+      "speaker": "r",
+      "text": "Понимаю. Есть тихий столик у окна. На какую фамилию записать?",
+      "latin": "Ponimayu. Yest tihiy stolik u okna. Na kakuyu familiyu zapisat?"
+    },
+    {
+      "speaker": "g",
+      "text": "Волков. Спасибо!",
+      "latin": "Volkov. Spasibo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "feedback": "Önce üç diyor, oğlu da geleceği için dört oluyor.",
+      "evidence": "Ой, нет, на четверых.",
+      "evidenceLatin": "Oy, net, na çetverıh."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "21.00",
+        "20.00",
+        "18.00",
+        "19.00"
+      ],
+      "answer": 1,
+      "feedback": "Yedi dolu; altı ya da sekizden sekizi seçiyor.",
+      "evidence": "Тогда в восемь.",
+      "evidenceLatin": "Togda v vosem."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cuma günleri restoranda ne var?",
+      "options": [
+        "Çocuk menüsü",
+        "Dans gösterisi",
+        "İndirim",
+        "Canlı piyano"
+      ],
+      "answer": 3,
+      "feedback": "Cumaları piyanist çalıyor.",
+      "evidence": "Да, по пятницам играет пианист.",
+      "evidenceLatin": "Da, po pyatnitsam igrayet pianist."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden müzikten uzak oturmak istiyorlar?",
+      "options": [
+        "İş konuşacaklar",
+        "Annesi iyi duymuyor",
+        "Oğlu uyuyacak",
+        "Müzik sevmiyorlar"
+      ],
+      "answer": 1,
+      "feedback": "\"Плохо слышит\": iyi duymuyor.",
+      "evidence": "моя мама плохо слышит.",
+      "evidenceLatin": "moya mama ploho slışit."
+    }
+  ]
+}

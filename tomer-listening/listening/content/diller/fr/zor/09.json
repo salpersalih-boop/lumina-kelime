@@ -1,0 +1,106 @@
+{
+  "id": "fr-zor-09",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Avis : travaux au parking",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Avis aux clients. Le parking souterrain sera fermé lundi et mardi, pas mercredi."
+    },
+    {
+      "speaker": "a",
+      "text": "Garez-vous derrière le magasin, c’est gratuit pendant deux heures."
+    },
+    {
+      "speaker": "a",
+      "text": "L’entrée principale reste ouverte."
+    },
+    {
+      "speaker": "a",
+      "text": "Pour nous excuser du dérangement, nous vous offrons un café."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Otopark hangi günler kapalı?",
+      "options": [
+        "Pazartesi ve salı",
+        "Bütün hafta",
+        "Salı ve çarşamba",
+        "Yalnızca çarşamba"
+      ],
+      "answer": 0,
+      "feedback": "Çarşamba açık.",
+      "evidence": "Le parking souterrain sera fermé lundi et mardi, pas mercredi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Müşteriler nereye park edebilir?",
+      "options": [
+        "Sokağa",
+        "Mağazanın arkasına",
+        "Yer altına",
+        "Mağazanın önüne"
+      ],
+      "answer": 1,
+      "feedback": "\"Derrière le magasin\" mağazanın arkası.",
+      "evidence": "Garez-vous derrière le magasin"
+    },
+    {
+      "id": "q3",
+      "prompt": "Park ne kadar süre ücretsiz?",
+      "options": [
+        "1 saat",
+        "Bütün gün",
+        "2 saat",
+        "12 saat"
+      ],
+      "answer": 2,
+      "feedback": "\"Pendant deux heures\" iki saat boyunca.",
+      "evidence": "c’est gratuit pendant deux heures."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ana giriş ne durumda?",
+      "options": [
+        "Açık",
+        "Kapalı",
+        "Yalnızca çalışanlara açık",
+        "Taşınmış"
+      ],
+      "answer": 0,
+      "feedback": "Ana giriş açık kalıyor.",
+      "evidence": "L’entrée principale reste ouverte."
+    },
+    {
+      "id": "q5",
+      "prompt": "Müşterilere ne ikram ediliyor?",
+      "options": [
+        "İndirim kuponu",
+        "Kahve",
+        "Su",
+        "Tatlı"
+      ],
+      "answer": 1,
+      "feedback": "Rahatsızlık için bir kahve ikram ediliyor.",
+      "evidence": "nous vous offrons un café."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ko-kolay-05",
+  "level": "KO",
+  "sublevel": "kolay",
+  "title": "시장의 김 할머니",
+  "titleLatin": "Sijangui gim halmeoni",
+  "topic": "İnsanlar",
+  "instructions": "Pazarda çalışan bir büyükanne anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Hana",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "우리 동네에 큰 시장이 있어요. 거기에서 김 할머니가 만두를 팔아요.",
+      "latin": "Uri dongnee keun sijangi isseoyo. Geogieseo gim halmeoniga mandureul parayo."
+    },
+    {
+      "speaker": "h",
+      "text": "할머니는 일흔여섯 살이에요. 키는 작지만 목소리는 아주 커요.",
+      "latin": "Halmeonineun ilheunyeoseot sarieyo. Kineun jakjiman moksorineun aju keoyo."
+    },
+    {
+      "speaker": "h",
+      "text": "할머니는 사십 년 동안 같은 자리에서 일했어요. 비가 와도 눈이 와도 매일 나와요.",
+      "latin": "Halmeonineun sasip nyeon dongan gateun jarieseo ilhaesseoyo. Biga wado nuni wado maeil nawayo."
+    },
+    {
+      "speaker": "h",
+      "text": "만두는 두 가지가 있어요. 고기만두하고 김치만두예요. 저는 김치만두를 더 좋아해요.",
+      "latin": "Manduneun du gajiga isseoyo. Gogimanduhago gimchimanduyeyo. Jeoneun gimchimandureul deo joahaeyo."
+    },
+    {
+      "speaker": "h",
+      "text": "할머니는 계산기를 안 써요. 머리로 계산해요. 한 번도 틀리지 않았어요!",
+      "latin": "Halmeonineun gyesangireul an sseoyo. Meoriro gyesanhaeyo. Han beondo teulliji anasseoyo!"
+    },
+    {
+      "speaker": "h",
+      "text": "옛날에 할머니는 수학 선생님이 되고 싶었어요. 하지만 집에 돈이 없어서 학교를 그만뒀어요.",
+      "latin": "Yennare halmeonineun suhak seonsaengnimi doego sipeosseoyo. Hajiman jibe doni eopsseoseo hakgyoreul geumandwosseoyo."
+    },
+    {
+      "speaker": "h",
+      "text": "지금은 시장 아이들에게 수학을 가르쳐요. 숙제를 다 하면 만두를 하나 줘요.",
+      "latin": "Jigeumeun sijang aideurege suhageul gareuchyeoyo. Sukjereul da hamyeon mandureul hana jwoyo."
+    },
+    {
+      "speaker": "h",
+      "text": "저도 어렸을 때 거기에서 공부했어요. 만두를 아주 많이 먹었어요.",
+      "latin": "Jeodo eoryeosseul ttae geogieseo gongbuhaesseoyo. Mandureul aju mani meogeosseoyo."
+    },
+    {
+      "speaker": "h",
+      "text": "작년에 저는 대학교에 들어갔어요. 전공은 수학이에요.",
+      "latin": "Jangnyeone jeoneun daehakgyoe deureogasseoyo. Jeongongeun suhagieyo."
+    },
+    {
+      "speaker": "h",
+      "text": "할머니에게 말했을 때, 할머니는 울었어요. 그리고 만두를 열 개 주셨어요.",
+      "latin": "Halmeoniege malhaesseul ttae, halmeonineun ureosseoyo. Geurigo mandureul yeol gae jusyeosseoyo."
+    },
+    {
+      "speaker": "h",
+      "text": "할머니는 말했어요. “이제 네가 나를 가르쳐 줘.”",
+      "latin": "Halmeonineun malhaesseoyo. “Ije nega nareul gareuchyeo jwo.”"
+    },
+    {
+      "speaker": "h",
+      "text": "그래서 요즘 저는 토요일마다 시장에 가요.",
+      "latin": "Geuraeseo yojeum jeoneun toyoilmada sijange gayo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kim nine pazarda ne satıyor?",
+      "options": [
+        "Kimchi",
+        "Mantı",
+        "Balık",
+        "Kitap"
+      ],
+      "answer": 1,
+      "feedback": "\"Mandu\" mantı.",
+      "evidence": "거기에서 김 할머니가 만두를 팔아요.",
+      "evidenceLatin": "Geogieseo gim halmeoniga mandureul parayo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Eskiden ne olmak istiyordu?",
+      "options": [
+        "Aşçı",
+        "Doktor",
+        "Matematik öğretmeni",
+        "Şarkıcı"
+      ],
+      "answer": 2,
+      "feedback": "Para olmadığı için okulu bırakmış.",
+      "evidence": "옛날에 할머니는 수학 선생님이 되고 싶었어요.",
+      "evidenceLatin": "Yennare halmeonineun suhak seonsaengnimi doego sipeosseoyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ödevini bitiren çocuk ne alıyor?",
+      "options": [
+        "Para",
+        "Bir mantı",
+        "Hesap makinesi",
+        "Kalem"
+      ],
+      "answer": 1,
+      "feedback": "\"Sukje\" ödev.",
+      "evidence": "숙제를 다 하면 만두를 하나 줘요.",
+      "evidenceLatin": "Sukjereul da hamyeon mandureul hana jwoyo."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "hi-zor-03",
+  "level": "HI",
+  "sublevel": "zor",
+  "title": "पॉडकास्ट: माँ की रसोई",
+  "titleLatin": "Poḍkâsṭ: mâñ kî rasoî",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Aditya",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "नमस्ते दोस्तो, मैं आदित्य हूँ, और यह पॉडकास्ट है “छोटी शुरुआत”।",
+      "latin": "Namaste dosto, maiñ âditya hûñ, aur yah poḍkâsṭ hai “Çhoṭî şuruât”."
+    },
+    {
+      "speaker": "a",
+      "text": "दो साल पहले मैं नौकरी के लिए बेंगलुरु आया। मुझे खाना बनाना बिलकुल नहीं आता था। मैं रोज़ बाहर का खाना मँगवाता था।",
+      "latin": "Do sâl pahle maiñ naukrî ke lie bengluru âyâ. Muche khânâ banânâ bilkul nahîñ âtâ thâ. Maiñ roz bâhar kâ khânâ mañgvâtâ thâ."
+    },
+    {
+      "speaker": "a",
+      "text": "तीन महीने बाद मैंने हिसाब लगाया। मेरी आधी तनख़्वाह खाने में जा रही थी!",
+      "latin": "Tîn mahîne bâd mainne hisâb lagâyâ. Merî âdhî tanakhvâh khâne meñ câ rahî thî!"
+    },
+    {
+      "speaker": "a",
+      "text": "उसी शाम मैंने माँ को फ़ोन किया और कहा, “मुझे दाल बनाना सिखाओ।” माँ इतना हँसीं कि फ़ोन गिर गया।",
+      "latin": "Usî şâm mainne mâñ ko fon kiyâ aur kahâ, “Muche dâl banânâ sikhâo.” mâñ itnâ hañsîñ ki fon gir gayâ."
+    },
+    {
+      "speaker": "a",
+      "text": "पहली दाल काली हो गई। दूसरी में नमक नहीं था। तीसरी दाल मेरे पड़ोसी के कुत्ते ने भी नहीं खाई।",
+      "latin": "Pahlî dâl kâlî ho gaî. Dûsrî meñ namak nahîñ thâ. Tîsrî dâl mere paṛosî ke kutte ne bhî nahîñ khâî."
+    },
+    {
+      "speaker": "a",
+      "text": "मैंने सोचा था कि सबसे मुश्किल काम मसाले होंगे। लेकिन असल में मुश्किल था धीरज रखना। माँ हमेशा कहती थीं, “आग कम करो, जल्दी मत करो।”",
+      "latin": "Mainne soçâ thâ ki sabse muşkil kâm masâle honge. Lekin asal meñ muşkil thâ dhîrac rakhnâ. Mâñ hameşâ kahtî thîñ, “Âg kam karo, caldî mat karo.”"
+    },
+    {
+      "speaker": "a",
+      "text": "छह महीने बाद मैंने अपने दफ़्तर के लोगों को खाने पर बुलाया। सबने पूछा, “यह किस रेस्तराँ का खाना है?”",
+      "latin": "Çhah mahîne bâd mainne apne daftar ke logoñ ko khâne par bulâyâ. Sabne pûçhâ, “Yah kis restarâñ kâ khânâ hai?”"
+    },
+    {
+      "speaker": "a",
+      "text": "अब हर रविवार माँ और मैं वीडियो कॉल पर साथ में खाना बनाते हैं। वह लखनऊ में, मैं यहाँ।",
+      "latin": "Ab har ravivâr mâñ aur maiñ vîḍiyo kol par sâth meñ khânâ banâte haiñ. Voh lakhnaû meñ, maiñ yahâñ."
+    },
+    {
+      "speaker": "a",
+      "text": "सच कहूँ तो अब बात खाने की नहीं है। पहले हम हफ़्ते में दो मिनट बात करते थे, अब दो घंटे करते हैं।",
+      "latin": "Saç kahûñ to ab bât khâne kî nahîñ hai. Pahle ham hafte meñ do minaṭ bât karte the, ab do ghanṭe karte haiñ."
+    },
+    {
+      "speaker": "a",
+      "text": "मेरी सलाह: एक ही चीज़ बनाना सीखिए, लेकिन अच्छी तरह।",
+      "latin": "Merî salâh: ek hî çîz banânâ sîkhie, lekin aççhî tarah."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yemek yapmaya neden karar verdi?",
+      "options": [
+        "Restoranlar kapandı",
+        "Maaşının yarısı yemeğe gidiyordu",
+        "Annesi istedi",
+        "Hastalandı"
+      ],
+      "answer": 1,
+      "feedback": "\"Âdhî tankhvâh\" maaşın yarısı.",
+      "evidence": "मेरी आधी तनख़्वाह खाने में जा रही थी!",
+      "evidenceLatin": "Merî âdhî tanakhvâh khâne meñ câ rahî thî!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Üçüncü mercimek nasıldı?",
+      "options": [
+        "Köpek bile yemedi",
+        "Tuzsuzdu",
+        "Çok lezzetliydi",
+        "Yandı"
+      ],
+      "answer": 0,
+      "feedback": "İlki yanmış, ikincisi tuzsuz.",
+      "evidence": "तीसरी दाल मेरे पड़ोसी के कुत्ते ने भी नहीं खाई।",
+      "evidenceLatin": "Tîsrî dâl mere paṛosî ke kutte ne bhî nahîñ khâî."
+    },
+    {
+      "id": "q3",
+      "prompt": "Aslında zor olan neydi?",
+      "options": [
+        "Alışveriş",
+        "Bulaşık",
+        "Baharatlar",
+        "Sabretmek"
+      ],
+      "answer": 3,
+      "feedback": "\"Dhîrac\" sabır; baharatın zor olacağını sanmış.",
+      "evidence": "लेकिन असल में मुश्किल था धीरज रखना।",
+      "evidenceLatin": "Lekin asal meñ muşkil thâ dhîrac rakhnâ."
+    },
+    {
+      "id": "q4",
+      "prompt": "İş arkadaşları ne sandı?",
+      "options": [
+        "Annesi pişirdi",
+        "Yemek bayattı",
+        "Komşusu pişirdi",
+        "Yemek restorandan geldi"
+      ],
+      "answer": 3,
+      "feedback": "Hangi restoranın yemeği diye sormuşlar.",
+      "evidence": "यह किस रेस्तराँ का खाना है?",
+      "evidenceLatin": "Yah kis restarâñ kâ khânâ hai?"
+    },
+    {
+      "id": "q5",
+      "prompt": "Annesiyle ilişkisinde ne değişti?",
+      "options": [
+        "Artık haftada iki saat konuşuyorlar",
+        "Daha az konuşuyorlar",
+        "Birlikte restoran açtılar",
+        "Aynı evde yaşıyorlar"
+      ],
+      "answer": 0,
+      "feedback": "Eskiden haftada iki dakikaydı.",
+      "evidence": "पहले हम हफ़्ते में दो मिनट बात करते थे, अब दो घंटे करते हैं।",
+      "evidenceLatin": "Pahle ham hafte meñ do minaṭ bât karte the, ab do ghanṭe karte haiñ."
+    }
+  ]
+}

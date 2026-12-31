@@ -1,0 +1,171 @@
+{
+  "id": "ja-orta-03",
+  "level": "JA",
+  "sublevel": "orta",
+  "title": "部屋をさがす",
+  "titleLatin": "Heya o sagasu",
+  "topic": "Ev arama",
+  "instructions": "Emlakçıyla bir daire geziliyor. Kira, kurallar ve taşınma.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Emlakçı",
+      "voice": "male"
+    },
+    "e": {
+      "name": "Elif",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "エリフさん、どうぞ。くつはここでぬいでください。",
+      "latin": "Elif san, dōzo. Kutsu wa koko de nuide kudasai."
+    },
+    {
+      "speaker": "e",
+      "text": "はい。わあ、きれいな部屋ですね！",
+      "latin": "Hai. Wā, kirei na heya desu ne!"
+    },
+    {
+      "speaker": "f",
+      "text": "去年新しくしました。部屋は二つ、台所とお風呂もあります。",
+      "latin": "Kyonen atarashiku shimashita. Heya wa futatsu, daidokoro to ofuro mo arimasu."
+    },
+    {
+      "speaker": "e",
+      "text": "家賃はいくらですか。",
+      "latin": "Yachin wa ikura desu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "一か月七万円です。水道と電気は別です。",
+      "latin": "Ikkagetsu nana-man en desu. Suidō to denki wa betsu desu."
+    },
+    {
+      "speaker": "e",
+      "text": "駅までどのくらいですか。",
+      "latin": "Eki made donokurai desu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "歩いて十五分です。でも、自転車なら五分です。",
+      "latin": "Aruite jūgo-fun desu. Demo, jitensha nara go-fun desu."
+    },
+    {
+      "speaker": "e",
+      "text": "冷蔵庫はありますか。",
+      "latin": "Reizōko wa arimasu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "冷蔵庫はありませんが、エアコンと洗濯機はあります。",
+      "latin": "Reizōko wa arimasen ga, eakon to sentakuki wa arimasu."
+    },
+    {
+      "speaker": "e",
+      "text": "国から猫を連れて来たいですが、だいじょうぶですか。",
+      "latin": "Kuni kara neko o tsurete kitai desu ga, daijōbu desu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "すみません、ペットはだめです。でも、この近くにペットと住める部屋もありますよ。",
+      "latin": "Sumimasen, petto wa dame desu. Demo, kono chikaku ni petto to sumeru heya mo arimasu yo."
+    },
+    {
+      "speaker": "e",
+      "text": "本当ですか。そこは高いですか。",
+      "latin": "Hontō desu ka. Soko wa takai desu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "八千円高いです。そして、少し古いです。",
+      "latin": "Hassen en takai desu. Soshite, sukoshi furui desu."
+    },
+    {
+      "speaker": "e",
+      "text": "猫といっしょなら、古くてもいいです！今日見ることができますか。",
+      "latin": "Neko to issho nara, furukute mo ii desu! Kyō miru koto ga dekimasu ka."
+    },
+    {
+      "speaker": "f",
+      "text": "今日は休みですが、明日の午後なら見られます。",
+      "latin": "Kyō wa yasumi desu ga, ashita no gogo nara miraremasu."
+    },
+    {
+      "speaker": "e",
+      "text": "では、明日三時にお願いします。",
+      "latin": "De wa, ashita san-ji ni onegaishimasu."
+    },
+    {
+      "speaker": "f",
+      "text": "わかりました。駅の前で待っています。",
+      "latin": "Wakarimashita. Eki no mae de matte imasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bu dairede ne yok?",
+      "options": [
+        "Buzdolabı",
+        "Banyo",
+        "Klima",
+        "Çamaşır makinesi"
+      ],
+      "answer": 0,
+      "feedback": "\"Reizōko\" buzdolabı.",
+      "evidence": "冷蔵庫はありませんが、エアコンと洗濯機はあります。",
+      "evidenceLatin": "Reizōko wa arimasen ga, eakon to sentakuki wa arimasu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Elif bu daireyi neden tutmuyor?",
+      "options": [
+        "İstasyona uzak",
+        "Çok küçük",
+        "Evcil hayvan yasak",
+        "Çok pahalı"
+      ],
+      "answer": 2,
+      "feedback": "\"Petto wa dame\" evcil hayvan yasak.",
+      "evidence": "すみません、ペットはだめです。",
+      "evidenceLatin": "Sumimasen, petto wa dame desu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Diğer daire nasıl?",
+      "options": [
+        "Daha ucuz ve yeni",
+        "Daha büyük",
+        "Daha pahalı ve eski",
+        "Daha uzak"
+      ],
+      "answer": 2,
+      "feedback": "Sekiz bin yen daha pahalı ve biraz eski.",
+      "evidence": "八千円高いです。そして、少し古いです。",
+      "evidenceLatin": "Hassen en takai desu. Soshite, sukoshi furui desu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Diğer daireyi ne zaman görecekler?",
+      "options": [
+        "Hafta sonu",
+        "Bugün 15.00'te",
+        "Yarın sabah",
+        "Yarın 15.00'te"
+      ],
+      "answer": 3,
+      "feedback": "\"San-ji\" üç; bugün tatil.",
+      "evidence": "では、明日三時にお願いします。",
+      "evidenceLatin": "De wa, ashita san-ji ni onegaishimasu."
+    }
+  ]
+}

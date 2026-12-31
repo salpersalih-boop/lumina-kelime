@@ -1,0 +1,156 @@
+{
+  "id": "hi-orta-05",
+  "level": "HI",
+  "sublevel": "orta",
+  "title": "वाराणसी का टिकट",
+  "titleLatin": "Vârâṇsî kâ ṭikaṭ",
+  "topic": "Yolculuk",
+  "instructions": "Tren bileti alınıyor. Tarih, saat ve yere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "वाराणसी का एक टिकट दीजिए।",
+      "latin": "Vârâṇsî kâ ek ṭikaṭ dîcie."
+    },
+    {
+      "speaker": "k",
+      "text": "किस तारीख़ का?",
+      "latin": "Kis târîkh kâ?"
+    },
+    {
+      "speaker": "y",
+      "text": "बीस तारीख़ का।",
+      "latin": "Bîs târîkh kâ."
+    },
+    {
+      "speaker": "k",
+      "text": "बीस को सब सीटें भर गई हैं। इक्कीस को चलेगा?",
+      "latin": "Bîs ko sab sîṭeñ bhar gaî haiñ. İkkîs ko çalegâ?"
+    },
+    {
+      "speaker": "y",
+      "text": "ठीक है, इक्कीस को। ट्रेन कब चलती है?",
+      "latin": "Ṭhîk hai, ikkîs ko. Ṭren kab çaltî hai?"
+    },
+    {
+      "speaker": "k",
+      "text": "रात को नौ बजकर दस मिनट पर, और सुबह सात बजे पहुँचती है।",
+      "latin": "Rât ko nau backar das minaṭ par, aur subah sât bace pahuñçtî hai."
+    },
+    {
+      "speaker": "y",
+      "text": "अच्छा है, मैं रात को सो जाऊँगा।",
+      "latin": "Aççhâ hai, maiñ rât ko so câûñgâ."
+    },
+    {
+      "speaker": "k",
+      "text": "ऊपर की सीट या नीचे की?",
+      "latin": "Ûpar kî sîṭ yâ nîçe kî?"
+    },
+    {
+      "speaker": "y",
+      "text": "ऊपर की। नीचे लोग बैठकर बातें करते हैं!",
+      "latin": "Ûpar kî. Nîçe log baiṭhkar bâteñ karte haiñ!"
+    },
+    {
+      "speaker": "k",
+      "text": "सही कहा। एसी में या बिना एसी के?",
+      "latin": "Sahî kahâ. Esî meñ yâ binâ esî ke?"
+    },
+    {
+      "speaker": "y",
+      "text": "एसी में। कितने पैसे?",
+      "latin": "Esî meñ. Kitne paise?"
+    },
+    {
+      "speaker": "k",
+      "text": "बारह सौ रुपये। अपना पहचान पत्र साथ रखिए।",
+      "latin": "Bârah sau rupye. Apnâ pahçân patra sâth rakhie."
+    },
+    {
+      "speaker": "y",
+      "text": "खाना मिलता है ट्रेन में?",
+      "latin": "Khânâ miltâ hai ṭren meñ?"
+    },
+    {
+      "speaker": "k",
+      "text": "सिर्फ़ चाय मिलती है। खाना घर से लाइए।",
+      "latin": "Sirf çây miltî hai. Khânâ ghar se lâie."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu hangi gün gidiyor?",
+      "options": [
+        "20",
+        "12",
+        "21",
+        "9"
+      ],
+      "answer": 2,
+      "feedback": "Yirmisi dolu; \"ikkîs\" yirmi bir.",
+      "evidence": "ठीक है, इक्कीस को।",
+      "evidenceLatin": "Ṭhîk hai, ikkîs ko."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren kaçta kalkıyor?",
+      "options": [
+        "09.10",
+        "21.10",
+        "19.00",
+        "21.50"
+      ],
+      "answer": 1,
+      "feedback": "\"Nau bacakar das minaṭ\" dokuzu on geçe, gece.",
+      "evidence": "रात को नौ बजकर दस मिनट पर",
+      "evidenceLatin": "Rât ko nau backar das minaṭ par"
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden üst yatağı istiyor?",
+      "options": [
+        "Daha ucuz",
+        "Manzara güzel",
+        "Alt dolu",
+        "Altta oturup konuşuyorlar"
+      ],
+      "answer": 3,
+      "feedback": "\"Bâteñ karnâ\" sohbet etmek.",
+      "evidence": "नीचे लोग बैठकर बातें करते हैं!",
+      "evidenceLatin": "Nîçe log baiṭhkar bâteñ karte haiñ!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Trende ne var?",
+      "options": [
+        "Hiçbir şey",
+        "Akşam yemeği",
+        "Yalnızca çay",
+        "Kahvaltı"
+      ],
+      "answer": 2,
+      "feedback": "Yemek evden getirilecek.",
+      "evidence": "सिर्फ़ चाय मिलती है।",
+      "evidenceLatin": "Sirf çây miltî hai."
+    }
+  ]
+}

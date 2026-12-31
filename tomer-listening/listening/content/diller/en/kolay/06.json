@@ -1,0 +1,84 @@
+{
+  "id": "en-kolay-06",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "Sunny and windy",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Bugün ile yarını ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Good morning! Here is the weather."
+    },
+    {
+      "speaker": "r",
+      "text": "Today it's sunny in the north, but it's very windy."
+    },
+    {
+      "speaker": "r",
+      "text": "The temperature is fifteen degrees."
+    },
+    {
+      "speaker": "r",
+      "text": "In the south, it's cloudy."
+    },
+    {
+      "speaker": "r",
+      "text": "Tomorrow it's rainy all day, so take your umbrella!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün kuzeyde hava nasıl?",
+      "options": [
+        "Bulutlu",
+        "Güneşli ve rüzgârlı",
+        "Karlı",
+        "Yağmurlu"
+      ],
+      "answer": 1,
+      "feedback": "Kuzey güneşli ama rüzgârlı; bulutlu olan güney.",
+      "evidence": "Today it's sunny in the north, but it's very windy."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sıcaklık kaç derece?",
+      "options": [
+        "15",
+        "50",
+        "14",
+        "5"
+      ],
+      "answer": 0,
+      "feedback": "\"Fifteen\" on beş. \"Fifty\" (elli) ile karıştırma.",
+      "evidence": "The temperature is fifteen degrees."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın için ne öneriliyor?",
+      "options": [
+        "Güneş kremi sürmek",
+        "Şapka takmak",
+        "Evde kalmak",
+        "Şemsiye almak"
+      ],
+      "answer": 3,
+      "feedback": "Yarın bütün gün yağmur var.",
+      "evidence": "so take your umbrella!"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ko-kolay-04",
+  "level": "KO",
+  "sublevel": "kolay",
+  "title": "수진 씨의 월요일",
+  "titleLatin": "Sujin ssiui woryoil",
+  "topic": "Günlük hayat",
+  "instructions": "Sujin'in pazartesisi. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "수진 씨는 아침 여섯 시 반에 일어나요. 먼저 고양이에게 밥을 줘요.",
+      "latin": "Sujin ssineun achim yeoseot si bane ireonayo. Meonjeo goyangiege babeul jwoyo."
+    },
+    {
+      "speaker": "n",
+      "text": "아침은 안 먹어요. 커피만 마셔요.",
+      "latin": "Achimeun an meogeoyo. Keopiman masyeoyo."
+    },
+    {
+      "speaker": "n",
+      "text": "일곱 시 반에 지하철을 타요. 지하철에서 웹툰을 읽어요.",
+      "latin": "Ilgop si bane jihacheoreul tayo. Jihacheoreseo weptuneul ilgeoyo."
+    },
+    {
+      "speaker": "n",
+      "text": "수진 씨는 도서관에서 일해요. 조용한 곳을 좋아해요.",
+      "latin": "Sujin ssineun doseogwaneseo ilhaeyo. Joyonghan goseul joahaeyo."
+    },
+    {
+      "speaker": "n",
+      "text": "열두 시에 동료들과 김치찌개를 먹어요.",
+      "latin": "Yeoldu sie dongnyodeulgwa gimchijjigaereul meogeoyo."
+    },
+    {
+      "speaker": "n",
+      "text": "오후 여섯 시에 일이 끝나요. 월요일 저녁에는 태권도를 배워요.",
+      "latin": "Ohu yeoseot sie iri kkeunnayo. Woryoil jeonyeogeneun taegwondoreul baewoyo."
+    },
+    {
+      "speaker": "n",
+      "text": "선생님은 열세 살이에요! 수진 씨 조카예요.",
+      "latin": "Seonsaengnimeun yeolse sarieyo! Sujin ssi jokayeyo."
+    },
+    {
+      "speaker": "n",
+      "text": "집에 와서 샤워하고 어머니께 전화해요.",
+      "latin": "Jibe waseo syawohago eomeonikke jeonhwahaeyo."
+    },
+    {
+      "speaker": "n",
+      "text": "열한 시에 자요. 고양이는 안 자요.",
+      "latin": "Yeolhan sie jayo. Goyangineun an jayo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sujin kalkınca ilk ne yapıyor?",
+      "options": [
+        "Kediye mama veriyor",
+        "Duş alıyor",
+        "Webtoon okuyor",
+        "Kahve içiyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Meonjeo\" önce.",
+      "evidence": "먼저 고양이에게 밥을 줘요.",
+      "evidenceLatin": "Meonjeo goyangiege babeul jwoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Okulda",
+        "Kütüphanede",
+        "Kafede",
+        "Metroda"
+      ],
+      "answer": 1,
+      "feedback": "\"Doseogwan\" kütüphane.",
+      "evidence": "수진 씨는 도서관에서 일해요.",
+      "evidenceLatin": "Sujin ssineun doseogwaneseo ilhaeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Tekvando öğretmeni kim?",
+      "options": [
+        "Annesi",
+        "Ağabeyi",
+        "İş arkadaşı",
+        "13 yaşındaki yeğeni"
+      ],
+      "answer": 3,
+      "feedback": "\"Joka\" yeğen.",
+      "evidence": "수진 씨 조카예요.",
+      "evidenceLatin": "Sujin ssi jokayeyo."
+    }
+  ]
+}

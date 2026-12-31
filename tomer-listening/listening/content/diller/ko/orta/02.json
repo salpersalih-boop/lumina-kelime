@@ -1,0 +1,126 @@
+{
+  "id": "ko-orta-02",
+  "level": "KO",
+  "sublevel": "orta",
+  "title": "콘서트에 갈까요?",
+  "titleLatin": "Konseoteue galkkayo?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Yuna",
+      "voice": "female"
+    },
+    "j": {
+      "name": "Junho",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "토요일에 콘서트에 갈까요?",
+      "latin": "Toyoire konseoteue galkkayo?"
+    },
+    {
+      "speaker": "j",
+      "text": "좋아요! 표가 있어요?",
+      "latin": "Joayo! Pyoga isseoyo?"
+    },
+    {
+      "speaker": "y",
+      "text": "네, 언니가 표 두 장을 줬어요.",
+      "latin": "Ne, eonniga pyo du jangeul jwosseoyo."
+    },
+    {
+      "speaker": "j",
+      "text": "몇 시에 시작해요?",
+      "latin": "Myeot sie sijakaeyo?"
+    },
+    {
+      "speaker": "y",
+      "text": "여섯 시요. 다섯 시에 만나요.",
+      "latin": "Yeoseot siyo. Daseot sie mannayo."
+    },
+    {
+      "speaker": "j",
+      "text": "어디에서요?",
+      "latin": "Eodieseoyo?"
+    },
+    {
+      "speaker": "y",
+      "text": "지하철역 이 번 출구에서요.",
+      "latin": "Jihacheoryeok i beon chulgueseoyo."
+    },
+    {
+      "speaker": "j",
+      "text": "네. 그럼 저녁은 제가 살게요!",
+      "latin": "Ne. Geureom jeonyeogeun jega salgeyo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Biletler nereden geldi?",
+      "options": [
+        "Junho'dan",
+        "Yarışmadan",
+        "İnternetten",
+        "Yuna'nın ablasından"
+      ],
+      "answer": 3,
+      "feedback": "\"Eonni\" kadının ablası.",
+      "evidence": "네, 언니가 표 두 장을 줬어요.",
+      "evidenceLatin": "Ne, eonniga pyo du jangeul jwosseoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "18.00",
+        "19.00",
+        "14.00",
+        "17.00"
+      ],
+      "answer": 3,
+      "feedback": "Konser altıda, buluşma beşte.",
+      "evidence": "다섯 시에 만나요.",
+      "evidenceLatin": "Daseot sie mannayo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Yuna'nın evinde",
+        "Lokantada",
+        "Metronun 2 numaralı çıkışında",
+        "Konser salonunda"
+      ],
+      "answer": 2,
+      "feedback": "\"I beon chulgu\" iki numaralı çıkış.",
+      "evidence": "지하철역 이 번 출구에서요.",
+      "evidenceLatin": "Jihacheoryeok i beon chulgueseoyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Junho ne yapacak?",
+      "options": [
+        "Akşam yemeği ısmarlayacak",
+        "Bilet alacak",
+        "Araba getirecek",
+        "Şarkı söyleyecek"
+      ],
+      "answer": 0,
+      "feedback": "\"Jega salgeyo\" ben ısmarlarım.",
+      "evidence": "그럼 저녁은 제가 살게요!",
+      "evidenceLatin": "Geureom jeonyeogeun jega salgeyo!"
+    }
+  ]
+}

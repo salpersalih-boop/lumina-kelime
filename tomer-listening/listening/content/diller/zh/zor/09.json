@@ -1,0 +1,121 @@
+{
+  "id": "zh-zor-09",
+  "level": "ZH",
+  "sublevel": "zor",
+  "title": "通知：图书馆",
+  "titleLatin": "Tōng zhī: tú shū guǎn",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "各位读者，图书馆今天下午五点关门，不是八点。",
+      "latin": "Gè wèi dú zhě, tú shū guǎn jīn tiān xià wǔ wǔ diǎn guān mén, bù shì bā diǎn."
+    },
+    {
+      "speaker": "g",
+      "text": "二楼正在修理，请不要上楼。",
+      "latin": "Èr lóu zhèng zài xiū lǐ, qǐng bù yào shàng lóu."
+    },
+    {
+      "speaker": "g",
+      "text": "还书请放在门口的箱子里。",
+      "latin": "Huán shū qǐng fàng zài mén kǒu de xiāng zi lǐ."
+    },
+    {
+      "speaker": "g",
+      "text": "明天我们九点开门。",
+      "latin": "Míng tiān wǒ men jiǔ diǎn kāi mén."
+    },
+    {
+      "speaker": "g",
+      "text": "谢谢大家！",
+      "latin": "Xiè xie dà jiā!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kütüphane bugün kaçta kapanıyor?",
+      "options": [
+        "18.00",
+        "20.00",
+        "17.00",
+        "21.00"
+      ],
+      "answer": 2,
+      "feedback": "Sekizde değil, beşte.",
+      "evidence": "图书馆今天下午五点关门，不是八点。",
+      "evidenceLatin": "Tú shū guǎn jīn tiān xià wǔ wǔ diǎn guān mén, bù shì bā diǎn."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden üst kata çıkılamıyor?",
+      "options": [
+        "Etkinlik var",
+        "Çok kalabalık",
+        "Temizlik var",
+        "Tadilat var"
+      ],
+      "answer": 3,
+      "feedback": "\"正在修理\": şu an onarılıyor.",
+      "evidence": "二楼正在修理，请不要上楼。",
+      "evidenceLatin": "Èr lóu zhèng zài xiū lǐ, qǐng bù yào shàng lóu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi kat kapalı?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "\"二楼\" ikinci kat.",
+      "evidence": "二楼正在修理，请不要上楼。",
+      "evidenceLatin": "Èr lóu zhèng zài xiū lǐ, qǐng bù yào shàng lóu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kitaplar nereye bırakılacak?",
+      "options": [
+        "Bankoya",
+        "Kapıdaki kutuya",
+        "Rafa",
+        "İkinci kata"
+      ],
+      "answer": 1,
+      "feedback": "\"门口的箱子\": kapı önündeki kutu.",
+      "evidence": "还书请放在门口的箱子里。",
+      "evidenceLatin": "Huán shū qǐng fàng zài mén kǒu de xiāng zi lǐ."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın kaçta açılıyor?",
+      "options": [
+        "08.00",
+        "09.00",
+        "17.00",
+        "10.00"
+      ],
+      "answer": 1,
+      "feedback": "\"九点开门\": dokuzda açılıyor.",
+      "evidence": "明天我们九点开门。",
+      "evidenceLatin": "Míng tiān wǒ men jiǔ diǎn kāi mén."
+    }
+  ]
+}

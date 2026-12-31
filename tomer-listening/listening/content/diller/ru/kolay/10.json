@@ -1,0 +1,123 @@
+{
+  "id": "ru-kolay-10",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Мой сосед дядя Коля",
+  "titleLatin": "Moy sosed dyadya Kolya",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Görünüşüne ve alışkanlıklarına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Lyuba",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "На первом этаже живёт мой сосед. Все зовут его дядя Коля.",
+      "latin": "Na pervom etaje jivyot moy sosed. Vse zovut yevo dyadya Kolya."
+    },
+    {
+      "speaker": "l",
+      "text": "Ему семьдесят лет. Он высокий и худой, у него белая борода.",
+      "latin": "Yemu semdesyat let. On vısokiy i hudoy, u nevo belaya boroda."
+    },
+    {
+      "speaker": "l",
+      "text": "Раньше он был моряком. Он видел Японию, Африку и даже Антарктиду!",
+      "latin": "Ranşe on bıl moryakom. On videl Yaponiyu, Afriku i daje Antarktidu!"
+    },
+    {
+      "speaker": "l",
+      "text": "Теперь он на пенсии, но он всегда занят.",
+      "latin": "Teper on na pensii, no on vsegda zanyat."
+    },
+    {
+      "speaker": "l",
+      "text": "Утром дядя Коля кормит всех кошек во дворе. Они его ждут уже в шесть часов.",
+      "latin": "Utrom dyadya Kolya kormit vseh koşek vo dvore. Oni yevo jdut uje v şest çasov."
+    },
+    {
+      "speaker": "l",
+      "text": "Днём он ремонтирует старые часы. У него дома больше пятидесяти часов, и все показывают разное время!",
+      "latin": "Dnyom on remontiruyet starıye çası. U nevo doma bolşe pyatidesyati çasov, i vse pokazıvayut raznoye vremya!"
+    },
+    {
+      "speaker": "l",
+      "text": "Он не любит телефон и не отвечает на звонки. Если он нужен, надо стучать в окно.",
+      "latin": "On ne lyubit telefon i ne otveçayet na zvonki. Yesli on nujen, nado stuçat v okno."
+    },
+    {
+      "speaker": "l",
+      "text": "Зимой он каждый день купается в реке. Он говорит, что поэтому никогда не болеет.",
+      "latin": "Zimoy on kajdıy den kupayetsa v reke. On govorit, şto poetomu nikogda ne boleyet."
+    },
+    {
+      "speaker": "l",
+      "text": "По субботам он рассказывает детям истории о море.",
+      "latin": "Po subbotam on rasskazıvayet detyam istorii o more."
+    },
+    {
+      "speaker": "l",
+      "text": "Моя мама думает, что половина этих историй неправда.",
+      "latin": "Moya mama dumayet, şto polovina etih istoriy nepravda."
+    },
+    {
+      "speaker": "l",
+      "text": "Но мне всё равно. Я очень люблю их слушать.",
+      "latin": "No mne vsyo ravno. Ya oçen lyublyu ih sluşat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kolya amca eskiden ne iş yapıyordu?",
+      "options": [
+        "Saatçi",
+        "Öğretmen",
+        "Balıkçı",
+        "Denizci"
+      ],
+      "answer": 3,
+      "feedback": "\"Моряк\" denizci. Saatler şimdiki uğraşı.",
+      "evidence": "Раньше он был моряком.",
+      "evidenceLatin": "Ranşe on bıl moryakom."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ona ulaşmak için ne yapmalı?",
+      "options": [
+        "Pencereye vurmalı",
+        "Telefon etmeli",
+        "Mektup yazmalı",
+        "Kapıyı çalmalı"
+      ],
+      "answer": 0,
+      "feedback": "Telefona cevap vermiyor, pencereye vurmak gerek.",
+      "evidence": "Если он нужен, надо стучать в окно.",
+      "evidenceLatin": "Yesli on nujen, nado stuçat v okno."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kışın her gün ne yapıyor?",
+      "options": [
+        "Evde kalıyor",
+        "Nehirde yüzüyor",
+        "Kayak yapıyor",
+        "Balık tutuyor"
+      ],
+      "answer": 1,
+      "feedback": "Bu yüzden hiç hastalanmadığını söylüyor.",
+      "evidence": "Зимой он каждый день купается в реке.",
+      "evidenceLatin": "Zimoy on kajdıy den kupayetsa v reke."
+    }
+  ]
+}

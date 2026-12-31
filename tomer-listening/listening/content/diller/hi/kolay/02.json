@@ -1,0 +1,108 @@
+{
+  "id": "hi-kolay-02",
+  "level": "HI",
+  "sublevel": "kolay",
+  "title": "हमारा घर",
+  "titleLatin": "Hamârâ ghar",
+  "topic": "Ev",
+  "instructions": "Bir ev anlatılıyor. Eşyalara ve hayvanlara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Arjun",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "यह हमारा घर है। घर छोटा है, लेकिन बहुत सुंदर है।",
+      "latin": "Yah hamârâ ghar hai. Ghar çhoṭâ hai, lekin bahut sundar hai."
+    },
+    {
+      "speaker": "a",
+      "text": "घर में तीन कमरे और एक रसोई है।",
+      "latin": "Ghar meñ tîn kamre aur ek rasoî hai."
+    },
+    {
+      "speaker": "a",
+      "text": "मेरे कमरे में एक पलंग और एक लाल कुर्सी है।",
+      "latin": "Mere kamre meñ ek palang aur ek lâl kursî hai."
+    },
+    {
+      "speaker": "a",
+      "text": "दीवार पर क्रिकेट की एक बड़ी तस्वीर है।",
+      "latin": "Dîvâr par krikeṭ kî ek baṛî tasvîr hai."
+    },
+    {
+      "speaker": "a",
+      "text": "हमारे पास गाड़ी नहीं है, लेकिन दो साइकिलें हैं।",
+      "latin": "Hamâre pâs gâṛî nahîñ hai, lekin do sâikileñ haiñ."
+    },
+    {
+      "speaker": "a",
+      "text": "घर के सामने आम का एक पेड़ है।",
+      "latin": "Ghar ke sâmne âm kâ ek peṛ hai."
+    },
+    {
+      "speaker": "a",
+      "text": "गर्मी में हम छत पर सोते हैं और तारे देखते हैं।",
+      "latin": "Garmî meñ ham çhat par sote haiñ aur târe dekhte haiñ."
+    },
+    {
+      "speaker": "a",
+      "text": "कभी-कभी एक बंदर आता है और हमारे आम खाता है!",
+      "latin": "Kabhî-kabhî ek bandar âtâ hai aur hamâre âm khâtâ hai!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evde kaç oda var?",
+      "options": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "feedback": "\"Tîn kamre\" üç oda.",
+      "evidence": "घर में तीन कमरे और एक रसोई है।",
+      "evidenceLatin": "Ghar meñ tîn kamre aur ek rasoî hai."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neleri yok?",
+      "options": [
+        "Bisiklet",
+        "Mutfak",
+        "Araba",
+        "Ağaç"
+      ],
+      "answer": 2,
+      "feedback": "\"Gâṛî\" araba; iki bisikletleri var.",
+      "evidence": "हमारे पास गाड़ी नहीं है",
+      "evidenceLatin": "Hamâre pâs gâṛî nahîñ hai"
+    },
+    {
+      "id": "q3",
+      "prompt": "Mangoları kim yiyor?",
+      "options": [
+        "Bir maymun",
+        "Bir kedi",
+        "Komşu",
+        "Kuşlar"
+      ],
+      "answer": 0,
+      "feedback": "\"Bandar\" maymun.",
+      "evidence": "कभी-कभी एक बंदर आता है और हमारे आम खाता है!",
+      "evidenceLatin": "Kabhî-kabhî ek bandar âtâ hai aur hamâre âm khâtâ hai!"
+    }
+  ]
+}

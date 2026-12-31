@@ -1,0 +1,171 @@
+{
+  "id": "ko-orta-03",
+  "level": "KO",
+  "sublevel": "orta",
+  "title": "방을 구해요",
+  "titleLatin": "Bangeul guhaeyo",
+  "topic": "Ev arama",
+  "instructions": "Emlakçıyla bir oda geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Emlakçı",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Selin",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "셀린 씨, 들어오세요. 이 방은 지난주에 나왔어요.",
+      "latin": "Sellin ssi, deureooseyo. I bangeun jinanjue nawasseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "와, 생각보다 넓네요! 몇 층이에요?",
+      "latin": "Wa, saenggakboda neolleyo! Myeot cheungieyo?"
+    },
+    {
+      "speaker": "b",
+      "text": "삼 층이에요. 창문이 남쪽에 있어서 아주 밝아요.",
+      "latin": "Sam cheungieyo. Changmuni namjjoge isseoseo aju balgayo."
+    },
+    {
+      "speaker": "s",
+      "text": "가구도 있어요?",
+      "latin": "Gagudo isseoyo?"
+    },
+    {
+      "speaker": "b",
+      "text": "책상하고 옷장, 냉장고, 세탁기가 다 있어요. 침대만 없어요.",
+      "latin": "Chaeksanghago otjang, naengjanggo, setakgiga da isseoyo. Chimdaeman eopsseoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "침대는 친구가 줄 거예요. 월세가 얼마예요?",
+      "latin": "Chimdaeneun chinguga jul geoyeyo. Wolsega eolmayeyo?"
+    },
+    {
+      "speaker": "b",
+      "text": "한 달에 오십오만 원이에요. 인터넷은 무료예요. 전기하고 가스는 따로 내셔야 해요.",
+      "latin": "Han dare osiboman wonieyo. Inteoneseun muryoyeyo. Jeongihago gaseuneun ttaro naesyeoya haeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "학교까지 얼마나 걸려요?",
+      "latin": "Hakgyokkaji eolmana geollyeoyo?"
+    },
+    {
+      "speaker": "b",
+      "text": "걸어서 십 분이요. 그런데 언덕이 있어서 올라갈 때는 십오 분쯤 걸려요.",
+      "latin": "Georeoseo sip buniyo. Geureonde eondeogi isseoseo ollagal ttaeneun sibo bunjjeum geollyeoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "운동이 되겠네요! 밤에 시끄럽지 않아요?",
+      "latin": "Undongi doegenneyo! Bame sikkeureopji anayo?"
+    },
+    {
+      "speaker": "b",
+      "text": "일 층이 빵집이라서 새벽 네 시부터 조금 소리가 나요. 대신 매일 아침 좋은 냄새가 나요.",
+      "latin": "Il cheungi ppangjibiraseo saebyeok ne sibuteo jogeum soriga nayo. Daesin maeil achim joeun naemsaega nayo."
+    },
+    {
+      "speaker": "s",
+      "text": "저는 빵을 정말 좋아해요. 그건 문제가 아니에요!",
+      "latin": "Jeoneun ppangeul jeongmal joahaeyo. Geugeon munjega anieyo!"
+    },
+    {
+      "speaker": "b",
+      "text": "빵집 주인이 이 건물 주인이에요. 남은 빵을 학생들에게 자주 줘요.",
+      "latin": "Ppangjip juini i geonmul juinieyo. Nameun ppangeul haksaengdeurege jaju jwoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "정말요? 그럼 저 이 방으로 할게요!",
+      "latin": "Jeongmaryo? Geureom jeo i bangeuro halgeyo!"
+    },
+    {
+      "speaker": "b",
+      "text": "하하, 빨리 결정하시네요. 언제 이사하고 싶으세요?",
+      "latin": "Haha, ppalli gyeoljeonghasineyo. Eonje isahago sipeuseyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "다음 주 토요일이 좋아요. 친구들이 도와줄 수 있어요.",
+      "latin": "Daeum ju toyoiri joayo. Chingudeuri dowajul su isseoyo."
+    },
+    {
+      "speaker": "b",
+      "text": "좋아요. 그럼 내일 사무실로 오세요. 여권하고 학생증을 꼭 가져오세요.",
+      "latin": "Joayo. Geureom naeil samusillo oseyo. Yeogwonhago haksaengjeungeul kkok gajyeooseyo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Çamaşır makinesi",
+        "Yatak",
+        "Çalışma masası",
+        "Buzdolabı"
+      ],
+      "answer": 1,
+      "feedback": "\"Chimdaeman\" yalnızca yatak yok.",
+      "evidence": "침대만 없어요.",
+      "evidenceLatin": "Chimdaeman eopsseoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiraya ne dahil?",
+      "options": [
+        "Hiçbir şey",
+        "Gaz",
+        "Elektrik",
+        "İnternet"
+      ],
+      "answer": 3,
+      "feedback": "\"Muryo\" ücretsiz.",
+      "evidence": "인터넷은 무료예요.",
+      "evidenceLatin": "Inteoneseun muryoyeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sabaha karşı ses neden geliyor?",
+      "options": [
+        "Alt katta fırın var",
+        "Okul yakın",
+        "Üst komşu çalışıyor",
+        "Cadde yakın"
+      ],
+      "answer": 0,
+      "feedback": "\"Ppangjip\" fırın.",
+      "evidence": "일 층이 빵집이라서 새벽 네 시부터 조금 소리가 나요.",
+      "evidenceLatin": "Il cheungi ppangjibiraseo saebyeok ne sibuteo jogeum soriga nayo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yarın ne getirmeli?",
+      "options": [
+        "Üç aylık kira",
+        "Pasaport ve öğrenci kartı",
+        "Yatak",
+        "Ekmek"
+      ],
+      "answer": 1,
+      "feedback": "\"Yeogwon\" pasaport.",
+      "evidence": "여권하고 학생증을 꼭 가져오세요.",
+      "evidenceLatin": "Yeogwonhago haksaengjeungeul kkok gajyeooseyo."
+    }
+  ]
+}

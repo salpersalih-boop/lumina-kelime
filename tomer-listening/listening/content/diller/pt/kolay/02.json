@@ -54,11 +54,11 @@
       "prompt": "Daire kaçıncı katta?",
       "options": [
         "Üçüncü",
-        "Dördüncü",
         "Beşinci",
+        "Dördüncü",
         "Altıncı"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Beşinci katta.",
       "evidence": "Fica no quinto andar de um prédio perto do metrô."
     },
@@ -66,12 +66,12 @@
       "id": "q2",
       "prompt": "Rafael pencereden ne görüyor?",
       "options": [
-        "Denizi",
         "Bir park",
+        "Denizi",
         "Sokağı",
         "Dağları"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Ağaçlı bir park görüyor.",
       "evidence": "Da janela eu vejo um parque com muitas árvores."
     },
@@ -81,10 +81,10 @@
       "options": [
         "Arabayla",
         "Otobüsle",
-        "Metroyla",
-        "Bisikletle"
+        "Bisikletle",
+        "Metroyla"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Her gün metroyla gidiyor.",
       "evidence": "Vou para o trabalho de metrô todos os dias."
     }

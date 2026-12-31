@@ -1,0 +1,150 @@
+{
+  "id": "de-zor-06",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Beschwerde im Fitnessstudio",
+  "topic": "Şikâyet",
+  "instructions": "Spor salonunda bir şikâyet. Sorunlara ve anlaşmaya dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "h": {
+      "name": "Bay Hoffmann",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Guten Abend, Herr Hoffmann. Wie war das Training?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ehrlich gesagt, ich bin ziemlich unzufrieden. Drei von fünf Laufbändern sind seit zwei Wochen kaputt."
+    },
+    {
+      "speaker": "t",
+      "text": "Das stimmt leider. Wir warten noch auf ein Ersatzteil."
+    },
+    {
+      "speaker": "h",
+      "text": "Und heute war auch noch die Dusche eiskalt."
+    },
+    {
+      "speaker": "t",
+      "text": "Das wusste ich nicht. Ich sage sofort dem Hausmeister Bescheid."
+    },
+    {
+      "speaker": "h",
+      "text": "Außerdem haben Sie den Preis erhöht. Ich zahle jetzt fünfunddreißig statt dreißig Euro, und niemand hat mich informiert."
+    },
+    {
+      "speaker": "t",
+      "text": "Wir haben allen Mitgliedern im Mai eine E-Mail geschickt."
+    },
+    {
+      "speaker": "h",
+      "text": "Ich habe keine bekommen."
+    },
+    {
+      "speaker": "t",
+      "text": "Moment, ich schaue nach... Oh, wir haben hier eine alte Adresse von Ihnen. Das tut mir leid."
+    },
+    {
+      "speaker": "h",
+      "text": "Ich überlege, ob ich kündige."
+    },
+    {
+      "speaker": "t",
+      "text": "Das wäre schade. Ich mache Ihnen einen Vorschlag: Sie zahlen bis Ende des Jahres den alten Preis, und den August schenken wir Ihnen."
+    },
+    {
+      "speaker": "h",
+      "text": "Hm. Und die Laufbänder?"
+    },
+    {
+      "speaker": "t",
+      "text": "Das Teil soll am Mittwoch kommen. Wenn sie nächste Woche nicht funktionieren, können Sie sofort kündigen."
+    },
+    {
+      "speaker": "h",
+      "text": "Gut, damit bin ich einverstanden."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç koşu bandı çalışıyor?",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "Beş banttan üçü bozuk, ikisi çalışıyor.",
+      "evidence": "Drei von fünf Laufbändern sind seit zwei Wochen kaputt."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bay Hoffmann neden e-postayı almamış?",
+      "options": [
+        "Üye değilmiş",
+        "E-posta gönderilmemiş",
+        "Adresi eskiymiş",
+        "Yanlışlıkla silmiş"
+      ],
+      "answer": 2,
+      "feedback": "Kayıtlarda eski adresi varmış.",
+      "evidence": "wir haben hier eine alte Adresse von Ihnen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yıl sonuna kadar ayda ne kadar ödeyecek?",
+      "options": [
+        "35 €",
+        "25 €",
+        "0 €",
+        "30 €"
+      ],
+      "answer": 3,
+      "feedback": "Eski fiyat 30, yeni fiyat 35.",
+      "evidence": "Sie zahlen bis Ende des Jahres den alten Preis"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ağustos ayı için ne sunuluyor?",
+      "options": [
+        "Yeni bant",
+        "Özel ders",
+        "Yarı fiyat",
+        "Ücretsiz üyelik"
+      ],
+      "answer": 3,
+      "feedback": "\"Den August schenken wir Ihnen\": ağustos hediye.",
+      "evidence": "den August schenken wir Ihnen."
+    },
+    {
+      "id": "q5",
+      "prompt": "Bantlar haftaya da çalışmazsa ne olur?",
+      "options": [
+        "Parası iade edilir",
+        "Fiyat düşer",
+        "Hemen üyelikten çıkabilir",
+        "Başka salona geçer"
+      ],
+      "answer": 2,
+      "feedback": "\"Kündigen\" sözleşmeyi bitirmek.",
+      "evidence": "Wenn sie nächste Woche nicht funktionieren, können Sie sofort kündigen."
+    }
+  ]
+}

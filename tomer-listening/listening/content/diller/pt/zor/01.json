@@ -92,12 +92,12 @@
       "id": "q4",
       "prompt": "Yeni kalkış saati?",
       "options": [
-        "15:35",
         "16:35",
+        "15:35",
         "16:45",
         "17:35"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "On altı otuz beş.",
       "evidence": "O novo horário de partida é dezesseis e trinta e cinco."
     },
@@ -106,11 +106,11 @@
       "prompt": "Kimler önce bankoya çağrılıyor?",
       "options": [
         "İş sınıfı yolcular",
-        "Küçük çocuklu ya da hareket kısıtlı yolcular",
         "Büyük valizi olanlar",
-        "Geç kalanlar"
+        "Geç kalanlar",
+        "Küçük çocuklu ya da hareket kısıtlı yolcular"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Küçük çocuklu ya da hareket kısıtlılığı olan yolcular.",
       "evidence": "passageiros com crianças pequenas ou mobilidade reduzida"
     }

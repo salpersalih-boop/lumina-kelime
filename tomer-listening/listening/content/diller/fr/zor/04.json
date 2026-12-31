@@ -1,0 +1,126 @@
+{
+  "id": "fr-zor-04",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Visite guidée du vieux moulin",
+  "topic": "Rehberli gezi",
+  "instructions": "Eski bir değirmende tur. Tarihlere ve kullanım amaçlarına dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Rehber",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Bienvenue au moulin de Saint-Aubin. La visite dure une heure et se termine dans la boutique."
+    },
+    {
+      "speaker": "g",
+      "text": "Ce moulin a été construit en mille sept cent dix. Pendant plus de deux siècles, on y a fabriqué de la farine."
+    },
+    {
+      "speaker": "g",
+      "text": "Pendant la guerre, il a servi d’école, parce que l’école du village avait été détruite."
+    },
+    {
+      "speaker": "g",
+      "text": "Ensuite, il est resté vide très longtemps. En mille neuf cent quatre-vingt-quinze, les habitants l’ont acheté ensemble pour le sauver."
+    },
+    {
+      "speaker": "g",
+      "text": "Regardez la grande roue. Beaucoup de visiteurs pensent qu’elle est d’origine, mais celle-ci a seulement dix ans. L’ancienne est au musée de la ville."
+    },
+    {
+      "speaker": "g",
+      "text": "Aujourd’hui, le moulin produit de l’électricité pour quarante maisons."
+    },
+    {
+      "speaker": "g",
+      "text": "Nous allons monter au premier étage. L’escalier est étroit, donc montez un par un, s’il vous plaît."
+    },
+    {
+      "speaker": "g",
+      "text": "Vous pouvez prendre des photos, mais sans flash, car des chauves-souris dorment sous le toit."
+    },
+    {
+      "speaker": "g",
+      "text": "À la boutique, je vous conseille le miel. Il vient du jardin juste derrière."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Değirmen savaş sırasında ne olarak kullanıldı?",
+      "options": [
+        "Depo",
+        "Okul",
+        "Müze",
+        "Hastane"
+      ],
+      "answer": 1,
+      "feedback": "Köyün okulu yıkıldığı için.",
+      "evidence": "Pendant la guerre, il a servi d’école"
+    },
+    {
+      "id": "q2",
+      "prompt": "Değirmeni kim kurtardı?",
+      "options": [
+        "Devlet",
+        "Müze",
+        "Zengin bir aile",
+        "Köy halkı"
+      ],
+      "answer": 3,
+      "feedback": "1995'te köylüler birlikte satın almış.",
+      "evidence": "les habitants l’ont acheté ensemble pour le sauver."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyük çark hakkında hangisi doğru?",
+      "options": [
+        "Müzeden getirildi",
+        "Orijinal",
+        "Çalışmıyor",
+        "On yıllık"
+      ],
+      "answer": 3,
+      "feedback": "Ziyaretçiler orijinal sanıyor ama on yıllık; eskisi müzede.",
+      "evidence": "celle-ci a seulement dix ans."
+    },
+    {
+      "id": "q4",
+      "prompt": "Değirmen bugün ne üretiyor?",
+      "options": [
+        "Ekmek",
+        "Bal",
+        "Un",
+        "Elektrik"
+      ],
+      "answer": 3,
+      "feedback": "Eskiden un, şimdi kırk eve elektrik. Bal bahçeden geliyor.",
+      "evidence": "Aujourd’hui, le moulin produit de l’électricité pour quarante maisons."
+    },
+    {
+      "id": "q5",
+      "prompt": "Neden flaş kullanılmıyor?",
+      "options": [
+        "Yangın riski var",
+        "Yarasalar uyuyor",
+        "Merdiven tehlikeli",
+        "Tablolar zarar görüyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Chauves-souris\" yarasa demek.",
+      "evidence": "car des chauves-souris dorment sous le toit."
+    }
+  ]
+}

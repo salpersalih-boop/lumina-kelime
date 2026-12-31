@@ -9,7 +9,12 @@ import { wordCount, lengthClassOf } from '../js/core/sets.js';
 const load = async p => JSON.parse(await readFile(new URL(`../content/diller/${p}`, import.meta.url), 'utf8'));
 const manifest = normalizeManifest(await load('manifest.json'));
 const SUBS = ['kolay', 'orta', 'zor'];
-const EXPECTED = { ES: { kolay: 10, orta: 10, zor: 10 }, PT: { kolay: 10, orta: 10, zor: 10 } };
+const EXPECTED = { ES: { kolay: 10, orta: 10, zor: 10 }, PT: { kolay: 10, orta: 10, zor: 10 }, EN: { kolay: 10, orta: 10, zor: 10 }, FR: { kolay: 10, orta: 10, zor: 10 },
+  DE: { kolay: 10, orta: 10, zor: 10 }, IT: { kolay: 10, orta: 10, zor: 10 },
+  RU: { kolay: 10, orta: 10, zor: 10 }, AR: { kolay: 10, orta: 10, zor: 10 }, ZH: { kolay: 10, orta: 10, zor: 10 },
+  HI: { kolay: 5, orta: 5, zor: 5 }, NL: { kolay: 5, orta: 5, zor: 5 }, PL: { kolay: 5, orta: 5, zor: 5 }, EL: { kolay: 5, orta: 5, zor: 5 }, JA: { kolay: 5, orta: 5, zor: 5 }, KO: { kolay: 5, orta: 5, zor: 5 } };
+/** Latin alfabesi kullanmayan diller: her satırda okunuş olmalı. */
+const WITH_LATIN = ['RU', 'AR', 'ZH', 'HI', 'EL', 'JA', 'KO'];
 const QUESTIONS = { kolay: 3, orta: 4, zor: 5 };
 const levelOf = id => manifest.levels.find(l => l.id === id);
 const setsOf = (lvl, sub) => Promise.all(levelOf(lvl).sets[sub].map(load));
@@ -26,7 +31,7 @@ test('diller: manifest "app" alanı ve dil bilgileri tam', () => {
 test('diller: tüm içerik dosyaları şemaya uyuyor ve audio.lang dile uyuyor', async () => {
   const { problems, checked } = await validateAll(CATALOGS.diller);
   assert.deepEqual(problems, []);
-  assert.ok(checked >= 60);
+  assert.ok(checked >= 360);
 });
 
 for (const lvl of Object.keys(EXPECTED)) {
@@ -73,4 +78,27 @@ test('diller: başlıklar katalog genelinde benzersiz', async () => {
 
 test('wordCount: aksanlı harfler kelimeyi bölmez', () => {
   assert.equal(wordCount([{ text: 'El año está aquí, coração.' }]), 5);
+});
+
+test('Latin alfabesi kullanmayan diller: başlık, satır ve kanıtların okunuşu Latin harfleriyle var', async () => {
+  const foreign = /[\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Han}\p{Script=Devanagari}\p{Script=Greek}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u;
+  for (const lvl of WITH_LATIN) for (const sub of SUBS) for (const set of await setsOf(lvl, sub)) {
+    for (const s of [set.titleLatin, ...set.script.map(l => l.latin), ...set.questions.map(q => q.evidenceLatin)]) {
+      assert.ok(s && !foreign.test(s) && !/\?\p{L}/u.test(s), `${set.id}: ${s}`);
+    }
+  }
+});
+
+test('wordCount: Arapça harekeler kelimeyi bölmez, Çince karakterden tahmin edilir', () => {
+  assert.equal(wordCount([{ text: 'أَنَا مِنَ الْمَغْرِب' }]), 3);
+  assert.equal(wordCount([{ text: '我是上海人，现在住在北京。' }]), 7);
+});
+
+test('her dilde doğru cevaplar A–D arasında dengeli', async () => {
+  for (const lvl of Object.keys(EXPECTED)) {
+    const counts = [0, 0, 0, 0];
+    for (const sub of SUBS) for (const set of await setsOf(lvl, sub)) for (const q of set.questions) counts[q.answer]++;
+    const total = counts.reduce((a, b) => a + b, 0);
+    assert.ok(Math.max(...counts) / total <= 0.35 && Math.min(...counts) / total >= 0.15, `${lvl}: ${counts}`);
+  }
 });

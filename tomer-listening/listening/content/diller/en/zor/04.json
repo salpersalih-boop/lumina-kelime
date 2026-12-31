@@ -1,0 +1,122 @@
+{
+  "id": "en-zor-04",
+  "level": "EN",
+  "sublevel": "zor",
+  "title": "Harbour walking tour",
+  "topic": "Rehberli gezi",
+  "instructions": "Bir liman turu. Tarihlere ve binaların bugünkü hâline dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Rehber",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Welcome, everyone! My name is Colin, and this walk will take about ninety minutes."
+    },
+    {
+      "speaker": "g",
+      "text": "We're standing in front of the old fish market. It was built in eighteen sixty, but there was a big fire, and most of what you see today is from nineteen hundred and five."
+    },
+    {
+      "speaker": "g",
+      "text": "They don't sell fish here any more. Since last year, it has been a museum of the sea."
+    },
+    {
+      "speaker": "g",
+      "text": "On your left, you can see the tallest building in the harbour, the clock tower. Sailors used it to set their watches before long journeys."
+    },
+    {
+      "speaker": "g",
+      "text": "You can climb to the top, but not today, as they're repairing the stairs."
+    },
+    {
+      "speaker": "g",
+      "text": "Next, we'll walk along the water to the red houses. People think rich families lived there, but in fact they were built for workers."
+    },
+    {
+      "speaker": "g",
+      "text": "At the end of the tour, we'll stop at a café. The soup is famous, but if you ask me, the apple cake is even better."
+    },
+    {
+      "speaker": "g",
+      "text": "Please stay together, and be careful: the stones are wet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün görülen balık halinin çoğu ne zamandan kalma?",
+      "options": [
+        "1860",
+        "1890",
+        "1905",
+        "1950"
+      ],
+      "answer": 2,
+      "feedback": "1860'ta yapılmış ama yangından sonra çoğu 1905'ten.",
+      "evidence": "most of what you see today is from nineteen hundred and five."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bina şimdi ne olarak kullanılıyor?",
+      "options": [
+        "Balık pazarı",
+        "Kafe",
+        "Deniz müzesi",
+        "Saat kulesi"
+      ],
+      "answer": 2,
+      "feedback": "Artık balık satılmıyor, geçen yıldan beri müze.",
+      "evidence": "Since last year, it has been a museum of the sea."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuleye bugün neden çıkılamıyor?",
+      "options": [
+        "Hava yağmurlu",
+        "Merdivenler onarılıyor",
+        "Çok kalabalık",
+        "Bilet bitmiş"
+      ],
+      "answer": 1,
+      "feedback": "Merdivenlerde onarım var.",
+      "evidence": "as they're repairing the stairs."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kırmızı evler kimler için yapılmıştı?",
+      "options": [
+        "Zengin aileler",
+        "İşçiler",
+        "Denizciler",
+        "Turistler"
+      ],
+      "answer": 1,
+      "feedback": "Herkes zenginler sanıyor ama işçiler için yapılmış.",
+      "evidence": "in fact they were built for workers."
+    },
+    {
+      "id": "q5",
+      "prompt": "Rehber kafede ne öneriyor?",
+      "options": [
+        "Elmalı kek",
+        "Balık",
+        "Çorba",
+        "Kahve"
+      ],
+      "answer": 0,
+      "feedback": "Çorba ünlü ama rehber keki daha çok beğeniyor.",
+      "evidence": "the apple cake is even better."
+    }
+  ]
+}

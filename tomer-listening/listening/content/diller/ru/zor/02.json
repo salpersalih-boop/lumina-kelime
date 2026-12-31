@@ -1,0 +1,131 @@
+{
+  "id": "ru-zor-02",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Вечерние новости",
+  "titleLatin": "Veçerniye novosti",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Добрый вечер! Главные новости этого часа.",
+      "latin": "Dobrıy veçer! Glavnıye novosti etovo çasa."
+    },
+    {
+      "speaker": "d",
+      "text": "В Казани открыли новый мост через Волгу. Его строили три года. Пешеходы могут ходить по мосту уже сегодня, а машины поедут только с понедельника.",
+      "latin": "V Kazani otkrıli novıy most çerez Volgu. Yevo stroili tri goda. Peşehodı mogut hodit po mostu uje sevodnya, a maşinı poyedut tolko s ponedelnika."
+    },
+    {
+      "speaker": "d",
+      "text": "Учёные из Томска придумали батарею, которая работает при минус шестидесяти. Её будут использовать на Севере.",
+      "latin": "Uçonıye iz Tomska pridumali batareyu, kotoraya rabotayet pri minus şestidesyati. Yeyo budut ispolzovat na Severe."
+    },
+    {
+      "speaker": "d",
+      "text": "В одном из московских парков медведь убежал из клетки. Его нашли через два часа: он спал под деревом. Никто не пострадал.",
+      "latin": "V odnom iz moskovskih parkov medved ubejal iz kletki. Yevo naşli çerez dva çasa: on spal pod derevom. Nikto ne postradal."
+    },
+    {
+      "speaker": "d",
+      "text": "Цены на огурцы выросли, а на картошку, наоборот, упали.",
+      "latin": "Tsenı na ogurtsı vırosli, a na kartoşku, naoborot, upali."
+    },
+    {
+      "speaker": "d",
+      "text": "Спорт: наша хоккейная команда проиграла Финляндии два три, но тренер доволен молодыми игроками.",
+      "latin": "Sport: naşa hokkeynaya komanda proigrala Finlyandii dva tri, no trener dovolen molodımi igrokami."
+    },
+    {
+      "speaker": "d",
+      "text": "И о погоде: завтра без осадков, но на дорогах лёд. Будьте осторожны!",
+      "latin": "İ o pogode: zavtra bez osadkov, no na dorogah lyod. Budte ostorojnı!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Arabalar köprüden ne zaman geçebilecek?",
+      "options": [
+        "Bugün",
+        "Yarın",
+        "Üç yıl sonra",
+        "Pazartesiden itibaren"
+      ],
+      "answer": 3,
+      "feedback": "Yayalar bugün, arabalar pazartesi.",
+      "evidence": "машины поедут только с понедельника.",
+      "evidenceLatin": "maşinı poyedut tolko s ponedelnika."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni pilin özelliği ne?",
+      "options": [
+        "Çok ucuz",
+        "Çok küçük",
+        "Aşırı soğukta çalışıyor",
+        "Güneşle şarj oluyor"
+      ],
+      "answer": 2,
+      "feedback": "Eksi altmış derecede çalışıyor.",
+      "evidence": "придумали батарею, которая работает при минус шестидесяти.",
+      "evidenceLatin": "pridumali batareyu, kotoraya rabotayet pri minus şestidesyati."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ayı bulunduğunda ne yapıyordu?",
+      "options": [
+        "Nehirde yüzüyordu",
+        "Yemek arıyordu",
+        "Ağacın altında uyuyordu",
+        "Ağaca tırmanıyordu"
+      ],
+      "answer": 2,
+      "feedback": "İki saat sonra uyurken bulunmuş.",
+      "evidence": "он спал под деревом.",
+      "evidenceLatin": "on spal pod derevom."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisinin fiyatı düştü?",
+      "options": [
+        "Salatalık",
+        "Patates",
+        "Domates",
+        "Ekmek"
+      ],
+      "answer": 1,
+      "feedback": "Salatalık arttı, patates düştü.",
+      "evidence": "Цены на огурцы выросли, а на картошку, наоборот, упали.",
+      "evidenceLatin": "Tsenı na ogurtsı vırosli, a na kartoşku, naoborot, upali."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın neye dikkat edilmeli?",
+      "options": [
+        "Sise",
+        "Rüzgâra",
+        "Yollardaki buza",
+        "Yoğun kara"
+      ],
+      "answer": 2,
+      "feedback": "Yağış yok ama yollar buzlu.",
+      "evidence": "завтра без осадков, но на дорогах лёд.",
+      "evidenceLatin": "zavtra bez osadkov, no na dorogah lyod."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "fr-orta-09",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Pour aller au marché",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist bit pazarını arıyor. Adımları sırayla takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Excusez-moi, madame. Pour aller au marché aux puces, s’il vous plaît ?"
+    },
+    {
+      "speaker": "d",
+      "text": "À pied, c’est trop loin. Prenez plutôt le tramway."
+    },
+    {
+      "speaker": "t",
+      "text": "Quelle ligne ?"
+    },
+    {
+      "speaker": "d",
+      "text": "La ligne B, direction Hôpital. L’arrêt est derrière la mairie."
+    },
+    {
+      "speaker": "t",
+      "text": "Et je descends où ?"
+    },
+    {
+      "speaker": "d",
+      "text": "À l’arrêt Stade. C’est le cinquième arrêt. Ensuite, traversez le pont et le marché est juste devant vous."
+    },
+    {
+      "speaker": "t",
+      "text": "Le ticket coûte combien ?"
+    },
+    {
+      "speaker": "d",
+      "text": "Un euro quatre-vingts. Achetez-le à la machine, le conducteur n’en vend pas."
+    },
+    {
+      "speaker": "t",
+      "text": "Le marché est ouvert toute la journée ?"
+    },
+    {
+      "speaker": "d",
+      "text": "Non, seulement jusqu’à quatorze heures. Et il est déjà midi !"
+    },
+    {
+      "speaker": "t",
+      "text": "Alors, je me dépêche. Merci, madame !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kadın ne öneriyor?",
+      "options": [
+        "Yürümesini",
+        "Yarın gitmesini",
+        "Taksiye binmesini",
+        "Tramvaya binmesini"
+      ],
+      "answer": 3,
+      "feedback": "Yürümek için çok uzak, tramvay daha iyi.",
+      "evidence": "Prenez plutôt le tramway."
+    },
+    {
+      "id": "q2",
+      "prompt": "Turist nerede inecek?",
+      "options": [
+        "Belediyede",
+        "Köprüde",
+        "Stade durağında",
+        "Hôpital durağında"
+      ],
+      "answer": 2,
+      "feedback": "Hôpital hattın yönü; inilecek durak Stade.",
+      "evidence": "À l’arrêt Stade."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bilet nereden alınıyor?",
+      "options": [
+        "Sürücüden",
+        "Belediyeden",
+        "Pazardan",
+        "Makineden"
+      ],
+      "answer": 3,
+      "feedback": "Sürücü bilet satmıyor.",
+      "evidence": "Achetez-le à la machine, le conducteur n’en vend pas."
+    },
+    {
+      "id": "q4",
+      "prompt": "Turistin pazar için ne kadar vakti kaldı?",
+      "options": [
+        "4 saat",
+        "2 saat",
+        "1 saat",
+        "Bütün gün"
+      ],
+      "answer": 1,
+      "feedback": "Saat 12, pazar 14.00'te kapanıyor.",
+      "evidence": "Non, seulement jusqu’à quatorze heures."
+    }
+  ]
+}

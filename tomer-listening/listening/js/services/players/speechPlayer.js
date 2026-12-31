@@ -52,7 +52,7 @@ export class SpeechPlayer extends Emitter {
   get state() { return this.#state; }
   get rate() { return this.#rate; }
   /** Tahmini süre (sn). */
-  get duration() { return estimateSeconds(this.#total, this.#rate); }
+  get duration() { return estimateSeconds(this.#total, this.#rate, this.#lang); }
   get isEstimate() { return true; }
 
   play() {
@@ -168,7 +168,7 @@ export class SpeechPlayer extends Emitter {
     const loop = () => {
       if (token !== this.#token) return;
       const len = this.#lengths[this.#index];
-      const estMs = estimateSeconds(len, this.#rate) * 1000;
+      const estMs = estimateSeconds(len, this.#rate, this.#lang) * 1000;
       const elapsed = (performance.now() - this.#segStartedAt) / estMs;
       const within = this.#boundary >= 0 ? this.#boundary / len : Math.min(elapsed, 0.95);
       this.#emitProgress((this.#starts[this.#index] + Math.min(within, 0.99) * len) / this.#total);

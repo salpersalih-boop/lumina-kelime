@@ -1,0 +1,112 @@
+{
+  "id": "ja-kolay-03",
+  "level": "JA",
+  "sublevel": "kolay",
+  "title": "ラーメン屋で",
+  "titleLatin": "Rāmen'ya de",
+  "topic": "Sipariş",
+  "instructions": "Ramen dükkânında kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Usta",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "いらっしゃいませ！何名様ですか。",
+      "latin": "Irasshaimase! Nanmei-sama desu ka."
+    },
+    {
+      "speaker": "k",
+      "text": "二人です。",
+      "latin": "Futari desu."
+    },
+    {
+      "speaker": "m",
+      "text": "こちらへどうぞ。",
+      "latin": "Kochira e dōzo."
+    },
+    {
+      "speaker": "k",
+      "text": "みそラーメンを二つください。",
+      "latin": "Misorāmen o futatsu kudasai."
+    },
+    {
+      "speaker": "m",
+      "text": "飲み物は？",
+      "latin": "Nomimono wa?"
+    },
+    {
+      "speaker": "k",
+      "text": "お水でいいです。",
+      "latin": "Omizu de ii desu."
+    },
+    {
+      "speaker": "m",
+      "text": "全部で千六百円です。",
+      "latin": "Zenbu de sen roppyaku en desu."
+    },
+    {
+      "speaker": "k",
+      "text": "はい、どうぞ。",
+      "latin": "Hai, dōzo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişiler?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "feedback": "\"Futari\" iki kişi.",
+      "evidence": "二人です。",
+      "evidenceLatin": "Futari desu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne içecekler?",
+      "options": [
+        "Hiçbir şey",
+        "Su",
+        "Çay",
+        "Kola"
+      ],
+      "answer": 1,
+      "feedback": "\"Omizu\" su.",
+      "evidence": "お水でいいです。",
+      "evidenceLatin": "Omizu de ii desu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "600 yen",
+        "6.000 yen",
+        "1.600 yen",
+        "1.060 yen"
+      ],
+      "answer": 2,
+      "feedback": "\"Sen roppyaku\" bin altı yüz.",
+      "evidence": "全部で千六百円です。",
+      "evidenceLatin": "Zenbu de sen roppyaku en desu."
+    }
+  ]
+}

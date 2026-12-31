@@ -1,0 +1,146 @@
+{
+  "id": "ru-zor-07",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Перед экзаменом",
+  "titleLatin": "Pered ekzamenom",
+  "topic": "Yönerge",
+  "instructions": "Sınav kuralları. İzin verilen ve verilmeyenleri ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Gözetmen",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Доброе утро! Садитесь, пожалуйста, и слушайте внимательно.",
+      "latin": "Dobroye utro! Sadites, pojaluysta, i sluşayte vnimatelno."
+    },
+    {
+      "speaker": "p",
+      "text": "Экзамен длится два часа. Перерыва не будет.",
+      "latin": "Ekzamen dlitsa dva çasa. Pererıva ne budet."
+    },
+    {
+      "speaker": "p",
+      "text": "В экзамене три части. Первая часть, аудирование, тридцать минут. Запись вы услышите два раза.",
+      "latin": "V ekzamene tri çasti. Pervaya çast, audirovaniye, tridtsat minut. Zapis vı uslışite dva raza."
+    },
+    {
+      "speaker": "p",
+      "text": "На столе могут быть только ручка, паспорт и бутылка воды без этикетки.",
+      "latin": "Na stole mogut bıt tolko ruçka, pasport i butılka vodı bez etiketki."
+    },
+    {
+      "speaker": "p",
+      "text": "Пишите чёрной ручкой. Синей нельзя, компьютер её плохо видит.",
+      "latin": "Pişite çornoy ruçkoy. Siney nelzya, kompyuter yeyo ploho vidit."
+    },
+    {
+      "speaker": "p",
+      "text": "Словарём пользоваться нельзя. Но во второй части в конце есть маленький список слов, он вам поможет.",
+      "latin": "Slovaryom polzovatsa nelzya. No vo vtoroy çasti v kontse yest malenkiy spisok slov, on vam pomojet."
+    },
+    {
+      "speaker": "p",
+      "text": "В третьей части нужно написать письмо, не меньше ста слов. Если напишете больше, это не ошибка.",
+      "latin": "V tretyey çasti nujno napisat pismo, ne menşe sta slov. Yesli napişete bolşe, eto ne oşibka."
+    },
+    {
+      "speaker": "p",
+      "text": "Если у вас есть вопрос, поднимите руку. С соседом разговаривать нельзя.",
+      "latin": "Yesli u vas yest vopros, podnimite ruku. S sosedom razgovarivat nelzya."
+    },
+    {
+      "speaker": "p",
+      "text": "Выходить из зала можно только после первой части, и только по одному.",
+      "latin": "Vıhodit iz zala mojno tolko posle pervoy çasti, i tolko po odnomu."
+    },
+    {
+      "speaker": "p",
+      "text": "Результаты будут на сайте через десять дней. По телефону мы их не сообщаем. Желаю удачи!",
+      "latin": "Rezultatı budut na sayte çerez desyat dney. Po telefonu mı ih ne soobşçayem. Jelayu udaçi!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dinleme kaydı kaç kez çalınacak?",
+      "options": [
+        "İstendiği kadar",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "feedback": "\"Два раза\" iki kez.",
+      "evidence": "Запись вы услышите два раза.",
+      "evidenceLatin": "Zapis vı uslışite dva raza."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden mavi kalem kullanılamıyor?",
+      "options": [
+        "Bilgisayar iyi görmüyor",
+        "Çabuk bitiyor",
+        "Öğretmen sevmiyor",
+        "Kâğıda geçiyor"
+      ],
+      "answer": 0,
+      "feedback": "Kâğıtları bilgisayar okuyor.",
+      "evidence": "Синей нельзя, компьютер её плохо видит.",
+      "evidenceLatin": "Siney nelzya, kompyuter yeyo ploho vidit."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mektup en az kaç kelime olmalı?",
+      "options": [
+        "50",
+        "100",
+        "30",
+        "200"
+      ],
+      "answer": 1,
+      "feedback": "\"Не меньше ста слов\": yüz kelimeden az olmasın.",
+      "evidence": "нужно написать письмо, не меньше ста слов.",
+      "evidenceLatin": "nujno napisat pismo, ne menşe sta slov."
+    },
+    {
+      "id": "q4",
+      "prompt": "Salondan ne zaman çıkılabilir?",
+      "options": [
+        "Birinci bölümden sonra",
+        "Hiçbir zaman",
+        "Son on dakikada",
+        "Her zaman"
+      ],
+      "answer": 0,
+      "feedback": "Yalnızca ilk bölümden sonra ve tek tek.",
+      "evidence": "Выходить из зала можно только после первой части",
+      "evidenceLatin": "Vıhodit iz zala mojno tolko posle pervoy çasti"
+    },
+    {
+      "id": "q5",
+      "prompt": "Sonuçlar nasıl öğrenilecek?",
+      "options": [
+        "Telefonla",
+        "Okuldan",
+        "Postayla",
+        "İnternet sitesinden"
+      ],
+      "answer": 3,
+      "feedback": "On gün sonra sitede; telefonla söylenmiyor.",
+      "evidence": "Результаты будут на сайте через десять дней.",
+      "evidenceLatin": "Rezultatı budut na sayte çerez desyat dney."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "zh-kolay-09",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "给小明的留言",
+  "titleLatin": "Gěi Xiǎo Míng de liú yán",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Buluşma bilgilerine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dawei",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "小明，你好！我是大伟。",
+      "latin": "Xiǎo Míng, nǐ hǎo! Wǒ shì Dà Wěi."
+    },
+    {
+      "speaker": "d",
+      "text": "今天是我的生日。",
+      "latin": "Jīn tiān shì wǒ de shēng rì."
+    },
+    {
+      "speaker": "d",
+      "text": "晚上七点来我家吃饭吧！",
+      "latin": "Wǎn shang qī diǎn lái wǒ jiā chī fàn ba!"
+    },
+    {
+      "speaker": "d",
+      "text": "我妈妈做了很多菜。",
+      "latin": "Wǒ mā ma zuò le hěn duō cài."
+    },
+    {
+      "speaker": "d",
+      "text": "你不用买礼物。",
+      "latin": "Nǐ bù yòng mǎi lǐ wù."
+    },
+    {
+      "speaker": "d",
+      "text": "你可以带你的吉他来吗？",
+      "latin": "Nǐ kě yǐ dài nǐ de jí tā lái ma?"
+    },
+    {
+      "speaker": "d",
+      "text": "晚上见！",
+      "latin": "Wǎn shang jiàn!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bugün ne var?",
+      "options": [
+        "Xiao Ming'in doğum günü",
+        "Bir konser",
+        "Dawei'nin doğum günü",
+        "Sınav"
+      ],
+      "answer": 2,
+      "feedback": "\"今天是我的生日\": bugün benim doğum günüm.",
+      "evidence": "今天是我的生日。",
+      "evidenceLatin": "Jīn tiān shì wǒ de shēng rì."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat kaçta buluşuyorlar?",
+      "options": [
+        "07.00",
+        "18.00",
+        "21.00",
+        "19.00"
+      ],
+      "answer": 3,
+      "feedback": "\"晚上七点\": akşam yedi.",
+      "evidence": "晚上七点来我家吃饭吧！",
+      "evidenceLatin": "Wǎn shang qī diǎn lái wǒ jiā chī fàn ba!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Xiao Ming ne getirmeli?",
+      "options": [
+        "Yemek",
+        "Hediye",
+        "Pasta",
+        "Gitar"
+      ],
+      "answer": 3,
+      "feedback": "Hediyeye gerek yok; gitarını istiyor.",
+      "evidence": "你可以带你的吉他来吗？",
+      "evidenceLatin": "Nǐ kě yǐ dài nǐ de jí tā lái ma?"
+    }
+  ]
+}

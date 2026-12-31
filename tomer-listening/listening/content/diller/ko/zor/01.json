@@ -1,0 +1,121 @@
+{
+  "id": "ko-zor-01",
+  "level": "KO",
+  "sublevel": "zor",
+  "title": "지하철 안내 방송",
+  "titleLatin": "Jihacheol annae bangsong",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "b": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "안내 말씀 드립니다. 신호 고장으로 삼 호선 열차가 십오 분 정도 늦어지고 있습니다.",
+      "latin": "Annae malsseum deurimnida. Sinho gojangeuro sam hoseon yeolchaga sibo bun jeongdo neujeojigo itseumnida."
+    },
+    {
+      "speaker": "b",
+      "text": "급하신 분은 역 앞에서 무료 버스를 이용해 주세요. 버스는 사 번 출구에 있습니다.",
+      "latin": "Geupasin buneun yeok apeseo muryo beoseureul iyonghae juseyo. Beoseuneun sa beon chulgue itseumnida."
+    },
+    {
+      "speaker": "b",
+      "text": "이 호선은 정상 운행합니다.",
+      "latin": "I hoseoneun jeongsang unhaenghamnida."
+    },
+    {
+      "speaker": "b",
+      "text": "비가 와서 계단이 미끄러우니 조심하시기 바랍니다.",
+      "latin": "Biga waseo gyedani mikkeureouni josimhasigi baramnida."
+    },
+    {
+      "speaker": "b",
+      "text": "불편을 드려 죄송합니다.",
+      "latin": "Bulpyeoneul deuryeo joesonghamnida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi hat gecikiyor?",
+      "options": [
+        "2. hat",
+        "4. hat",
+        "3. hat",
+        "Hepsi"
+      ],
+      "answer": 2,
+      "feedback": "\"Sam hoseon\" üçüncü hat.",
+      "evidence": "신호 고장으로 삼 호선 열차가 십오 분 정도 늦어지고 있습니다.",
+      "evidenceLatin": "Sinho gojangeuro sam hoseon yeolchaga sibo bun jeongdo neujeojigo itseumnida."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gecikmenin nedeni ne?",
+      "options": [
+        "Kaza",
+        "Yağmur",
+        "Sinyal arızası",
+        "Kalabalık"
+      ],
+      "answer": 2,
+      "feedback": "\"Sinho gojang\" sinyal arızası.",
+      "evidence": "신호 고장으로",
+      "evidenceLatin": "Sinho gojangeuro"
+    },
+    {
+      "id": "q3",
+      "prompt": "Acelesi olan ne yapabilir?",
+      "options": [
+        "Bekleyebilir",
+        "Taksi parasını alabilir",
+        "Ücretsiz otobüse binebilir",
+        "Yürüyebilir"
+      ],
+      "answer": 2,
+      "feedback": "\"Muryo beoseu\" ücretsiz otobüs.",
+      "evidence": "급하신 분은 역 앞에서 무료 버스를 이용해 주세요.",
+      "evidenceLatin": "Geupasin buneun yeok apeseo muryo beoseureul iyonghae juseyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otobüs hangi çıkışta?",
+      "options": [
+        "15",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "feedback": "\"Sa beon chulgu\" dört numaralı çıkış.",
+      "evidence": "버스는 사 번 출구에 있습니다.",
+      "evidenceLatin": "Beoseuneun sa beon chulgue itseumnida."
+    },
+    {
+      "id": "q5",
+      "prompt": "Merdivenlerde neden dikkatli olunmalı?",
+      "options": [
+        "Tadilat var",
+        "Kaygan",
+        "Dar",
+        "Karanlık"
+      ],
+      "answer": 1,
+      "feedback": "\"Mikkeureouni\" kaygan olduğu için.",
+      "evidence": "비가 와서 계단이 미끄러우니",
+      "evidenceLatin": "Biga waseo gyedani mikkeureouni"
+    }
+  ]
+}

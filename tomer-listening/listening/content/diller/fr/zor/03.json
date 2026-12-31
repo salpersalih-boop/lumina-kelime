@@ -1,0 +1,118 @@
+{
+  "id": "fr-zor-03",
+  "level": "FR",
+  "sublevel": "zor",
+  "title": "Message vocal : la réunion",
+  "topic": "Sesli mesaj",
+  "instructions": "İş arkadaşından mesaj. Eski ve yeni planı karıştırma. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Valérie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Bonjour David, c’est Valérie, du bureau. Je t’appelle au sujet de la réunion de demain."
+    },
+    {
+      "speaker": "v",
+      "text": "Elle était prévue à dix heures, mais la directrice a un rendez-vous à la banque. On commence donc à quatorze heures trente."
+    },
+    {
+      "speaker": "v",
+      "text": "Autre changement : on ne sera pas dans la grande salle, parce que le projecteur est en panne. On ira au deuxième étage, dans la salle verte."
+    },
+    {
+      "speaker": "v",
+      "text": "Peux-tu imprimer le rapport en huit exemplaires ? On devait être six, mais deux clients se joignent à nous."
+    },
+    {
+      "speaker": "v",
+      "text": "Ne t’occupe pas du café, Bruno s’en charge."
+    },
+    {
+      "speaker": "v",
+      "text": "Par contre, j’ai besoin des chiffres du mois de mai avant ce soir, pas ceux d’avril. Envoie-les-moi par mail, je n’ouvre pas les messages du téléphone au travail."
+    },
+    {
+      "speaker": "v",
+      "text": "Merci, et à demain !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Toplantı neden ertelendi?",
+      "options": [
+        "Müdürün bankada randevusu var",
+        "Rapor hazır değil",
+        "Müşteriler gecikecek",
+        "Projektör bozuk"
+      ],
+      "answer": 0,
+      "feedback": "Saat, müdürün banka randevusu yüzünden değişti; projektör yalnızca salonu değiştirdi.",
+      "evidence": "la directrice a un rendez-vous à la banque."
+    },
+    {
+      "id": "q2",
+      "prompt": "Toplantı saat kaçta başlayacak?",
+      "options": [
+        "12.30",
+        "14.00",
+        "14.30",
+        "10.00"
+      ],
+      "answer": 2,
+      "feedback": "10.00 eski saat; yenisi 14.30.",
+      "evidence": "On commence donc à quatorze heures trente."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplantı nerede yapılacak?",
+      "options": [
+        "İkinci kattaki yeşil salonda",
+        "Bankada",
+        "Valérie'nin odasında",
+        "Büyük salonda"
+      ],
+      "answer": 0,
+      "feedback": "Büyük salonun projektörü bozuk.",
+      "evidence": "On ira au deuxième étage, dans la salle verte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Rapor kaç kopya basılacak?",
+      "options": [
+        "8",
+        "10",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "feedback": "Altı kişiydiler, iki müşteri daha geliyor: sekiz.",
+      "evidence": "Peux-tu imprimer le rapport en huit exemplaires ?"
+    },
+    {
+      "id": "q5",
+      "prompt": "David bu akşama kadar ne göndermeli?",
+      "options": [
+        "Kahve siparişini",
+        "Nisan rakamlarını",
+        "Mayıs rakamlarını",
+        "Müşteri listesini"
+      ],
+      "answer": 2,
+      "feedback": "Nisan değil mayıs rakamları, e-postayla.",
+      "evidence": "j’ai besoin des chiffres du mois de mai avant ce soir, pas ceux d’avril."
+    }
+  ]
+}

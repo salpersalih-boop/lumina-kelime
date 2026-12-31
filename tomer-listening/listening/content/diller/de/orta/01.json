@@ -1,0 +1,125 @@
+{
+  "id": "de-orta-01",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Ein Tisch für Sonntag",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Garson",
+      "voice": "male"
+    },
+    "w": {
+      "name": "Bayan Wagner",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Gasthaus Linde, guten Tag!"
+    },
+    {
+      "speaker": "w",
+      "text": "Guten Tag, ich möchte für Sonntag einen Tisch reservieren."
+    },
+    {
+      "speaker": "k",
+      "text": "Sonntagabend haben wir leider geschlossen. Geht es auch mittags?"
+    },
+    {
+      "speaker": "w",
+      "text": "Ja, das ist sogar besser. Sagen wir um eins?"
+    },
+    {
+      "speaker": "k",
+      "text": "Um eins ist schon viel los. Halb zwölf oder halb zwei wäre möglich."
+    },
+    {
+      "speaker": "w",
+      "text": "Dann nehmen wir halb zwei."
+    },
+    {
+      "speaker": "k",
+      "text": "Für wie viele Personen?"
+    },
+    {
+      "speaker": "w",
+      "text": "Wir sind sieben, und wir brauchen einen Kinderstuhl."
+    },
+    {
+      "speaker": "k",
+      "text": "Kein Problem. Sie bekommen den runden Tisch im Garten."
+    },
+    {
+      "speaker": "w",
+      "text": "Schön! Können wir unseren Hund mitbringen?"
+    },
+    {
+      "speaker": "k",
+      "text": "Im Garten ja, drinnen leider nicht."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Restoran ne zaman kapalı?",
+      "options": [
+        "Pazar akşamı",
+        "Pazar öğlen",
+        "Cumartesi",
+        "Bütün pazar"
+      ],
+      "answer": 0,
+      "feedback": "Pazar akşamı kapalı, öğlen açık.",
+      "evidence": "Sonntagabend haben wir leider geschlossen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "11.30",
+        "14.30",
+        "13.30",
+        "13.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Halb zwei\" ikiye yarım var: 13.30. İki buçuk değil!",
+      "evidence": "Dann nehmen wir halb zwei."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "8",
+        "2",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "feedback": "\"Wir sind sieben\": yedi kişiyiz.",
+      "evidence": "Wir sind sieben, und wir brauchen einen Kinderstuhl."
+    },
+    {
+      "id": "q4",
+      "prompt": "Köpek hakkında ne söyleniyor?",
+      "options": [
+        "Her yere girebilir",
+        "Hiç giremez",
+        "Ek ücret alınır",
+        "Yalnızca bahçeye girebilir"
+      ],
+      "answer": 3,
+      "feedback": "Bahçede olur, içeride olmaz.",
+      "evidence": "Im Garten ja, drinnen leider nicht."
+    }
+  ]
+}

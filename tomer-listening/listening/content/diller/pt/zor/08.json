@@ -77,12 +77,12 @@
       "id": "q1",
       "prompt": "Ses nereden geliyordu?",
       "options": [
-        "Frenlerden",
         "Motordan",
         "Tekerleklerden",
-        "Egzozdan"
+        "Egzozdan",
+        "Frenlerden"
       ],
-      "answer": 0,
+      "answer": 3,
       "feedback": "Frenlerden; balatalar aşınmış.",
       "evidence": "O barulho vinha dos freios."
     },
@@ -91,11 +91,11 @@
       "prompt": "Fren balataları ne kadar?",
       "options": [
         "300 real",
-        "400 real",
         "650 real",
+        "400 real",
         "700 real"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "İşçilik dahil dört yüz real.",
       "evidence": "As pastilhas, quatrocentos reais com a mão de obra."
     },
@@ -104,11 +104,11 @@
       "prompt": "İkisi birlikte indirimli ne kadar?",
       "options": [
         "600 real",
-        "700 real",
         "650 real",
+        "700 real",
         "750 real"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Toplam altı yüz elli real.",
       "evidence": "fica seiscentos e cinquenta no total."
     },
@@ -116,12 +116,12 @@
       "id": "q4",
       "prompt": "Araba neden bugün hazır olmuyor?",
       "options": [
-        "Tamirci hasta",
         "Akü yarın geliyor",
+        "Tamirci hasta",
         "Çok iş var",
         "Parça yok"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Akü yarın sabah geliyor.",
       "evidence": "mas a bateria só chega amanhã de manhã."
     },

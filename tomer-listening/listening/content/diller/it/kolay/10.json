@@ -1,0 +1,108 @@
+{
+  "id": "it-kolay-10",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "La mia vicina Rosa",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Fabio",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Al secondo piano del mio palazzo abita la signora Rosa."
+    },
+    {
+      "speaker": "f",
+      "text": "Ha settantacinque anni, è bassa e porta sempre gli occhiali da sole, anche quando piove!"
+    },
+    {
+      "speaker": "f",
+      "text": "Prima era una cantante. Ha cantato in molti teatri, anche a Parigi."
+    },
+    {
+      "speaker": "f",
+      "text": "Adesso canta solo in cucina, ma noi vicini la sentiamo benissimo."
+    },
+    {
+      "speaker": "f",
+      "text": "Ogni mattina va al mercato con il suo carrello rosso."
+    },
+    {
+      "speaker": "f",
+      "text": "Compra la frutta e parla con tutti."
+    },
+    {
+      "speaker": "f",
+      "text": "Ha tre gatti neri, e io non so mai chi è chi."
+    },
+    {
+      "speaker": "f",
+      "text": "Quando ero malato, mi ha portato il brodo per una settimana."
+    },
+    {
+      "speaker": "f",
+      "text": "Il sabato pomeriggio vengono da lei cinque bambini del quartiere. Lei insegna loro a cantare, gratis."
+    },
+    {
+      "speaker": "f",
+      "text": "Non le piace la televisione, preferisce la radio."
+    },
+    {
+      "speaker": "f",
+      "text": "Dice sempre: chi canta non invecchia. E secondo me ha ragione."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Rosa eskiden ne iş yapıyordu?",
+      "options": [
+        "Şarkıcı",
+        "Pazarcı",
+        "Oyuncu",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "Tiyatrolarda şarkı söylemiş; şimdi yalnızca mutfakta.",
+      "evidence": "Prima era una cantante."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fabio hastayken Rosa ne getirdi?",
+      "options": [
+        "Meyve",
+        "Kek",
+        "Et suyu çorbası",
+        "İlaç"
+      ],
+      "answer": 2,
+      "feedback": "\"Brodo\" et ya da tavuk suyu.",
+      "evidence": "Quando ero malato, mi ha portato il brodo per una settimana."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cumartesi günleri ne oluyor?",
+      "options": [
+        "Pazara gidiyor",
+        "Çocuklara şarkı öğretiyor",
+        "Tiyatroya gidiyor",
+        "Radyoda çalışıyor"
+      ],
+      "answer": 1,
+      "feedback": "Beş çocuğa ücretsiz ders veriyor.",
+      "evidence": "Lei insegna loro a cantare, gratis."
+    }
+  ]
+}

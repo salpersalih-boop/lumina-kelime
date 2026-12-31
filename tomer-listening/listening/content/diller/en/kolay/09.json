@@ -1,0 +1,88 @@
+{
+  "id": "en-kolay-09",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "A note for Jack",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Jack ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Anne",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Hi Jack, it's Mum."
+    },
+    {
+      "speaker": "m",
+      "text": "I'm at work and I'm home at seven."
+    },
+    {
+      "speaker": "m",
+      "text": "There is chicken soup in the fridge."
+    },
+    {
+      "speaker": "m",
+      "text": "Please give the dog some water."
+    },
+    {
+      "speaker": "m",
+      "text": "And don't forget your maths homework!"
+    },
+    {
+      "speaker": "m",
+      "text": "See you tonight."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Anne saat kaçta evde olacak?",
+      "options": [
+        "19.00",
+        "17.00",
+        "18.00",
+        "20.00"
+      ],
+      "answer": 0,
+      "feedback": "\"I'm home at seven\": yedide evdeyim.",
+      "evidence": "I'm at work and I'm home at seven."
+    },
+    {
+      "id": "q2",
+      "prompt": "Buzdolabında ne var?",
+      "options": [
+        "Balık",
+        "Sandviç",
+        "Tavuk çorbası",
+        "Pizza"
+      ],
+      "answer": 2,
+      "feedback": "\"Chicken soup\" tavuk çorbası.",
+      "evidence": "There is chicken soup in the fridge."
+    },
+    {
+      "id": "q3",
+      "prompt": "Jack köpeğe ne verecek?",
+      "options": [
+        "Tavuk",
+        "Süt",
+        "Mama",
+        "Su"
+      ],
+      "answer": 3,
+      "feedback": "Köpeğe su vermesi isteniyor.",
+      "evidence": "Please give the dog some water."
+    }
+  ]
+}

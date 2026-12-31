@@ -1,0 +1,180 @@
+{
+  "id": "ar-zor-10",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "مُقَابَلَة مَعَ حَكَوَاتِيَّة شَابَّة",
+  "titleLatin": "Muqâbala maʿa ḥakawâtiyya şâbba",
+  "topic": "Röportaj",
+  "instructions": "Genç bir masal anlatıcısıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "j": {
+      "name": "Cana",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "مَعَنَا الْيَوْم جَنَى الْخَطِيب. عُمْرُهَا سِتّ وَعِشْرُون سَنَة، وَهِيَ حَكَوَاتِيَّة. جَنَى، هَلْ كُنْتِ تُحِبِّين الْقِصَص وَأَنْتِ صَغِيرَة؟",
+      "latin": "Maʿanâ al-yawm canâ al-khaṭîb. ʿUmruhâ sitt waʿişrûn sana, wahiya ḥakawâtiyya. Canâ, hal kunti tuḥibbîn al-qiṣaṣ wa'anti ṣaghîra?"
+    },
+    {
+      "speaker": "j",
+      "text": "كُنْتُ أُحِبُّهَا، وَلٰكِنِّي لَمْ أَكُنْ أَتَكَلَّم! كُنْتُ خَجُولَة جِدًّا. فِي الْمَدْرَسَة كَانُوا يَظُنُّون أَنِّي لَا أَسْمَع.",
+      "latin": "Kuntu uḥibbuhâ, walâkinnî lam akun atakallam! Kuntu khacûla ciddan. Fî al-madrasa kânû yaẓunnûn annî lâ asmaʿ."
+    },
+    {
+      "speaker": "m",
+      "text": "وَكَيْفَ تَغَيَّرَ هٰذَا؟",
+      "latin": "Wakayfa taghayyara hâdhâ?"
+    },
+    {
+      "speaker": "j",
+      "text": "بِسَبَب جَدَّتِي. كَانَتْ تَحْكِي لَنَا قِصَّة كُلّ لَيْلَة. ثُمَّ مَرِضَتْ وَضَعُفَ صَوْتُهَا، فَقَالَتْ لِي: «الْآن دَوْرُكِ.»",
+      "latin": "Bisabab caddatî. Kânat taḥkî lanâ qiṣṣa kull layla. Thumma mariḍat waḍaʿufa ṣawtuhâ, faqâlat lî: «Al-ân dawruki.»"
+    },
+    {
+      "speaker": "m",
+      "text": "وَمَاذَا فَعَلْتِ؟",
+      "latin": "Wamâdhâ faʿalti?"
+    },
+    {
+      "speaker": "j",
+      "text": "حَكَيْتُ لَهَا قِصَّة وَأَنَا أَنْظُر إِلَى الْأَرْض. وَعِنْدَمَا رَفَعْتُ رَأْسِي، كَانَتْ تَضْحَك.",
+      "latin": "Ḥakaytu lahâ qiṣṣa wa'anâ anẓur ilâ al-arḍ. Waʿindamâ rafaʿtu ra'sî, kânat taḍḥak."
+    },
+    {
+      "speaker": "m",
+      "text": "مَاذَا دَرَسْتِ فِي الْجَامِعَة؟",
+      "latin": "Mâdhâ darasti fî al-câmiʿa?"
+    },
+    {
+      "speaker": "j",
+      "text": "دَرَسْتُ الصَّيْدَلَة، وَعَمِلْتُ فِي صَيْدَلِيَّة سَنَتَيْنِ. وَلٰكِنِّي كُنْتُ أَحْكِي الْقِصَص لِلْمَرْضَى، وَكَانَ الْمُدِير يَغْضَب!",
+      "latin": "Darastu aṣ-ṣaydala, waʿamiltu fî ṣaydaliyya sanatayni. Walâkinnî kuntu aḥkî al-qiṣaṣ lil-marḍâ, wakâna al-mudîr yaghḍab!"
+    },
+    {
+      "speaker": "m",
+      "text": "وَالْآن أَيْنَ تَحْكِين؟",
+      "latin": "Wal-ân ayna taḥkîn?"
+    },
+    {
+      "speaker": "j",
+      "text": "فِي الْمَقَاهِي وَالْمَدَارِس، وَكُلّ يَوْم أَحَد فِي مُسْتَشْفَى الْأَطْفَال. هُنَاكَ لَا آخُذ مَالًا.",
+      "latin": "Fî al-maqâhî wal-madâris, wakull yawm aḥad fî mustaşfâ al-aṭfâl. Hunâka lâ âkhudh mâlan."
+    },
+    {
+      "speaker": "m",
+      "text": "الْحَكَوَاتِيّ كَانَ دَائِمًا رَجُلًا. هَلْ كَانَ هٰذَا صَعْبًا؟",
+      "latin": "Al-ḥakawâtiyy kâna dâ'iman raculan. Hal kâna hâdhâ ṣaʿban?"
+    },
+    {
+      "speaker": "j",
+      "text": "فِي أَوَّل لَيْلَة خَرَجَ ثَلَاثَةُ رِجَال مِنَ الْمَقْهَى. فِي الْأُسْبُوع التَّالِي رَجَعُوا، وَمَعَهُمْ زَوْجَاتُهُمْ!",
+      "latin": "Fî awwal layla kharaca thalâthatu ricâl mina al-maqhâ. Fî al-usbûʿ at-tâlî racaʿû, wamaʿahum zawcâtuhum!"
+    },
+    {
+      "speaker": "m",
+      "text": "مَا هُوَ سِرّ الْقِصَّة الْجَيِّدَة؟",
+      "latin": "Mâ huwa sirr al-qiṣṣa al-cayyida?"
+    },
+    {
+      "speaker": "j",
+      "text": "الصَّمْت. إِذَا سَكَتُّ ثَانِيَتَيْنِ قَبْلَ النِّهَايَة، لَا أَحَد يَنْظُر إِلَى هَاتِفِهِ.",
+      "latin": "Aṣ-ṣamt. İdhâ sakattu thâniyatayni qabla an-nihâya, lâ aḥad yanẓur ilâ hâtifihi."
+    },
+    {
+      "speaker": "m",
+      "text": "وَمَا هُوَ حُلْمُكِ؟",
+      "latin": "Wamâ huwa ḥulmuki?"
+    },
+    {
+      "speaker": "j",
+      "text": "أُرِيد أَنْ أَجْمَعَ قِصَص الْجَدَّات فِي كِتَاب، قَبْلَ أَنْ نَنْسَاهَا. عِنْدِي الْآن مِائَة وَعَشْر قِصَص.",
+      "latin": "Urîd an acmaʿa qiṣaṣ al-caddât fî kitâb, qabla an nansâhâ. ʿİndî al-ân mi'a waʿaşr qiṣaṣ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Cana çocukken nasıldı?",
+      "options": [
+        "Çok utangaçtı",
+        "Çok konuşkandı",
+        "İşitme sorunu vardı",
+        "Kitap sevmezdi"
+      ],
+      "answer": 0,
+      "feedback": "Okulda duymadığını sanıyorlarmış ama yalnızca utangaçmış.",
+      "evidence": "كُنْتُ خَجُولَة جِدًّا.",
+      "evidenceLatin": "Kuntu khacûla ciddan."
+    },
+    {
+      "id": "q2",
+      "prompt": "Masal anlatmaya nasıl başladı?",
+      "options": [
+        "Okulda ders alınca",
+        "Bir yarışmayla",
+        "Ninesinin sesi zayıflayınca",
+        "Kafede çalışırken"
+      ],
+      "answer": 2,
+      "feedback": "Ninesi \"Şimdi sıra sende\" demiş.",
+      "evidence": "ثُمَّ مَرِضَتْ وَضَعُفَ صَوْتُهَا",
+      "evidenceLatin": "Thumma mariḍat waḍaʿufa ṣawtuhâ"
+    },
+    {
+      "id": "q3",
+      "prompt": "Eczane müdürü neden kızıyordu?",
+      "options": [
+        "Yanlış ilaç veriyordu",
+        "Hastalara masal anlatıyordu",
+        "Geç geliyordu",
+        "Çok telefonla konuşuyordu"
+      ],
+      "answer": 1,
+      "feedback": "Üniversitede eczacılık okumuş.",
+      "evidence": "وَلٰكِنِّي كُنْتُ أَحْكِي الْقِصَص لِلْمَرْضَى، وَكَانَ الْمُدِير يَغْضَب!",
+      "evidenceLatin": "Walâkinnî kuntu aḥkî al-qiṣaṣ lil-marḍâ, wakâna al-mudîr yaghḍab!"
+    },
+    {
+      "id": "q4",
+      "prompt": "İlk gece çıkan üç adam sonra ne yaptı?",
+      "options": [
+        "Eşleriyle geri geldi",
+        "Özür mektubu yazdı",
+        "Şikâyet etti",
+        "Bir daha gelmedi"
+      ],
+      "answer": 0,
+      "feedback": "Ertesi hafta eşleriyle dönmüşler.",
+      "evidence": "فِي الْأُسْبُوع التَّالِي رَجَعُوا، وَمَعَهُمْ زَوْجَاتُهُمْ!",
+      "evidenceLatin": "Fî al-usbûʿ at-tâlî racaʿû, wamaʿahum zawcâtuhum!"
+    },
+    {
+      "id": "q5",
+      "prompt": "Ona göre iyi masalın sırrı ne?",
+      "options": [
+        "Yüksek ses",
+        "Komik sözler",
+        "Uzunluk",
+        "Sessizlik"
+      ],
+      "answer": 3,
+      "feedback": "\"Aṣ-ṣamt\" sessizlik: sondan önce iki saniye susmak.",
+      "evidence": "الصَّمْت. إِذَا سَكَتُّ ثَانِيَتَيْنِ قَبْلَ النِّهَايَة",
+      "evidenceLatin": "Aṣ-ṣamt. İdhâ sakattu thâniyatayni qabla an-nihâya"
+    }
+  ]
+}

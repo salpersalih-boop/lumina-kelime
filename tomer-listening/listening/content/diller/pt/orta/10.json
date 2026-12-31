@@ -73,12 +73,12 @@
       "id": "q1",
       "prompt": "Parti nerede olacak?",
       "options": [
-        "Barda",
         "Evde",
+        "Barda",
         "Sinemada",
         "Restoranda"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Evde, daha ucuz.",
       "evidence": "Em casa, sai mais barato."
     },
@@ -100,11 +100,11 @@
       "prompt": "Pasta neden fıstıksız olmalı?",
       "options": [
         "Paula sevmiyor",
-        "Paula alerjik",
         "Çok pahalı",
-        "Bulunmuyor"
+        "Bulunmuyor",
+        "Paula alerjik"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Paula fıstığa alerjik.",
       "evidence": "E sem amendoim, a Paula tem alergia."
     },

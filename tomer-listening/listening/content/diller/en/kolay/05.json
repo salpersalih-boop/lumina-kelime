@@ -1,0 +1,88 @@
+{
+  "id": "en-kolay-05",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "A photo of my family",
+  "topic": "Aile",
+  "instructions": "Bir aile fotoğrafı anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sara",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Look, this is a photo of my family."
+    },
+    {
+      "speaker": "s",
+      "text": "The tall man is my father, David. He's a bus driver."
+    },
+    {
+      "speaker": "s",
+      "text": "The woman in the red dress is my mother. Her name is Ellen and she teaches music."
+    },
+    {
+      "speaker": "s",
+      "text": "This boy is my brother, Max. He's ten and he loves football."
+    },
+    {
+      "speaker": "s",
+      "text": "I also have a sister, but she isn't in the photo. She lives in Spain."
+    },
+    {
+      "speaker": "s",
+      "text": "And this is Coco, our cat. She's always hungry!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sara'nın babası ne iş yapıyor?",
+      "options": [
+        "Fotoğrafçı",
+        "Müzik öğretmeni",
+        "Otobüs şoförü",
+        "Futbolcu"
+      ],
+      "answer": 2,
+      "feedback": "Babası otobüs şoförü; müzik öğretmeni olan annesi.",
+      "evidence": "He's a bus driver."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fotoğrafta kim yok?",
+      "options": [
+        "Kız kardeşi",
+        "Erkek kardeşi",
+        "Annesi",
+        "Kedisi"
+      ],
+      "answer": 0,
+      "feedback": "Kız kardeşi İspanya'da yaşıyor, fotoğrafta yok.",
+      "evidence": "I also have a sister, but she isn't in the photo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Max kaç yaşında?",
+      "options": [
+        "16",
+        "12",
+        "8",
+        "10"
+      ],
+      "answer": 3,
+      "feedback": "Max on yaşında ve futbolu çok seviyor.",
+      "evidence": "He's ten and he loves football."
+    }
+  ]
+}

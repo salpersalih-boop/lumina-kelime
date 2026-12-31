@@ -1,0 +1,171 @@
+{
+  "id": "ar-orta-08",
+  "level": "AR",
+  "sublevel": "orta",
+  "title": "مُقَابَلَةُ عَمَل فِي مَخْبَز",
+  "titleLatin": "Muqâbalatu ʿamal fî makhbaz",
+  "topic": "İş görüşmesi",
+  "instructions": "Fırında kısa bir iş görüşmesi. Deneyim, saatler ve ücret.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Müdür",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Dina",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "أَهْلًا يَا دِينَا. لِمَاذَا تُرِيدِين الْعَمَل فِي مَخْبَزِنَا؟",
+      "latin": "Ahlan yâ dînâ. Limâdhâ turîdîn al-ʿamal fî makhbazinâ?"
+    },
+    {
+      "speaker": "d",
+      "text": "أُحِبّ رَائِحَةَ الْخُبْز! وَأُرِيد أَنْ أَتَعَلَّمَ هٰذِهِ الْمِهْنَة.",
+      "latin": "Uḥibb râ'iḥata al-khubz! Wa'urîd an ataʿallama hâdhihi al-mihna."
+    },
+    {
+      "speaker": "m",
+      "text": "جَمِيل. هَلْ عَمِلْتِ مِنْ قَبْل؟",
+      "latin": "Camîl. Hal ʿamilti min qabl?"
+    },
+    {
+      "speaker": "d",
+      "text": "نَعَمْ، عَمِلْتُ سَنَة فِي مَطْعَم. كُنْتُ أَغْسِل الصُّحُون، ثُمَّ سَاعَدْتُ الطَّبَّاخ.",
+      "latin": "Naʿam, ʿamiltu sana fî maṭʿam. Kuntu aghsil aṣ-ṣuḥûn, thumma sâʿadtu aṭ-ṭabbâkh."
+    },
+    {
+      "speaker": "m",
+      "text": "مُمْتَاز. وَلٰكِنَّ الْعَمَل هُنَا يَبْدَأ مُبَكِّرًا جِدًّا، فِي السَّاعَة الرَّابِعَة صَبَاحًا!",
+      "latin": "Mumtâz. Walâkinna al-ʿamal hunâ yabda' mubakkiran ciddan, fî as-sâʿa ar-râbiʿa ṣabâḥan!"
+    },
+    {
+      "speaker": "d",
+      "text": "لَا مُشْكِلَة، أَنَا أَنَام مُبَكِّرًا.",
+      "latin": "Lâ muşkila, anâ anâm mubakkiran."
+    },
+    {
+      "speaker": "m",
+      "text": "وَكَيْفَ تَأْتِين؟ لَا تُوجَد حَافِلَات فِي هٰذَا الْوَقْت.",
+      "latin": "Wakayfa ta'tîn? Lâ tûcad ḥâfilât fî hâdhâ al-waqt."
+    },
+    {
+      "speaker": "d",
+      "text": "عِنْدِي دَرَّاجَة، وَأَسْكُن قَرِيبًا مِنْ هُنَا.",
+      "latin": "ʿİndî darrâca, wa'askun qarîban min hunâ."
+    },
+    {
+      "speaker": "m",
+      "text": "جَيِّد. تَعْمَلِين سِتَّةَ أَيَّام، وَيَوْم الْجُمْعَة عُطْلَة.",
+      "latin": "Cayyid. Taʿmalîn sittata ayyâm, wayawm al-cumʿa ʿuṭla."
+    },
+    {
+      "speaker": "d",
+      "text": "وَمَتَى يَنْتَهِي الْعَمَل؟",
+      "latin": "Wamatâ yantahî al-ʿamal?"
+    },
+    {
+      "speaker": "m",
+      "text": "فِي الْحَادِيَة عَشْرَة. بَعْدَ ذٰلِكَ أَنْتِ حُرَّة.",
+      "latin": "Fî al-ḥâdiya ʿaşra. Baʿda dhâlika anti ḥurra."
+    },
+    {
+      "speaker": "d",
+      "text": "هٰذَا رَائِع، لِأَنِّي أَدْرُس بَعْدَ الظُّهْر.",
+      "latin": "Hâdhâ râ'iʿ, li'annî adrus baʿda aẓ-ẓuhr."
+    },
+    {
+      "speaker": "m",
+      "text": "مَاذَا تَدْرُسِين؟",
+      "latin": "Mâdhâ tadrusîn?"
+    },
+    {
+      "speaker": "d",
+      "text": "أَدْرُس الْمُحَاسَبَة.",
+      "latin": "Adrus al-muḥâsaba."
+    },
+    {
+      "speaker": "m",
+      "text": "حَقًّا؟ رُبَّمَا تُسَاعِدِينَنِي فِي الْحِسَابَات أَيْضًا! الرَّاتِب ثَلَاثَةُ آلَاف، وَالْخُبْز مَجَّانِيّ.",
+      "latin": "Ḥaqqan? Rubbamâ tusâʿidînanî fî al-ḥisâbât ayḍan! Ar-râtib thalâthatu âlâf, wal-khubz maccâniyy."
+    },
+    {
+      "speaker": "d",
+      "text": "مُوَافِقَة! مَتَى أَبْدَأ؟",
+      "latin": "Muwâfiqa! Matâ abda'?"
+    },
+    {
+      "speaker": "m",
+      "text": "يَوْم الْإِثْنَيْنِ. وَاحْذَرِي، الْفُرْن سَاخِن جِدًّا، اِلْبَسِي قَمِيصًا طَوِيلًا.",
+      "latin": "Yawm al-ithnayni. Waḥdharî, al-furn sâkhin ciddan, ilbasî qamîṣan ṭawîlan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dina daha önce nerede çalıştı?",
+      "options": [
+        "Okulda",
+        "Lokantada",
+        "Fırında",
+        "Mağazada"
+      ],
+      "answer": 1,
+      "feedback": "Bir yıl lokantada; önce bulaşık, sonra aşçıya yardım.",
+      "evidence": "نَعَمْ، عَمِلْتُ سَنَة فِي مَطْعَم.",
+      "evidenceLatin": "Naʿam, ʿamiltu sana fî maṭʿam."
+    },
+    {
+      "id": "q2",
+      "prompt": "İş kaçta başlıyor?",
+      "options": [
+        "04.00",
+        "14.00",
+        "06.00",
+        "11.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Ar-râbiʿa ṣabâḥan\": sabah dört. On bir bitiş saati.",
+      "evidence": "فِي السَّاعَة الرَّابِعَة صَبَاحًا!",
+      "evidenceLatin": "Fî as-sâʿa ar-râbiʿa ṣabâḥan!"
+    },
+    {
+      "id": "q3",
+      "prompt": "İşe nasıl gelecek?",
+      "options": [
+        "Yürüyerek",
+        "Bisikletle",
+        "Arabayla",
+        "Otobüsle"
+      ],
+      "answer": 1,
+      "feedback": "O saatte otobüs yok.",
+      "evidence": "عِنْدِي دَرَّاجَة، وَأَسْكُن قَرِيبًا مِنْ هُنَا.",
+      "evidenceLatin": "ʿİndî darrâca, wa'askun qarîban min hunâ."
+    },
+    {
+      "id": "q4",
+      "prompt": "Saatler Dina için neden uygun?",
+      "options": [
+        "Öğleden sonra okuyor",
+        "Çocuğu var",
+        "Geç uyuyor",
+        "Akşam çalışıyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Baʿda aẓ-ẓuhr\" öğleden sonra.",
+      "evidence": "لِأَنِّي أَدْرُس بَعْدَ الظُّهْر.",
+      "evidenceLatin": "Li'annî adrus baʿda aẓ-ẓuhr."
+    }
+  ]
+}

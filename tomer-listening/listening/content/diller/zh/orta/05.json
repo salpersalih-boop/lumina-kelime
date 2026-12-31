@@ -1,0 +1,176 @@
+{
+  "id": "zh-orta-05",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "租房子",
+  "titleLatin": "Zū fáng zi",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, kat ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Sun Li",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "请进，这就是我说的房子。",
+      "latin": "Qǐng jìn, zhè jiù shì wǒ shuō de fáng zi."
+    },
+    {
+      "speaker": "s",
+      "text": "哇，客厅真大！一共几个房间？",
+      "latin": "Wa, kè tīng zhēn dà! Yī gòng jǐ gè fáng jiān?"
+    },
+    {
+      "speaker": "f",
+      "text": "两个卧室，一个客厅，还有厨房和洗手间。",
+      "latin": "Liǎng gè wò shì, yī gè kè tīng, hái yǒu chú fáng hé xǐ shǒu jiān."
+    },
+    {
+      "speaker": "s",
+      "text": "家具都有吗？",
+      "latin": "Jiā jù dōu yǒu ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "床、沙发、冰箱都有，就是没有洗衣机。",
+      "latin": "Chuáng, shā fā, bīng xiāng dōu yǒu, jiù shì méi yǒu xǐ yī jī."
+    },
+    {
+      "speaker": "s",
+      "text": "没关系，我可以自己买。这儿是几楼？",
+      "latin": "Méi guān xi, wǒ kě yǐ zì jǐ mǎi. Zhèr shì jǐ lóu?"
+    },
+    {
+      "speaker": "f",
+      "text": "六楼，有电梯。",
+      "latin": "Liù lóu, yǒu diàn tī."
+    },
+    {
+      "speaker": "s",
+      "text": "房租一个月多少钱？",
+      "latin": "Fáng zū yī gè yuè duō shǎo qián?"
+    },
+    {
+      "speaker": "f",
+      "text": "四千五。水费我付，电费你自己付。",
+      "latin": "Sì qiān wǔ. Shuǐ fèi wǒ fù, diàn fèi nǐ zì jǐ fù."
+    },
+    {
+      "speaker": "s",
+      "text": "离地铁站远吗？",
+      "latin": "Lí dì tiě zhàn yuǎn ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "走路一刻钟。楼下就有公共汽车站。",
+      "latin": "Zǒu lù yī kè zhōng. Lóu xià jiù yǒu gōng gòng qì chē zhàn."
+    },
+    {
+      "speaker": "s",
+      "text": "我可以养猫吗？",
+      "latin": "Wǒ kě yǐ yǎng māo ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "猫可以，狗不行，以前的狗把门咬坏了。",
+      "latin": "Māo kě yǐ, gǒu bù xíng, yǐ qián de gǒu bǎ mén yǎo huài le."
+    },
+    {
+      "speaker": "s",
+      "text": "我只有一只猫，它很安静。",
+      "latin": "Wǒ zhǐ yǒu yī zhī māo, tā hěn ān jìng."
+    },
+    {
+      "speaker": "f",
+      "text": "那没问题。你想什么时候搬进来？",
+      "latin": "Nà méi wèn tí. Nǐ xiǎng shén me shí hou bān jìn lái?"
+    },
+    {
+      "speaker": "s",
+      "text": "下个月一号，可以吗？",
+      "latin": "Xià gè yuè yī hào, kě yǐ ma?"
+    },
+    {
+      "speaker": "f",
+      "text": "可以。不过请你先付三个月的房租。",
+      "latin": "Kě yǐ. Bù guò qǐng nǐ xiān fù sān gè yuè de fáng zū."
+    },
+    {
+      "speaker": "s",
+      "text": "好，我今天晚上跟我先生商量一下，明天给您打电话。",
+      "latin": "Hǎo, wǒ jīn tiān wǎn shang gēn wǒ xiān sheng shāng liang yī xià, míng tiān gěi nín dǎ diàn huà."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dairede ne yok?",
+      "options": [
+        "Yatak",
+        "Kanepe",
+        "Buzdolabı",
+        "Çamaşır makinesi"
+      ],
+      "answer": 3,
+      "feedback": "\"洗衣机\" çamaşır makinesi.",
+      "evidence": "床、沙发、冰箱都有，就是没有洗衣机。",
+      "evidenceLatin": "Chuáng, shā fā, bīng xiāng dōu yǒu, jiù shì méi yǒu xǐ yī jī."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiracı hangi faturayı ödeyecek?",
+      "options": [
+        "Hiçbirini",
+        "Elektrik",
+        "Su",
+        "İkisini de"
+      ],
+      "answer": 1,
+      "feedback": "Suyu ev sahibi, elektriği (电费) kiracı ödüyor.",
+      "evidence": "水费我付，电费你自己付。",
+      "evidenceLatin": "Shuǐ fèi wǒ fù, diàn fèi nǐ zì jǐ fù."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ev sahibi neden köpek istemiyor?",
+      "options": [
+        "Köpekten korkuyor",
+        "Eski köpek kapıyı ısırmış",
+        "Komşular şikâyet etmiş",
+        "Alerjisi var"
+      ],
+      "answer": 1,
+      "feedback": "\"把门咬坏了\": kapıyı ısırıp bozmuş.",
+      "evidence": "猫可以，狗不行，以前的狗把门咬坏了。",
+      "evidenceLatin": "Māo kě yǐ, gǒu bù xíng, yǐ qián de gǒu bǎ mén yǎo huài le."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sun Li yarın ne yapacak?",
+      "options": [
+        "Taşınacak",
+        "Makine alacak",
+        "Telefon edecek",
+        "Üç aylık kira ödeyecek"
+      ],
+      "answer": 2,
+      "feedback": "Bu akşam eşiyle konuşup yarın arayacak.",
+      "evidence": "明天给您打电话。",
+      "evidenceLatin": "Míng tiān gěi nín dǎ diàn huà."
+    }
+  ]
+}

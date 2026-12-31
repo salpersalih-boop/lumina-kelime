@@ -40,9 +40,9 @@
       "flag": "🇬🇧",
       "lang": "en-US",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["en/kolay/01.json", "en/kolay/02.json", "en/kolay/03.json", "en/kolay/04.json", "en/kolay/05.json", "en/kolay/06.json", "en/kolay/07.json", "en/kolay/08.json", "en/kolay/09.json", "en/kolay/10.json"],
+        "orta": ["en/orta/01.json", "en/orta/02.json", "en/orta/03.json", "en/orta/04.json", "en/orta/05.json", "en/orta/06.json", "en/orta/07.json", "en/orta/08.json", "en/orta/09.json", "en/orta/10.json"],
+        "zor": ["en/zor/01.json", "en/zor/02.json", "en/zor/03.json", "en/zor/04.json", "en/zor/05.json", "en/zor/06.json", "en/zor/07.json", "en/zor/08.json", "en/zor/09.json", "en/zor/10.json"]
       }
     },
     {
@@ -52,9 +52,9 @@
       "flag": "🇫🇷",
       "lang": "fr-FR",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["fr/kolay/01.json", "fr/kolay/02.json", "fr/kolay/03.json", "fr/kolay/04.json", "fr/kolay/05.json", "fr/kolay/06.json", "fr/kolay/07.json", "fr/kolay/08.json", "fr/kolay/09.json", "fr/kolay/10.json"],
+        "orta": ["fr/orta/01.json", "fr/orta/02.json", "fr/orta/03.json", "fr/orta/04.json", "fr/orta/05.json", "fr/orta/06.json", "fr/orta/07.json", "fr/orta/08.json", "fr/orta/09.json", "fr/orta/10.json"],
+        "zor": ["fr/zor/01.json", "fr/zor/02.json", "fr/zor/03.json", "fr/zor/04.json", "fr/zor/05.json", "fr/zor/06.json", "fr/zor/07.json", "fr/zor/08.json", "fr/zor/09.json", "fr/zor/10.json"]
       }
     },
     {
@@ -64,9 +64,9 @@
       "flag": "🇩🇪",
       "lang": "de-DE",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["de/kolay/01.json", "de/kolay/02.json", "de/kolay/03.json", "de/kolay/04.json", "de/kolay/05.json", "de/kolay/06.json", "de/kolay/07.json", "de/kolay/08.json", "de/kolay/09.json", "de/kolay/10.json"],
+        "orta": ["de/orta/01.json", "de/orta/02.json", "de/orta/03.json", "de/orta/04.json", "de/orta/05.json", "de/orta/06.json", "de/orta/07.json", "de/orta/08.json", "de/orta/09.json", "de/orta/10.json"],
+        "zor": ["de/zor/01.json", "de/zor/02.json", "de/zor/03.json", "de/zor/04.json", "de/zor/05.json", "de/zor/06.json", "de/zor/07.json", "de/zor/08.json", "de/zor/09.json", "de/zor/10.json"]
       }
     },
     {
@@ -76,9 +76,9 @@
       "flag": "🇮🇹",
       "lang": "it-IT",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["it/kolay/01.json", "it/kolay/02.json", "it/kolay/03.json", "it/kolay/04.json", "it/kolay/05.json", "it/kolay/06.json", "it/kolay/07.json", "it/kolay/08.json", "it/kolay/09.json", "it/kolay/10.json"],
+        "orta": ["it/orta/01.json", "it/orta/02.json", "it/orta/03.json", "it/orta/04.json", "it/orta/05.json", "it/orta/06.json", "it/orta/07.json", "it/orta/08.json", "it/orta/09.json", "it/orta/10.json"],
+        "zor": ["it/zor/01.json", "it/zor/02.json", "it/zor/03.json", "it/zor/04.json", "it/zor/05.json", "it/zor/06.json", "it/zor/07.json", "it/zor/08.json", "it/zor/09.json", "it/zor/10.json"]
       }
     },
     {
@@ -88,9 +88,9 @@
       "flag": "🇷🇺",
       "lang": "ru-RU",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["ru/kolay/01.json", "ru/kolay/02.json", "ru/kolay/03.json", "ru/kolay/04.json", "ru/kolay/05.json", "ru/kolay/06.json", "ru/kolay/07.json", "ru/kolay/08.json", "ru/kolay/09.json", "ru/kolay/10.json"],
+        "orta": ["ru/orta/01.json", "ru/orta/02.json", "ru/orta/03.json", "ru/orta/04.json", "ru/orta/05.json", "ru/orta/06.json", "ru/orta/07.json", "ru/orta/08.json", "ru/orta/09.json", "ru/orta/10.json"],
+        "zor": ["ru/zor/01.json", "ru/zor/02.json", "ru/zor/03.json", "ru/zor/04.json", "ru/zor/05.json", "ru/zor/06.json", "ru/zor/07.json", "ru/zor/08.json", "ru/zor/09.json", "ru/zor/10.json"]
       }
     },
     {
@@ -100,9 +100,9 @@
       "flag": "🇸🇦",
       "lang": "ar-SA",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["ar/kolay/01.json", "ar/kolay/02.json", "ar/kolay/03.json", "ar/kolay/04.json", "ar/kolay/05.json", "ar/kolay/06.json", "ar/kolay/07.json", "ar/kolay/08.json", "ar/kolay/09.json", "ar/kolay/10.json"],
+        "orta": ["ar/orta/01.json", "ar/orta/02.json", "ar/orta/03.json", "ar/orta/04.json", "ar/orta/05.json", "ar/orta/06.json", "ar/orta/07.json", "ar/orta/08.json", "ar/orta/09.json", "ar/orta/10.json"],
+        "zor": ["ar/zor/01.json", "ar/zor/02.json", "ar/zor/03.json", "ar/zor/04.json", "ar/zor/05.json", "ar/zor/06.json", "ar/zor/07.json", "ar/zor/08.json", "ar/zor/09.json", "ar/zor/10.json"]
       }
     },
     {
@@ -112,9 +112,9 @@
       "flag": "🇨🇳",
       "lang": "zh-CN",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["zh/kolay/01.json", "zh/kolay/02.json", "zh/kolay/03.json", "zh/kolay/04.json", "zh/kolay/05.json", "zh/kolay/06.json", "zh/kolay/07.json", "zh/kolay/08.json", "zh/kolay/09.json", "zh/kolay/10.json"],
+        "orta": ["zh/orta/01.json", "zh/orta/02.json", "zh/orta/03.json", "zh/orta/04.json", "zh/orta/05.json", "zh/orta/06.json", "zh/orta/07.json", "zh/orta/08.json", "zh/orta/09.json", "zh/orta/10.json"],
+        "zor": ["zh/zor/01.json", "zh/zor/02.json", "zh/zor/03.json", "zh/zor/04.json", "zh/zor/05.json", "zh/zor/06.json", "zh/zor/07.json", "zh/zor/08.json", "zh/zor/09.json", "zh/zor/10.json"]
       }
     },
     {
@@ -124,9 +124,69 @@
       "flag": "🇮🇳",
       "lang": "hi-IN",
       "sets": {
-        "kolay": [],
-        "orta": [],
-        "zor": []
+        "kolay": ["hi/kolay/01.json", "hi/kolay/02.json", "hi/kolay/03.json", "hi/kolay/04.json", "hi/kolay/05.json"],
+        "orta": ["hi/orta/01.json", "hi/orta/02.json", "hi/orta/03.json", "hi/orta/04.json", "hi/orta/05.json"],
+        "zor": ["hi/zor/01.json", "hi/zor/02.json", "hi/zor/03.json", "hi/zor/04.json", "hi/zor/05.json"]
+      }
+    },
+    {
+      "id": "NL",
+      "name": "Felemenkçe",
+      "label": "Felemenkçe",
+      "flag": "🇳🇱",
+      "lang": "nl-NL",
+      "sets": {
+        "kolay": ["nl/kolay/01.json", "nl/kolay/02.json", "nl/kolay/03.json", "nl/kolay/04.json", "nl/kolay/05.json"],
+        "orta": ["nl/orta/01.json", "nl/orta/02.json", "nl/orta/03.json", "nl/orta/04.json", "nl/orta/05.json"],
+        "zor": ["nl/zor/01.json", "nl/zor/02.json", "nl/zor/03.json", "nl/zor/04.json", "nl/zor/05.json"]
+      }
+    },
+    {
+      "id": "PL",
+      "name": "Lehçe",
+      "label": "Lehçe",
+      "flag": "🇵🇱",
+      "lang": "pl-PL",
+      "sets": {
+        "kolay": ["pl/kolay/01.json", "pl/kolay/02.json", "pl/kolay/03.json", "pl/kolay/04.json", "pl/kolay/05.json"],
+        "orta": ["pl/orta/01.json", "pl/orta/02.json", "pl/orta/03.json", "pl/orta/04.json", "pl/orta/05.json"],
+        "zor": ["pl/zor/01.json", "pl/zor/02.json", "pl/zor/03.json", "pl/zor/04.json", "pl/zor/05.json"]
+      }
+    },
+    {
+      "id": "EL",
+      "name": "Yunanca",
+      "label": "Yunanca",
+      "flag": "🇬🇷",
+      "lang": "el-GR",
+      "sets": {
+        "kolay": ["el/kolay/01.json", "el/kolay/02.json", "el/kolay/03.json", "el/kolay/04.json", "el/kolay/05.json"],
+        "orta": ["el/orta/01.json", "el/orta/02.json", "el/orta/03.json", "el/orta/04.json", "el/orta/05.json"],
+        "zor": ["el/zor/01.json", "el/zor/02.json", "el/zor/03.json", "el/zor/04.json", "el/zor/05.json"]
+      }
+    },
+    {
+      "id": "JA",
+      "name": "Japonca",
+      "label": "Japonca",
+      "flag": "🇯🇵",
+      "lang": "ja-JP",
+      "sets": {
+        "kolay": ["ja/kolay/01.json", "ja/kolay/02.json", "ja/kolay/03.json", "ja/kolay/04.json", "ja/kolay/05.json"],
+        "orta": ["ja/orta/01.json", "ja/orta/02.json", "ja/orta/03.json", "ja/orta/04.json", "ja/orta/05.json"],
+        "zor": ["ja/zor/01.json", "ja/zor/02.json", "ja/zor/03.json", "ja/zor/04.json", "ja/zor/05.json"]
+      }
+    },
+    {
+      "id": "KO",
+      "name": "Korece",
+      "label": "Korece",
+      "flag": "🇰🇷",
+      "lang": "ko-KR",
+      "sets": {
+        "kolay": ["ko/kolay/01.json", "ko/kolay/02.json", "ko/kolay/03.json", "ko/kolay/04.json", "ko/kolay/05.json"],
+        "orta": ["ko/orta/01.json", "ko/orta/02.json", "ko/orta/03.json", "ko/orta/04.json", "ko/orta/05.json"],
+        "zor": ["ko/zor/01.json", "ko/zor/02.json", "ko/zor/03.json", "ko/zor/04.json", "ko/zor/05.json"]
       }
     }
   ]

@@ -61,12 +61,12 @@
       "id": "q1",
       "prompt": "Sınav kaç bölümden oluşuyor?",
       "options": [
-        "İki",
         "Üç",
+        "İki",
         "Dört",
         "Beş"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Okuma, dil bilgisi ve yazma: üç bölüm.",
       "evidence": "A prova tem três partes: leitura, gramática e redação."
     },
@@ -75,11 +75,11 @@
       "prompt": "Yazma bölümü en geç ne zaman teslim edilmeli?",
       "options": [
         "10:15",
-        "11:00",
         "11:15",
+        "11:00",
         "12:00"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "En geç on bir on beşte.",
       "evidence": "até as onze e quinze no máximo."
     },
@@ -115,10 +115,10 @@
       "options": [
         "Cuma",
         "Cumartesi",
-        "Pazartesi",
-        "Bugün"
+        "Bugün",
+        "Pazartesi"
       ],
-      "answer": 2,
+      "answer": 3,
       "feedback": "Cuma değil, pazartesi.",
       "evidence": "As notas estarão no sistema na segunda, e não na sexta"
     }

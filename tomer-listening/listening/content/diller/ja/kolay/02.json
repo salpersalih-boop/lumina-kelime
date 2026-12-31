@@ -1,0 +1,103 @@
+{
+  "id": "ja-kolay-02",
+  "level": "JA",
+  "sublevel": "kolay",
+  "title": "私のアパート",
+  "titleLatin": "Watashi no apāto",
+  "topic": "Ev",
+  "instructions": "Bir daire anlatılıyor. Eşyalara ve komşuya dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Takumi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "私のアパートは駅の近くにあります。",
+      "latin": "Watashi no apāto wa eki no chikaku ni arimasu."
+    },
+    {
+      "speaker": "t",
+      "text": "部屋は一つだけです。せまいですが、とても明るいです。",
+      "latin": "Heya wa hitotsu dake desu. Semai desu ga, totemo akarui desu."
+    },
+    {
+      "speaker": "t",
+      "text": "ベッドはありません。夜、ふとんをしいて寝ます。",
+      "latin": "Beddo wa arimasen. Yoru, futon o shiite nemasu."
+    },
+    {
+      "speaker": "t",
+      "text": "窓の前に小さい机があります。机の上に本とラジオがあります。",
+      "latin": "Mado no mae ni chīsai tsukue ga arimasu. Tsukue no ue ni hon to rajio ga arimasu."
+    },
+    {
+      "speaker": "t",
+      "text": "テレビはありません。映画はスマホで見ます。",
+      "latin": "Terebi wa arimasen. Eiga wa sumaho de mimasu."
+    },
+    {
+      "speaker": "t",
+      "text": "冬はこたつに入って、みかんを食べます。",
+      "latin": "Fuyu wa kotatsu ni haitte, mikan o tabemasu."
+    },
+    {
+      "speaker": "t",
+      "text": "となりの部屋の人は毎晩歌を歌います。とても上手ですから、うるさくないです。",
+      "latin": "Tonari no heya no hito wa maiban uta o utaimasu. Totemo jōzu desu kara, urusakunai desu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Takumi neyin üstünde uyuyor?",
+      "options": [
+        "Kanepede",
+        "Yatakta",
+        "Masada",
+        "Yer yatağında (futon)"
+      ],
+      "answer": 3,
+      "feedback": "Yatağı (beddo) yok, gece futon seriyor.",
+      "evidence": "夜、ふとんをしいて寝ます。",
+      "evidenceLatin": "Yoru, futon o shiite nemasu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Radyo",
+        "Kitap",
+        "Televizyon",
+        "Masa"
+      ],
+      "answer": 2,
+      "feedback": "\"Arimasen\" yok demek.",
+      "evidence": "テレビはありません。",
+      "evidenceLatin": "Terebi wa arimasen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Komşusu her gece ne yapıyor?",
+      "options": [
+        "Yemek yapıyor",
+        "Film izliyor",
+        "Çalışıyor",
+        "Şarkı söylüyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Uta\" şarkı; güzel söylediği için rahatsız etmiyor.",
+      "evidence": "となりの部屋の人は毎晩歌を歌います。",
+      "evidenceLatin": "Tonari no heya no hito wa maiban uta o utaimasu."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "ko-orta-01",
+  "level": "KO",
+  "sublevel": "orta",
+  "title": "식당 예약",
+  "titleLatin": "Sikdang yeyak",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Bay Kim",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "네, 한강식당입니다.",
+      "latin": "Ne, hangangsikdangimnida."
+    },
+    {
+      "speaker": "k",
+      "text": "안녕하세요. 금요일 저녁에 예약하고 싶어요.",
+      "latin": "Annyeonghaseyo. Geumyoil jeonyeoge yeyakago sipeoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "몇 분이세요?",
+      "latin": "Myeot buniseyo?"
+    },
+    {
+      "speaker": "k",
+      "text": "다섯 명이요. 아, 잠깐만요. 일곱 명이에요. 동생 부부도 와요.",
+      "latin": "Daseot myeongiyo. A, jamkkanmanyo. Ilgop myeongieyo. Dongsaeng bubudo wayo."
+    },
+    {
+      "speaker": "s",
+      "text": "몇 시에 오시겠어요?",
+      "latin": "Myeot sie osigesseoyo?"
+    },
+    {
+      "speaker": "k",
+      "text": "일곱 시에 가고 싶어요.",
+      "latin": "Ilgop sie gago sipeoyo."
+    },
+    {
+      "speaker": "s",
+      "text": "죄송합니다. 일곱 시에는 자리가 없어요. 여섯 시나 여덟 시는 괜찮아요.",
+      "latin": "Joesonghamnida. Ilgop sieneun jariga eopsseoyo. Yeoseot sina yeodeol sineun gwaenchanayo."
+    },
+    {
+      "speaker": "k",
+      "text": "그럼 여덟 시로 해 주세요. 회사가 늦게 끝나요.",
+      "latin": "Geureom yeodeol siro hae juseyo. Hoesaga neutge kkeunnayo."
+    },
+    {
+      "speaker": "s",
+      "text": "네, 알겠습니다. 방이 좋으세요, 창가 자리가 좋으세요?",
+      "latin": "Ne, algetseumnida. Bangi joeuseyo, changga jariga joeuseyo?"
+    },
+    {
+      "speaker": "k",
+      "text": "방으로 주세요. 아기가 있어서 조용한 곳이 좋아요.",
+      "latin": "Bangeuro juseyo. Agiga isseoseo joyonghan gosi joayo."
+    },
+    {
+      "speaker": "s",
+      "text": "아기 의자도 준비할까요?",
+      "latin": "Agi uijado junbihalkkayo?"
+    },
+    {
+      "speaker": "k",
+      "text": "네, 부탁해요. 그리고 아버지 생신이라서 케이크를 가져가도 돼요?",
+      "latin": "Ne, butakaeyo. Geurigo abeoji saengsiniraseo keikeureul gajyeogado dwaeyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "그럼요! 저희가 미역국도 드릴게요. 성함이 어떻게 되세요?",
+      "latin": "Geureomyo! Jeohuiga miyeokgukdo deurilgeyo. Seonghami eotteoke doeseyo?"
+    },
+    {
+      "speaker": "k",
+      "text": "김민수입니다. 감사합니다.",
+      "latin": "Gimminsuimnida. Gamsahamnida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answer": 2,
+      "feedback": "Önce beş diyor, kardeşi ve eşiyle yedi.",
+      "evidence": "일곱 명이에요.",
+      "evidenceLatin": "Ilgop myeongieyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "20.00",
+        "18.00",
+        "19.00",
+        "21.00"
+      ],
+      "answer": 0,
+      "feedback": "Yedi dolu; işten geç çıktığı için sekiz.",
+      "evidence": "그럼 여덟 시로 해 주세요.",
+      "evidenceLatin": "Geureom yeodeol siro hae juseyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden oda istiyor?",
+      "options": [
+        "Bebek var",
+        "Manzara için",
+        "Ucuz",
+        "İş görüşmesi"
+      ],
+      "answer": 0,
+      "feedback": "\"Agi\" bebek; sessiz yer istiyor.",
+      "evidence": "아기가 있어서 조용한 곳이 좋아요.",
+      "evidenceLatin": "Agiga isseoseo joyonghan gosi joayo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne kutlanacak?",
+      "options": [
+        "Düğün",
+        "Yeni iş",
+        "Bebeğin doğum günü",
+        "Babasının doğum günü"
+      ],
+      "answer": 3,
+      "feedback": "\"Saengsin\" büyükler için doğum günü.",
+      "evidence": "아버지 생신이라서 케이크를 가져가도 돼요?",
+      "evidenceLatin": "Abeoji saengsiniraseo keikeureul gajyeogado dwaeyo?"
+    }
+  ]
+}

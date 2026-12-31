@@ -1,0 +1,98 @@
+{
+  "id": "ja-kolay-01",
+  "level": "JA",
+  "sublevel": "kolay",
+  "title": "はじめまして、ユキです",
+  "titleLatin": "Hajimemashite, Yuki desu",
+  "topic": "Tanışma",
+  "instructions": "Yuki kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Yuki",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "はじめまして。私はユキです。",
+      "latin": "Hajimemashite. Watashi wa Yuki desu."
+    },
+    {
+      "speaker": "y",
+      "text": "二十三歳です。",
+      "latin": "Nijūsansai desu."
+    },
+    {
+      "speaker": "y",
+      "text": "京都から来ました。今は東京に住んでいます。",
+      "latin": "Kyōto kara kimashita. Ima wa Tōkyō ni sunde imasu."
+    },
+    {
+      "speaker": "y",
+      "text": "花屋で働いています。",
+      "latin": "Hanaya de hataraite imasu."
+    },
+    {
+      "speaker": "y",
+      "text": "犬が好きです。でも、猫はちょっとこわいです。",
+      "latin": "Inu ga suki desu. Demo, neko wa chotto kowai desu."
+    },
+    {
+      "speaker": "y",
+      "text": "どうぞよろしくお願いします。",
+      "latin": "Dōzo yoroshiku onegaishimasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yuki şimdi nerede yaşıyor?",
+      "options": [
+        "Sapporo'da",
+        "Tokyo'da",
+        "Kyoto'da",
+        "Osaka'da"
+      ],
+      "answer": 1,
+      "feedback": "Kyotolu ama şimdi Tokyo'da (東京).",
+      "evidence": "今は東京に住んでいます。",
+      "evidenceLatin": "Ima wa Tōkyō ni sunde imasu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Kafede",
+        "Çiçekçide",
+        "Veterinerde",
+        "Okulda"
+      ],
+      "answer": 1,
+      "feedback": "\"Hanaya\" çiçekçi.",
+      "evidence": "花屋で働いています。",
+      "evidenceLatin": "Hanaya de hataraite imasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neyden biraz korkuyor?",
+      "options": [
+        "Çiçeklerden",
+        "Karanlıktan",
+        "Kedilerden",
+        "Köpeklerden"
+      ],
+      "answer": 2,
+      "feedback": "\"Neko\" kedi; köpekleri (inu) seviyor.",
+      "evidence": "でも、猫はちょっとこわいです。",
+      "evidenceLatin": "Demo, neko wa chotto kowai desu."
+    }
+  ]
+}

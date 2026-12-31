@@ -70,11 +70,11 @@
       "prompt": "Hasta ne zamandan beri rahatsız?",
       "options": [
         "Dünden beri",
-        "Salıdan beri",
         "Bir haftadır",
+        "Salıdan beri",
         "Bir aydır"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Salıdan beri başı ağrıyor.",
       "evidence": "Estou com dor de cabeça desde terça-feira e um pouco de febre."
     },
@@ -95,12 +95,12 @@
       "id": "q3",
       "prompt": "Hasta neyi içmemeli?",
       "options": [
+        "Gazlı ve soğuk içecekler",
         "Su",
         "Çay",
-        "Gazlı ve soğuk içecekler",
         "Süt"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Gazlı içecek ve soğuk içecek yok.",
       "evidence": "Nada de refrigerante nem bebida gelada."
     },
@@ -109,11 +109,11 @@
       "prompt": "Doktor işe gitmek konusunda ne diyor?",
       "options": [
         "Hemen gidebilir",
-        "İki gün dinlensin",
         "Bir hafta izin alsın",
-        "Hastaneye yatsın"
+        "Hastaneye yatsın",
+        "İki gün dinlensin"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "İki gün dinlenmesi daha iyi.",
       "evidence": "Melhor descansar dois dias."
     }

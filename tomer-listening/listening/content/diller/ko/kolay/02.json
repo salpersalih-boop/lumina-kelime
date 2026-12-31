@@ -1,0 +1,103 @@
+{
+  "id": "ko-kolay-02",
+  "level": "KO",
+  "sublevel": "kolay",
+  "title": "우리 집 옥상",
+  "titleLatin": "Uri jip oksang",
+  "topic": "Ev",
+  "instructions": "Bir çatı evi anlatılıyor. Eşyalara ve komşulara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Minho",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "저는 오래된 건물의 옥탑방에 살아요. 옥탑방은 옥상에 있는 작은 집이에요.",
+      "latin": "Jeoneun oraedoen geonmurui oktapbange sarayo. Oktapbangeun oksange inneun jageun jibieyo."
+    },
+    {
+      "speaker": "m",
+      "text": "방은 하나, 부엌도 하나예요. 침대는 없어요. 바닥에서 자요.",
+      "latin": "Bangeun hana, bueokdo hanayeyo. Chimdaeneun eopsseoyo. Badageseo jayo."
+    },
+    {
+      "speaker": "m",
+      "text": "여름에는 아주 덥고 겨울에는 정말 추워요. 하지만 밤에 별이 보여요!",
+      "latin": "Yeoreumeneun aju deopgo gyeoureneun jeongmal chuwoyo. Hajiman bame byeori boyeoyo!"
+    },
+    {
+      "speaker": "m",
+      "text": "옥상에 큰 나무 탁자가 있어요. 여기에서 친구들과 고기를 구워 먹어요.",
+      "latin": "Oksange keun namu takjaga isseoyo. Yeogieseo chingudeulgwa gogireul guwo meogeoyo."
+    },
+    {
+      "speaker": "m",
+      "text": "고추와 토마토도 키워요. 아래층 할머니가 자주 물을 주세요.",
+      "latin": "Gochuwa tomatodo kiwoyo. Araecheung halmeoniga jaju mureul juseyo."
+    },
+    {
+      "speaker": "m",
+      "text": "엘리베이터가 없어서 매일 계단을 올라가요. 그래서 다리가 튼튼해요.",
+      "latin": "Ellibeiteoga eopsseoseo maeil gyedaneul ollagayo. Geuraeseo dariga teunteunhaeyo."
+    },
+    {
+      "speaker": "m",
+      "text": "집은 작지만 하늘은 아주 넓어요. 저는 이 집이 좋아요.",
+      "latin": "Jibeun jakjiman haneureun aju neolbeoyo. Jeoneun i jibi joayo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Minho nerede yaşıyor?",
+      "options": [
+        "Çatıdaki küçük evde",
+        "Yurtta",
+        "Bodrumda",
+        "Bahçeli evde"
+      ],
+      "answer": 0,
+      "feedback": "\"Oksang\" binanın çatısı.",
+      "evidence": "저는 오래된 건물의 옥탑방에 살아요.",
+      "evidenceLatin": "Jeoneun oraedoen geonmurui oktapbange sarayo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Mutfak",
+        "Masa",
+        "Bitki",
+        "Yatak"
+      ],
+      "answer": 3,
+      "feedback": "\"Chimdae\" yatak; yerde uyuyor.",
+      "evidence": "침대는 없어요. 바닥에서 자요.",
+      "evidenceLatin": "Chimdaeneun eopsseoyo. Badageseo jayo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bitkileri kim suluyor?",
+      "options": [
+        "Annesi",
+        "Alt kattaki nine",
+        "Ev sahibi",
+        "Arkadaşları"
+      ],
+      "answer": 1,
+      "feedback": "\"Araecheung halmeoni\" alt kattaki büyükanne.",
+      "evidence": "아래층 할머니가 자주 물을 주세요.",
+      "evidenceLatin": "Araecheung halmeoniga jaju mureul juseyo."
+    }
+  ]
+}

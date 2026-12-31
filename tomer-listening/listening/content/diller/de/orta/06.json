@@ -1,0 +1,125 @@
+{
+  "id": "de-orta-06",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Der Zug nach Hamburg",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, aktarma ve perona dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Guten Morgen, ich muss heute noch nach Hamburg."
+    },
+    {
+      "speaker": "b",
+      "text": "Der nächste Zug fährt um neun Uhr zwölf, aber der ist sehr voll."
+    },
+    {
+      "speaker": "r",
+      "text": "Und der danach?"
+    },
+    {
+      "speaker": "b",
+      "text": "Um zehn Uhr fünf. Da müssen Sie in Hannover umsteigen."
+    },
+    {
+      "speaker": "r",
+      "text": "Wie lange habe ich dafür Zeit?"
+    },
+    {
+      "speaker": "b",
+      "text": "Nur acht Minuten."
+    },
+    {
+      "speaker": "r",
+      "text": "Das ist mir zu knapp. Ich nehme den ersten, auch wenn er voll ist."
+    },
+    {
+      "speaker": "b",
+      "text": "Möchten Sie einen Sitzplatz reservieren? Es gibt noch zwei."
+    },
+    {
+      "speaker": "r",
+      "text": "Ja, unbedingt. Am Gang, bitte."
+    },
+    {
+      "speaker": "b",
+      "text": "Das macht dreiundsechzig Euro. Der Zug fährt heute von Gleis neun, nicht von Gleis vier."
+    },
+    {
+      "speaker": "r",
+      "text": "Vielen Dank für den Hinweis!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu hangi treni seçiyor?",
+      "options": [
+        "10.50",
+        "09.12",
+        "10.05",
+        "09.20"
+      ],
+      "answer": 1,
+      "feedback": "Dolu da olsa ilk treni alıyor.",
+      "evidence": "Ich nehme den ersten, auch wenn er voll ist."
+    },
+    {
+      "id": "q2",
+      "prompt": "10.05 trenini neden istemiyor?",
+      "options": [
+        "Çok dolu",
+        "Çok pahalı",
+        "Çok yavaş",
+        "Aktarma süresi çok kısa"
+      ],
+      "answer": 3,
+      "feedback": "Hannover'de aktarma için yalnızca sekiz dakika var.",
+      "evidence": "Das ist mir zu knapp."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede oturmak istiyor?",
+      "options": [
+        "Koridor tarafında",
+        "Restoranda",
+        "Pencere kenarında",
+        "Kapı yanında"
+      ],
+      "answer": 0,
+      "feedback": "\"Am Gang\" koridor tarafı.",
+      "evidence": "Ja, unbedingt. Am Gang, bitte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Tren bugün hangi perondan kalkıyor?",
+      "options": [
+        "12",
+        "9",
+        "8",
+        "4"
+      ],
+      "answer": 1,
+      "feedback": "Bugün dörtten değil, dokuzdan.",
+      "evidence": "Der Zug fährt heute von Gleis neun, nicht von Gleis vier."
+    }
+  ]
+}

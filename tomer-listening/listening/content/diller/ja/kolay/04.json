@@ -1,0 +1,103 @@
+{
+  "id": "ja-kolay-04",
+  "level": "JA",
+  "sublevel": "kolay",
+  "title": "けんじさんの一日",
+  "titleLatin": "Kenji san no ichinichi",
+  "topic": "Günlük hayat",
+  "instructions": "Kenji'nin bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "けんじさんは毎朝五時に起きます。パン屋さんですから、朝が早いです。",
+      "latin": "Kenji san wa maiasa go-ji ni okimasu. Pan'ya san desu kara, asa ga hayai desu."
+    },
+    {
+      "speaker": "n",
+      "text": "六時からパンを作ります。いちばん人気があるのはメロンパンです。",
+      "latin": "Roku-ji kara pan o tsukurimasu. Ichiban ninki ga aru no wa meronpan desu."
+    },
+    {
+      "speaker": "n",
+      "text": "店は八時に開きます。学生がたくさん来ます。",
+      "latin": "Mise wa hachi-ji ni akimasu. Gakusei ga takusan kimasu."
+    },
+    {
+      "speaker": "n",
+      "text": "十二時におにぎりを食べます。パンは食べません！",
+      "latin": "Jūni-ji ni onigiri o tabemasu. Pan wa tabemasen!"
+    },
+    {
+      "speaker": "n",
+      "text": "店は四時に終わります。それから自転車で海へ行きます。",
+      "latin": "Mise wa yo-ji ni owarimasu. Sorekara jitensha de umi e ikimasu."
+    },
+    {
+      "speaker": "n",
+      "text": "夜は家族とテレビを見ます。",
+      "latin": "Yoru wa kazoku to terebi o mimasu."
+    },
+    {
+      "speaker": "n",
+      "text": "九時に寝ます。",
+      "latin": "Ku-ji ni nemasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kenji neden erken kalkıyor?",
+      "options": [
+        "Fırıncı",
+        "Spor yapıyor",
+        "Öğrenci",
+        "Balıkçı"
+      ],
+      "answer": 0,
+      "feedback": "\"Pan'ya\" fırın, fırıncı.",
+      "evidence": "パン屋さんですから、朝が早いです。",
+      "evidenceLatin": "Pan'ya san desu kara, asa ga hayai desu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dükkân kaçta açılıyor?",
+      "options": [
+        "08.00",
+        "06.00",
+        "05.00",
+        "04.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Hachi-ji ni akimasu\".",
+      "evidence": "店は八時に開きます。",
+      "evidenceLatin": "Mise wa hachi-ji ni akimasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğlen ne yiyor?",
+      "options": [
+        "Balık",
+        "Ekmek",
+        "Erişte",
+        "Pirinç topu"
+      ],
+      "answer": 3,
+      "feedback": "\"Onigiri\" pirinç topu; ekmek yemiyor!",
+      "evidence": "十二時におにぎりを食べます。",
+      "evidenceLatin": "Jūni-ji ni onigiri o tabemasu."
+    }
+  ]
+}

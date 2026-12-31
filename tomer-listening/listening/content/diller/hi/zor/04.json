@@ -1,0 +1,175 @@
+{
+  "id": "hi-zor-04",
+  "level": "HI",
+  "sublevel": "zor",
+  "title": "दर्ज़ी की ग़लती",
+  "titleLatin": "Darzî kî galtî",
+  "topic": "Telefon",
+  "instructions": "Terziyle telefon. Sorun, çözüm ve güne dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Terzi",
+      "voice": "male"
+    },
+    "r": {
+      "name": "Rekha",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "हैलो, मास्टर जी? मैं रेखा बोल रही हूँ।",
+      "latin": "Hailo, mâsṭar cî? Maiñ rekhâ bol rahî hûñ."
+    },
+    {
+      "speaker": "d",
+      "text": "नमस्ते रेखा जी! आपके कपड़े मिल गए?",
+      "latin": "Namaste rekhâ cî! Âpke kapṛe mil gae?"
+    },
+    {
+      "speaker": "r",
+      "text": "कपड़े तो मिल गए, लेकिन ये मेरे नहीं हैं। यह किसी बच्चे का कुर्ता है!",
+      "latin": "Kapṛe to mil gae, lekin ye mere nahîñ haiñ. Yah kisî baççe kâ kurtâ hai!"
+    },
+    {
+      "speaker": "d",
+      "text": "अरे! रंग कैसा है?",
+      "latin": "Are! Rang kaisâ hai?"
+    },
+    {
+      "speaker": "r",
+      "text": "हरा। मेरा कुर्ता भी हरा था, लेकिन बहुत बड़ा।",
+      "latin": "Harâ. Merâ kurtâ bhî harâ thâ, lekin bahut baṛâ."
+    },
+    {
+      "speaker": "d",
+      "text": "समझ गया। मेरे लड़के ने दोनों थैले बदल दिए। आपका कुर्ता गुप्ता जी के घर चला गया है।",
+      "latin": "Samach gayâ. Mere laṛke ne donoñ thaile badal die. Âpkâ kurtâ guptâ cî ke ghar çalâ gayâ hai."
+    },
+    {
+      "speaker": "r",
+      "text": "मुझे वह शुक्रवार को पहनना है। मेरे भाई की शादी है!",
+      "latin": "Muche voh şukravâr ko pahannâ hai. Mere bhâî kî şâdî hai!"
+    },
+    {
+      "speaker": "d",
+      "text": "चिंता मत कीजिए, आज मंगलवार है। मैं अभी गुप्ता जी को फ़ोन करता हूँ।",
+      "latin": "Çintâ mat kîcie, âc mangalvâr hai. Maiñ abhî guptâ cî ko fon kartâ hûñ."
+    },
+    {
+      "speaker": "r",
+      "text": "और एक बात, क्या आप बाज़ू थोड़ी छोटी कर सकते हैं?",
+      "latin": "Aur ek bât, kyâ âp bâzû thoṛî çhoṭî kar sakte haiñ?"
+    },
+    {
+      "speaker": "d",
+      "text": "ज़रूर। कितनी?",
+      "latin": "Zarûr. Kitnî?"
+    },
+    {
+      "speaker": "r",
+      "text": "दो इंच।",
+      "latin": "Do inç."
+    },
+    {
+      "speaker": "d",
+      "text": "ठीक है। गुरुवार की शाम को मैं ख़ुद आपके घर आऊँगा। तब आप पहनकर देख लीजिए।",
+      "latin": "Ṭhîk hai. Guruvâr kî şâm ko maiñ khud âpke ghar âûñgâ. Tab âp pahankar dekh lîcie."
+    },
+    {
+      "speaker": "r",
+      "text": "कितने पैसे होंगे?",
+      "latin": "Kitne paise honge?"
+    },
+    {
+      "speaker": "d",
+      "text": "कुछ नहीं, ग़लती हमारी थी। बस शादी की मिठाई भेज दीजिए!",
+      "latin": "Kuçh nahîñ, galtî hamârî thî. Bas şâdî kî miṭhâî bhec dîcie!"
+    },
+    {
+      "speaker": "r",
+      "text": "ज़रूर, एक पूरा डिब्बा!",
+      "latin": "Zarûr, ek pûrâ ḍibbâ!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Rekha neden arıyor?",
+      "options": [
+        "Başkasının kıyafeti gelmiş",
+        "Kıyafet gelmedi",
+        "Rengi yanlış",
+        "Kıyafet yırtık"
+      ],
+      "answer": 0,
+      "feedback": "Bir çocuğun kurtası gelmiş.",
+      "evidence": "यह किसी बच्चे का कुर्ता है!",
+      "evidenceLatin": "Yah kisî baççe kâ kurtâ hai!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hata nasıl oldu?",
+      "options": [
+        "Terzi ölçüyü şaşırdı",
+        "Çırak iki torbayı karıştırdı",
+        "Kumaş bitti",
+        "Rekha yanlış adres verdi"
+      ],
+      "answer": 1,
+      "feedback": "\"Thaile badal diye\" torbaları değiştirmiş.",
+      "evidence": "मेरे लड़के ने दोनों थैले बदल दिए।",
+      "evidenceLatin": "Mere laṛke ne donoñ thaile badal die."
+    },
+    {
+      "id": "q3",
+      "prompt": "Cuma günü ne var?",
+      "options": [
+        "Kendi düğünü",
+        "Bayram",
+        "Doğum günü",
+        "Erkek kardeşinin düğünü"
+      ],
+      "answer": 3,
+      "feedback": "\"Bhâî kî şâdî\".",
+      "evidence": "मेरे भाई की शादी है!",
+      "evidenceLatin": "Mere bhâî kî şâdî hai!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Terzi eve ne zaman gelecek?",
+      "options": [
+        "Hemen",
+        "Perşembe akşamı",
+        "Cuma sabahı",
+        "Salı"
+      ],
+      "answer": 1,
+      "feedback": "\"Guruvâr\" perşembe.",
+      "evidence": "गुरुवार की शाम को मैं ख़ुद आपके घर आऊँगा।",
+      "evidenceLatin": "Guruvâr kî şâm ko maiñ khud âpke ghar âûñgâ."
+    },
+    {
+      "id": "q5",
+      "prompt": "Terzi karşılığında ne istiyor?",
+      "options": [
+        "Para",
+        "Hiçbir şey",
+        "Düğün tatlısı",
+        "Davetiye"
+      ],
+      "answer": 2,
+      "feedback": "\"Miṭhâî\" tatlı.",
+      "evidence": "बस शादी की मिठाई भेज दीजिए!",
+      "evidenceLatin": "Bas şâdî kî miṭhâî bhec dîcie!"
+    }
+  ]
+}

@@ -66,12 +66,12 @@
       "id": "q2",
       "prompt": "Elena nerede yaşıyor?",
       "options": [
-        "Barselona’da",
         "Madrid’de",
         "Sevilla’da",
-        "Büyükannesinde"
+        "Büyükannesinde",
+        "Barselona’da"
       ],
-      "answer": 0,
+      "answer": 3,
       "feedback": "Elena yirmi beş yaşında ve Barselona’da yaşıyor.",
       "evidence": "Elena tiene veinticinco años y vive en Barcelona."
     },

@@ -1,0 +1,96 @@
+{
+  "id": "de-kolay-03",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Lenas Montag",
+  "topic": "Günlük hayat",
+  "instructions": "Lena'nın pazartesisi. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Am Montag steht Lena um halb sieben auf."
+    },
+    {
+      "speaker": "n",
+      "text": "Sie trinkt Kaffee und isst ein Brötchen mit Käse."
+    },
+    {
+      "speaker": "n",
+      "text": "Um Viertel nach sieben fährt sie mit dem Bus zur Arbeit."
+    },
+    {
+      "speaker": "n",
+      "text": "Lena arbeitet in einem Blumenladen."
+    },
+    {
+      "speaker": "n",
+      "text": "Um zwölf Uhr macht sie eine Pause und isst eine Suppe."
+    },
+    {
+      "speaker": "n",
+      "text": "Am Nachmittag bringt sie Blumen zu den Kunden."
+    },
+    {
+      "speaker": "n",
+      "text": "Um fünf Uhr hat sie Feierabend."
+    },
+    {
+      "speaker": "n",
+      "text": "Am Abend lernt sie Spanisch."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Lena saat kaçta kalkıyor?",
+      "options": [
+        "07.30",
+        "06.30",
+        "07.15",
+        "06.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Halb sieben\" yediye yarım var demek: 06.30. Yedi buçuk değil!",
+      "evidence": "Am Montag steht Lena um halb sieben auf."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Fırında",
+        "Okulda",
+        "Çiçekçide",
+        "Otobüste"
+      ],
+      "answer": 2,
+      "feedback": "\"Blumenladen\" çiçekçi dükkânı.",
+      "evidence": "Lena arbeitet in einem Blumenladen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "İspanyolca öğreniyor",
+        "Çiçek dağıtıyor",
+        "Televizyon izliyor",
+        "Çorba pişiriyor"
+      ],
+      "answer": 0,
+      "feedback": "Akşam İspanyolca çalışıyor; çiçekleri öğleden sonra dağıtıyor.",
+      "evidence": "Am Abend lernt sie Spanisch."
+    }
+  ]
+}

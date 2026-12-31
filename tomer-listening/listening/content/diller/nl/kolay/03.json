@@ -1,0 +1,100 @@
+{
+  "id": "nl-kolay-03",
+  "level": "NL",
+  "sublevel": "kolay",
+  "title": "Op de markt",
+  "topic": "Alışveriş",
+  "instructions": "Pazarda kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Goedemorgen! Zegt u het maar."
+    },
+    {
+      "speaker": "k",
+      "text": "Een stuk kaas, alstublieft."
+    },
+    {
+      "speaker": "v",
+      "text": "Jonge of oude kaas?"
+    },
+    {
+      "speaker": "k",
+      "text": "Oude kaas, een halve kilo."
+    },
+    {
+      "speaker": "v",
+      "text": "Anders nog iets?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, zes eieren."
+    },
+    {
+      "speaker": "v",
+      "text": "Dat is negen euro samen."
+    },
+    {
+      "speaker": "k",
+      "text": "Alstublieft. Fijne dag!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri hangi peyniri istiyor?",
+      "options": [
+        "Taze peynir",
+        "Eski peynir",
+        "Keçi peyniri",
+        "Dilimli peynir"
+      ],
+      "answer": 1,
+      "feedback": "\"Oude kaas\" olgunlaşmış, eski peynir.",
+      "evidence": "Oude kaas, een halve kilo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yumurta alıyor?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "feedback": "\"Zes\" altı. Dokuz, ödenen tutar.",
+      "evidence": "Ja, zes eieren."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "19 euro",
+        "9 euro",
+        "6 euro",
+        "90 euro"
+      ],
+      "answer": 1,
+      "feedback": "\"Negen euro samen\": toplam dokuz euro.",
+      "evidence": "Dat is negen euro samen."
+    }
+  ]
+}

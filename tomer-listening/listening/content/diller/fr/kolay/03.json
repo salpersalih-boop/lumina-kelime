@@ -1,0 +1,96 @@
+{
+  "id": "fr-kolay-03",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "La journée de Hugo",
+  "topic": "Günlük hayat",
+  "instructions": "Hugo'nun bir günü. Saatlere ve sıraya dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Hugo se lève à sept heures."
+    },
+    {
+      "speaker": "n",
+      "text": "Il prend une douche et il mange du pain avec de la confiture."
+    },
+    {
+      "speaker": "n",
+      "text": "À huit heures et quart, il prend le métro."
+    },
+    {
+      "speaker": "n",
+      "text": "Il travaille dans une librairie au centre-ville."
+    },
+    {
+      "speaker": "n",
+      "text": "À midi et demi, il déjeune au parc avec sa collègue Sarah."
+    },
+    {
+      "speaker": "n",
+      "text": "Il finit son travail à dix-huit heures."
+    },
+    {
+      "speaker": "n",
+      "text": "Le soir, il ne regarde pas la télévision. Il joue du piano."
+    },
+    {
+      "speaker": "n",
+      "text": "Il se couche à onze heures."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hugo nerede çalışıyor?",
+      "options": [
+        "Kitapçıda",
+        "Parkta",
+        "Kütüphanede",
+        "Metroda"
+      ],
+      "answer": 0,
+      "feedback": "\"Librairie\" kitapçıdır; kütüphane \"bibliothèque\" olur.",
+      "evidence": "Il travaille dans une librairie au centre-ville."
+    },
+    {
+      "id": "q2",
+      "prompt": "Öğle yemeğini saat kaçta yiyor?",
+      "options": [
+        "12.30",
+        "12.00",
+        "11.00",
+        "13.30"
+      ],
+      "answer": 0,
+      "feedback": "\"Midi et demi\" yarım, yani 12.30.",
+      "evidence": "À midi et demi, il déjeune au parc avec sa collègue Sarah."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "Koşuyor",
+        "Kitap okuyor",
+        "Piyano çalıyor",
+        "Televizyon izliyor"
+      ],
+      "answer": 2,
+      "feedback": "Televizyon izlemiyor, piyano çalıyor.",
+      "evidence": "Il joue du piano."
+    }
+  ]
+}

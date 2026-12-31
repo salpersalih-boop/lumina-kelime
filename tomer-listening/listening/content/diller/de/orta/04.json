@@ -1,0 +1,133 @@
+{
+  "id": "de-orta-04",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "In der Apotheke",
+  "topic": "Sağlık",
+  "instructions": "Eczanede. İlacın kullanımına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Eczacı",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Guten Tag, was kann ich für Sie tun?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ich brauche etwas gegen Husten."
+    },
+    {
+      "speaker": "a",
+      "text": "Seit wann haben Sie den Husten?"
+    },
+    {
+      "speaker": "k",
+      "text": "Seit vier Tagen. In der Nacht ist es am schlimmsten."
+    },
+    {
+      "speaker": "a",
+      "text": "Haben Sie auch Fieber?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nein, nur ein bisschen Kopfschmerzen."
+    },
+    {
+      "speaker": "a",
+      "text": "Dann nehmen Sie diesen Saft, zweimal am Tag, immer nach dem Essen."
+    },
+    {
+      "speaker": "k",
+      "text": "Kann ich damit Auto fahren?"
+    },
+    {
+      "speaker": "a",
+      "text": "Besser nicht. Er macht müde."
+    },
+    {
+      "speaker": "k",
+      "text": "Und wenn es nicht besser wird?"
+    },
+    {
+      "speaker": "a",
+      "text": "Dann gehen Sie nach einer Woche zum Arzt. Trinken Sie viel, am besten warmen Tee."
+    },
+    {
+      "speaker": "k",
+      "text": "Gut. Was macht das?"
+    },
+    {
+      "speaker": "a",
+      "text": "Acht Euro fünfzig."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşterinin şikâyeti ne?",
+      "options": [
+        "Ateş",
+        "Öksürük",
+        "Boğaz ağrısı",
+        "Mide ağrısı"
+      ],
+      "answer": 1,
+      "feedback": "\"Husten\" öksürük; ateşi yok.",
+      "evidence": "Ich brauche etwas gegen Husten."
+    },
+    {
+      "id": "q2",
+      "prompt": "Şurup nasıl alınacak?",
+      "options": [
+        "Günde iki kez, yemekten sonra",
+        "Günde üç kez, yemekten sonra",
+        "Yalnızca geceleri",
+        "Günde iki kez, yemekten önce"
+      ],
+      "answer": 0,
+      "feedback": "\"Zweimal am Tag, nach dem Essen\".",
+      "evidence": "zweimal am Tag, immer nach dem Essen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden araba kullanmamalı?",
+      "options": [
+        "Hava kötü",
+        "İlaç uyku yapıyor",
+        "Başı dönüyor",
+        "Ateşi var"
+      ],
+      "answer": 1,
+      "feedback": "\"Er macht müde\": yorgunluk ve uyku yapıyor.",
+      "evidence": "Er macht müde."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman doktora gitmeli?",
+      "options": [
+        "Dört gün sonra",
+        "Ateşi çıkarsa",
+        "Hemen bugün",
+        "Bir haftada iyileşmezse"
+      ],
+      "answer": 3,
+      "feedback": "İyileşme olmazsa bir hafta sonra.",
+      "evidence": "Dann gehen Sie nach einer Woche zum Arzt."
+    }
+  ]
+}

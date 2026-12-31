@@ -1,0 +1,104 @@
+{
+  "id": "pl-kolay-05",
+  "level": "PL",
+  "sublevel": "kolay",
+  "title": "Pan Stanisław z parteru",
+  "topic": "İnsanlar",
+  "instructions": "Bir komşu anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Tomek",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Na parterze mieszka pan Stanisław. Ma siedemdziesiąt cztery lata i wielkie, siwe wąsy."
+    },
+    {
+      "speaker": "t",
+      "text": "Kiedyś był maszynistą. Prowadził pociągi z Warszawy do Berlina."
+    },
+    {
+      "speaker": "t",
+      "text": "Teraz jest na emeryturze, ale pociągi są nadal w jego życiu."
+    },
+    {
+      "speaker": "t",
+      "text": "W jego dużym pokoju nie ma telewizora ani dywanu. Jest tam makieta: małe góry, małe miasto i trzynaście pociągów!"
+    },
+    {
+      "speaker": "t",
+      "text": "Każdy pociąg jeździ dokładnie według rozkładu. Kiedy jeden się spóźnia, pan Stanisław jest bardzo smutny."
+    },
+    {
+      "speaker": "t",
+      "text": "W środy zaprasza dzieci z naszego bloku. Każde dziecko dostaje czapkę kolejarza i gwizdek."
+    },
+    {
+      "speaker": "t",
+      "text": "Sąsiadka z góry nie lubi gwizdków, dlatego kończymy o szóstej."
+    },
+    {
+      "speaker": "t",
+      "text": "Jego żona, pani Helena, robi dla nas kompot i ciasto ze śliwkami."
+    },
+    {
+      "speaker": "t",
+      "text": "W zeszłym roku pan Stanisław nazwał jedną stację moim imieniem. Teraz jest tam stacja „Tomkowo”!"
+    },
+    {
+      "speaker": "t",
+      "text": "Kiedy dorosnę, też chcę prowadzić pociąg. Prawdziwy!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Stanisław eskiden ne iş yapıyordu?",
+      "options": [
+        "Asker",
+        "Öğretmen",
+        "Makinist",
+        "Oyuncakçı"
+      ],
+      "answer": 2,
+      "feedback": "\"Maszynista\" tren makinisti.",
+      "evidence": "Kiedyś był maszynistą."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çocuklar ne zaman geliyor?",
+      "options": [
+        "Her gün",
+        "Çarşamba",
+        "Cuma",
+        "Pazar"
+      ],
+      "answer": 1,
+      "feedback": "\"W środy\" çarşambaları.",
+      "evidence": "W środy zaprasza dzieci z naszego bloku."
+    },
+    {
+      "id": "q3",
+      "prompt": "Tomek'in adı neye verildi?",
+      "options": [
+        "Bir istasyona",
+        "Bir trene",
+        "Bir pastaya",
+        "Bir köpeğe"
+      ],
+      "answer": 0,
+      "feedback": "Maketteki istasyonun adı \"Tomkowo\".",
+      "evidence": "W zeszłym roku pan Stanisław nazwał jedną stację moim imieniem."
+    }
+  ]
+}

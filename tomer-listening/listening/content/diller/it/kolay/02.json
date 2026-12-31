@@ -1,0 +1,96 @@
+{
+  "id": "it-kolay-02",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "La mia casa al mare",
+  "topic": "Ev",
+  "instructions": "Deniz kenarındaki bir ev anlatılıyor. Renklere ve odalara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Stefano",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "La mia famiglia ha una piccola casa al mare."
+    },
+    {
+      "speaker": "s",
+      "text": "La casa è bianca e le finestre sono blu."
+    },
+    {
+      "speaker": "s",
+      "text": "Ci sono due camere, un bagno e una cucina."
+    },
+    {
+      "speaker": "s",
+      "text": "Non c'è il salotto, ma c'è una grande terrazza."
+    },
+    {
+      "speaker": "s",
+      "text": "La sera mangiamo sempre fuori."
+    },
+    {
+      "speaker": "s",
+      "text": "Dalla terrazza vedo il mare e le barche."
+    },
+    {
+      "speaker": "s",
+      "text": "La spiaggia è a cinque minuti a piedi."
+    },
+    {
+      "speaker": "s",
+      "text": "Andiamo lì ogni anno ad agosto."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pencereler ne renk?",
+      "options": [
+        "Beyaz",
+        "Mavi",
+        "Sarı",
+        "Yeşil"
+      ],
+      "answer": 1,
+      "feedback": "Ev beyaz, pencereler mavi.",
+      "evidence": "La casa è bianca e le finestre sono blu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Teras",
+        "Mutfak",
+        "Banyo",
+        "Salon"
+      ],
+      "answer": 3,
+      "feedback": "\"Non c'è il salotto\": salon yok ama büyük bir teras var.",
+      "evidence": "Non c'è il salotto, ma c'è una grande terrazza."
+    },
+    {
+      "id": "q3",
+      "prompt": "Oraya ne zaman gidiyorlar?",
+      "options": [
+        "Eylülde",
+        "Ağustosta",
+        "Temmuzda",
+        "Haziranda"
+      ],
+      "answer": 1,
+      "feedback": "\"Ogni anno ad agosto\": her yıl ağustosta.",
+      "evidence": "Andiamo lì ogni anno ad agosto."
+    }
+  ]
+}

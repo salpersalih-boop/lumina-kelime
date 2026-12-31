@@ -1,0 +1,180 @@
+{
+  "id": "ru-zor-08",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Звонок из ателье",
+  "titleLatin": "Zvonok iz atelye",
+  "topic": "Telefon",
+  "instructions": "Terziden telefon. Sorunu, günü ve fiyatı ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Terzi",
+      "voice": "female"
+    },
+    "v": {
+      "name": "Bay Smirnov",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Алло, это господин Смирнов? Вам звонят из ателье «Игла».",
+      "latin": "Allo, eto gospodin Smirnov? Vam zvonyat iz atelye «İgla»."
+    },
+    {
+      "speaker": "v",
+      "text": "Да, здравствуйте! Мой костюм готов?",
+      "latin": "Da, zdravstvuyte! Moy kostyum gotov?"
+    },
+    {
+      "speaker": "p",
+      "text": "Почти. Брюки готовы, мы сделали их короче, как вы просили. А вот с пиджаком есть вопрос.",
+      "latin": "Poçti. Bryuki gotovı, mı sdelali ih koroçe, kak vı prosili. A vot s pidjakom yest vopros."
+    },
+    {
+      "speaker": "v",
+      "text": "Что случилось?",
+      "latin": "Şto sluçilos?"
+    },
+    {
+      "speaker": "p",
+      "text": "Вы просили поменять пуговицы на серебряные. Таких у нас нет, их привезут только на следующей неделе.",
+      "latin": "Vı prosili pomenyat pugovitsı na serebryanıye. Takih u nas net, ih privezut tolko na sleduyuşçey nedele."
+    },
+    {
+      "speaker": "v",
+      "text": "Ой, а свадьба дочери в эту субботу!",
+      "latin": "Oy, a svadba doçeri v etu subbotu!"
+    },
+    {
+      "speaker": "p",
+      "text": "Я так и подумала, поэтому и звоню. Могу предложить тёмно-синие. Они очень хорошо подходят к ткани.",
+      "latin": "Ya tak i podumala, poetomu i zvonyu. Mogu predlojit tyomno-siniye. Oni oçen horoşo podhodyat k tkani."
+    },
+    {
+      "speaker": "v",
+      "text": "Хорошо, я вам верю. Делайте синие.",
+      "latin": "Horoşo, ya vam veryu. Delayte siniye."
+    },
+    {
+      "speaker": "p",
+      "text": "Прекрасно. И ещё мы нашли в кармане пятьсот рублей и старый билет в театр.",
+      "latin": "Prekrasno. İ yeşço mı naşli v karmane pyatsot rubley i starıy bilet v teatr."
+    },
+    {
+      "speaker": "v",
+      "text": "Деньги, это приятно! А билет сохраните, пожалуйста. Это наша первая встреча с женой!",
+      "latin": "Dengi, eto priyatno! A bilet sohranite, pojaluysta. Eto naşa pervaya vstreça s jenoy!"
+    },
+    {
+      "speaker": "p",
+      "text": "Как романтично! Конечно. Костюм можно забрать в четверг после трёх.",
+      "latin": "Kak romantiçno! Koneşno. Kostyum mojno zabrat v çetverg posle tryoh."
+    },
+    {
+      "speaker": "v",
+      "text": "В четверг я не успею. А в пятницу вы работаете?",
+      "latin": "V çetverg ya ne uspeyu. A v pyatnitsu vı rabotayete?"
+    },
+    {
+      "speaker": "p",
+      "text": "Да, но в пятницу мы закрываемся раньше, в пять.",
+      "latin": "Da, no v pyatnitsu mı zakrıvayemsya ranşe, v pyat."
+    },
+    {
+      "speaker": "v",
+      "text": "Я приду в обед. Сколько я должен?",
+      "latin": "Ya pridu v obed. Skolko ya doljen?"
+    },
+    {
+      "speaker": "p",
+      "text": "Три тысячи двести. Из них пуговицы четыреста.",
+      "latin": "Tri tısyaçi dvesti. İz nih pugovitsı çetıresta."
+    },
+    {
+      "speaker": "v",
+      "text": "Договорились. Спасибо вам огромное!",
+      "latin": "Dogovorilis. Spasibo vam ogromnoye!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Terzi neden arıyor?",
+      "options": [
+        "Ceket kayboldu",
+        "Pantolon kısa oldu",
+        "Fiyat arttı",
+        "İstenen düğmeler yok"
+      ],
+      "answer": 3,
+      "feedback": "Gümüş renkli düğmeler ancak haftaya gelecek.",
+      "evidence": "Таких у нас нет, их привезут только на следующей неделе.",
+      "evidenceLatin": "Takih u nas net, ih privezut tolko na sleduyuşçey nedele."
+    },
+    {
+      "id": "q2",
+      "prompt": "Cumartesi ne var?",
+      "options": [
+        "Tiyatro",
+        "Doğum günü",
+        "Kızının düğünü",
+        "Kendi düğünü"
+      ],
+      "answer": 2,
+      "feedback": "\"Свадьба дочери\": kızının düğünü.",
+      "evidence": "а свадьба дочери в эту субботу!",
+      "evidenceLatin": "a svadba doçeri v etu subbotu!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Eski tiyatro bileti neden önemli?",
+      "options": [
+        "Hâlâ geçerli",
+        "Çok pahalıydı",
+        "Eşiyle ilk buluşmasından",
+        "Kızının hediyesi"
+      ],
+      "answer": 2,
+      "feedback": "\"Наша первая встреча с женой\".",
+      "evidence": "Это наша первая встреча с женой!",
+      "evidenceLatin": "Eto naşa pervaya vstreça s jenoy!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Takımı ne zaman alacak?",
+      "options": [
+        "Cumartesi sabah",
+        "Cuma öğlen",
+        "Perşembe 15.00'te",
+        "Cuma 17.00'den sonra"
+      ],
+      "answer": 1,
+      "feedback": "Perşembe yetişemiyor; cuma öğle arasında gelecek.",
+      "evidence": "Я приду в обед.",
+      "evidenceLatin": "Ya pridu v obed."
+    },
+    {
+      "id": "q5",
+      "prompt": "Düğmeler hariç işçilik ne kadar?",
+      "options": [
+        "2.800 ruble",
+        "400 ruble",
+        "3.200 ruble",
+        "3.600 ruble"
+      ],
+      "answer": 0,
+      "feedback": "3.200 toplam, 400'ü düğme: 2.800.",
+      "evidence": "Три тысячи двести. Из них пуговицы четыреста.",
+      "evidenceLatin": "Tri tısyaçi dvesti. İz nih pugovitsı çetıresta."
+    }
+  ]
+}

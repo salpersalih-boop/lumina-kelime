@@ -1,0 +1,126 @@
+{
+  "id": "nl-zor-03",
+  "level": "NL",
+  "sublevel": "zor",
+  "title": "Podcast: een jaar zonder nieuwe kleren",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Maud",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Welkom bij de podcast Kleine Stappen. Ik ben Maud."
+    },
+    {
+      "speaker": "m",
+      "text": "Een jaar geleden viel mijn kledingkast om. Letterlijk! Hij was te vol. Toen dacht ik: dit kan zo niet langer."
+    },
+    {
+      "speaker": "m",
+      "text": "Ik telde alles en ik had honderdtwaalf truien en shirts. Sommige hadden het prijskaartje er nog aan."
+    },
+    {
+      "speaker": "m",
+      "text": "Dus maakte ik een regel: een jaar lang geen nieuwe kleren. Tweedehands mocht wel, maar maximaal vijf stuks."
+    },
+    {
+      "speaker": "m",
+      "text": "Ik dacht dat mijn collega's zouden klagen dat ik altijd hetzelfde droeg. Maar niemand merkte iets! Dat was eigenlijk best grappig."
+    },
+    {
+      "speaker": "m",
+      "text": "Het moeilijkste moment kwam in mei. Mijn beste vriendin trouwde en ik wilde een mooie jurk. Uiteindelijk leende ik er een van mijn moeder, uit negentienhonderdvijfentachtig. Iedereen vroeg waar ik hem had gekocht."
+    },
+    {
+      "speaker": "m",
+      "text": "Ik heb ook leren naaien. Mijn eerste reparatie was verschrikkelijk, maar nu zet ik knopen aan voor de halve straat."
+    },
+    {
+      "speaker": "m",
+      "text": "Wat heeft het opgeleverd? Zo'n negenhonderd euro, en een kast die blijft staan."
+    },
+    {
+      "speaker": "m",
+      "text": "Mijn tip: haal niet alles in één keer weg. Hang je kleren andersom, en kijk na een half jaar wat je nooit hebt gedragen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Maud bu karara nasıl vardı?",
+      "options": [
+        "İşten ayrıldı",
+        "Dolabı devrildi",
+        "Arkadaşı önerdi",
+        "Parası bitti"
+      ],
+      "answer": 1,
+      "feedback": "Dolap çok dolu olduğu için devrilmiş.",
+      "evidence": "Een jaar geleden viel mijn kledingkast om."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kural neye izin veriyordu?",
+      "options": [
+        "İndirimli ürünlere",
+        "Hiçbir şeye",
+        "Ayda bir yeni parçaya",
+        "En çok 5 ikinci el parçaya"
+      ],
+      "answer": 3,
+      "feedback": "\"Tweedehands\" ikinci el.",
+      "evidence": "Tweedehands mocht wel, maar maximaal vijf stuks."
+    },
+    {
+      "id": "q3",
+      "prompt": "İş arkadaşları ne yaptı?",
+      "options": [
+        "Kıyafet verdi",
+        "Onu taklit etti",
+        "Şikâyet etti",
+        "Hiç fark etmedi"
+      ],
+      "answer": 3,
+      "feedback": "Şikâyet edeceklerini sanmıştı.",
+      "evidence": "Maar niemand merkte iets!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Düğünde ne giydi?",
+      "options": [
+        "Yeni bir elbise",
+        "Pantolon",
+        "Annesinin elbisesini",
+        "Kendi diktiği elbiseyi"
+      ],
+      "answer": 2,
+      "feedback": "1985'ten kalma, annesinden ödünç.",
+      "evidence": "Uiteindelijk leende ik er een van mijn moeder"
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Askıları ters asıp takip etmeyi",
+        "Dolabı değiştirmeyi",
+        "Dikiş makinesi almayı",
+        "Her şeyi hemen atmayı"
+      ],
+      "answer": 0,
+      "feedback": "Altı ay sonra hiç giyilmeyenler belli olur.",
+      "evidence": "Hang je kleren andersom"
+    }
+  ]
+}

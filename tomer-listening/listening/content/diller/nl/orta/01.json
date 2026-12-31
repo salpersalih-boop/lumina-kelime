@@ -1,0 +1,133 @@
+{
+  "id": "nl-orta-01",
+  "level": "NL",
+  "sublevel": "orta",
+  "title": "Een tafel op het terras",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nl-NL",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Bay De Vries",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restaurant De Molen, goedemiddag!"
+    },
+    {
+      "speaker": "m",
+      "text": "Goedemiddag, ik wil graag een tafel reserveren voor zaterdag."
+    },
+    {
+      "speaker": "r",
+      "text": "Voor hoeveel personen?"
+    },
+    {
+      "speaker": "m",
+      "text": "Voor vier. O nee, voor zes. Mijn schoonouders komen ook."
+    },
+    {
+      "speaker": "r",
+      "text": "Hoe laat wilt u komen?"
+    },
+    {
+      "speaker": "m",
+      "text": "Om half acht."
+    },
+    {
+      "speaker": "r",
+      "text": "Dan zitten we helaas vol. Om zes uur is er nog plaats, of om kwart over acht."
+    },
+    {
+      "speaker": "m",
+      "text": "Zes uur is prima, de kinderen moeten vroeg naar bed."
+    },
+    {
+      "speaker": "r",
+      "text": "Wilt u binnen of op het terras zitten?"
+    },
+    {
+      "speaker": "m",
+      "text": "Op het terras, als het niet regent."
+    },
+    {
+      "speaker": "r",
+      "text": "Ik zet erbij: terras, en anders binnen. Heeft iemand een allergie?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ja, mijn vrouw kan niet tegen noten."
+    },
+    {
+      "speaker": "r",
+      "text": "Dat geef ik door aan de kok. Tot zaterdag!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "4"
+      ],
+      "answer": 0,
+      "feedback": "Önce dört diyor, kayınvalide ve kayınpederle altı oluyor.",
+      "evidence": "O nee, voor zes."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "19.30",
+        "18.00",
+        "20.15",
+        "20.30"
+      ],
+      "answer": 1,
+      "feedback": "Half acht (19.30) dolu; altıyı seçiyor.",
+      "evidence": "Zes uur is prima, de kinderen moeten vroeg naar bed."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yağmur yağarsa ne olacak?",
+      "options": [
+        "Terasta kalacaklar",
+        "Pazar gelecekler",
+        "İptal edecekler",
+        "İçeride oturacaklar"
+      ],
+      "answer": 3,
+      "feedback": "\"En anders binnen\": olmazsa içeride.",
+      "evidence": "Ik zet erbij: terras, en anders binnen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Eşinin neye alerjisi var?",
+      "options": [
+        "Yumurtaya",
+        "Balığa",
+        "Süte",
+        "Kuruyemişe"
+      ],
+      "answer": 3,
+      "feedback": "\"Noten\" kuruyemiş, fındık, ceviz.",
+      "evidence": "Ja, mijn vrouw kan niet tegen noten."
+    }
+  ]
+}

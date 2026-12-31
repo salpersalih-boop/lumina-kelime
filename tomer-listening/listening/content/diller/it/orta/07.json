@@ -1,0 +1,125 @@
+{
+  "id": "it-orta-07",
+  "level": "IT",
+  "sublevel": "orta",
+  "title": "La pizza sbagliata",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Yanlış gelen bir yemek siparişi. Çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Pizzacı",
+      "voice": "male"
+    },
+    "n": {
+      "name": "Nadia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Pizzeria Vesuvio, dica pure."
+    },
+    {
+      "speaker": "n",
+      "text": "Buonasera, ho ordinato tre pizze mezz'ora fa. Sono arrivate adesso, ma una è sbagliata."
+    },
+    {
+      "speaker": "p",
+      "text": "Mi dispiace. Che cosa aveva ordinato?"
+    },
+    {
+      "speaker": "n",
+      "text": "Una margherita, una con le verdure e una con i funghi. Al posto di quella con i funghi c'è una pizza con il tonno."
+    },
+    {
+      "speaker": "p",
+      "text": "Ho capito. Gliene mando subito un'altra. Ci vogliono venti minuti."
+    },
+    {
+      "speaker": "n",
+      "text": "Venti minuti? I bambini hanno fame!"
+    },
+    {
+      "speaker": "p",
+      "text": "Allora facciamo così: tenga anche quella con il tonno, e intanto potete mangiare."
+    },
+    {
+      "speaker": "n",
+      "text": "Mio figlio è allergico al pesce, ma la mangio io."
+    },
+    {
+      "speaker": "p",
+      "text": "Va bene. La nuova pizza non la paga, naturalmente."
+    },
+    {
+      "speaker": "n",
+      "text": "La ringrazio. Può aggiungere anche una bottiglia d'acqua?"
+    },
+    {
+      "speaker": "p",
+      "text": "Certo, gliela offro io."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi pizza eksik geldi?",
+      "options": [
+        "Mantarlı",
+        "Margarita",
+        "Sebzeli",
+        "Ton balıklı"
+      ],
+      "answer": 0,
+      "feedback": "Mantarlı yerine ton balıklı gelmiş.",
+      "evidence": "Al posto di quella con i funghi c'è una pizza con il tonno."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yeni pizza ne kadar sürede gelecek?",
+      "options": [
+        "30 dakika",
+        "10 dakika",
+        "20 dakika",
+        "3 dakika"
+      ],
+      "answer": 2,
+      "feedback": "Yarım saat ilk siparişin süresiydi.",
+      "evidence": "Ci vogliono venti minuti."
+    },
+    {
+      "id": "q3",
+      "prompt": "Oğlu yanlış pizzayı neden yiyemiyor?",
+      "options": [
+        "Balık alerjisi var",
+        "Peynir sevmiyor",
+        "Pizza soğuk",
+        "Aç değil"
+      ],
+      "answer": 0,
+      "feedback": "\"Allergico al pesce\": balığa alerjisi var.",
+      "evidence": "Mio figlio è allergico al pesce, ma la mangio io."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pizzacı bedava olarak ne ekliyor?",
+      "options": [
+        "Patates",
+        "Tatlı",
+        "Kola",
+        "Su"
+      ],
+      "answer": 3,
+      "feedback": "\"Gliela offro io\": o benden.",
+      "evidence": "Può aggiungere anche una bottiglia d'acqua?"
+    }
+  ]
+}

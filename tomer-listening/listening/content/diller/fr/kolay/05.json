@@ -1,0 +1,96 @@
+{
+  "id": "fr-kolay-05",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Ma grande famille",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Louise",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "J’ai une grande famille."
+    },
+    {
+      "speaker": "l",
+      "text": "Mon père s’appelle Marc. Il est cuisinier dans un restaurant."
+    },
+    {
+      "speaker": "l",
+      "text": "Ma mère s’appelle Anne. Elle est dentiste."
+    },
+    {
+      "speaker": "l",
+      "text": "J’ai deux frères et une petite sœur."
+    },
+    {
+      "speaker": "l",
+      "text": "Mes frères, Paul et Simon, sont étudiants à Paris."
+    },
+    {
+      "speaker": "l",
+      "text": "Ma sœur Julie a six ans. Elle est très drôle."
+    },
+    {
+      "speaker": "l",
+      "text": "Nous avons aussi un chien. Il est vieux et il dort toute la journée."
+    },
+    {
+      "speaker": "l",
+      "text": "Le dimanche, nous mangeons tous ensemble chez ma grand-mère."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Louise'in annesi ne iş yapıyor?",
+      "options": [
+        "Aşçı",
+        "Diş hekimi",
+        "Öğretmen",
+        "Öğrenci"
+      ],
+      "answer": 1,
+      "feedback": "Anne diş hekimi, baba aşçı.",
+      "evidence": "Elle est dentiste."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç erkek kardeşi var?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "feedback": "İki erkek kardeşi ve altı yaşında bir kız kardeşi var.",
+      "evidence": "J’ai deux frères et une petite sœur."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pazar günü nerede yemek yiyorlar?",
+      "options": [
+        "Büyükannede",
+        "Paris'te",
+        "Restoranda",
+        "Evde"
+      ],
+      "answer": 0,
+      "feedback": "\"Chez ma grand-mère\": büyükannemde.",
+      "evidence": "Le dimanche, nous mangeons tous ensemble chez ma grand-mère."
+    }
+  ]
+}

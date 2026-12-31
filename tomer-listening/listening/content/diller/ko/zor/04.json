@@ -1,0 +1,180 @@
+{
+  "id": "ko-zor-04",
+  "level": "KO",
+  "sublevel": "zor",
+  "title": "바뀐 택배",
+  "titleLatin": "Bakkwin taekbae",
+  "topic": "Telefon",
+  "instructions": "Komşuların kargoları karışmış. Kim, neyi, ne zaman? Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Bayan Han",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Bay Choi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "여보세요? 혹시 오백삼 호 최 선생님이세요?",
+      "latin": "Yeoboseyo? Hoksi obaeksam ho choe seonsaengnimiseyo?"
+    },
+    {
+      "speaker": "b",
+      "text": "네, 맞는데요. 누구세요?",
+      "latin": "Ne, manneundeyo. Nuguseyo?"
+    },
+    {
+      "speaker": "a",
+      "text": "저는 삼백오 호에 사는 한지민이에요. 제 집 앞에 선생님 택배가 있어요.",
+      "latin": "Jeoneun sambaego hoe saneun hanjiminieyo. Je jip ape seonsaengnim taekbaega isseoyo."
+    },
+    {
+      "speaker": "b",
+      "text": "아, 그래요? 그럼 제 집에 있는 상자가 한지민 씨 거군요! 저는 벌써 열었어요. 정말 죄송합니다.",
+      "latin": "A, geuraeyo? Geureom je jibe inneun sangjaga hanjimin ssi geogunyo! Jeoneun beolsseo yeoreosseoyo. Jeongmal joesonghamnida."
+    },
+    {
+      "speaker": "a",
+      "text": "괜찮아요. 안에 뭐가 있었어요? 저는 여러 개를 주문해서 잘 몰라요.",
+      "latin": "Gwaenchanayo. Ane mwoga isseosseoyo? Jeoneun yeoreo gaereul jumunhaeseo jal mollayo."
+    },
+    {
+      "speaker": "b",
+      "text": "아기 신발하고 작은 모자예요. 정말 귀여웠어요.",
+      "latin": "Agi sinbalhago jageun mojayeyo. Jeongmal gwiyeowosseoyo."
+    },
+    {
+      "speaker": "a",
+      "text": "아, 다행이다! 그건 내일 꼭 필요해요. 내일이 딸 첫 번째 생일이거든요.",
+      "latin": "A, dahaengida! Geugeon naeil kkok piryohaeyo. Naeiri ttal cheot beonjjae saengirigeodeunyo."
+    },
+    {
+      "speaker": "b",
+      "text": "축하드려요! 제가 지금 가지고 내려갈게요. 그런데 제 상자는 괜찮아요? 안에 생선이 있는데요.",
+      "latin": "Chukadeuryeoyo! Jega jigeum gajigo naeryeogalgeyo. Geureonde je sangjaneun gwaenchanayo? Ane saengseoni inneundeyo."
+    },
+    {
+      "speaker": "a",
+      "text": "생선이요? 어머, 어제부터 문 앞에 있었는데요…….",
+      "latin": "Saengseoniyo? Eomeo, eojebuteo mun ape isseonneundeyo……."
+    },
+    {
+      "speaker": "b",
+      "text": "네? 어제부터요?",
+      "latin": "Ne? Eojebuteoyo?"
+    },
+    {
+      "speaker": "a",
+      "text": "네. 저도 여행 갔다가 오늘 아침에 왔어요. 그래서 이상한 냄새가 났군요!",
+      "latin": "Ne. Jeodo yeohaeng gatdaga oneul achime wasseoyo. Geuraeseo isanghan naemsaega natgunyo!"
+    },
+    {
+      "speaker": "b",
+      "text": "하하, 할 수 없네요. 고향에서 어머니가 보내셨는데 어머니께는 비밀로 해야겠어요.",
+      "latin": "Haha, hal su eomneyo. Gohyangeseo eomeoniga bonaesyeonneunde eomeonikkeneun bimillo haeyagesseoyo."
+    },
+    {
+      "speaker": "a",
+      "text": "정말 미안해요. 대신 내일 잔치에 오세요. 음식을 많이 준비했어요.",
+      "latin": "Jeongmal mianhaeyo. Daesin naeil janchie oseyo. Eumsigeul mani junbihaesseoyo."
+    },
+    {
+      "speaker": "b",
+      "text": "정말 가도 돼요? 몇 시예요?",
+      "latin": "Jeongmal gado dwaeyo? Myeot siyeyo?"
+    },
+    {
+      "speaker": "a",
+      "text": "열두 시부터예요. 생선은 없지만 떡이 많아요!",
+      "latin": "Yeoldu sibuteoyeyo. Saengseoneun eopjiman tteogi manayo!"
+    },
+    {
+      "speaker": "b",
+      "text": "하하, 꼭 갈게요. 그럼 오 분 후에 내려가겠습니다.",
+      "latin": "Haha, kkok galgeyo. Geureom o bun hue naeryeogagetseumnida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bayan Han neden arıyor?",
+      "options": [
+        "Davet için",
+        "Kargolar karışmış",
+        "Su sızıyor",
+        "Gürültü var"
+      ],
+      "answer": 1,
+      "feedback": "305 ile 503 karışmış.",
+      "evidence": "제 집 앞에 선생님 택배가 있어요.",
+      "evidenceLatin": "Je jip ape seonsaengnim taekbaega isseoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bay Choi'nin evindeki kutuda ne vardı?",
+      "options": [
+        "Kitap",
+        "Balık",
+        "Pirinç keki",
+        "Bebek ayakkabısı ve şapka"
+      ],
+      "answer": 3,
+      "feedback": "\"Agi sinbal\" bebek ayakkabısı.",
+      "evidence": "아기 신발하고 작은 모자예요.",
+      "evidenceLatin": "Agi sinbalhago jageun mojayeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın ne var?",
+      "options": [
+        "Kızının ilk doğum günü",
+        "Taşınma",
+        "Annesinin ziyareti",
+        "Düğün"
+      ],
+      "answer": 0,
+      "feedback": "Kore'de ilk doğum günü büyük kutlanır.",
+      "evidence": "내일이 딸 첫 번째 생일이거든요.",
+      "evidenceLatin": "Naeiri ttal cheot beonjjae saengirigeodeunyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Balığa ne oldu?",
+      "options": [
+        "Geri gönderildi",
+        "Dünden beri kapıda kalıp bozuldu",
+        "Yendi",
+        "Buzdolabına kondu"
+      ],
+      "answer": 1,
+      "feedback": "Garip kokunun nedeni buymuş.",
+      "evidence": "어제부터 문 앞에 있었는데요",
+      "evidenceLatin": "Eojebuteo mun ape isseonneundeyo"
+    },
+    {
+      "id": "q5",
+      "prompt": "Bay Choi annesine ne yapacak?",
+      "options": [
+        "Bir şey söylemeyecek",
+        "Ziyarete gidecek",
+        "Hemen arayacak",
+        "Balık alacak"
+      ],
+      "answer": 0,
+      "feedback": "\"Bimil\" sır.",
+      "evidence": "어머니께는 비밀로 해야겠어요.",
+      "evidenceLatin": "Eomeonikkeneun bimillo haeyagesseoyo."
+    }
+  ]
+}

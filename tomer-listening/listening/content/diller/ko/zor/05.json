@@ -1,0 +1,190 @@
+{
+  "id": "ko-zor-05",
+  "level": "KO",
+  "sublevel": "zor",
+  "title": "섬마을 버스 기사 인터뷰",
+  "titleLatin": "Seommaeul beoseu gisa inteobyu",
+  "topic": "Röportaj",
+  "instructions": "Küçük bir adanın tek otobüs şoförüyle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "q": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "d": {
+      "name": "Dohyun",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "q",
+      "text": "오늘은 작은 섬에서 버스를 운전하시는 강도현 씨를 만났습니다. 서른세 살이시고, 섬에서 하나뿐인 버스 기사세요. 하루에 몇 번 운전하세요?",
+      "latin": "Oneureun jageun seomeseo beoseureul unjeonhasineun gangdohyeon ssireul mannatseumnida. Seoreunse sarisigo, seomeseo hanappunin beoseu gisaseyo. Harue myeot beon unjeonhaseyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "다섯 번이요. 섬을 한 바퀴 도는 데 사십 분 걸려요. 손님은 보통 열 명쯤이에요.",
+      "latin": "Daseot beoniyo. Seomeul han bakwi doneun de sasip bun geollyeoyo. Sonnimeun botong yeol myeongjjeumieyo."
+    },
+    {
+      "speaker": "q",
+      "text": "전에는 무슨 일을 하셨어요?",
+      "latin": "Jeoneneun museun ireul hasyeosseoyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "서울에서 게임을 만들었어요. 돈은 많이 벌었지만 삼 년 동안 휴가가 없었어요.",
+      "latin": "Seoureseo geimeul mandeureosseoyo. Doneun mani beoreotjiman sam nyeon dongan hyugaga eopsseosseoyo."
+    },
+    {
+      "speaker": "q",
+      "text": "그런데 왜 이 섬에 오셨어요?",
+      "latin": "Geureonde wae i seome osyeosseoyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "의사가 한 달 쉬라고 했어요. 그래서 여기에 왔는데, 버스가 없었어요. 기사님이 은퇴하셨거든요. 할머니들이 병원까지 두 시간을 걸어가셨어요.",
+      "latin": "Uisaga han dal swirago haesseoyo. Geuraeseo yeogie wanneunde, beoseuga eopsseosseoyo. Gisanimi euntoehasyeotgeodeunyo. Halmeonideuri byeongwonkkaji du siganeul georeogasyeosseoyo."
+    },
+    {
+      "speaker": "q",
+      "text": "그래서 직접 운전을 시작하셨군요!",
+      "latin": "Geuraeseo jikjeop unjeoneul sijakasyeotgunyo!"
+    },
+    {
+      "speaker": "d",
+      "text": "네. 한 달만 도와드리려고 했어요. 그게 벌써 오 년 전이에요.",
+      "latin": "Ne. Han dalman dowadeuriryeogo haesseoyo. Geuge beolsseo o nyeon jeonieyo."
+    },
+    {
+      "speaker": "q",
+      "text": "버스에 특별한 규칙이 있다고 들었어요.",
+      "latin": "Beoseue teukbyeolhan gyuchigi itdago deureosseoyo."
+    },
+    {
+      "speaker": "d",
+      "text": "하하, 네. 정류장이 없어요. 손을 들면 어디에서나 서요. 그리고 돈이 없으면 감자나 생선을 내도 돼요.",
+      "latin": "Haha, ne. Jeongnyujangi eopsseoyo. Soneul deulmyeon eodieseona seoyo. Geurigo doni eopsseumyeon gamjana saengseoneul naedo dwaeyo."
+    },
+    {
+      "speaker": "q",
+      "text": "가장 기억에 남는 손님은 누구예요?",
+      "latin": "Gajang gieoge namneun sonnimeun nuguyeyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "매일 버스를 타시는 할아버지가 계세요. 내리지 않고 그냥 한 바퀴 도세요. 어느 날 이유를 물었어요. 돌아가신 아내와 버스에서 처음 만났다고 하셨어요.",
+      "latin": "Maeil beoseureul tasineun harabeojiga gyeseyo. Naeriji anko geunyang han bakwi doseyo. Eoneu nal iyureul mureosseoyo. Doragasin anaewa beoseueseo cheoeum mannatdago hasyeosseoyo."
+    },
+    {
+      "speaker": "q",
+      "text": "아, 감동적이네요. 힘든 점은 없으세요?",
+      "latin": "A, gamdongjeogineyo. Himdeun jeomeun eopsseuseyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "태풍이 오면 배가 안 와서 기름이 없어요. 그때는 이틀이나 사흘 동안 쉬어요. 그러면 제가 심심해서 게임을 만들어요.",
+      "latin": "Taepungi omyeon baega an waseo gireumi eopsseoyo. Geuttaeneun iteurina saheul dongan swieoyo. Geureomyeon jega simsimhaeseo geimeul mandeureoyo."
+    },
+    {
+      "speaker": "q",
+      "text": "아직도 게임을 만드세요?",
+      "latin": "Ajikdo geimeul mandeuseyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "네, 작년에 이 섬에 대한 게임을 만들었어요. 버스를 천천히 운전하는 게임이에요. 이기는 사람도 없고 지는 사람도 없어요. 그런데 이십만 명이 했어요!",
+      "latin": "Ne, jangnyeone i seome daehan geimeul mandeureosseoyo. Beoseureul cheoncheonhi unjeonhaneun geimieyo. Igineun saramdo eopgo jineun saramdo eopsseoyo. Geureonde isimman myeongi haesseoyo!"
+    },
+    {
+      "speaker": "q",
+      "text": "앞으로의 꿈은 뭐예요?",
+      "latin": "Apeuroui kkumeun mwoyeyo?"
+    },
+    {
+      "speaker": "d",
+      "text": "전기 버스를 사고 싶어요. 그러면 태풍이 와도 할머니들이 병원에 가실 수 있어요.",
+      "latin": "Jeongi beoseureul sago sipeoyo. Geureomyeon taepungi wado halmeonideuri byeongwone gasil su isseoyo."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dohyun eskiden ne iş yapıyordu?",
+      "options": [
+        "Kaptan",
+        "Doktor",
+        "Balıkçı",
+        "Oyun yapımcısı"
+      ],
+      "answer": 3,
+      "feedback": "Üç yıl hiç izin yapmamış.",
+      "evidence": "서울에서 게임을 만들었어요.",
+      "evidenceLatin": "Seoureseo geimeul mandeureosseoyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden otobüs sürmeye başladı?",
+      "options": [
+        "Parası bitti",
+        "Doktoru önerdi",
+        "Yaşlılar hastaneye iki saat yürüyordu",
+        "Ailesi adada"
+      ],
+      "answer": 2,
+      "feedback": "Eski şoför emekli olmuş.",
+      "evidence": "할머니들이 병원까지 두 시간을 걸어가셨어요.",
+      "evidenceLatin": "Halmeonideuri byeongwonkkaji du siganeul georeogasyeosseoyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "Parası olmayan yolcu ne verebilir?",
+      "options": [
+        "Bilet borcu yazılır",
+        "Hiçbir şey, binemez",
+        "Patates ya da balık",
+        "Kimliğini"
+      ],
+      "answer": 2,
+      "feedback": "\"Gamja\" patates, \"saengseon\" balık.",
+      "evidence": "그리고 돈이 없으면 감자나 생선을 내도 돼요.",
+      "evidenceLatin": "Geurigo doni eopsseumyeon gamjana saengseoneul naedo dwaeyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Yaşlı adam neden her gün otobüse biniyor?",
+      "options": [
+        "Hastaneye gidiyor",
+        "Çalışmaya gidiyor",
+        "Eşiyle otobüste tanışmış",
+        "Şoförün dedesi"
+      ],
+      "answer": 2,
+      "feedback": "İnmeden bir tur atıyormuş.",
+      "evidence": "돌아가신 아내와 버스에서 처음 만났다고 하셨어요.",
+      "evidenceLatin": "Doragasin anaewa beoseueseo cheoeum mannatdago hasyeosseoyo."
+    },
+    {
+      "id": "q5",
+      "prompt": "Neden elektrikli otobüs istiyor?",
+      "options": [
+        "Daha hızlı",
+        "Daha büyük",
+        "Oyunu için",
+        "Tayfunda yakıt gelmiyor"
+      ],
+      "answer": 3,
+      "feedback": "Gemi gelmeyince yakıt bitiyor.",
+      "evidence": "태풍이 오면 배가 안 와서 기름이 없어요.",
+      "evidenceLatin": "Taepungi omyeon baega an waseo gireumi eopsseoyo."
+    }
+  ]
+}

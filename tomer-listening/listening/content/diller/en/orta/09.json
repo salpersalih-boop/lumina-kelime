@@ -1,0 +1,121 @@
+{
+  "id": "en-orta-09",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "The way to the castle",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist kaleye gitmek istiyor. Adımları sırayla takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Turist",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Excuse me, how do I get to the castle?"
+    },
+    {
+      "speaker": "m",
+      "text": "You can walk, but it's uphill. It takes about forty minutes."
+    },
+    {
+      "speaker": "t",
+      "text": "Hmm, is there a bus?"
+    },
+    {
+      "speaker": "m",
+      "text": "Yes, the number twelve. The stop is opposite the town hall."
+    },
+    {
+      "speaker": "t",
+      "text": "And where do I get off?"
+    },
+    {
+      "speaker": "m",
+      "text": "Get off at the old bridge, not at the last stop. Then go through the park, and you'll see the castle on your right."
+    },
+    {
+      "speaker": "t",
+      "text": "Do you know when it closes?"
+    },
+    {
+      "speaker": "m",
+      "text": "Usually at six, but on Mondays it closes at four. It's Monday today, so be quick!"
+    },
+    {
+      "speaker": "t",
+      "text": "Oh! Can I buy a ticket there?"
+    },
+    {
+      "speaker": "m",
+      "text": "Yes, but it's cheaper online."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yürüyerek ne kadar sürüyor?",
+      "options": [
+        "14 dakika",
+        "40 dakika",
+        "12 dakika",
+        "4 dakika"
+      ],
+      "answer": 1,
+      "feedback": "\"Forty\" kırk; \"fourteen\" on dört ile karıştırma.",
+      "evidence": "It takes about forty minutes."
+    },
+    {
+      "id": "q2",
+      "prompt": "Turist nerede inmeli?",
+      "options": [
+        "Eski köprüde",
+        "Parkın içinde",
+        "Son durakta",
+        "Belediyede"
+      ],
+      "answer": 0,
+      "feedback": "Son durak değil, eski köprü. Belediyenin karşısı biniş durağı.",
+      "evidence": "Get off at the old bridge, not at the last stop."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kale bugün kaçta kapanıyor?",
+      "options": [
+        "16.00",
+        "17.00",
+        "18.00",
+        "12.00"
+      ],
+      "answer": 0,
+      "feedback": "Normalde altı ama bugün pazartesi: dört.",
+      "evidence": "on Mondays it closes at four."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bilet hakkında ne söyleniyor?",
+      "options": [
+        "Orada satılmıyor",
+        "Otobüste satılıyor",
+        "İnternetten daha ucuz",
+        "Pazartesileri ücretsiz"
+      ],
+      "answer": 2,
+      "feedback": "Orada da alınıyor ama internette daha ucuz.",
+      "evidence": "Yes, but it's cheaper online."
+    }
+  ]
+}

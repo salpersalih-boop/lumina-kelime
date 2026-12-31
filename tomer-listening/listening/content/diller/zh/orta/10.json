@@ -1,0 +1,146 @@
+{
+  "id": "zh-orta-10",
+  "level": "ZH",
+  "sublevel": "orta",
+  "title": "给老师的惊喜",
+  "titleLatin": "Gěi lǎo shī de jīng xǐ",
+  "topic": "Organizasyon",
+  "instructions": "Öğretmene sürpriz planlanıyor. Kim ne yapacak?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Anqi",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Bowen",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "张老师下个星期要退休了，我们给她准备一个惊喜吧！",
+      "latin": "Zhāng lǎo shī xià gè xīng qī yào tuì xiū le, wǒ men gěi tā zhǔn bèi yī gè jīng xǐ ba!"
+    },
+    {
+      "speaker": "b",
+      "text": "好主意！在教室里还是在饭馆？",
+      "latin": "Hǎo zhǔ yì! Zài jiào shì lǐ hái shi zài fàn guǎn?"
+    },
+    {
+      "speaker": "a",
+      "text": "教室里吧，饭馆太吵了。",
+      "latin": "Jiào shì lǐ ba, fàn guǎn tài chǎo le."
+    },
+    {
+      "speaker": "b",
+      "text": "送她什么呢？花怎么样？",
+      "latin": "Sòng tā shén me ne? Huā zěn me yàng?"
+    },
+    {
+      "speaker": "a",
+      "text": "花几天就没了。我们做一本相册吧，每个人写一句话。",
+      "latin": "Huā jǐ tiān jiù méi le. Wǒ men zuò yī běn xiàng cè ba, měi gè rén xiě yī jù huà."
+    },
+    {
+      "speaker": "b",
+      "text": "太好了！我来找照片，我的手机里有很多。",
+      "latin": "Tài hǎo le! Wǒ lái zhǎo zhào piān, wǒ de shǒu jī lǐ yǒu hěn duō."
+    },
+    {
+      "speaker": "a",
+      "text": "那我请同学们写字。蛋糕谁买？",
+      "latin": "Nà wǒ qǐng tóng xué men xiě zì. Dàn gāo shuí mǎi?"
+    },
+    {
+      "speaker": "b",
+      "text": "我姐姐会做蛋糕，她做的比买的还好吃。",
+      "latin": "Wǒ jiě jie huì zuò dàn gāo, tā zuò de bǐ mǎi de hái hǎo chī."
+    },
+    {
+      "speaker": "a",
+      "text": "张老师不能吃太甜的，让你姐姐少放糖。",
+      "latin": "Zhāng lǎo shī bù néng chī tài tián de, ràng nǐ jiě jie shǎo fàng táng."
+    },
+    {
+      "speaker": "b",
+      "text": "没问题。那天我们怎么让老师来教室呢？",
+      "latin": "Méi wèn tí. Nà tiān wǒ men zěn me ràng lǎo shī lái jiào shì ne?"
+    },
+    {
+      "speaker": "a",
+      "text": "我就说电脑坏了，请她来帮忙。",
+      "latin": "Wǒ jiù shuō diàn nǎo huài le, qǐng tā lái bāng máng."
+    },
+    {
+      "speaker": "b",
+      "text": "哈哈，她一定会来的！",
+      "latin": "Hā hā, tā yī dìng huì lái de!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden sürpriz yapıyorlar?",
+      "options": [
+        "Okul bitiyor",
+        "Öğretmenin doğum günü",
+        "Öğretmen evleniyor",
+        "Öğretmen emekli oluyor"
+      ],
+      "answer": 3,
+      "feedback": "\"退休\" emekli olmak.",
+      "evidence": "张老师下个星期要退休了",
+      "evidenceLatin": "Zhāng lǎo shī xià gè xīng qī yào tuì xiū le"
+    },
+    {
+      "id": "q2",
+      "prompt": "Hediye ne?",
+      "options": [
+        "Bilgisayar",
+        "Çiçek",
+        "Pasta",
+        "Fotoğraf albümü"
+      ],
+      "answer": 3,
+      "feedback": "Çiçek birkaç günde solar; herkesin yazdığı bir albüm.",
+      "evidence": "我们做一本相册吧，每个人写一句话。",
+      "evidenceLatin": "Wǒ men zuò yī běn xiàng cè ba, měi gè rén xiě yī jù huà."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pastayı kim yapacak?",
+      "options": [
+        "Bowen'in ablası",
+        "Bowen",
+        "Anqi",
+        "Pastane"
+      ],
+      "answer": 0,
+      "feedback": "Ablasının pastası satın alınandan lezzetliymiş.",
+      "evidence": "我姐姐会做蛋糕，她做的比买的还好吃。",
+      "evidenceLatin": "Wǒ jiě jie huì zuò dàn gāo, tā zuò de bǐ mǎi de hái hǎo chī."
+    },
+    {
+      "id": "q4",
+      "prompt": "Öğretmeni sınıfa nasıl getirecekler?",
+      "options": [
+        "Sınav var diyerek",
+        "Parti var diyerek",
+        "Bilgisayar bozuldu diyerek",
+        "Müdür çağırıyor diyerek"
+      ],
+      "answer": 2,
+      "feedback": "Yardım istemek için bilgisayar bahanesi.",
+      "evidence": "我就说电脑坏了，请她来帮忙。",
+      "evidenceLatin": "Wǒ jiù shuō diàn nǎo huài le, qǐng tā lái bāng máng."
+    }
+  ]
+}

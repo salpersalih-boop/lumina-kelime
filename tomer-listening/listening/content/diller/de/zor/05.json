@@ -1,0 +1,126 @@
+{
+  "id": "de-zor-05",
+  "level": "DE",
+  "sublevel": "zor",
+  "title": "Podcast: um fünf Uhr aufstehen",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "l": {
+      "name": "Lukas",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Hallo und willkommen bei Alltag anders. Ich bin Lukas, und heute erzähle ich euch von meinem Experiment: Dreißig Tage lang bin ich um fünf Uhr aufgestanden."
+    },
+    {
+      "speaker": "l",
+      "text": "Die Idee hatte ich nicht aus einem Buch, sondern von meiner Nachbarin. Sie ist siebzig, steht seit Jahren um fünf auf und hat mehr Energie als ich."
+    },
+    {
+      "speaker": "l",
+      "text": "Die ersten Tage waren furchtbar. Ich saß in der dunklen Küche und wusste nicht, was ich tun sollte."
+    },
+    {
+      "speaker": "l",
+      "text": "Dann habe ich mir einen Plan gemacht: zwanzig Minuten Sport, danach lesen. Ab da wurde es leichter."
+    },
+    {
+      "speaker": "l",
+      "text": "Was hat sich verändert? Ich war morgens nicht mehr im Stress und habe in einem Monat vier Bücher gelesen. Vorher waren es vielleicht vier im Jahr!"
+    },
+    {
+      "speaker": "l",
+      "text": "Es gab aber auch einen großen Nachteil. Um neun Uhr abends war ich so müde, dass ich keine Freunde mehr getroffen habe. Einmal bin ich sogar im Kino eingeschlafen."
+    },
+    {
+      "speaker": "l",
+      "text": "Viele fragen mich, ob ich jetzt produktiver bin. Ehrlich gesagt, nein. Ich arbeite genauso viel wie vorher, nur zu einer anderen Zeit."
+    },
+    {
+      "speaker": "l",
+      "text": "Und heute? Heute stehe ich um sechs auf. Das ist für mich der beste Kompromiss."
+    },
+    {
+      "speaker": "l",
+      "text": "Mein Rat: Stellt den Wecker nicht sofort auf fünf, sondern jeden Tag zehn Minuten früher."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bu fikri kimden aldı?",
+      "options": [
+        "Doktorundan",
+        "Komşusundan",
+        "Bir arkadaşından",
+        "Bir kitaptan"
+      ],
+      "answer": 1,
+      "feedback": "Kitaptan değil, yetmiş yaşındaki komşusundan.",
+      "evidence": "Die Idee hatte ich nicht aus einem Buch, sondern von meiner Nachbarin."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne zaman kolaylaşmaya başladı?",
+      "options": [
+        "İlk gün",
+        "Plan yapınca",
+        "Erken yatınca",
+        "Kahve içince"
+      ],
+      "answer": 1,
+      "feedback": "Spor ve okuma planı yaptıktan sonra.",
+      "evidence": "Ab da wurde es leichter."
+    },
+    {
+      "id": "q3",
+      "prompt": "En büyük dezavantajı neydi?",
+      "options": [
+        "Arkadaşlarıyla görüşememek",
+        "Daha az okumak",
+        "Sabah stresi",
+        "Spor yapamamak"
+      ],
+      "answer": 0,
+      "feedback": "Akşam dokuzda çok yorgun oluyordu.",
+      "evidence": "Um neun Uhr abends war ich so müde, dass ich keine Freunde mehr getroffen habe."
+    },
+    {
+      "id": "q4",
+      "prompt": "Üretkenliği nasıl değişti?",
+      "options": [
+        "Değişmedi",
+        "Biraz arttı",
+        "Çok arttı",
+        "Azaldı"
+      ],
+      "answer": 0,
+      "feedback": "Aynı kadar çalışıyor, yalnızca saati farklı.",
+      "evidence": "Ich arbeite genauso viel wie vorher, nur zu einer anderen Zeit."
+    },
+    {
+      "id": "q5",
+      "prompt": "Şimdi saat kaçta kalkıyor?",
+      "options": [
+        "05.00",
+        "07.00",
+        "05.10",
+        "06.00"
+      ],
+      "answer": 3,
+      "feedback": "Altı onun için en iyi orta yol.",
+      "evidence": "Heute stehe ich um sechs auf."
+    }
+  ]
+}

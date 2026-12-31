@@ -1,0 +1,180 @@
+{
+  "id": "ru-zor-10",
+  "level": "RU",
+  "sublevel": "zor",
+  "title": "Интервью с молодой лётчицей",
+  "titleLatin": "İntervyu s molodoy lyotçitsey",
+  "topic": "Röportaj",
+  "instructions": "Genç bir kadın pilotla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "z": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Darya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "z",
+      "text": "Сегодня у нас в гостях Дарья Белова. Ей двадцать восемь лет, и она пилот маленького самолёта на Севере. Дарья, вы с детства мечтали летать?",
+      "latin": "Sevodnya u nas v gostyah Darya Belova. Yey dvadtsat vosem let, i ona pilot malenkovo samolyota na Severe. Darya, vı s detstva meçtali letat?"
+    },
+    {
+      "speaker": "d",
+      "text": "Нет, в детстве я боялась даже лифта! Я хотела стать балериной.",
+      "latin": "Net, v detstve ya boyalas daje lifta! Ya hotela stat balerinoy."
+    },
+    {
+      "speaker": "z",
+      "text": "И что изменилось?",
+      "latin": "İ şto izmenilos?"
+    },
+    {
+      "speaker": "d",
+      "text": "Когда мне было шестнадцать, моя сестра тяжело заболела. Мы жили в деревне, дороги не было. Прилетел самолёт и спас её. Тогда я всё решила.",
+      "latin": "Kogda mne bılo şestnadtsat, moya sestra tyajelo zabolela. Mı jili v derevne, dorogi ne bılo. Priletel samolyot i spas yeyo. Togda ya vsyo reşila."
+    },
+    {
+      "speaker": "z",
+      "text": "Трудно было учиться?",
+      "latin": "Trudno bılo uçitsa?"
+    },
+    {
+      "speaker": "d",
+      "text": "Физика была трудная. А ещё я одна девушка в группе. Сначала парни шутили, потом просили у меня конспекты.",
+      "latin": "Fizika bıla trudnaya. A yeşço ya odna devuşka v gruppe. Snaçala parni şutili, potom prosili u menya konspektı."
+    },
+    {
+      "speaker": "z",
+      "text": "Что вы возите?",
+      "latin": "Şto vı vozite?"
+    },
+    {
+      "speaker": "d",
+      "text": "Всё! Почту, лекарства, учителей. Один раз везла пианино для школы. Это был самый тяжёлый пассажир.",
+      "latin": "Vsyo! Poçtu, lekarstva, uçiteley. Odin raz vezla pianino dlya şkolı. Eto bıl samıy tyajolıy passajir."
+    },
+    {
+      "speaker": "z",
+      "text": "А самый необычный?",
+      "latin": "A samıy neobıçnıy?"
+    },
+    {
+      "speaker": "d",
+      "text": "Оленёнок. Он всю дорогу спал у меня за спиной.",
+      "latin": "Olenyonok. On vsyu dorogu spal u menya za spinoy."
+    },
+    {
+      "speaker": "z",
+      "text": "Бывает страшно?",
+      "latin": "Bıvayet straşno?"
+    },
+    {
+      "speaker": "d",
+      "text": "Страшно не бывает, бывает сложно. Самое сложное не мороз, а ветер. Если ветер сильный, я просто не лечу. Лучше опоздать, чем не прилететь.",
+      "latin": "Straşno ne bıvayet, bıvayet slojno. Samoye slojnoye ne moroz, a veter. Yesli veter silnıy, ya prosto ne leçu. Luçşe opozdat, çem ne priletet."
+    },
+    {
+      "speaker": "z",
+      "text": "Вы не хотите работать на больших самолётах в Москве?",
+      "latin": "Vı ne hotite rabotat na bolşih samolyotah v Moskve?"
+    },
+    {
+      "speaker": "d",
+      "text": "Меня приглашали, и зарплата там в два раза больше. Но там ты не знаешь своих пассажиров. А здесь меня встречают с пирогами.",
+      "latin": "Menya priglaşali, i zarplata tam v dva raza bolşe. No tam tı ne znayeş svoih passajirov. A zdes menya vstreçayut s pirogami."
+    },
+    {
+      "speaker": "z",
+      "text": "Что вы посоветуете девушкам, которые нас слушают?",
+      "latin": "Şto vı posovetuyete devuşkam, kotorıye nas sluşayut?"
+    },
+    {
+      "speaker": "d",
+      "text": "Не ждите, когда страх пройдёт. Он не пройдёт. Делайте и бойтесь, это нормально.",
+      "latin": "Ne jdite, kogda strah proydyot. On ne proydyot. Delayte i boytes, eto normalno."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Darya çocukken ne olmak istiyordu?",
+      "options": [
+        "Balerin",
+        "Öğretmen",
+        "Pilot",
+        "Doktor"
+      ],
+      "answer": 0,
+      "feedback": "Uçmayı hayal etmiyormuş; asansörden bile korkuyormuş.",
+      "evidence": "Я хотела стать балериной.",
+      "evidenceLatin": "Ya hotela stat balerinoy."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pilot olmaya neden karar verdi?",
+      "options": [
+        "Maaşı yüksekti",
+        "Uçak kız kardeşini kurtardı",
+        "Babası pilottu",
+        "Bir film izledi"
+      ],
+      "answer": 1,
+      "feedback": "Yol olmayan köylerine gelen uçak kardeşini kurtarmış.",
+      "evidence": "Прилетел самолёт и спас её.",
+      "evidenceLatin": "Priletel samolyot i spas yeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "En ağır \"yolcusu\" neydi?",
+      "options": [
+        "İlaç",
+        "Posta",
+        "Piyano",
+        "Geyik yavrusu"
+      ],
+      "answer": 2,
+      "feedback": "Geyik yavrusu en sıra dışı, piyano en ağır olanı.",
+      "evidence": "Один раз везла пианино для школы.",
+      "evidenceLatin": "Odin raz vezla pianino dlya şkolı."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ona göre en zor şey ne?",
+      "options": [
+        "Soğuk",
+        "Yalnızlık",
+        "Karanlık",
+        "Rüzgâr"
+      ],
+      "answer": 3,
+      "feedback": "Soğuk değil rüzgâr; güçlüyse uçmuyor.",
+      "evidence": "Самое сложное не мороз, а ветер.",
+      "evidenceLatin": "Samoye slojnoye ne moroz, a veter."
+    },
+    {
+      "id": "q5",
+      "prompt": "Moskova'daki işi neden kabul etmedi?",
+      "options": [
+        "Maaşı düşüktü",
+        "Burada yolcularını tanıyor",
+        "Büyük uçaktan korkuyor",
+        "Ailesi istemedi"
+      ],
+      "answer": 1,
+      "feedback": "Maaş iki katı ama orada yolcularını tanımazsın.",
+      "evidence": "Но там ты не знаешь своих пассажиров.",
+      "evidenceLatin": "No tam tı ne znayeş svoih passajirov."
+    }
+  ]
+}

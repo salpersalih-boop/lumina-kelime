@@ -1,0 +1,92 @@
+{
+  "id": "it-kolay-08",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "Una settimana in Sardegna",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nasıl gittiler, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Luca",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "L'estate scorsa sono andato in Sardegna con la mia ragazza."
+    },
+    {
+      "speaker": "l",
+      "text": "Siamo partiti con la nave, perché avevamo la macchina."
+    },
+    {
+      "speaker": "l",
+      "text": "Abbiamo dormito in un piccolo albergo vicino al porto."
+    },
+    {
+      "speaker": "l",
+      "text": "Ogni giorno abbiamo visto una spiaggia diversa. L'acqua era chiarissima!"
+    },
+    {
+      "speaker": "l",
+      "text": "Una sera abbiamo mangiato il pesce in un ristorante sul mare."
+    },
+    {
+      "speaker": "l",
+      "text": "Il giovedì la mia ragazza ha perso il telefono, ma un bambino l'ha trovato sulla spiaggia."
+    },
+    {
+      "speaker": "l",
+      "text": "Che fortuna! Gli abbiamo comprato un gelato enorme."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sardinya'ya nasıl gittiler?",
+      "options": [
+        "Otobüsle",
+        "Trenle",
+        "Gemiyle",
+        "Uçakla"
+      ],
+      "answer": 2,
+      "feedback": "Arabaları olduğu için gemiyle gittiler.",
+      "evidence": "Siamo partiti con la nave, perché avevamo la macchina."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kız arkadaşı ne kaybetti?",
+      "options": [
+        "Telefonunu",
+        "Cüzdanını",
+        "Çantasını",
+        "Anahtarını"
+      ],
+      "answer": 0,
+      "feedback": "Telefonunu bir çocuk sahilde bulmuş.",
+      "evidence": "la mia ragazza ha perso il telefono"
+    },
+    {
+      "id": "q3",
+      "prompt": "Çocuğa ne aldılar?",
+      "options": [
+        "Oyuncak",
+        "Dondurma",
+        "Çikolata",
+        "Balık"
+      ],
+      "answer": 1,
+      "feedback": "\"Un gelato enorme\": kocaman bir dondurma.",
+      "evidence": "Gli abbiamo comprato un gelato enorme."
+    }
+  ]
+}

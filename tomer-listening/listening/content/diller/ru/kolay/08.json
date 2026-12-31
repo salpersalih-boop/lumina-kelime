@@ -1,0 +1,108 @@
+{
+  "id": "ru-kolay-08",
+  "level": "RU",
+  "sublevel": "kolay",
+  "title": "Неделя на море",
+  "titleLatin": "Nedelya na more",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nasıl gittiler, ne yaptılar?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ru-RU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Olga",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Прошлым летом я была на море с подругой Леной.",
+      "latin": "Proşlım letom ya bıla na more s podrugoy Lenoy."
+    },
+    {
+      "speaker": "o",
+      "text": "Мы ехали на поезде почти два дня. Было весело!",
+      "latin": "Mı yehali na poyezde poçti dva dnya. Bılo veselo!"
+    },
+    {
+      "speaker": "o",
+      "text": "Мы жили в маленькой гостинице около пляжа.",
+      "latin": "Mı jili v malenkoy gostinitse okolo plyaja."
+    },
+    {
+      "speaker": "o",
+      "text": "Утром мы плавали, а днём ели фрукты и спали.",
+      "latin": "Utrom mı plavali, a dnyom yeli fruktı i spali."
+    },
+    {
+      "speaker": "o",
+      "text": "Вечером мы гуляли по городу и слушали музыку.",
+      "latin": "Veçerom mı gulyali po gorodu i sluşali muzıku."
+    },
+    {
+      "speaker": "o",
+      "text": "В среду мы ездили в горы. Там было холодно, и я купила тёплую шапку. Летом!",
+      "latin": "V sredu mı yezdili v gorı. Tam bılo holodno, i ya kupila tyopluyu şapku. Letom!"
+    },
+    {
+      "speaker": "o",
+      "text": "В последний день был дождь, и мы пошли в музей.",
+      "latin": "V posledniy den bıl dojd, i mı poşli v muzey."
+    },
+    {
+      "speaker": "o",
+      "text": "Я хочу поехать туда ещё раз.",
+      "latin": "Ya hoçu poyehat tuda yeşço raz."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Denize nasıl gittiler?",
+      "options": [
+        "Otobüsle",
+        "Trenle",
+        "Arabayla",
+        "Uçakla"
+      ],
+      "answer": 1,
+      "feedback": "Trenle neredeyse iki gün sürmüş.",
+      "evidence": "Мы ехали на поезде почти два дня.",
+      "evidenceLatin": "Mı yehali na poyezde poçti dva dnya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Olga dağda ne satın aldı?",
+      "options": [
+        "Ayakkabı",
+        "Meyve",
+        "Şapka",
+        "Çanta"
+      ],
+      "answer": 2,
+      "feedback": "Dağ soğukmuş, sıcak tutan bir şapka almış.",
+      "evidence": "я купила тёплую шапку.",
+      "evidenceLatin": "ya kupila tyopluyu şapku."
+    },
+    {
+      "id": "q3",
+      "prompt": "Son gün neden müzeye gittiler?",
+      "options": [
+        "Plaj kapalıydı",
+        "Bedavaydı",
+        "Yağmur yağdı",
+        "Yoruldular"
+      ],
+      "answer": 2,
+      "feedback": "\"Был дождь\": yağmur vardı.",
+      "evidence": "В последний день был дождь, и мы пошли в музей.",
+      "evidenceLatin": "V posledniy den bıl dojd, i mı poşli v muzey."
+    }
+  ]
+}

@@ -442,20 +442,30 @@ const SyncManager = (() => {
         if (ref) { try { await ref.delete(); } catch (e) { console.warn(e.code || e.message); } }
     }
 
+    // Eşitlenecek kodlar: sabit liste + js/app/data.js'teki bütün diller.
+    // Yeni dil eklenince burada ayrıca bir şey yapmak gerekmez.
+    function syncCodes() {
+        const langs = typeof LANGUAGES !== 'undefined' ? LANGUAGES.map(l => l.code) : [];
+        return [...new Set([...Object.keys(PROGRESS_BASE_KEYS), ...langs])];
+    }
+
     // Girişten sonra: sunucudaki ile yereli karşılaştır, yeni olan kazanır
     async function pullAll(session) {
         if (!session || session.guest) return;
         if (typeof MyLists !== 'undefined') { await MyLists.start(session.uid); }   // önce kendi listeleri, sonra ilerleme
         let changedLocal = false;
-        for (const lang of Object.keys(PROGRESS_BASE_KEYS)) {
-            const ref = docRef(session.uid, lang);
-            if (!ref) return;
-            const key = `${PROGRESS_BASE_KEYS[lang]}_${session.uid}`;
+        const db = AuthManager.getDb();
+        if (!db) return;
+        // Tüm diller tek okumada gelir (dil başına ayrı istek yok)
+        const cloud = {};
+        (await db.collection('users').doc(session.uid).collection('progress').get()).docs.forEach(d => { cloud[d.id] = d.data(); });
+        if (currentSession()?.uid !== session.uid) return;   // bu sırada çıkış yapıldıysa dokunma
+        for (const lang of syncCodes()) {
+            const key = AuthManager.progressKey(lang);
             const localJson = localStorage.getItem(key);
             const localTs = getTs(key);
-            const snap = await ref.get();
-            if (snap.exists) {
-                const remote = snap.data();
+            const remote = cloud[lang];
+            if (remote) {
                 if (!localJson || (remote.updatedAt || 0) > localTs) {
                     try { JSON.parse(remote.json); } catch { continue; }
                     localStorage.setItem(key, remote.json);

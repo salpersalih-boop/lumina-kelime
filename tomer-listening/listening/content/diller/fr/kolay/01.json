@@ -1,0 +1,88 @@
+{
+  "id": "fr-kolay-01",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Je m’appelle Camille",
+  "topic": "Tanışma",
+  "instructions": "Camille kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Camille",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "Bonjour ! Je m’appelle Camille."
+    },
+    {
+      "speaker": "c",
+      "text": "J’ai vingt-huit ans et je suis belge."
+    },
+    {
+      "speaker": "c",
+      "text": "J’habite à Nantes, en France."
+    },
+    {
+      "speaker": "c",
+      "text": "Je suis professeure de musique."
+    },
+    {
+      "speaker": "c",
+      "text": "Je parle français et un peu anglais."
+    },
+    {
+      "speaker": "c",
+      "text": "J’aime la danse et le chocolat !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Camille nereli?",
+      "options": [
+        "İsviçreli",
+        "Kanadalı",
+        "Fransız",
+        "Belçikalı"
+      ],
+      "answer": 3,
+      "feedback": "\"Belge\" Belçikalı demek. Fransa'da yalnızca yaşıyor.",
+      "evidence": "je suis belge."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "18",
+        "28",
+        "38",
+        "27"
+      ],
+      "answer": 1,
+      "feedback": "\"Vingt-huit\" yirmi sekiz.",
+      "evidence": "J’ai vingt-huit ans"
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Çikolatacı",
+        "Çevirmen",
+        "Dansçı",
+        "Müzik öğretmeni"
+      ],
+      "answer": 3,
+      "feedback": "Müzik öğretmeni; dans ve çikolata sevdiği şeyler.",
+      "evidence": "Je suis professeure de musique."
+    }
+  ]
+}

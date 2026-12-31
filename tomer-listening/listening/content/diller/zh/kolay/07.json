@@ -1,0 +1,112 @@
+{
+  "id": "zh-kolay-07",
+  "level": "ZH",
+  "sublevel": "kolay",
+  "title": "请问，地铁站在哪儿？",
+  "titleLatin": "Qǐng wèn, dì tiě zhàn zài nǎr?",
+  "topic": "Yol tarifi",
+  "instructions": "Sokakta yol soran biri. Yönlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "zh-CN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Turist",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Kadın",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "请问，地铁站在哪儿？",
+      "latin": "Qǐng wèn, dì tiě zhàn zài nǎr?"
+    },
+    {
+      "speaker": "l",
+      "text": "一直走，到红绿灯往右拐。",
+      "latin": "Yī zhí zǒu, dào hóng lǜ dēng wǎng yòu guǎi."
+    },
+    {
+      "speaker": "y",
+      "text": "往右拐，好的。远吗？",
+      "latin": "Wǎng yòu guǎi, hǎo de. Yuǎn ma?"
+    },
+    {
+      "speaker": "l",
+      "text": "不远，走路十分钟。",
+      "latin": "Bù yuǎn, zǒu lù shí fēn zhōng."
+    },
+    {
+      "speaker": "y",
+      "text": "地铁站旁边有什么？",
+      "latin": "Dì tiě zhàn páng biān yǒu shén me?"
+    },
+    {
+      "speaker": "l",
+      "text": "旁边有一个大超市。",
+      "latin": "Páng biān yǒu yī gè dà chāo shì."
+    },
+    {
+      "speaker": "y",
+      "text": "谢谢你！",
+      "latin": "Xiè xie nǐ!"
+    },
+    {
+      "speaker": "l",
+      "text": "不客气！",
+      "latin": "Bù kè qì!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Turist nereyi arıyor?",
+      "options": [
+        "Metro istasyonunu",
+        "Süpermarketi",
+        "Oteli",
+        "Bankayı"
+      ],
+      "answer": 0,
+      "feedback": "\"地铁站\" metro istasyonu.",
+      "evidence": "请问，地铁站在哪儿？",
+      "evidenceLatin": "Qǐng wèn, dì tiě zhàn zài nǎr?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Trafik ışığında hangi yöne dönecek?",
+      "options": [
+        "Sola",
+        "Dönmeyecek",
+        "Sağa",
+        "Geri"
+      ],
+      "answer": 2,
+      "feedback": "\"往右拐\" sağa dön; sol \"左\" olurdu.",
+      "evidence": "一直走，到红绿灯往右拐。",
+      "evidenceLatin": "Yī zhí zǒu, dào hóng lǜ dēng wǎng yòu guǎi."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yürüyerek kaç dakika?",
+      "options": [
+        "20",
+        "10",
+        "4",
+        "14"
+      ],
+      "answer": 1,
+      "feedback": "\"十分钟\" on dakika.",
+      "evidence": "不远，走路十分钟。",
+      "evidenceLatin": "Bù yuǎn, zǒu lù shí fēn zhōng."
+    }
+  ]
+}

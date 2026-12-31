@@ -1,0 +1,100 @@
+{
+  "id": "it-kolay-04",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "Al bar",
+  "topic": "Sipariş",
+  "instructions": "İtalyan barında kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Barista",
+      "voice": "male"
+    },
+    "e": {
+      "name": "Elena",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Buongiorno! Cosa prende?"
+    },
+    {
+      "speaker": "e",
+      "text": "Un cappuccino e un cornetto, per favore."
+    },
+    {
+      "speaker": "b",
+      "text": "Il cornetto con la crema o con la marmellata?"
+    },
+    {
+      "speaker": "e",
+      "text": "Con la crema."
+    },
+    {
+      "speaker": "b",
+      "text": "Si siede o resta al banco?"
+    },
+    {
+      "speaker": "e",
+      "text": "Resto al banco, ho fretta."
+    },
+    {
+      "speaker": "b",
+      "text": "Sono tre euro e venti."
+    },
+    {
+      "speaker": "e",
+      "text": "Ecco a Lei. Grazie!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Elena nasıl bir kruvasan istiyor?",
+      "options": [
+        "Kremalı",
+        "Çikolatalı",
+        "Reçelli",
+        "Sade"
+      ],
+      "answer": 0,
+      "feedback": "\"Con la crema\" kremalı.",
+      "evidence": "Con la crema."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden oturmuyor?",
+      "options": [
+        "Yer yok",
+        "Daha pahalı",
+        "Birini bekliyor",
+        "Acelesi var"
+      ],
+      "answer": 3,
+      "feedback": "\"Ho fretta\": acelem var.",
+      "evidence": "Resto al banco, ho fretta."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "3,20 €",
+        "13,20 €",
+        "2,30 €",
+        "3,00 €"
+      ],
+      "answer": 0,
+      "feedback": "\"Tre euro e venti\" üç euro yirmi sent.",
+      "evidence": "Sono tre euro e venti."
+    }
+  ]
+}

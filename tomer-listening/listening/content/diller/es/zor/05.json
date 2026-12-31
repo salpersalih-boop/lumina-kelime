@@ -62,11 +62,11 @@
       "prompt": "İspanya’da çalışanların ne kadarı evden çalışıyor?",
       "options": [
         "Yaklaşık dörtte biri",
-        "Yaklaşık üçte biri",
         "Yarısı",
-        "Hemen hepsi"
+        "Hemen hepsi",
+        "Yaklaşık üçte biri"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "Neredeyse üçte biri.",
       "evidence": "algo que hace ya casi un tercio de los trabajadores en España."
     },
@@ -74,12 +74,12 @@
       "id": "q2",
       "prompt": "Evden çalışanlar günde ortalama ne kadar zaman kazanıyor?",
       "options": [
-        "Yarım saat",
         "Bir saat",
+        "Yarım saat",
         "İki saat",
         "Üç saat"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Yol olmadığı için günde ortalama bir saat.",
       "evidence": "la gente gana una media de una hora al día."
     },
@@ -101,11 +101,11 @@
       "prompt": "Psikologlara göre en büyük sorun ne?",
       "options": [
         "Yorgunluk",
-        "Yalnızlık",
         "Gürültü",
+        "Yalnızlık",
         "Düşük maaş"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Yorgunluk değil, yalnızlık.",
       "evidence": "no es el cansancio, sino la soledad."
     },
@@ -114,11 +114,11 @@
       "prompt": "Bugün karma modeli sunan şirketlerin oranı ne?",
       "options": [
         "%8",
-        "%30",
         "Yarısından fazlası",
+        "%30",
         "Hepsi"
       ],
-      "answer": 2,
+      "answer": 1,
       "feedback": "Beş yıl önce %8’di, bugün yarısından fazlası.",
       "evidence": "hoy es más de la mitad."
     }

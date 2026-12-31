@@ -63,10 +63,11 @@ function describe(set, n) {
   return {
     n,
     title: set.title,
+    titleLatin: set.titleLatin ?? null,
     topic: set.topic,
     words,
     length: lengthClassOf(words),
-    seconds: `~${formatTime(estimateSeconds(chars, set.audio.rate ?? 1))}`,
+    seconds: `~${formatTime(estimateSeconds(chars, set.audio.rate ?? 1, set.audio.lang))}`,
     kind: Object.keys(set.speakers).length > 1 ? 'Diyalog' : 'Monolog',
     questions: set.questions.length,
     maxPlays: set.audio.maxPlays ?? null,

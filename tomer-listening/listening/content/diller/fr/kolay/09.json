@@ -1,0 +1,88 @@
+{
+  "id": "fr-kolay-09",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "Un message pour Léa",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Buluşma bilgilerine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Thomas",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Salut Léa, c’est Thomas."
+    },
+    {
+      "speaker": "t",
+      "text": "Ce soir, je fais une fête chez moi."
+    },
+    {
+      "speaker": "t",
+      "text": "Ça commence à vingt heures."
+    },
+    {
+      "speaker": "t",
+      "text": "J’ai les pizzas, mais je n’ai pas de jus."
+    },
+    {
+      "speaker": "t",
+      "text": "Tu peux apporter du jus d’orange ?"
+    },
+    {
+      "speaker": "t",
+      "text": "À ce soir !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Thomas bu akşam ne yapıyor?",
+      "options": [
+        "Restorana gidiyor",
+        "Parti veriyor",
+        "Sinemaya gidiyor",
+        "Çalışıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Une fête chez moi\": evimde parti.",
+      "evidence": "Ce soir, je fais une fête chez moi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat kaçta başlıyor?",
+      "options": [
+        "18.00",
+        "19.00",
+        "20.00",
+        "22.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Vingt heures\" yirmi, yani akşam sekiz.",
+      "evidence": "Ça commence à vingt heures."
+    },
+    {
+      "id": "q3",
+      "prompt": "Léa ne getirecek?",
+      "options": [
+        "Pasta",
+        "Portakal",
+        "Pizza",
+        "Portakal suyu"
+      ],
+      "answer": 3,
+      "feedback": "Pizza var, meyve suyu eksik.",
+      "evidence": "Tu peux apporter du jus d’orange ?"
+    }
+  ]
+}

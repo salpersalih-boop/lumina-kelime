@@ -1,0 +1,146 @@
+{
+  "id": "ar-zor-05",
+  "level": "AR",
+  "sublevel": "zor",
+  "title": "بُودْكَاسْت: شَهْر بِدُون هَاتِف فِي اللَّيْل",
+  "titleLatin": "Bûdkâst: şahr bidûn hâtif fî al-layl",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Rim",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "أَهْلًا بِكُمْ فِي بُودْكَاسْت «خُطْوَة صَغِيرَة». أَنَا رِيم.",
+      "latin": "Ahlan bikum fî bûdkâst «Khuṭwa ṣaghîra». Anâ rîm."
+    },
+    {
+      "speaker": "r",
+      "text": "الْيَوْم أُرِيد أَنْ أَحْكِيَ لَكُمْ عَنْ تَجْرِبَة غَيَّرَتْ حَيَاتِي: شَهْر كَامِل بِدُون هَاتِف بَعْدَ التَّاسِعَة مَسَاءً.",
+      "latin": "Al-yawm urîd an aḥkiya lakum ʿan tacriba ghayyarat ḥayâtî: şahr kâmil bidûn hâtif baʿda at-tâsiʿa masâ'an."
+    },
+    {
+      "speaker": "r",
+      "text": "كَيْفَ بَدَأَتِ الْقِصَّة؟ فِي يَوْم مِنَ الْأَيَّام سَأَلَتْنِي اِبْنَتِي الصَّغِيرَة: «مَامَا، هَلِ الْهَاتِف صَدِيقُكِ؟» لَمْ أَعْرِفْ مَاذَا أَقُول!",
+      "latin": "Kayfa bada'ati al-qiṣṣa? Fî yawm mina al-ayyâm sa'alatnî ibnatî aṣ-ṣaghîra: «Mâmâ, hali al-hâtif ṣadîquki?» lam aʿrif mâdhâ aqûl!"
+    },
+    {
+      "speaker": "r",
+      "text": "فِي تِلْكَ اللَّيْلَة وَضَعْتُ الْهَاتِف فِي الْمَطْبَخ، دَاخِلَ عُلْبَةِ الْأُرْز. نَعَمْ، عُلْبَةِ الْأُرْز!",
+      "latin": "Fî tilka al-layla waḍaʿtu al-hâtif fî al-maṭbakh, dâkhila ʿulbati al-urz. Naʿam, ʿulbati al-urz!"
+    },
+    {
+      "speaker": "r",
+      "text": "الْأَيَّام الْأُولَى كَانَتْ صَعْبَة. كُنْتُ أَبْحَث عَنْهُ بِيَدِي وَأَنَا فِي السَّرِير.",
+      "latin": "Al-ayyâm al-ûlâ kânat ṣaʿba. Kuntu abḥath ʿanhu biyadî wa'anâ fî as-sarîr."
+    },
+    {
+      "speaker": "r",
+      "text": "كُنْتُ أَظُنّ أَنِّي سَأَشْعُر بِالْمَلَل. وَلٰكِنْ حَدَثَ الْعَكْس: عُدْتُ إِلَى الْخِيَاطَة، وَهِيَ هِوَايَة تَرَكْتُهَا قَبْلَ عَشْر سَنَوَات.",
+      "latin": "Kuntu aẓunn annî sa'aşʿur bil-malal. Walâkin ḥadatha al-ʿaks: ʿudtu ilâ al-khiyâṭa, wahiya hiwâya taraktuhâ qabla ʿaşr sanawât."
+    },
+    {
+      "speaker": "r",
+      "text": "وَالنَّوْم؟ كُنْتُ أَنَام بَعْدَ مُنْتَصَف اللَّيْل، وَالْآن أَنَام فِي الْعَاشِرَة وَالنِّصْف.",
+      "latin": "Wan-nawm? Kuntu anâm baʿda muntaṣaf al-layl, wal-ân anâm fî al-ʿâşira wan-niṣf."
+    },
+    {
+      "speaker": "r",
+      "text": "هَلْ كَانَتْ هُنَاكَ مُشْكِلَة؟ نَعَمْ، وَاحِدَة. أُخْتِي اِتَّصَلَتْ بِي ثَلَاث مَرَّات وَخَافَتْ عَلَيَّ، ثُمَّ جَاءَتْ إِلَى بَيْتِي! الْآن هِيَ تَعْرِف رَقْم زَوْجِي.",
+      "latin": "Hal kânat hunâka muşkila? Naʿam, wâḥida. Ukhtî ittaṣalat bî thalâth marrât wakhâfat ʿalayya, thumma câ'at ilâ baytî! Al-ân hiya taʿrif raqm zawcî."
+    },
+    {
+      "speaker": "r",
+      "text": "اِنْتَهَى الشَّهْر، وَلٰكِنِّي لَمْ أَرْجِعْ إِلَى الْعَادَة الْقَدِيمَة.",
+      "latin": "İntahâ aş-şahr, walâkinnî lam arciʿ ilâ al-ʿâda al-qadîma."
+    },
+    {
+      "speaker": "r",
+      "text": "نَصِيحَتِي لَكُمْ: لَا تَعْتَمِدُوا عَلَى الْإِرَادَة فَقَطْ. ضَعُوا الْهَاتِف فِي مَكَان بَعِيد، فَالْكَسَل سَيُسَاعِدُكُمْ!",
+      "latin": "Naṣîḥatî lakum: lâ taʿtamidû ʿalâ al-irâda faqaṭ. Ḍaʿû al-hâtif fî makân baʿîd, fal-kasal sayusâʿidukum!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Rim bu deneye neden başladı?",
+      "options": [
+        "Kızının bir sorusu yüzünden",
+        "Doktoru önerdiği için",
+        "Eşi istediği için",
+        "Telefonu bozulduğu için"
+      ],
+      "answer": 0,
+      "feedback": "Kızı \"Telefon senin arkadaşın mı?\" diye sormuş.",
+      "evidence": "سَأَلَتْنِي اِبْنَتِي الصَّغِيرَة",
+      "evidenceLatin": "Sa'alatnî ibnatî aṣ-ṣaghîra"
+    },
+    {
+      "id": "q2",
+      "prompt": "Telefonu geceleri nereye koydu?",
+      "options": [
+        "Çantasına",
+        "Kızının odasına",
+        "Pirinç kutusuna",
+        "Yatağın altına"
+      ],
+      "answer": 2,
+      "feedback": "\"ʿUlbat al-urz\" pirinç kutusu.",
+      "evidence": "وَضَعْتُ الْهَاتِف فِي الْمَطْبَخ، دَاخِلَ عُلْبَةِ الْأُرْز.",
+      "evidenceLatin": "Waḍaʿtu al-hâtif fî al-maṭbakh, dâkhila ʿulbati al-urz."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sıkılmak yerine ne yaptı?",
+      "options": [
+        "Yemek kursuna gitti",
+        "Kitap yazdı",
+        "Yeniden dikişe başladı",
+        "Televizyon izledi"
+      ],
+      "answer": 2,
+      "feedback": "On yıl önce bıraktığı hobi: \"khiyâṭa\" dikiş.",
+      "evidence": "عُدْتُ إِلَى الْخِيَاطَة",
+      "evidenceLatin": "ʿUdtu ilâ al-khiyâṭa"
+    },
+    {
+      "id": "q4",
+      "prompt": "Kız kardeşi neden evine geldi?",
+      "options": [
+        "Yemeğe davetliydi",
+        "Ulaşamayınca korktu",
+        "Telefonunu almak için",
+        "Kahve içmek için"
+      ],
+      "answer": 1,
+      "feedback": "Üç kez aramış, cevap alamayınca endişelenmiş.",
+      "evidence": "أُخْتِي اِتَّصَلَتْ بِي ثَلَاث مَرَّات وَخَافَتْ عَلَيَّ",
+      "evidenceLatin": "Ukhtî ittaṣalat bî thalâth marrât wakhâfat ʿalayya"
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Telefonu uzağa koymayı",
+        "Erken kalkmayı",
+        "Yalnızca iradeye güvenmeyi",
+        "Telefonu satmayı"
+      ],
+      "answer": 0,
+      "feedback": "Uzaktaysa üşenip almazsın.",
+      "evidence": "ضَعُوا الْهَاتِف فِي مَكَان بَعِيد",
+      "evidenceLatin": "Ḍaʿû al-hâtif fî makân baʿîd"
+    }
+  ]
+}

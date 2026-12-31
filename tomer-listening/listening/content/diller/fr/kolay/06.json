@@ -1,0 +1,84 @@
+{
+  "id": "fr-kolay-06",
+  "level": "FR",
+  "sublevel": "kolay",
+  "title": "La météo du jour",
+  "topic": "Hava durumu",
+  "instructions": "Kısa bir hava durumu. Şehirleri ve günleri ayır.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Sunucu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Bonjour ! Voici la météo."
+    },
+    {
+      "speaker": "p",
+      "text": "Aujourd’hui, il neige à Grenoble et il fait très froid."
+    },
+    {
+      "speaker": "p",
+      "text": "À Nice, il fait beau et il y a du soleil."
+    },
+    {
+      "speaker": "p",
+      "text": "À Paris, il pleut le matin."
+    },
+    {
+      "speaker": "p",
+      "text": "Demain, il y a du vent partout. Mettez un manteau !"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Grenoble'da hava nasıl?",
+      "options": [
+        "Güneşli",
+        "Sisli",
+        "Yağmurlu",
+        "Karlı"
+      ],
+      "answer": 3,
+      "feedback": "\"Il neige\" kar yağıyor.",
+      "evidence": "il neige à Grenoble et il fait très froid."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi şehirde güneş var?",
+      "options": [
+        "Lyon",
+        "Grenoble",
+        "Nice",
+        "Paris"
+      ],
+      "answer": 2,
+      "feedback": "Nice'te hava güzel ve güneşli.",
+      "evidence": "À Nice, il fait beau et il y a du soleil."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yarın hava nasıl olacak?",
+      "options": [
+        "Rüzgârlı",
+        "Karlı",
+        "Sıcak",
+        "Yağmurlu"
+      ],
+      "answer": 0,
+      "feedback": "\"Du vent partout\": her yerde rüzgâr.",
+      "evidence": "Demain, il y a du vent partout."
+    }
+  ]
+}

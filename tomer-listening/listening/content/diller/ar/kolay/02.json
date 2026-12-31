@@ -1,0 +1,118 @@
+{
+  "id": "ar-kolay-02",
+  "level": "AR",
+  "sublevel": "kolay",
+  "title": "غُرْفَتِي",
+  "titleLatin": "Ghurfatî",
+  "topic": "Ev",
+  "instructions": "Bir oda anlatılıyor. Eşyalara ve renklere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ar-SA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sami",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "هٰذِهِ غُرْفَتِي. هِيَ صَغِيرَة وَلٰكِنْ جَمِيلَة.",
+      "latin": "Hâdhihi ghurfatî. Hiya ṣaghîra walâkin camîla."
+    },
+    {
+      "speaker": "s",
+      "text": "فِي الْغُرْفَة سَرِير وَمَكْتَب وَكُرْسِيّ.",
+      "latin": "Fî al-ghurfa sarîr wamaktab wakursiyy."
+    },
+    {
+      "speaker": "s",
+      "text": "السَّرِير أَبْيَض، وَالْكُرْسِيّ أَزْرَق.",
+      "latin": "As-sarîr abyaḍ, wal-kursiyy azraq."
+    },
+    {
+      "speaker": "s",
+      "text": "عَلَى الْمَكْتَب كُتُب كَثِيرَة وَحَاسُوب.",
+      "latin": "ʿAlâ al-maktab kutub kathîra waḥâsûb."
+    },
+    {
+      "speaker": "s",
+      "text": "لَيْسَ عِنْدِي تِلْفَاز، لِأَنِّي لَا أُحِبّ التِّلْفَاز.",
+      "latin": "Laysa ʿindî tilfâz, li'annî lâ uḥibb at-tilfâz."
+    },
+    {
+      "speaker": "s",
+      "text": "عَلَى الْحَائِط صُورَة كَبِيرَة لِلْبَحْر.",
+      "latin": "ʿAlâ al-ḥâ'iṭ ṣûra kabîra lil-baḥr."
+    },
+    {
+      "speaker": "s",
+      "text": "مِنَ النَّافِذَة أَرَى حَدِيقَة وَأَشْجَارًا.",
+      "latin": "Mina an-nâfidha arâ ḥadîqa wa'aşcâran."
+    },
+    {
+      "speaker": "s",
+      "text": "قِطَّتِي تَنَام دَائِمًا تَحْتَ السَّرِير.",
+      "latin": "Qiṭṭatî tanâm dâ'iman taḥta as-sarîr."
+    },
+    {
+      "speaker": "s",
+      "text": "فِي الْمَسَاء أَجْلِس هُنَا وَأَقْرَأ.",
+      "latin": "Fî al-masâ' aclis hunâ wa'aqra'."
+    },
+    {
+      "speaker": "s",
+      "text": "أَنَا أُحِبّ غُرْفَتِي كَثِيرًا.",
+      "latin": "Anâ uḥibb ghurfatî kathîran."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sandalye ne renk?",
+      "options": [
+        "Beyaz",
+        "Kırmızı",
+        "Mavi",
+        "Siyah"
+      ],
+      "answer": 2,
+      "feedback": "Yatak beyaz (abyaḍ), sandalye mavi (azraq).",
+      "evidence": "وَالْكُرْسِيّ أَزْرَق.",
+      "evidenceLatin": "Wal-kursiyy azraq."
+    },
+    {
+      "id": "q2",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Televizyon",
+        "Resim",
+        "Bilgisayar",
+        "Kitap"
+      ],
+      "answer": 0,
+      "feedback": "\"Laysa ʿindî\": bende yok.",
+      "evidence": "لَيْسَ عِنْدِي تِلْفَاز",
+      "evidenceLatin": "Laysa ʿindî tilfâz"
+    },
+    {
+      "id": "q3",
+      "prompt": "Kedi nerede uyuyor?",
+      "options": [
+        "Pencerede",
+        "Yatağın altında",
+        "Sandalyede",
+        "Yatağın üstünde"
+      ],
+      "answer": 1,
+      "feedback": "\"Taḥta\" altında demek.",
+      "evidence": "قِطَّتِي تَنَام دَائِمًا تَحْتَ السَّرِير.",
+      "evidenceLatin": "Qiṭṭatî tanâm dâ'iman taḥta as-sarîr."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "ko-orta-04",
+  "level": "KO",
+  "sublevel": "orta",
+  "title": "약국에서",
+  "titleLatin": "Yakgugeseo",
+  "topic": "Sağlık",
+  "instructions": "Eczanede. Belirtilere ve ilacın kullanımına dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ko-KR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "y": {
+      "name": "Eczacı",
+      "voice": "female"
+    },
+    "s": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "어떻게 오셨어요?",
+      "latin": "Eotteoke osyeosseoyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "콧물이 나고 재채기를 많이 해요. 눈도 가려워요.",
+      "latin": "Konmuri nago jaechaegireul mani haeyo. Nundo garyeowoyo."
+    },
+    {
+      "speaker": "y",
+      "text": "언제부터 그러세요?",
+      "latin": "Eonjebuteo geureoseyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "사흘 전부터요. 봄에는 항상 이래요.",
+      "latin": "Saheul jeonbuteoyo. Bomeneun hangsang iraeyo."
+    },
+    {
+      "speaker": "y",
+      "text": "열이 있거나 목이 아프세요?",
+      "latin": "Yeori itgeona mogi apeuseyo?"
+    },
+    {
+      "speaker": "s",
+      "text": "아니요, 열은 없어요. 목도 괜찮아요.",
+      "latin": "Aniyo, yeoreun eopsseoyo. Mokdo gwaenchanayo."
+    },
+    {
+      "speaker": "y",
+      "text": "그럼 감기가 아니에요. 꽃가루 알레르기예요.",
+      "latin": "Geureom gamgiga anieyo. Kkotgaru allereugiyeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "약이 있어요? 저는 버스 기사라서 졸리면 안 돼요.",
+      "latin": "Yagi isseoyo? Jeoneun beoseu gisaraseo jollimyeon an dwaeyo."
+    },
+    {
+      "speaker": "y",
+      "text": "네, 그건 정말 중요해요. 졸리지 않은 약을 드릴게요.",
+      "latin": "Ne, geugeon jeongmal jungyohaeyo. Jolliji aneun yageul deurilgeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "어떻게 먹어요?",
+      "latin": "Eotteoke meogeoyo?"
+    },
+    {
+      "speaker": "y",
+      "text": "하루에 한 번, 아침 식사 후에 한 알만 드세요. 두 알은 안 돼요.",
+      "latin": "Harue han beon, achim siksa hue han alman deuseyo. Du areun an dwaeyo."
+    },
+    {
+      "speaker": "s",
+      "text": "며칠 동안 먹어요?",
+      "latin": "Myeochil dongan meogeoyo?"
+    },
+    {
+      "speaker": "y",
+      "text": "일주일 드시고, 안 좋아지면 병원에 가세요. 그리고 밖에 나갈 때 마스크를 쓰세요.",
+      "latin": "Iljuil deusigo, an joajimyeon byeongwone gaseyo. Geurigo bakke nagal ttae maseukeureul sseuseyo."
+    },
+    {
+      "speaker": "s",
+      "text": "버스 창문도 닫아야겠네요. 감사합니다.",
+      "latin": "Beoseu changmundo dadayagenneyo. Gamsahamnida."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Polen alerjisi",
+        "Grip",
+        "Göz iltihabı",
+        "Soğuk algınlığı"
+      ],
+      "answer": 0,
+      "feedback": "\"Kkotgaru\" polen; ateşi yok.",
+      "evidence": "그럼 감기가 아니에요. 꽃가루 알레르기예요.",
+      "evidenceLatin": "Geureom gamgiga anieyo. Kkotgaru allereugiyeyo."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlaç neden uyku yapmamalı?",
+      "options": [
+        "Sınavı var",
+        "Gece çalışıyor",
+        "Bebeği var",
+        "Otobüs şoförü"
+      ],
+      "answer": 3,
+      "feedback": "\"Beoseu gisa\" otobüs şoförü.",
+      "evidence": "저는 버스 기사라서 졸리면 안 돼요.",
+      "evidenceLatin": "Jeoneun beoseu gisaraseo jollimyeon an dwaeyo."
+    },
+    {
+      "id": "q3",
+      "prompt": "İlaç nasıl alınacak?",
+      "options": [
+        "Günde 3",
+        "Günde 1, kahvaltıdan sonra",
+        "Gece 1",
+        "Günde 2, yemekten önce"
+      ],
+      "answer": 1,
+      "feedback": "\"Haru-e han beon\" günde bir kez.",
+      "evidence": "하루에 한 번, 아침 식사 후에 한 알만 드세요.",
+      "evidenceLatin": "Harue han beon, achim siksa hue han alman deuseyo."
+    },
+    {
+      "id": "q4",
+      "prompt": "Dışarı çıkarken ne yapmalı?",
+      "options": [
+        "Maske takmalı",
+        "Şemsiye almalı",
+        "Şapka takmalı",
+        "Koşmamalı"
+      ],
+      "answer": 0,
+      "feedback": "\"Maseukeu\" maske.",
+      "evidence": "그리고 밖에 나갈 때 마스크를 쓰세요.",
+      "evidenceLatin": "Geurigo bakke nagal ttae maseukeureul sseuseyo."
+    }
+  ]
+}

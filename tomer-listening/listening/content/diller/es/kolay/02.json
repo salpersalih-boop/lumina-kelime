@@ -54,11 +54,11 @@
       "prompt": "Ev nerede?",
       "options": [
         "Madrid’de",
-        "Valencia’da, plaja yakın",
         "Dağların yanında",
+        "Valencia’da, plaja yakın",
         "Şehir merkezinde"
       ],
-      "answer": 1,
+      "answer": 2,
       "feedback": "Ev Valencia’da, plaja yakın.",
       "evidence": "La casa está en Valencia, cerca de la playa."
     },
@@ -79,12 +79,12 @@
       "id": "q3",
       "prompt": "Evde ne yok?",
       "options": [
+        "Garaj",
         "Bahçe",
         "Mutfak",
-        "Garaj",
         "Pencere"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "Garaj yok ama yanında bir park var.",
       "evidence": "No hay garaje, pero hay un parque al lado de la casa."
     }

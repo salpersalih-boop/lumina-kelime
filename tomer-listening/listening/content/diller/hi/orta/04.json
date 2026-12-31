@@ -1,0 +1,161 @@
+{
+  "id": "hi-orta-04",
+  "level": "HI",
+  "sublevel": "orta",
+  "title": "किराये का मकान",
+  "titleLatin": "Kirâye kâ makân",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "v": {
+      "name": "Vikram",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "आइए, यह रहा मकान। जूते बाहर उतार दीजिए।",
+      "latin": "Âie, yah rahâ makân. Cûte bâhar utâr dîcie."
+    },
+    {
+      "speaker": "v",
+      "text": "जी। बहुत रोशनी है यहाँ!",
+      "latin": "Cî. Bahut roşnî hai yahâñ!"
+    },
+    {
+      "speaker": "m",
+      "text": "हाँ, सुबह की धूप सीधे रसोई में आती है। दो कमरे हैं और एक बालकनी।",
+      "latin": "Hâñ, subah kî dhûp sîdhe rasoî meñ âtî hai. Do kamre haiñ aur ek bâlaknî."
+    },
+    {
+      "speaker": "v",
+      "text": "क्या सामान भी मिलेगा?",
+      "latin": "Kyâ sâmân bhî milegâ?"
+    },
+    {
+      "speaker": "m",
+      "text": "पलंग और अलमारी मिलेगी। फ़्रिज आपको ख़ुद लाना होगा।",
+      "latin": "Palang aur almârî milegî. Fric âpko khud lânâ hogâ."
+    },
+    {
+      "speaker": "v",
+      "text": "कोई बात नहीं, मेरे पास फ़्रिज है। किराया कितना है?",
+      "latin": "Koî bât nahîñ, mere pâs fric hai. Kirâyâ kitnâ hai?"
+    },
+    {
+      "speaker": "m",
+      "text": "पंद्रह हज़ार रुपये महीना। पानी मुफ़्त है, बिजली का बिल अलग है।",
+      "latin": "Pandrah hazâr rupye mahînâ. Pânî muft hai, biclî kâ bil alag hai."
+    },
+    {
+      "speaker": "v",
+      "text": "मेट्रो कितनी दूर है?",
+      "latin": "Meṭro kitnî dûr hai?"
+    },
+    {
+      "speaker": "m",
+      "text": "पैदल दस मिनट। बाज़ार तो नीचे ही है।",
+      "latin": "Paidal das minaṭ. Bâzâr to nîçe hî hai."
+    },
+    {
+      "speaker": "v",
+      "text": "पानी चौबीस घंटे आता है?",
+      "latin": "Pânî çaubîs ghanṭe âtâ hai?"
+    },
+    {
+      "speaker": "m",
+      "text": "नहीं, सुबह छह से नौ और शाम को पाँच से आठ। लेकिन छत पर बड़ी टंकी है।",
+      "latin": "Nahîñ, subah çhah se nau aur şâm ko pâñç se âṭh. Lekin çhat par baṛî ṭankî hai."
+    },
+    {
+      "speaker": "v",
+      "text": "ठीक है। मेरी माँ भी कभी-कभी आएँगी। वे सीढ़ियाँ नहीं चढ़ सकतीं।",
+      "latin": "Ṭhîk hai. Merî mâñ bhî kabhî-kabhî âeñgî. Ve sîṛhiyâñ nahîñ çaṛh saktîñ."
+    },
+    {
+      "speaker": "m",
+      "text": "चिंता मत कीजिए, लिफ़्ट है। और मैं नीचे रहती हूँ, हम साथ में चाय पिएँगे।",
+      "latin": "Çintâ mat kîcie, lifṭ hai. Aur maiñ nîçe rahtî hûñ, ham sâth meñ çây pieñge."
+    },
+    {
+      "speaker": "v",
+      "text": "वाह! मैं कब आ सकता हूँ?",
+      "latin": "Vâh! Maiñ kab â saktâ hûñ?"
+    },
+    {
+      "speaker": "m",
+      "text": "मकान में रंग हो रहा है। दस तारीख़ के बाद आ जाइए।",
+      "latin": "Makân meñ rang ho rahâ hai. Das târîkh ke bâd â câie."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Vikram neyi kendi getirecek?",
+      "options": [
+        "Masayı",
+        "Yatağı",
+        "Buzdolabını",
+        "Dolabı"
+      ],
+      "answer": 2,
+      "feedback": "\"Fric\" buzdolabı; zaten var.",
+      "evidence": "फ़्रिज आपको ख़ुद लाना होगा।",
+      "evidenceLatin": "Fric âpko khud lânâ hogâ."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi fatura ayrı?",
+      "options": [
+        "Elektrik",
+        "Su",
+        "Asansör",
+        "Hiçbiri"
+      ],
+      "answer": 0,
+      "feedback": "\"Biclî\" elektrik, \"pânî\" su.",
+      "evidence": "पानी मुफ़्त है, बिजली का बिल अलग है।",
+      "evidenceLatin": "Pânî muft hai, biclî kâ bil alag hai."
+    },
+    {
+      "id": "q3",
+      "prompt": "Su ne zaman akıyor?",
+      "options": [
+        "Sabah 5-8, akşam 6-9",
+        "Bütün gün",
+        "Yalnızca sabah",
+        "Sabah 6-9, akşam 5-8"
+      ],
+      "answer": 3,
+      "feedback": "Çatıda büyük bir depo da var.",
+      "evidence": "नहीं, सुबह छह से नौ और शाम को पाँच से आठ।",
+      "evidenceLatin": "Nahîñ, subah çhah se nau aur şâm ko pâñç se âṭh."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden hemen taşınamıyor?",
+      "options": [
+        "Ev boyanıyor",
+        "Annesi hasta",
+        "Asansör bozuk",
+        "Eski kiracı içeride"
+      ],
+      "answer": 0,
+      "feedback": "\"Rang\" boya, renk.",
+      "evidence": "मकान में रंग हो रहा है।",
+      "evidenceLatin": "Makân meñ rang ho rahâ hai."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hi-kolay-05",
+  "level": "HI",
+  "sublevel": "kolay",
+  "title": "रामू काका की नाव",
+  "titleLatin": "Râmû kâkâ kî nâv",
+  "topic": "İnsanlar",
+  "instructions": "Bir kayıkçı anlatılıyor. Alışkanlıklarına ve geçmişine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hi-IN",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Mira",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "हमारे गाँव के पास एक बड़ी नदी है। वहाँ रामू काका रहते हैं।",
+      "latin": "Hamâre gâñv ke pâs ek baṛî nadî hai. Vahâñ râmû kâkâ rahte haiñ."
+    },
+    {
+      "speaker": "m",
+      "text": "रामू काका पैंसठ साल के हैं। उनके बाल सफ़ेद हैं और वे हमेशा हँसते हैं।",
+      "latin": "Râmû kâkâ paiñsaṭh sâl ke haiñ. Unke bâl safed haiñ aur ve hameşâ hañste haiñ."
+    },
+    {
+      "speaker": "m",
+      "text": "उनके पास एक पुरानी नीली नाव है। यह नाव उनके पिता की थी।",
+      "latin": "Unke pâs ek purânî nîlî nâv hai. Yah nâv unke pitâ kî thî."
+    },
+    {
+      "speaker": "m",
+      "text": "पहले नदी पर पुल नहीं था। सब लोग रामू काका की नाव से नदी पार करते थे।",
+      "latin": "Pahle nadî par pul nahîñ thâ. Sab log râmû kâkâ kî nâv se nadî pâr karte the."
+    },
+    {
+      "speaker": "m",
+      "text": "अब पुल है, इसलिए कम लोग नाव में बैठते हैं।",
+      "latin": "Ab pul hai, islie kam log nâv meñ baiṭhte haiñ."
+    },
+    {
+      "speaker": "m",
+      "text": "लेकिन बच्चे अब भी नाव से स्कूल जाना चाहते हैं, क्योंकि रामू काका गाना गाते हैं।",
+      "latin": "Lekin baççe ab bhî nâv se skûl cânâ çâhte haiñ, kyonki râmû kâkâ gânâ gâte haiñ."
+    },
+    {
+      "speaker": "m",
+      "text": "वे बच्चों से पैसे नहीं लेते। वे कहते हैं, “मुझे एक नया शब्द सिखाओ।”",
+      "latin": "Ve baççoñ se paise nahîñ lete. Ve kahte haiñ, “Muche ek nayâ şabd sikhâo.”"
+    },
+    {
+      "speaker": "m",
+      "text": "रामू काका कभी स्कूल नहीं गए, लेकिन अब वे पढ़ सकते हैं!",
+      "latin": "Râmû kâkâ kabhî skûl nahîñ gae, lekin ab ve paṛh sakte haiñ!"
+    },
+    {
+      "speaker": "m",
+      "text": "पिछले हफ़्ते उन्होंने पहली बार अख़बार पढ़ा।",
+      "latin": "Piçhle hafte unhonne pahlî bâr akhbâr paṛhâ."
+    },
+    {
+      "speaker": "m",
+      "text": "उस दिन पूरे गाँव ने मिठाई खाई।",
+      "latin": "Us din pûre gâñv ne miṭhâî khâî."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kayık kimindi?",
+      "options": [
+        "Mira'nın",
+        "Babasının",
+        "Okulun",
+        "Köyün"
+      ],
+      "answer": 1,
+      "feedback": "\"Pitâ\" baba.",
+      "evidence": "यह नाव उनके पिता की थी।",
+      "evidenceLatin": "Yah nâv unke pitâ kî thî."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kayığa neden az kişi biniyor?",
+      "options": [
+        "Nehir kurudu",
+        "Pahalı",
+        "Artık köprü var",
+        "Kayık eski"
+      ],
+      "answer": 2,
+      "feedback": "\"Pul\" köprü.",
+      "evidence": "अब पुल है, इसलिए कम लोग नाव में बैठते हैं।",
+      "evidenceLatin": "Ab pul hai, islie kam log nâv meñ baiṭhte haiñ."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çocuklardan ne istiyor?",
+      "options": [
+        "Yeni bir kelime",
+        "Tatlı",
+        "Para",
+        "Şarkı"
+      ],
+      "answer": 0,
+      "feedback": "Böylece okumayı öğrenmiş.",
+      "evidence": "मुझे एक नया शब्द सिखाओ।",
+      "evidenceLatin": "Muche ek nayâ şabd sikhâo."
+    }
+  ]
+}

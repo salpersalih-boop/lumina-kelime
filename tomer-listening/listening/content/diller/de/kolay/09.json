@@ -1,0 +1,88 @@
+{
+  "id": "de-kolay-09",
+  "level": "DE",
+  "sublevel": "kolay",
+  "title": "Eine Nachricht an Felix",
+  "topic": "Mesaj",
+  "instructions": "Kısa bir sesli not. Ne değişti, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sophie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hallo Felix, hier ist Sophie."
+    },
+    {
+      "speaker": "s",
+      "text": "Ich komme heute zehn Minuten später."
+    },
+    {
+      "speaker": "s",
+      "text": "Mein Bus ist weg!"
+    },
+    {
+      "speaker": "s",
+      "text": "Warte bitte im Café, nicht vor dem Kino."
+    },
+    {
+      "speaker": "s",
+      "text": "Es ist so kalt draußen."
+    },
+    {
+      "speaker": "s",
+      "text": "Bis gleich!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sophie ne kadar gecikecek?",
+      "options": [
+        "1 saat",
+        "20 dakika",
+        "10 dakika",
+        "5 dakika"
+      ],
+      "answer": 2,
+      "feedback": "\"Zehn Minuten später\" on dakika geç.",
+      "evidence": "Ich komme heute zehn Minuten später."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden gecikiyor?",
+      "options": [
+        "İşi bitmedi",
+        "Otobüsü kaçırdı",
+        "Yolu kaybetti",
+        "Uyuyakaldı"
+      ],
+      "answer": 1,
+      "feedback": "\"Mein Bus ist weg\": otobüsüm gitti.",
+      "evidence": "Mein Bus ist weg!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Felix nerede beklesin?",
+      "options": [
+        "Evde",
+        "Kafede",
+        "Durakta",
+        "Sinemanın önünde"
+      ],
+      "answer": 1,
+      "feedback": "Sinemanın önünde değil, kafede; dışarısı soğuk.",
+      "evidence": "Warte bitte im Café, nicht vor dem Kino."
+    }
+  ]
+}

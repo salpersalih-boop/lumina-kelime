@@ -1,0 +1,88 @@
+{
+  "id": "it-kolay-01",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "Mi chiamo Giulia",
+  "topic": "Tanışma",
+  "instructions": "Giulia kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "g": {
+      "name": "Giulia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Ciao! Mi chiamo Giulia."
+    },
+    {
+      "speaker": "g",
+      "text": "Ho ventiquattro anni e sono di Napoli."
+    },
+    {
+      "speaker": "g",
+      "text": "Adesso abito a Torino."
+    },
+    {
+      "speaker": "g",
+      "text": "Sono una fotografa."
+    },
+    {
+      "speaker": "g",
+      "text": "Parlo italiano, inglese e un po' di tedesco."
+    },
+    {
+      "speaker": "g",
+      "text": "Nel tempo libero mi piace correre e leggere."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Giulia şimdi nerede yaşıyor?",
+      "options": [
+        "Napoli'de",
+        "Torino'da",
+        "Roma'da",
+        "Milano'da"
+      ],
+      "answer": 1,
+      "feedback": "Napolili ama şimdi Torino'da yaşıyor.",
+      "evidence": "Adesso abito a Torino."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Yazar",
+        "Koşucu",
+        "Fotoğrafçı",
+        "Öğretmen"
+      ],
+      "answer": 2,
+      "feedback": "\"Fotografa\" kadın fotoğrafçı. Koşmak ve okumak hobileri.",
+      "evidence": "Sono una fotografa."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi dili biraz konuşuyor?",
+      "options": [
+        "İspanyolca",
+        "Fransızca",
+        "Almanca",
+        "İngilizce"
+      ],
+      "answer": 2,
+      "feedback": "\"Un po' di tedesco\": biraz Almanca.",
+      "evidence": "Parlo italiano, inglese e un po' di tedesco."
+    }
+  ]
+}

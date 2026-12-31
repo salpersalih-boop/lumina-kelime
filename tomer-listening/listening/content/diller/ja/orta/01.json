@@ -1,0 +1,151 @@
+{
+  "id": "ja-orta-01",
+  "level": "JA",
+  "sublevel": "orta",
+  "title": "土曜日の予約",
+  "titleLatin": "Doyōbi no yoyaku",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ja-JP",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "s": {
+      "name": "Bay Sato",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "はい、レストランさくらです。",
+      "latin": "Hai, resutoran Sakura desu."
+    },
+    {
+      "speaker": "s",
+      "text": "すみません、土曜日の夜に予約をしたいです。",
+      "latin": "Sumimasen, doyōbi no yoru ni yoyaku o shitai desu."
+    },
+    {
+      "speaker": "m",
+      "text": "ありがとうございます。何名様ですか。",
+      "latin": "Arigatō gozaimasu. Nanmei-sama desu ka."
+    },
+    {
+      "speaker": "s",
+      "text": "四人です。あ、すみません、六人です。両親も来ます。",
+      "latin": "Yonin desu. A, sumimasen, rokunin desu. Ryōshin mo kimasu."
+    },
+    {
+      "speaker": "m",
+      "text": "何時がよろしいですか。",
+      "latin": "Nanji ga yoroshii desu ka."
+    },
+    {
+      "speaker": "s",
+      "text": "七時はどうですか。",
+      "latin": "Shichi-ji wa dō desu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "七時はもういっぱいです。六時か八時半なら、だいじょうぶです。",
+      "latin": "Shichi-ji wa mō ippai desu. Roku-ji ka hachi-ji han nara, daijōbu desu."
+    },
+    {
+      "speaker": "s",
+      "text": "じゃあ、六時にお願いします。子どもが早く寝ますから。",
+      "latin": "Jā, roku-ji ni onegaishimasu. Kodomo ga hayaku nemasu kara."
+    },
+    {
+      "speaker": "m",
+      "text": "かしこまりました。食べられないものはありますか。",
+      "latin": "Kashikomarimashita. Taberarenai mono wa arimasu ka."
+    },
+    {
+      "speaker": "s",
+      "text": "妻はえびが食べられません。",
+      "latin": "Tsuma wa ebi ga taberaremasen."
+    },
+    {
+      "speaker": "m",
+      "text": "わかりました。ちがう料理を用意します。お名前をお願いします。",
+      "latin": "Wakarimashita. Chigau ryōri o yōishimasu. Onamae o onegaishimasu."
+    },
+    {
+      "speaker": "s",
+      "text": "佐藤です。あ、それから、車で行きます。駐車場はありますか。",
+      "latin": "Satō desu. A, sorekara, kuruma de ikimasu. Chūshajō wa arimasu ka."
+    },
+    {
+      "speaker": "m",
+      "text": "店のうしろに三台だけあります。",
+      "latin": "Mise no ushiro ni sandai dake arimasu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "4"
+      ],
+      "answer": 1,
+      "feedback": "Önce dört diyor, anne babasıyla altı oluyor.",
+      "evidence": "あ、すみません、六人です。",
+      "evidenceLatin": "A, sumimasen, rokunin desu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "20.00",
+        "20.30",
+        "19.00",
+        "18.00"
+      ],
+      "answer": 3,
+      "feedback": "Yedi dolu; çocuklar erken yattığı için altı.",
+      "evidence": "じゃあ、六時にお願いします。",
+      "evidenceLatin": "Jā, roku-ji ni onegaishimasu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Eşi ne yiyemiyor?",
+      "options": [
+        "Yumurta",
+        "Et",
+        "Karides",
+        "Balık"
+      ],
+      "answer": 2,
+      "feedback": "\"Ebi\" karides.",
+      "evidence": "妻はえびが食べられません。",
+      "evidenceLatin": "Tsuma wa ebi ga taberaremasen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otopark nerede?",
+      "options": [
+        "Yok",
+        "Dükkânın arkasında",
+        "İstasyonda",
+        "Dükkânın önünde"
+      ],
+      "answer": 1,
+      "feedback": "\"Ushiro\" arka; yalnızca üç araçlık.",
+      "evidence": "店のうしろに三台だけあります。",
+      "evidenceLatin": "Mise no ushiro ni sandai dake arimasu."
+    }
+  ]
+}

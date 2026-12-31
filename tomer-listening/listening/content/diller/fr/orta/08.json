@@ -1,0 +1,141 @@
+{
+  "id": "fr-orta-08",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Un entretien à la ferme",
+  "topic": "İş görüşmesi",
+  "instructions": "Yaz işi için kısa bir görüşme. Deneyim, saat ve ücret.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Bay Petit",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Sofia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Bonjour Sofia. Alors, vous voulez travailler à la ferme cet été ?"
+    },
+    {
+      "speaker": "s",
+      "text": "Oui, en juillet et en août. Je suis étudiante, donc je suis libre."
+    },
+    {
+      "speaker": "p",
+      "text": "Vous avez déjà fait ce type de travail ?"
+    },
+    {
+      "speaker": "s",
+      "text": "Pas vraiment. J’ai été serveuse l’année dernière. Mais mes grands-parents avaient des vaches, alors je n’ai pas peur des animaux."
+    },
+    {
+      "speaker": "p",
+      "text": "C’est bien, mais ici, nous n’avons pas d’animaux. Nous cultivons des fraises et des tomates."
+    },
+    {
+      "speaker": "s",
+      "text": "Ah, d’accord ! Ça me plaît aussi."
+    },
+    {
+      "speaker": "p",
+      "text": "C’est un travail fatigant. On commence à six heures du matin, parce qu’il fait trop chaud l’après-midi."
+    },
+    {
+      "speaker": "s",
+      "text": "Et on finit à quelle heure ?"
+    },
+    {
+      "speaker": "p",
+      "text": "À treize heures. Vous avez donc l’après-midi libre."
+    },
+    {
+      "speaker": "s",
+      "text": "C’est parfait. Est-ce que je peux dormir ici ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Oui, nous avons trois chambres pour les employés. C’est gratuit, mais vous devez préparer vos repas."
+    },
+    {
+      "speaker": "s",
+      "text": "Très bien. Et le salaire ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Douze euros de l’heure. Vous pouvez commencer le premier juillet ?"
+    },
+    {
+      "speaker": "s",
+      "text": "Le trois, c’est possible ? J’ai un examen le deux."
+    },
+    {
+      "speaker": "p",
+      "text": "Pas de souci."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sofia'nın hangi iş deneyimi var?",
+      "options": [
+        "Çiftçilik",
+        "Satıcılık",
+        "Garsonluk",
+        "Aşçılık"
+      ],
+      "answer": 2,
+      "feedback": "Geçen yıl garsonluk yapmış; inekler büyükanne ve büyükbabasınınmış.",
+      "evidence": "J’ai été serveuse l’année dernière."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çiftlikte ne var?",
+      "options": [
+        "İnekler",
+        "Üzüm bağı",
+        "Atlar",
+        "Çilek ve domates"
+      ],
+      "answer": 3,
+      "feedback": "Hayvan yok; çilek ve domates yetiştiriyorlar.",
+      "evidence": "Nous cultivons des fraises et des tomates."
+    },
+    {
+      "id": "q3",
+      "prompt": "Neden erken başlıyorlar?",
+      "options": [
+        "Pazara yetişmek için",
+        "Öğleden sonra çok sıcak",
+        "Otobüs saatinden dolayı",
+        "Az işçi olduğu için"
+      ],
+      "answer": 1,
+      "feedback": "Öğleden sonra çok sıcak olduğu için altıda başlıyorlar.",
+      "evidence": "parce qu’il fait trop chaud l’après-midi."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sofia ne zaman başlayacak?",
+      "options": [
+        "3 Temmuz",
+        "1 Ağustos",
+        "2 Temmuz",
+        "1 Temmuz"
+      ],
+      "answer": 0,
+      "feedback": "2 Temmuz'da sınavı var, 3'ünde başlıyor.",
+      "evidence": "Le trois, c’est possible ?"
+    }
+  ]
+}

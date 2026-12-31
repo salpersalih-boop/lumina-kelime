@@ -1,0 +1,133 @@
+{
+  "id": "fr-orta-04",
+  "level": "FR",
+  "sublevel": "orta",
+  "title": "Chez le dentiste",
+  "topic": "Sağlık",
+  "instructions": "Diş hekiminde. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "fr-FR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Diş hekimi",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Bonjour, installez-vous. Qu’est-ce qui ne va pas ?"
+    },
+    {
+      "speaker": "p",
+      "text": "J’ai mal à une dent, en bas à gauche."
+    },
+    {
+      "speaker": "d",
+      "text": "Depuis quand ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Depuis trois jours. C’est surtout quand je mange quelque chose de froid."
+    },
+    {
+      "speaker": "d",
+      "text": "Et avec les boissons chaudes ?"
+    },
+    {
+      "speaker": "p",
+      "text": "Non, avec le chaud, ça va."
+    },
+    {
+      "speaker": "d",
+      "text": "Ouvrez la bouche... Je vois. Vous avez une petite carie, mais la dent est solide."
+    },
+    {
+      "speaker": "p",
+      "text": "Il faut l’enlever ?"
+    },
+    {
+      "speaker": "d",
+      "text": "Non, pas du tout ! Je vais la soigner aujourd’hui. Ça prend vingt minutes."
+    },
+    {
+      "speaker": "p",
+      "text": "Je peux manger après ?"
+    },
+    {
+      "speaker": "d",
+      "text": "Attendez deux heures. Et évitez les bonbons cette semaine."
+    },
+    {
+      "speaker": "p",
+      "text": "D’accord. Je dois revenir ?"
+    },
+    {
+      "speaker": "d",
+      "text": "Oui, dans six mois, pour un contrôle."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dişi ne zaman ağrıyor?",
+      "options": [
+        "Geceleri",
+        "Sıcak içince",
+        "Konuşurken",
+        "Soğuk yiyince"
+      ],
+      "answer": 3,
+      "feedback": "Sıcakla sorun yok, soğukla ağrıyor.",
+      "evidence": "C’est surtout quand je mange quelque chose de froid."
+    },
+    {
+      "id": "q2",
+      "prompt": "Diş hekimi ne yapacak?",
+      "options": [
+        "Dişi çekecek",
+        "Röntgen isteyecek",
+        "İlaç yazacak",
+        "Dişi tedavi edecek"
+      ],
+      "answer": 3,
+      "feedback": "Çekmeye gerek yok, bugün tedavi edecek.",
+      "evidence": "Je vais la soigner aujourd’hui."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hasta yemek için ne kadar beklemeli?",
+      "options": [
+        "2 saat",
+        "20 dakika",
+        "3 gün",
+        "6 saat"
+      ],
+      "answer": 0,
+      "feedback": "Yirmi dakika tedavinin süresi; yemek için iki saat.",
+      "evidence": "Attendez deux heures."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hasta ne zaman tekrar gelecek?",
+      "options": [
+        "6 gün sonra",
+        "6 ay sonra",
+        "Gelmeyecek",
+        "2 hafta sonra"
+      ],
+      "answer": 1,
+      "feedback": "\"Dans six mois\" altı ay sonra kontrol.",
+      "evidence": "Oui, dans six mois, pour un contrôle."
+    }
+  ]
+}

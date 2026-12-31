@@ -1,0 +1,154 @@
+{
+  "id": "pl-zor-04",
+  "level": "PL",
+  "sublevel": "zor",
+  "title": "Tort, który nie dojechał",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Gelmeyen bir pasta için telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "pl-PL",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "c": {
+      "name": "Pastane",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Bayan Lis",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "Cukiernia Malina, słucham?"
+    },
+    {
+      "speaker": "l",
+      "text": "Dzień dobry, nazywam się Lis. Zamówiłam tort na dzisiaj, na dwunastą. Jest pierwsza, a tortu nie ma!"
+    },
+    {
+      "speaker": "c",
+      "text": "Bardzo przepraszam. Już sprawdzam. Tort czekoladowy, z napisem „Sto lat, Adam”?"
+    },
+    {
+      "speaker": "l",
+      "text": "Tak, dokładnie."
+    },
+    {
+      "speaker": "c",
+      "text": "Kierowca miał mały wypadek. Nikomu nic się nie stało, ale tort... no cóż, tort nie przeżył."
+    },
+    {
+      "speaker": "l",
+      "text": "O nie! Goście przychodzą o czwartej, a mój syn kończy dziesięć lat."
+    },
+    {
+      "speaker": "c",
+      "text": "Rozumiem. Mam dwa pomysły. Możemy zrobić taki sam tort, ale będzie gotowy dopiero o piątej."
+    },
+    {
+      "speaker": "l",
+      "text": "To za późno. A drugi pomysł?"
+    },
+    {
+      "speaker": "c",
+      "text": "Mam gotowy tort malinowy. Mogę dodać napis i czekoladową piłkę, i będzie u pani o trzeciej."
+    },
+    {
+      "speaker": "l",
+      "text": "Syn uwielbia piłkę nożną! Ale czy w torcie są orzechy? Jeden kolega ma alergię."
+    },
+    {
+      "speaker": "c",
+      "text": "W malinowym nie ma. W czekoladowym były migdały."
+    },
+    {
+      "speaker": "l",
+      "text": "Naprawdę? To może dobrze się stało! Biorę malinowy."
+    },
+    {
+      "speaker": "c",
+      "text": "Oczywiście oddamy pani połowę pieniędzy."
+    },
+    {
+      "speaker": "l",
+      "text": "Dziękuję. A kto przywiezie tort? Ten sam kierowca?"
+    },
+    {
+      "speaker": "c",
+      "text": "Nie, tym razem przyjadę ja, osobiście. I pojadę bardzo powoli!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pasta neden gelmedi?",
+      "options": [
+        "Fırın bozuldu",
+        "Adres yanlıştı",
+        "Sürücü küçük bir kaza yaptı",
+        "Sipariş unutuldu"
+      ],
+      "answer": 2,
+      "feedback": "\"Wypadek\" kaza; kimseye bir şey olmamış.",
+      "evidence": "Kierowca miał mały wypadek."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk çözüm neden uygun değil?",
+      "options": [
+        "Çok geç hazır olur",
+        "Çok küçük",
+        "Çok pahalı",
+        "Fındıklı"
+      ],
+      "answer": 0,
+      "feedback": "Misafirler dörtte geliyor, pasta beşte hazır.",
+      "evidence": "ale będzie gotowy dopiero o piątej."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yeni pasta nasıl olacak?",
+      "options": [
+        "Çikolatalı, toplu",
+        "Ahududulu, bademli",
+        "Elmalı",
+        "Ahududulu, çikolatadan toplu"
+      ],
+      "answer": 3,
+      "feedback": "\"Malinowy\" ahududulu.",
+      "evidence": "Mam gotowy tort malinowy."
+    },
+    {
+      "id": "q4",
+      "prompt": "Eski pasta neden zaten sorun olurdu?",
+      "options": [
+        "Yazısı yanlıştı",
+        "Bayattı",
+        "Oğlu çikolata sevmez",
+        "İçinde badem vardı"
+      ],
+      "answer": 3,
+      "feedback": "Bir arkadaşının alerjisi var; \"migdały\" badem.",
+      "evidence": "W czekoladowym były migdały."
+    },
+    {
+      "id": "q5",
+      "prompt": "Pastayı kim getirecek?",
+      "options": [
+        "Aynı sürücü",
+        "Kurye şirketi",
+        "Telefondaki pastacı",
+        "Bayan Lis"
+      ],
+      "answer": 2,
+      "feedback": "\"Osobiście\" bizzat.",
+      "evidence": "Nie, tym razem przyjadę ja, osobiście."
+    }
+  ]
+}

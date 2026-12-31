@@ -1,0 +1,96 @@
+{
+  "id": "en-kolay-08",
+  "level": "EN",
+  "sublevel": "kolay",
+  "title": "A week by the lake",
+  "topic": "Tatil",
+  "instructions": "Geçen yazki tatil. Nerede, kiminle, ne yapıldı?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Paul",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Last summer, I went to a small village by a lake."
+    },
+    {
+      "speaker": "p",
+      "text": "I went with my two best friends, Leo and Adam."
+    },
+    {
+      "speaker": "p",
+      "text": "We didn't stay in a hotel. We had a little wooden house."
+    },
+    {
+      "speaker": "p",
+      "text": "Every morning, we swam in the lake. The water was cold, but very clean."
+    },
+    {
+      "speaker": "p",
+      "text": "In the afternoon, we walked in the forest or played cards."
+    },
+    {
+      "speaker": "p",
+      "text": "On Wednesday, it rained all day, so we stayed at home and made a big pizza."
+    },
+    {
+      "speaker": "p",
+      "text": "The best day was Friday. We went out in a boat and saw some beautiful birds."
+    },
+    {
+      "speaker": "p",
+      "text": "I want to go back next year."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nerede kaldılar?",
+      "options": [
+        "Otelde",
+        "Teknede",
+        "Ahşap bir evde",
+        "Çadırda"
+      ],
+      "answer": 2,
+      "feedback": "Otelde değil, küçük ahşap bir evde kaldılar.",
+      "evidence": "We had a little wooden house."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çarşamba günü ne yaptılar?",
+      "options": [
+        "Tekneyle gezdiler",
+        "Gölde yüzdüler",
+        "Ormanda yürüdüler",
+        "Evde pizza yaptılar"
+      ],
+      "answer": 3,
+      "feedback": "Çarşamba yağmurluydu, evde kalıp pizza yaptılar.",
+      "evidence": "so we stayed at home and made a big pizza."
+    },
+    {
+      "id": "q3",
+      "prompt": "En güzel gün hangisiydi?",
+      "options": [
+        "Çarşamba",
+        "Cumartesi",
+        "Cuma",
+        "Pazartesi"
+      ],
+      "answer": 2,
+      "feedback": "Cuma günü tekneye binip kuşları gördüler.",
+      "evidence": "The best day was Friday."
+    }
+  ]
+}

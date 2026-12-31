@@ -1,0 +1,121 @@
+{
+  "id": "en-orta-06",
+  "level": "EN",
+  "sublevel": "orta",
+  "title": "The next train to Bristol",
+  "topic": "Yolculuk",
+  "instructions": "Bilet gişesinde. Saat, peron ve bilet türüne dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "en-US",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Hello, when is the next train to Bristol, please?"
+    },
+    {
+      "speaker": "c",
+      "text": "There's one at ten fifteen, but you have to change in Reading."
+    },
+    {
+      "speaker": "t",
+      "text": "Is there a direct train?"
+    },
+    {
+      "speaker": "c",
+      "text": "Yes, at ten forty. It arrives at twelve twenty."
+    },
+    {
+      "speaker": "t",
+      "text": "I'll take the direct one. A return ticket, please."
+    },
+    {
+      "speaker": "c",
+      "text": "Are you coming back today?"
+    },
+    {
+      "speaker": "t",
+      "text": "No, on Sunday."
+    },
+    {
+      "speaker": "c",
+      "text": "Then it's fifty-two pounds. Do you have a student card?"
+    },
+    {
+      "speaker": "t",
+      "text": "Yes, here it is."
+    },
+    {
+      "speaker": "c",
+      "text": "So it's thirty-four pounds. The train leaves from platform six."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "10.15 treninin dezavantajı ne?",
+      "options": [
+        "Dolu olması",
+        "Rötarlı olması",
+        "Pahalı olması",
+        "Aktarmalı olması"
+      ],
+      "answer": 3,
+      "feedback": "Reading'de tren değiştirmek gerekiyor.",
+      "evidence": "you have to change in Reading."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yolcu hangi trene biniyor?",
+      "options": [
+        "10.40",
+        "12.20",
+        "10.15",
+        "14.10"
+      ],
+      "answer": 0,
+      "feedback": "Doğrudan giden 10.40 trenini seçiyor. 12.20 varış saati.",
+      "evidence": "Yes, at ten forty."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne zaman dönecek?",
+      "options": [
+        "Bugün",
+        "Yarın",
+        "Cumartesi",
+        "Pazar"
+      ],
+      "answer": 3,
+      "feedback": "Bugün değil, pazar günü dönüyor.",
+      "evidence": "No, on Sunday."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sonunda ne kadar ödüyor?",
+      "options": [
+        "62 sterlin",
+        "52 sterlin",
+        "34 sterlin",
+        "43 sterlin"
+      ],
+      "answer": 2,
+      "feedback": "Öğrenci kartıyla elli ikiden otuz dörde iniyor.",
+      "evidence": "So it's thirty-four pounds."
+    }
+  ]
+}

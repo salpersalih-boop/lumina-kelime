@@ -1,0 +1,92 @@
+{
+  "id": "it-kolay-05",
+  "level": "IT",
+  "sublevel": "kolay",
+  "title": "La mia famiglia italiana",
+  "topic": "Aile",
+  "instructions": "Bir aile anlatılıyor. Kim kimdir, dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "it-IT",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Alice",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Mi chiamo Alice e la mia famiglia è piccola."
+    },
+    {
+      "speaker": "a",
+      "text": "Mio padre si chiama Roberto. È un insegnante di storia."
+    },
+    {
+      "speaker": "a",
+      "text": "Mia madre si chiama Laura e lavora in ospedale. È medico."
+    },
+    {
+      "speaker": "a",
+      "text": "Non ho fratelli, ma ho un cugino, Davide."
+    },
+    {
+      "speaker": "a",
+      "text": "Davide ha la mia età e siamo ottimi amici."
+    },
+    {
+      "speaker": "a",
+      "text": "Mio nonno abita con noi. Ha ottantatré anni e racconta sempre storie divertenti."
+    },
+    {
+      "speaker": "a",
+      "text": "La domenica prepariamo insieme la pasta fresca."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Alice'in annesi ne iş yapıyor?",
+      "options": [
+        "Tarih öğretmeni",
+        "Doktor",
+        "Hemşire",
+        "Aşçı"
+      ],
+      "answer": 1,
+      "feedback": "\"Medico\" doktor; tarih öğretmeni olan babası.",
+      "evidence": "È medico."
+    },
+    {
+      "id": "q2",
+      "prompt": "Davide kim?",
+      "options": [
+        "Kuzeni",
+        "Dedesi",
+        "Babası",
+        "Erkek kardeşi"
+      ],
+      "answer": 0,
+      "feedback": "Kardeşi yok; Davide kuzeni.",
+      "evidence": "Non ho fratelli, ma ho un cugino, Davide."
+    },
+    {
+      "id": "q3",
+      "prompt": "Pazar günü birlikte ne yapıyorlar?",
+      "options": [
+        "Pasta",
+        "Yürüyüş",
+        "Pizza",
+        "Taze makarna"
+      ],
+      "answer": 3,
+      "feedback": "\"Pasta fresca\" taze makarna demek; bizim \"pasta\"mızla karıştırma.",
+      "evidence": "La domenica prepariamo insieme la pasta fresca."
+    }
+  ]
+}

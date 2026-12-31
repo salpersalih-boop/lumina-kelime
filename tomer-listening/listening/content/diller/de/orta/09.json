@@ -1,0 +1,121 @@
+{
+  "id": "de-orta-09",
+  "level": "DE",
+  "sublevel": "orta",
+  "title": "Wie komme ich zum Zoo?",
+  "topic": "Yol tarifi",
+  "instructions": "Bir turist hayvanat bahçesine gitmek istiyor. Adımları takip et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "de-DE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Turist",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Adam",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Entschuldigen Sie, wie komme ich zum Zoo?"
+    },
+    {
+      "speaker": "m",
+      "text": "Am besten mit der U-Bahn. Nehmen Sie die U3 Richtung Stadion."
+    },
+    {
+      "speaker": "t",
+      "text": "Fährt auch die Straßenbahn?"
+    },
+    {
+      "speaker": "m",
+      "text": "Normalerweise schon, aber sie wird gerade repariert."
+    },
+    {
+      "speaker": "t",
+      "text": "Gut, also die U3. Wie viele Stationen sind es?"
+    },
+    {
+      "speaker": "m",
+      "text": "Vier Stationen. Steigen Sie am Rosenplatz aus, nicht am Tierpark. Das klingt logisch, ist aber falsch!"
+    },
+    {
+      "speaker": "t",
+      "text": "Danke, das hätte ich verwechselt!"
+    },
+    {
+      "speaker": "m",
+      "text": "Dann gehen Sie links am Krankenhaus vorbei. Der Eingang ist nach etwa zweihundert Metern."
+    },
+    {
+      "speaker": "t",
+      "text": "Wissen Sie, was der Eintritt kostet?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ungefähr achtzehn Euro. Aber ab sechzehn Uhr zahlt man nur die Hälfte."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tramvay neden kullanılamıyor?",
+      "options": [
+        "Oraya gitmiyor",
+        "Çok dolu",
+        "Grev var",
+        "Tamir ediliyor"
+      ],
+      "answer": 3,
+      "feedback": "Normalde çalışıyor ama şu an onarımda.",
+      "evidence": "Normalerweise schon, aber sie wird gerade repariert."
+    },
+    {
+      "id": "q2",
+      "prompt": "Turist hangi durakta inecek?",
+      "options": [
+        "Rosenplatz",
+        "Stadion",
+        "Tierpark",
+        "Krankenhaus"
+      ],
+      "answer": 0,
+      "feedback": "\"Tierpark\" mantıklı görünüyor ama yanlış; Stadion ise hattın yönü.",
+      "evidence": "Steigen Sie am Rosenplatz aus, nicht am Tierpark."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç durak gidecek?",
+      "options": [
+        "3",
+        "4",
+        "16",
+        "2"
+      ],
+      "answer": 1,
+      "feedback": "U3 hattın adı; dört durak gidiyor.",
+      "evidence": "Vier Stationen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Saat 16.00'dan sonra giriş yaklaşık ne kadar?",
+      "options": [
+        "16 €",
+        "18 €",
+        "9 €",
+        "8 €"
+      ],
+      "answer": 2,
+      "feedback": "18 euronun yarısı: 9.",
+      "evidence": "Aber ab sechzehn Uhr zahlt man nur die Hälfte."
+    }
+  ]
+}

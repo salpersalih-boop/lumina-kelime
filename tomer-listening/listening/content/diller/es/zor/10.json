@@ -107,12 +107,12 @@
       "id": "q3",
       "prompt": "Restoranı kiminle açtı?",
       "options": [
-        "Büyükannesiyle",
         "Erkek kardeşiyle",
+        "Büyükannesiyle",
         "Bir Fransız şefle",
         "Tek başına"
       ],
-      "answer": 1,
+      "answer": 0,
       "feedback": "Salonu yöneten erkek kardeşiyle.",
       "evidence": "Abrí el restaurante con mi hermano, que lleva la sala."
     },
@@ -121,11 +121,11 @@
       "prompt": "Lucía’nın kendi favori yemeği ne?",
       "options": [
         "Istakozlu pilav",
-        "Mısır ekmekli sardalya",
         "Fransız soğan çorbası",
-        "Deniz ürünleri tabağı"
+        "Deniz ürünleri tabağı",
+        "Mısır ekmekli sardalya"
       ],
-      "answer": 1,
+      "answer": 3,
       "feedback": "En çok istenen ıstakozlu pilav ama onunki büyükannesinin tarifi, mısır ekmekli sardalya.",
       "evidence": "sardinas con pan de maíz, la receta de mi abuela."
     },
@@ -133,12 +133,12 @@
       "id": "q5",
       "prompt": "Gelecek planı ne?",
       "options": [
+        "Gençler için ücretsiz aşçılık okulu açmak",
         "İkinci yıldız almak",
         "Fransa’ya dönmek",
-        "Gençler için ücretsiz aşçılık okulu açmak",
         "Restoranı büyütmek"
       ],
-      "answer": 2,
+      "answer": 0,
       "feedback": "İmkânı olmayan gençler için ücretsiz aşçılık okulu.",
       "evidence": "Abrir una escuela de cocina para jóvenes sin recursos."
     }
