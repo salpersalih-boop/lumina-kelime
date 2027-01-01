@@ -1,0 +1,88 @@
+{
+  "id": "hu-kolay-01",
+  "level": "HU",
+  "sublevel": "kolay",
+  "title": "Szia, Eszter vagyok",
+  "topic": "Tanışma",
+  "instructions": "Eszter kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Eszter",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Szia! Eszter vagyok."
+    },
+    {
+      "speaker": "e",
+      "text": "Huszonhárom éves vagyok."
+    },
+    {
+      "speaker": "e",
+      "text": "Szegedről jöttem, de most Budapesten lakom."
+    },
+    {
+      "speaker": "e",
+      "text": "Fodrász vagyok egy kis szalonban."
+    },
+    {
+      "speaker": "e",
+      "text": "Szeretek úszni és gombócot enni."
+    },
+    {
+      "speaker": "e",
+      "text": "Van egy öcsém, ő még iskolába jár."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Eszter şimdi nerede yaşıyor?",
+      "options": [
+        "Viyana'da",
+        "Budapeşte'de",
+        "Debrecen'de",
+        "Szeged'de"
+      ],
+      "answer": 1,
+      "feedback": "Szegedli ama şimdi Budapeşte'de.",
+      "evidence": "de most Budapesten lakom."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Kuaför",
+        "Aşçı",
+        "Yüzücü",
+        "Öğrenci"
+      ],
+      "answer": 0,
+      "feedback": "\"Fodrász\" kuaför.",
+      "evidence": "Fodrász vagyok egy kis szalonban."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kardeşi hakkında ne öğreniyoruz?",
+      "options": [
+        "Evli",
+        "Çalışıyor",
+        "Kuaför",
+        "Okula gidiyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Öcsém\" erkek kardeşim (küçük).",
+      "evidence": "Van egy öcsém, ő még iskolába jár."
+    }
+  ]
+}

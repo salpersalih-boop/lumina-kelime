@@ -1,0 +1,110 @@
+{
+  "id": "no-zor-01",
+  "level": "NO",
+  "sublevel": "zor",
+  "title": "Melding fra skiheisen",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hei, alle sammen! På grunn av sterk vind er toppheisen stengt."
+    },
+    {
+      "speaker": "s",
+      "text": "De to små heisene går som vanlig."
+    },
+    {
+      "speaker": "s",
+      "text": "Barneskolen starter klokka ett, ikke klokka tolv."
+    },
+    {
+      "speaker": "s",
+      "text": "Kafeen har gratis saft til barna i dag."
+    },
+    {
+      "speaker": "s",
+      "text": "Siste buss til byen går klokka fem. God tur!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Zirve teleferiği neden kapalı?",
+      "options": [
+        "Kar az",
+        "Sis",
+        "Kuvvetli rüzgâr",
+        "Arıza"
+      ],
+      "answer": 2,
+      "feedback": "\"Sterk vind\" kuvvetli rüzgâr.",
+      "evidence": "På grunn av sterk vind er toppheisen stengt."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çocuk kursu kaçta başlıyor?",
+      "options": [
+        "12.00",
+        "13.00",
+        "11.00",
+        "17.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Klokka ett\" birde; on iki değil.",
+      "evidence": "Barneskolen starter klokka ett, ikke klokka tolv."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç teleferik çalışıyor?",
+      "options": [
+        "1",
+        "Hiçbiri",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "feedback": "İki küçük olan çalışıyor.",
+      "evidence": "De to små heisene går som vanlig."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kafede çocuklara ne ücretsiz?",
+      "options": [
+        "Çorba",
+        "Vafl",
+        "Kakao",
+        "Meyve suyu"
+      ],
+      "answer": 3,
+      "feedback": "\"Saft\" meyve şurubu, suyu.",
+      "evidence": "Kafeen har gratis saft til barna i dag."
+    },
+    {
+      "id": "q5",
+      "prompt": "Son otobüs kaçta?",
+      "options": [
+        "17.00",
+        "13.00",
+        "18.00",
+        "15.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Klokka fem\" beşte.",
+      "evidence": "Siste buss til byen går klokka fem."
+    }
+  ]
+}

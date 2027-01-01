@@ -1,0 +1,150 @@
+{
+  "id": "hr-zor-05",
+  "level": "HR",
+  "sublevel": "zor",
+  "title": "Razgovor s čuvaricom medvjeda",
+  "topic": "Röportaj",
+  "instructions": "Ayı barınağında çalışan bir kadınla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "t": {
+      "name": "Tena",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Gošća mi je Tena Marić, dvadeset devet godina. Radi u utočištu za medvjede u planinama Like. Tena, kako postaneš čuvarica medvjeda?"
+    },
+    {
+      "speaker": "t",
+      "text": "Slučajno! Bila sam konobarica. Jednog jutra medvjedić je ušao u kuhinju restorana i pojeo dvanaest palačinki. Svi su pobjegli, samo sam ja ostala."
+    },
+    {
+      "speaker": "r",
+      "text": "Nisi se bojala?"
+    },
+    {
+      "speaker": "t",
+      "text": "Jesam, ali on se bojao više. Majku mu je udario auto. Nazvala sam utočište, došla s njim i nisam se vratila."
+    },
+    {
+      "speaker": "r",
+      "text": "Koliko medvjeda imate?"
+    },
+    {
+      "speaker": "t",
+      "text": "Devet. Ne mogu se vratiti u divljinu jer su navikli na ljude. To je najtužniji dio. Ljudi ih hrane zbog fotografije, i time im unište život."
+    },
+    {
+      "speaker": "r",
+      "text": "Kako izgleda tvoj dan?"
+    },
+    {
+      "speaker": "t",
+      "text": "Ujutro skrivam hranu po šumi. Ako je dobiju u zdjeli, dosađuju se. Medvjed mora tražiti."
+    },
+    {
+      "speaker": "r",
+      "text": "Spavaju li zimi?"
+    },
+    {
+      "speaker": "t",
+      "text": "Neki. Jedan, Brundo, budi se svakog siječnja, popije vodu, pogleda snijeg i vrati se u krevet. Potpuno ga razumijem."
+    },
+    {
+      "speaker": "r",
+      "text": "Prepoznaju li te?"
+    },
+    {
+      "speaker": "t",
+      "text": "Po mirisu i po pjesmi. Uvijek pjevam istu, da znaju da dolazim. Medvjeda nikad ne smiješ iznenaditi."
+    },
+    {
+      "speaker": "r",
+      "text": "Što trebaju učiniti ljudi koji sretnu medvjeda?"
+    },
+    {
+      "speaker": "t",
+      "text": "Ne trčati. Govoriti mirno i polako otići unatrag. I nikada, baš nikada, ne nuditi palačinke!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tena eskiden ne iş yapıyordu?",
+      "options": [
+        "Garson",
+        "Veteriner",
+        "Aşçı",
+        "Şarkıcı"
+      ],
+      "answer": 0,
+      "feedback": "\"Konobarica\" kadın garson.",
+      "evidence": "Bila sam konobarica."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ayılar neden doğaya dönemiyor?",
+      "options": [
+        "Orman yanmış",
+        "İnsanlara alışmışlar",
+        "Çok yaşlı",
+        "Hasta"
+      ],
+      "answer": 1,
+      "feedback": "İnsanlar fotoğraf için besliyormuş.",
+      "evidence": "Ne mogu se vratiti u divljinu jer su navikli na ljude."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yiyeceği neden ormana saklıyor?",
+      "options": [
+        "Kuşlar yemesin diye",
+        "Bozulmasın diye",
+        "Kavga etmesinler diye",
+        "Ayılar arayıp oyalansın diye"
+      ],
+      "answer": 3,
+      "feedback": "Kâsede verilince sıkılıyorlar.",
+      "evidence": "Ako je dobiju u zdjeli, dosađuju se."
+    },
+    {
+      "id": "q4",
+      "prompt": "Brundo her ocakta ne yapıyor?",
+      "options": [
+        "Kaçıyor",
+        "Oyun oynuyor",
+        "Uyanıp su içip yine yatıyor",
+        "Yiyecek arıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Siječanj\" Hırvatçada ocak.",
+      "evidence": "budi se svakog siječnja, popije vodu, pogleda snijeg i vrati se u krevet."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ayıyla karşılaşan ne yapmalı?",
+      "options": [
+        "Yiyecek vermeli",
+        "Bağırmalı",
+        "Koşmalı",
+        "Sakince geri çekilmeli"
+      ],
+      "answer": 3,
+      "feedback": "\"Ne trčati\" koşmamak.",
+      "evidence": "Govoriti mirno i polako otići unatrag."
+    }
+  ]
+}

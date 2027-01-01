@@ -1,0 +1,118 @@
+{
+  "id": "cs-zor-02",
+  "level": "CS",
+  "sublevel": "zor",
+  "title": "Večerní zprávy",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "m": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Dobrý večer, začínají zprávy."
+    },
+    {
+      "speaker": "m",
+      "text": "V Plzni otevřeli první obchod bez obalů, kde prodávají i prací prášek do vlastní krabice. Majitelce je teprve dvaadvacet let."
+    },
+    {
+      "speaker": "m",
+      "text": "Most v Liberci bude zavřený do podzimu. Řidiči musí jezdit přes sousední vesnici, kde si děti otevřely stánek s limonádou."
+    },
+    {
+      "speaker": "m",
+      "text": "Ztracený papoušek z Olomouce se našel v hasičské stanici. Celou noc prý napodoboval sirénu."
+    },
+    {
+      "speaker": "m",
+      "text": "Ceny másla klesly, ale vejce jsou o deset procent dražší."
+    },
+    {
+      "speaker": "m",
+      "text": "Hokejisté porazili Švýcarsko čtyři tři po prodloužení."
+    },
+    {
+      "speaker": "m",
+      "text": "A počasí: zítra bouřky, teplota nejvýše osmnáct stupňů."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Plzeň'deki dükkânın özelliği ne?",
+      "options": [
+        "Ücretsiz",
+        "Yalnızca sabun satıyor",
+        "Ambalajsız satış",
+        "Gece açık"
+      ],
+      "answer": 2,
+      "feedback": "\"Bez obalů\" ambalajsız.",
+      "evidence": "V Plzni otevřeli první obchod bez obalů"
+    },
+    {
+      "id": "q2",
+      "prompt": "Köprü ne zamana kadar kapalı?",
+      "options": [
+        "Yaza",
+        "Yarına",
+        "Sonbahara",
+        "Kışa"
+      ],
+      "answer": 2,
+      "feedback": "\"Do podzimu\" sonbahara kadar.",
+      "evidence": "Most v Liberci bude zavřený do podzimu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Papağan nerede bulundu?",
+      "options": [
+        "Okulda",
+        "İtfaiyede",
+        "Ormanda",
+        "Komşuda"
+      ],
+      "answer": 1,
+      "feedback": "Bütün gece siren taklidi yapmış.",
+      "evidence": "Ztracený papoušek z Olomouce se našel v hasičské stanici."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Ekmek",
+        "Tereyağı",
+        "Limonata",
+        "Yumurta"
+      ],
+      "answer": 3,
+      "feedback": "\"Vejce\" yumurta; tereyağı ucuzladı.",
+      "evidence": "ale vejce jsou o deset procent dražší."
+    },
+    {
+      "id": "q5",
+      "prompt": "Hokey maçı nasıl bitti?",
+      "options": [
+        "3-4 yenilgi",
+        "Uzatmada 4-3",
+        "Normal sürede 4-3",
+        "Berabere"
+      ],
+      "answer": 1,
+      "feedback": "\"Po prodloužení\" uzatmadan sonra.",
+      "evidence": "Hokejisté porazili Švýcarsko čtyři tři po prodloužení."
+    }
+  ]
+}

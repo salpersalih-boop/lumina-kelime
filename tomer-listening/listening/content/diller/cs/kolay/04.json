@@ -1,0 +1,100 @@
+{
+  "id": "cs-kolay-04",
+  "level": "CS",
+  "sublevel": "kolay",
+  "title": "Karlův pracovní den",
+  "topic": "Günlük hayat",
+  "instructions": "Karel'in bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Karel vstává ve čtyři hodiny ráno."
+    },
+    {
+      "speaker": "n",
+      "text": "Je řidič tramvaje a začíná v pět."
+    },
+    {
+      "speaker": "n",
+      "text": "K snídani má jen rohlík a kávu."
+    },
+    {
+      "speaker": "n",
+      "text": "V tramvaji zná hodně lidí. Jedna paní mu každý pátek nosí koláč."
+    },
+    {
+      "speaker": "n",
+      "text": "Ve dvě hodiny odpoledne končí."
+    },
+    {
+      "speaker": "n",
+      "text": "Potom spí jednu hodinu."
+    },
+    {
+      "speaker": "n",
+      "text": "Večer hraje na housle v malém orchestru."
+    },
+    {
+      "speaker": "n",
+      "text": "Jeho žena je učitelka a hraje tam na klavír."
+    },
+    {
+      "speaker": "n",
+      "text": "V devět hodin už Karel spí."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Karel ne iş yapıyor?",
+      "options": [
+        "Müzisyen",
+        "Fırıncı",
+        "Öğretmen",
+        "Tramvay sürücüsü"
+      ],
+      "answer": 3,
+      "feedback": "\"Řidič tramvaje\" tramvay sürücüsü.",
+      "evidence": "Je řidič tramvaje a začíná v pět."
+    },
+    {
+      "id": "q2",
+      "prompt": "Cuma günleri ne alıyor?",
+      "options": [
+        "Bilet",
+        "Kahve",
+        "Kek",
+        "Çiçek"
+      ],
+      "answer": 2,
+      "feedback": "\"Koláč\" Çek usulü tatlı çörek.",
+      "evidence": "Jedna paní mu každý pátek nosí koláč."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne çalıyor?",
+      "options": [
+        "Piyano",
+        "Keman",
+        "Gitar",
+        "Davul"
+      ],
+      "answer": 1,
+      "feedback": "\"Housle\" keman; piyanoyu eşi çalıyor.",
+      "evidence": "Večer hraje na housle v malém orchestru."
+    }
+  ]
+}

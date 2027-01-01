@@ -1,0 +1,118 @@
+{
+  "id": "hu-zor-02",
+  "level": "HU",
+  "sublevel": "zor",
+  "title": "Esti hírek",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "b": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Jó estét kívánok, ezek a mai hírek."
+    },
+    {
+      "speaker": "b",
+      "text": "Debrecenben egy iskola tetején méheket tartanak a diákok. Az első mézet a városi kórháznak ajándékozták."
+    },
+    {
+      "speaker": "b",
+      "text": "A budapesti Lánchídon szombaton nem járnak autók, mert futóverseny lesz. A buszok a másik hídon közlekednek."
+    },
+    {
+      "speaker": "b",
+      "text": "Egy győri nő húsz év után megtalálta a testvérét. Kiderült, hogy ugyanabban az utcában laknak."
+    },
+    {
+      "speaker": "b",
+      "text": "Az alma drágább lett a tavaszi fagy miatt, a dinnye viszont olcsóbb."
+    },
+    {
+      "speaker": "b",
+      "text": "A vízilabda-válogatott tizenegy tízre legyőzte Olaszországot."
+    },
+    {
+      "speaker": "b",
+      "text": "Az időjárás: holnap erős szél, délután zápor, a hőmérséklet húsz fok körül."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Öğrenciler okulun çatısında ne yapıyor?",
+      "options": [
+        "Sebze ekiyor",
+        "Yıldız izliyor",
+        "Arı yetiştiriyor",
+        "Spor yapıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Méh\" arı; ilk balı hastaneye vermişler.",
+      "evidence": "Debrecenben egy iskola tetején méheket tartanak a diákok."
+    },
+    {
+      "id": "q2",
+      "prompt": "Zincirli Köprü cumartesi neden kapalı?",
+      "options": [
+        "Konser var",
+        "Kaza oldu",
+        "Onarım var",
+        "Koşu yarışı var"
+      ],
+      "answer": 3,
+      "feedback": "\"Futóverseny\" koşu yarışı.",
+      "evidence": "mert futóverseny lesz."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kadın kardeşini nerede buldu?",
+      "options": [
+        "Yurt dışında",
+        "Aynı sokakta",
+        "İnternette",
+        "Hastanede"
+      ],
+      "answer": 1,
+      "feedback": "\"Ugyanabban az utcában\".",
+      "evidence": "Kiderült, hogy ugyanabban az utcában laknak."
+    },
+    {
+      "id": "q4",
+      "prompt": "Elma neden pahalandı?",
+      "options": [
+        "Bahar donu",
+        "Kuraklık",
+        "Fırtına",
+        "Vergi"
+      ],
+      "answer": 0,
+      "feedback": "\"Tavaszi fagy\" bahar donu.",
+      "evidence": "Az alma drágább lett a tavaszi fagy miatt"
+    },
+    {
+      "id": "q5",
+      "prompt": "Hangi spor dalında kazandılar?",
+      "options": [
+        "Yüzme",
+        "Su topu",
+        "Futbol",
+        "Hentbol"
+      ],
+      "answer": 1,
+      "feedback": "\"Vízilabda\" su topu, 11-10.",
+      "evidence": "A vízilabda-válogatott tizenegy tízre legyőzte Olaszországot."
+    }
+  ]
+}

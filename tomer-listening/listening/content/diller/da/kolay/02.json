@@ -1,0 +1,96 @@
+{
+  "id": "da-kolay-02",
+  "level": "DA",
+  "sublevel": "kolay",
+  "title": "Kolonihaven",
+  "topic": "Ev",
+  "instructions": "Şehirdeki küçük bir bahçe evi anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Freja",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Vi bor i en lejlighed uden altan, men vi har en kolonihave."
+    },
+    {
+      "speaker": "f",
+      "text": "Det er en lille have med et lille grønt hus."
+    },
+    {
+      "speaker": "f",
+      "text": "Huset har kun ét rum. Der står en seng, et bord og fire stole."
+    },
+    {
+      "speaker": "f",
+      "text": "Vi dyrker kartofler, jordbær og solsikker."
+    },
+    {
+      "speaker": "f",
+      "text": "Min far siger, at han slapper af, men han arbejder hele tiden!"
+    },
+    {
+      "speaker": "f",
+      "text": "Naboen hedder Bent. Han har tyve havenisser."
+    },
+    {
+      "speaker": "f",
+      "text": "Om aftenen griller vi og spiser sammen med ham."
+    },
+    {
+      "speaker": "f",
+      "text": "I oktober lukker de for vandet, og så tager vi hjem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Küçük ev ne renk?",
+      "options": [
+        "Beyaz",
+        "Yeşil",
+        "Mavi",
+        "Kırmızı"
+      ],
+      "answer": 1,
+      "feedback": "\"Grønt\" yeşil.",
+      "evidence": "Det er en lille have med et lille grønt hus."
+    },
+    {
+      "id": "q2",
+      "prompt": "Komşu Bent'in neyi var?",
+      "options": [
+        "4 sandalyesi",
+        "Bir teknesi",
+        "Büyük bir köpeği",
+        "20 bahçe cücesi"
+      ],
+      "answer": 3,
+      "feedback": "\"Havenisser\" bahçe cüceleri.",
+      "evidence": "Han har tyve havenisser."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ekimde ne oluyor?",
+      "options": [
+        "Parti var",
+        "Çilekler çıkıyor",
+        "Su kesiliyor",
+        "Komşu taşınıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Vandet\" su.",
+      "evidence": "I oktober lukker de for vandet"
+    }
+  ]
+}

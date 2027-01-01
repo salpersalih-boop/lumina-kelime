@@ -1,0 +1,137 @@
+{
+  "id": "id-orta-05",
+  "level": "ID",
+  "sublevel": "orta",
+  "title": "Kereta ke Yogyakarta",
+  "topic": "Yolculuk",
+  "instructions": "İstasyonda tren bileti. Saat, sınıf ve fiyat.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Selamat siang, saya mau ke Yogyakarta besok."
+    },
+    {
+      "speaker": "p",
+      "text": "Pagi atau malam, Pak?"
+    },
+    {
+      "speaker": "t",
+      "text": "Pagi, supaya bisa melihat sawah."
+    },
+    {
+      "speaker": "p",
+      "text": "Ada kereta jam delapan lewat sepuluh. Tiba jam tiga sore."
+    },
+    {
+      "speaker": "t",
+      "text": "Kelas apa saja?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ekonomi dua ratus ribu, eksekutif empat ratus ribu."
+    },
+    {
+      "speaker": "t",
+      "text": "Apa bedanya?"
+    },
+    {
+      "speaker": "p",
+      "text": "Kursi eksekutif lebih lebar dan AC-nya sangat dingin. Bawa jaket!"
+    },
+    {
+      "speaker": "t",
+      "text": "Kalau begitu ekonomi saja."
+    },
+    {
+      "speaker": "p",
+      "text": "Mau dekat jendela?"
+    },
+    {
+      "speaker": "t",
+      "text": "Ya, di sebelah kanan kalau bisa."
+    },
+    {
+      "speaker": "p",
+      "text": "Kanan sudah penuh. Kiri juga bagus, Bapak bisa melihat gunung."
+    },
+    {
+      "speaker": "t",
+      "text": "Baik. Apakah ada makanan?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ada, nasi goreng di gerbong lima."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden sabah gitmek istiyor?",
+      "options": [
+        "İşi var",
+        "Gece treni yok",
+        "Pirinç tarlalarını görmek için",
+        "Daha ucuz"
+      ],
+      "answer": 2,
+      "feedback": "\"Sawah\" pirinç tarlası.",
+      "evidence": "Pagi, supaya bisa melihat sawah."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren kaçta kalkıyor?",
+      "options": [
+        "10.08",
+        "07.50",
+        "08.10",
+        "15.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Delapan lewat sepuluh\" sekizi on geçe.",
+      "evidence": "Ada kereta jam delapan lewat sepuluh."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi sınıfı seçiyor?",
+      "options": [
+        "Ekonomi",
+        "Yataklı",
+        "Fark etmez",
+        "Eksekutif"
+      ],
+      "answer": 0,
+      "feedback": "Üst sınıfın kliması çok soğuk.",
+      "evidence": "Kalau begitu ekonomi saja."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sol taraftan ne görünüyor?",
+      "options": [
+        "Deniz",
+        "Nehir",
+        "Şehir",
+        "Dağ"
+      ],
+      "answer": 3,
+      "feedback": "\"Gunung\" dağ.",
+      "evidence": "Kiri juga bagus, Bapak bisa melihat gunung."
+    }
+  ]
+}

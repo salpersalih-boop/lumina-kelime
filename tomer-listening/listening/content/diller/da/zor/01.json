@@ -1,0 +1,110 @@
+{
+  "id": "da-zor-01",
+  "level": "DA",
+  "sublevel": "zor",
+  "title": "Besked i svømmehallen",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Kære gæster! Det store bassin lukker om et kvarter."
+    },
+    {
+      "speaker": "a",
+      "text": "Varmtvandsbassinet er åbent til klokken otte."
+    },
+    {
+      "speaker": "a",
+      "text": "Husk at tage et brusebad uden badetøj, før I går i vandet."
+    },
+    {
+      "speaker": "a",
+      "text": "Vi har fundet en nøgle med en lille rød bil."
+    },
+    {
+      "speaker": "a",
+      "text": "I morgen er der gratis adgang for børn under ti."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Büyük havuz ne zaman kapanıyor?",
+      "options": [
+        "15 dakika sonra",
+        "10 dakika sonra",
+        "Kapandı",
+        "Saat 20.00'de"
+      ],
+      "answer": 0,
+      "feedback": "\"Et kvarter\" çeyrek saat.",
+      "evidence": "Det store bassin lukker om et kvarter."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat 20.00'ye kadar ne açık?",
+      "options": [
+        "Büyük havuz",
+        "Sauna",
+        "Sıcak su havuzu",
+        "Kafe"
+      ],
+      "answer": 2,
+      "feedback": "\"Varmtvandsbassinet\".",
+      "evidence": "Varmtvandsbassinet er åbent til klokken otte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Suya girmeden önce ne yapılmalı?",
+      "options": [
+        "Bilet gösterilmeli",
+        "Isınılmalı",
+        "Duş alınmalı",
+        "Bone takılmalı"
+      ],
+      "answer": 2,
+      "feedback": "\"Brusebad\" duş.",
+      "evidence": "Husk at tage et brusebad uden badetøj"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne bulunmuş?",
+      "options": [
+        "Saat",
+        "Oyuncak araba",
+        "Havlu",
+        "Anahtar"
+      ],
+      "answer": 3,
+      "feedback": "\"Nøgle\" anahtar; üstünde küçük kırmızı araba var.",
+      "evidence": "Vi har fundet en nøgle med en lille rød bil."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın kim ücretsiz girecek?",
+      "options": [
+        "10 yaş üstü çocuklar",
+        "10 yaş altı çocuklar",
+        "Yaşlılar",
+        "Herkes"
+      ],
+      "answer": 1,
+      "feedback": "\"Under ti\" on yaş altı.",
+      "evidence": "I morgen er der gratis adgang for børn under ti."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "cs-orta-02",
+  "level": "CS",
+  "sublevel": "orta",
+  "title": "Hrad, nebo bazén?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Klára",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Matěj",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Pojedeme v sobotu na hrad?"
+    },
+    {
+      "speaker": "m",
+      "text": "Tam je vždycky moc turistů. Co bazén?"
+    },
+    {
+      "speaker": "k",
+      "text": "Mám novou barvu na vlasech, nemůžu do vody!"
+    },
+    {
+      "speaker": "m",
+      "text": "Tak tedy hrad, ale brzo ráno."
+    },
+    {
+      "speaker": "k",
+      "text": "Vlak jede v osm."
+    },
+    {
+      "speaker": "m",
+      "text": "Dobře. Koupím lístky."
+    },
+    {
+      "speaker": "k",
+      "text": "A já udělám řízky s chlebem."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Klára neden havuza gidemiyor?",
+      "options": [
+        "Havuz kapalı",
+        "Saçını yeni boyadı",
+        "Yüzme bilmiyor",
+        "Hasta"
+      ],
+      "answer": 1,
+      "feedback": "\"Barva na vlasech\" saç boyası.",
+      "evidence": "Mám novou barvu na vlasech, nemůžu do vody!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Nereye gidecekler?",
+      "options": [
+        "Kuaföre",
+        "Parka",
+        "Kaleye",
+        "Havuza"
+      ],
+      "answer": 2,
+      "feedback": "\"Hrad\" kale.",
+      "evidence": "Tak tedy hrad, ale brzo ráno."
+    },
+    {
+      "id": "q3",
+      "prompt": "Tren kaçta?",
+      "options": [
+        "08.00",
+        "10.00",
+        "07.00",
+        "18.00"
+      ],
+      "answer": 0,
+      "feedback": "\"V osm\" sekizde.",
+      "evidence": "Vlak jede v osm."
+    },
+    {
+      "id": "q4",
+      "prompt": "Biletleri kim alacak?",
+      "options": [
+        "Matěj",
+        "İkisi birlikte",
+        "Ücretsiz",
+        "Klára"
+      ],
+      "answer": 0,
+      "feedback": "Klára yemeği hazırlıyor.",
+      "evidence": "Dobře. Koupím lístky."
+    }
+  ]
+}

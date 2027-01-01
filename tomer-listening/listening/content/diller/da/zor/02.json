@@ -1,0 +1,118 @@
+{
+  "id": "da-zor-02",
+  "level": "DA",
+  "sublevel": "zor",
+  "title": "Aftenens nyheder",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Godaften og velkommen til nyhederne."
+    },
+    {
+      "speaker": "s",
+      "text": "København får en ny cykelbro. Den bliver bred nok til seks cykler ved siden af hinanden. Byggeriet begynder efter sommerferien."
+    },
+    {
+      "speaker": "s",
+      "text": "En skraldemand i Odense fandt i går en guitar i en container. Den tilhørte en kendt musiker, som havde ledt efter den i femten år. Som tak får skraldemanden guitartimer."
+    },
+    {
+      "speaker": "s",
+      "text": "Energi: I nat producerede vindmøllerne mere strøm, end hele landet brugte."
+    },
+    {
+      "speaker": "s",
+      "text": "Prisen på æg stiger, men frugt bliver billigere."
+    },
+    {
+      "speaker": "s",
+      "text": "I fodbold spillede Danmark nul-nul mod Polen."
+    },
+    {
+      "speaker": "s",
+      "text": "Vejret: blæst i vest, sol i øst og frost til natten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yeni köprü kimler için?",
+      "options": [
+        "Trenler",
+        "Arabalar",
+        "Yayalar",
+        "Bisikletler"
+      ],
+      "answer": 3,
+      "feedback": "\"Cykelbro\" bisiklet köprüsü.",
+      "evidence": "København får en ny cykelbro."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çöpçü ödül olarak ne alıyor?",
+      "options": [
+        "Konser bileti",
+        "Para",
+        "Gitar",
+        "Gitar dersi"
+      ],
+      "answer": 3,
+      "feedback": "\"Guitartimer\" gitar dersleri.",
+      "evidence": "Som tak får skraldemanden guitartimer."
+    },
+    {
+      "id": "q3",
+      "prompt": "Rüzgâr türbinleri hakkında ne söyleniyor?",
+      "options": [
+        "Ülkenin harcadığından fazla elektrik ürettiler",
+        "Kapatılacaklar",
+        "Fırtınada bozuldular",
+        "Pahalılar"
+      ],
+      "answer": 0,
+      "feedback": "\"Vindmøller\" rüzgâr türbinleri.",
+      "evidence": "I nat producerede vindmøllerne mere strøm, end hele landet brugte."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Balık",
+        "Yumurta",
+        "Meyve",
+        "Ekmek"
+      ],
+      "answer": 1,
+      "feedback": "\"Æg\" yumurta.",
+      "evidence": "Prisen på æg stiger"
+    },
+    {
+      "id": "q5",
+      "prompt": "Maç nasıl bitti?",
+      "options": [
+        "1-0",
+        "1-1",
+        "0-0",
+        "0-1"
+      ],
+      "answer": 2,
+      "feedback": "\"Nul-nul\" sıfır sıfır.",
+      "evidence": "I fodbold spillede Danmark nul-nul mod Polen."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "id-orta-03",
+  "level": "ID",
+  "sublevel": "orta",
+  "title": "Mencari kamar kos",
+  "topic": "Ev arama",
+  "instructions": "Öğrenci pansiyonunda oda geziliyor. Kira ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Kaan",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Silakan masuk, Nak. Ini kamarnya."
+    },
+    {
+      "speaker": "k",
+      "text": "Terima kasih, Bu. Kamarnya bersih sekali!"
+    },
+    {
+      "speaker": "i",
+      "text": "Ada tempat tidur, lemari, dan kipas angin."
+    },
+    {
+      "speaker": "k",
+      "text": "Apakah ada AC?"
+    },
+    {
+      "speaker": "i",
+      "text": "Tidak ada, tetapi jendelanya besar. Malam hari sejuk."
+    },
+    {
+      "speaker": "k",
+      "text": "Berapa harga sewanya?"
+    },
+    {
+      "speaker": "i",
+      "text": "Satu juta rupiah per bulan. Air dan listrik sudah termasuk."
+    },
+    {
+      "speaker": "k",
+      "text": "Kamar mandinya di mana?"
+    },
+    {
+      "speaker": "i",
+      "text": "Di luar, dipakai bersama tiga orang lain."
+    },
+    {
+      "speaker": "k",
+      "text": "Baik. Ada peraturan, Bu?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ada. Pintu depan ditutup jam sepuluh malam. Kalau terlambat, telepon saya. Jangan panjat pagar!"
+    },
+    {
+      "speaker": "k",
+      "text": "Ada yang pernah memanjat pagar?"
+    },
+    {
+      "speaker": "i",
+      "text": "Banyak! Anjing tetangga sudah hafal wajah mereka."
+    },
+    {
+      "speaker": "k",
+      "text": "Haha, saya akan pulang tepat waktu."
+    },
+    {
+      "speaker": "i",
+      "text": "Setiap Jumat saya masak soto untuk semua anak kos. Gratis."
+    },
+    {
+      "speaker": "k",
+      "text": "Wah, Ibu baik sekali! Di Turki ibu saya juga suka memasak."
+    },
+    {
+      "speaker": "i",
+      "text": "Kalau begitu, ajari saya satu masakan Turki."
+    },
+    {
+      "speaker": "k",
+      "text": "Siap, Bu! Kapan saya boleh pindah?"
+    },
+    {
+      "speaker": "i",
+      "text": "Besok juga boleh. Kuncinya ini, jangan sampai hilang!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Dolap",
+        "Klima",
+        "Vantilatör",
+        "Yatak"
+      ],
+      "answer": 1,
+      "feedback": "\"AC\" klima; \"kipas angin\" vantilatör var.",
+      "evidence": "Tidak ada, tetapi jendelanya besar."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiraya ne dahil?",
+      "options": [
+        "Yemek",
+        "Yalnızca su",
+        "Hiçbir şey",
+        "Su ve elektrik"
+      ],
+      "answer": 3,
+      "feedback": "\"Sudah termasuk\" dahil.",
+      "evidence": "Air dan listrik sudah termasuk."
+    },
+    {
+      "id": "q3",
+      "prompt": "Geç kalan ne yapmalı?",
+      "options": [
+        "Dışarıda beklemeli",
+        "Ev sahibini aramalı",
+        "Komşuya gitmeli",
+        "Çitten atlamalı"
+      ],
+      "answer": 1,
+      "feedback": "\"Jangan panjat pagar\" çite tırmanma.",
+      "evidence": "Kalau terlambat, telepon saya."
+    },
+    {
+      "id": "q4",
+      "prompt": "Cuma günleri ne oluyor?",
+      "options": [
+        "Temizlik günü",
+        "Ücretsiz çorba var",
+        "Kira günü",
+        "Kapı açık kalıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Soto\" Endonezya çorbası.",
+      "evidence": "Setiap Jumat saya masak soto untuk semua anak kos. Gratis."
+    }
+  ]
+}

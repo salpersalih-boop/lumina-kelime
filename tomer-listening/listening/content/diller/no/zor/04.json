@@ -1,0 +1,162 @@
+{
+  "id": "no-zor-04",
+  "level": "NO",
+  "sublevel": "zor",
+  "title": "Feil koffert hjem",
+  "topic": "Telefon",
+  "instructions": "Havaalanıyla telefon. Karışan bavul ve çözümü. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "f": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Bay Berg",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Bagasjeservice på flyplassen, hei."
+    },
+    {
+      "speaker": "b",
+      "text": "Hei, dette er Ola Berg. Jeg tok med meg feil koffert hjem i går."
+    },
+    {
+      "speaker": "f",
+      "text": "Hvordan oppdaget du det?"
+    },
+    {
+      "speaker": "b",
+      "text": "Jeg åpnet den og fant en brudekjole."
+    },
+    {
+      "speaker": "f",
+      "text": "Å! Da vet jeg hvem du er. En ung kvinne har ringt oss sju ganger. Hun skal gifte seg på lørdag."
+    },
+    {
+      "speaker": "b",
+      "text": "Stakkars henne! Jeg har ikke rørt kjolen. Katten min satt på den i to minutter, men den er hvit."
+    },
+    {
+      "speaker": "f",
+      "text": "Kjolen eller katten?"
+    },
+    {
+      "speaker": "b",
+      "text": "Begge, heldigvis."
+    },
+    {
+      "speaker": "f",
+      "text": "Hvor bor du?"
+    },
+    {
+      "speaker": "b",
+      "text": "I Hamar. Kan noen hente den?"
+    },
+    {
+      "speaker": "f",
+      "text": "Et bud kan komme i ettermiddag mellom tre og fem."
+    },
+    {
+      "speaker": "b",
+      "text": "Fint, jeg er hjemme. Og min koffert?"
+    },
+    {
+      "speaker": "f",
+      "text": "Den står her. Den er litt tung."
+    },
+    {
+      "speaker": "b",
+      "text": "Ja, det er tolv glass syltetøy fra tanta mi."
+    },
+    {
+      "speaker": "f",
+      "text": "Ett av dem er dessverre knust."
+    },
+    {
+      "speaker": "b",
+      "text": "Det går bra. Gi bruden et glass fra meg, og si unnskyld."
+    },
+    {
+      "speaker": "f",
+      "text": "Det skal jeg gjøre. Hun inviterer deg kanskje i bryllupet!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Berg bavulda ne buldu?",
+      "options": [
+        "Kedi",
+        "Gelinlik",
+        "Takım elbise",
+        "Reçel"
+      ],
+      "answer": 1,
+      "feedback": "\"Brudekjole\" gelinlik.",
+      "evidence": "Jeg åpnet den og fant en brudekjole."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kadın neden telaşlı?",
+      "options": [
+        "Uçağı var",
+        "Pasaportu bavulda",
+        "Kedisi kayıp",
+        "Cumartesi evleniyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Gifte seg\" evlenmek.",
+      "evidence": "Hun skal gifte seg på lørdag."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kedi neden sorun olmadı?",
+      "options": [
+        "Bavul kapalıydı",
+        "Kedi dışarıdaydı",
+        "Kedi temizdi",
+        "Kedi de elbise de beyaz"
+      ],
+      "answer": 3,
+      "feedback": "\"Begge\" ikisi de.",
+      "evidence": "Katten min satt på den i to minutter, men den er hvit."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kurye ne zaman gelecek?",
+      "options": [
+        "Akşam 7",
+        "Cumartesi",
+        "Öğleden sonra 3-5 arası",
+        "Yarın sabah"
+      ],
+      "answer": 2,
+      "feedback": "\"I ettermiddag\" bugün öğleden sonra.",
+      "evidence": "Et bud kan komme i ettermiddag mellom tre og fem."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kendi bavulunda ne vardı?",
+      "options": [
+        "Kayak ayakkabısı",
+        "12 kavanoz reçel",
+        "12 bardak",
+        "Kitaplar"
+      ],
+      "answer": 1,
+      "feedback": "\"Syltetøy\" reçel.",
+      "evidence": "Ja, det er tolv glass syltetøy fra tanta mi."
+    }
+  ]
+}

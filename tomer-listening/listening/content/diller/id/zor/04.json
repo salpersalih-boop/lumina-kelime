@@ -1,0 +1,170 @@
+{
+  "id": "id-zor-04",
+  "level": "ID",
+  "sublevel": "zor",
+  "title": "Durian di dalam paket",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Kargo şirketiyle telefon. Kokan paketin sırrı ne? Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "w": {
+      "name": "Bay Wahyu",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Kirim Cepat, selamat pagi. Ada yang bisa dibantu?"
+    },
+    {
+      "speaker": "w",
+      "text": "Selamat pagi, saya Wahyu. Paket saya seharusnya tiba kemarin."
+    },
+    {
+      "speaker": "p",
+      "text": "Boleh minta nomor paketnya?"
+    },
+    {
+      "speaker": "w",
+      "text": "Tujuh, tujuh, nol, tiga."
+    },
+    {
+      "speaker": "p",
+      "text": "Sebentar... Oh! Jadi ini paket Bapak."
+    },
+    {
+      "speaker": "w",
+      "text": "Ada masalah?"
+    },
+    {
+      "speaker": "p",
+      "text": "Apa isi paketnya, Pak?"
+    },
+    {
+      "speaker": "w",
+      "text": "Buah, dari kebun paman saya."
+    },
+    {
+      "speaker": "p",
+      "text": "Buah durian?"
+    },
+    {
+      "speaker": "w",
+      "text": "Ya. Bagaimana Ibu tahu?"
+    },
+    {
+      "speaker": "p",
+      "text": "Kemarin seluruh kantor kami harus keluar. Kami kira ada gas bocor. Pemadam kebakaran sampai datang!"
+    },
+    {
+      "speaker": "w",
+      "text": "Aduh, maaf sekali!"
+    },
+    {
+      "speaker": "p",
+      "text": "Petugas pemadam membuka kotaknya dan tertawa selama lima menit."
+    },
+    {
+      "speaker": "w",
+      "text": "Apakah duriannya masih ada?"
+    },
+    {
+      "speaker": "p",
+      "text": "Masih, di luar, di atas atap. Tidak ada kurir yang mau membawanya di mobil."
+    },
+    {
+      "speaker": "w",
+      "text": "Saya ambil sendiri saja. Jam berapa kantor tutup?"
+    },
+    {
+      "speaker": "p",
+      "text": "Jam enam, tetapi tolong datang secepatnya!"
+    },
+    {
+      "speaker": "w",
+      "text": "Baik, satu jam lagi saya sampai. Sebagai permintaan maaf, silakan ambil satu untuk kantor."
+    },
+    {
+      "speaker": "p",
+      "text": "Terima kasih, Pak, tetapi... lebih baik mangga!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Wahyu neden arıyor?",
+      "options": [
+        "Parasını istiyor",
+        "Paketi kırık",
+        "Adresi değişti",
+        "Paketi gelmedi"
+      ],
+      "answer": 3,
+      "feedback": "Dün gelmesi gerekiyordu.",
+      "evidence": "Paket saya seharusnya tiba kemarin."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ofistekiler kokuyu ne sandı?",
+      "options": [
+        "Gaz kaçağı",
+        "Çöp",
+        "Boya",
+        "Yangın"
+      ],
+      "answer": 0,
+      "feedback": "\"Gas bocor\" gaz kaçağı; durian çok kötü kokan bir meyve.",
+      "evidence": "Kami kira ada gas bocor."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kutu şimdi nerede?",
+      "options": [
+        "İtfaiyede",
+        "Depoda",
+        "Arabada",
+        "Çatıda"
+      ],
+      "answer": 3,
+      "feedback": "\"Atap\" çatı.",
+      "evidence": "Masih, di luar, di atas atap."
+    },
+    {
+      "id": "q4",
+      "prompt": "Paketi kim alacak?",
+      "options": [
+        "İtfaiyeci",
+        "Amcası",
+        "Bay Wahyu kendisi",
+        "Kurye"
+      ],
+      "answer": 2,
+      "feedback": "Hiçbir kurye taşımak istemiyor.",
+      "evidence": "Saya ambil sendiri saja."
+    },
+    {
+      "id": "q5",
+      "prompt": "Görevli hediye olarak neyi tercih ediyor?",
+      "options": [
+        "Para",
+        "Mango",
+        "Muz",
+        "Durian"
+      ],
+      "answer": 1,
+      "feedback": "\"Lebih baik mangga\" mango daha iyi.",
+      "evidence": "Terima kasih, Pak, tetapi... lebih baik mangga!"
+    }
+  ]
+}

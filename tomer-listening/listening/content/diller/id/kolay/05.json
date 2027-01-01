@@ -1,0 +1,100 @@
+{
+  "id": "id-kolay-05",
+  "level": "ID",
+  "sublevel": "kolay",
+  "title": "Nenek dan layang-layang",
+  "topic": "İnsanlar",
+  "instructions": "Uçurtma yapan bir büyükanne anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dewi",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Nenek saya bernama Sari. Umurnya tujuh puluh tiga tahun, dan dia tinggal di dekat pantai."
+    },
+    {
+      "speaker": "d",
+      "text": "Dulu dia penjahit. Dia membuat baju pengantin untuk seluruh desa."
+    },
+    {
+      "speaker": "d",
+      "text": "Sekarang matanya tidak terlalu baik, jadi dia membuat sesuatu yang lebih besar: layang-layang!"
+    },
+    {
+      "speaker": "d",
+      "text": "Layang-layang nenek berbentuk burung, ikan, dan naga. Yang paling besar panjangnya enam meter."
+    },
+    {
+      "speaker": "d",
+      "text": "Setiap bulan Juli ada lomba layang-layang. Peserta lain semuanya laki-laki muda. Tahun lalu mereka tersenyum waktu melihat nenek."
+    },
+    {
+      "speaker": "d",
+      "text": "Lalu angin datang. Layang-layang mereka jatuh satu per satu, tetapi naga nenek tetap terbang selama tiga jam."
+    },
+    {
+      "speaker": "d",
+      "text": "Nenek menang. Hadiahnya seekor kambing. Sekarang kambing itu memakan kertas layang-layang nenek!"
+    },
+    {
+      "speaker": "d",
+      "text": "Orang bertanya apa rahasianya. Nenek menjawab, “Saya tidak melawan angin. Saya bertanya dulu dia mau ke mana.”"
+    },
+    {
+      "speaker": "d",
+      "text": "Saya ingin belajar dari nenek, tetapi layang-layang saya masih selalu jatuh ke laut."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Büyükanne eskiden ne iş yapıyordu?",
+      "options": [
+        "Balıkçı",
+        "Öğretmen",
+        "Terzi",
+        "Aşçı"
+      ],
+      "answer": 2,
+      "feedback": "\"Penjahit\" terzi; gelinlik dikermiş.",
+      "evidence": "Dulu dia penjahit."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yarışmada ne kazandı?",
+      "options": [
+        "Bir keçi",
+        "Para",
+        "Bir uçurtma",
+        "Bir bisiklet"
+      ],
+      "answer": 0,
+      "feedback": "\"Kambing\" keçi.",
+      "evidence": "Hadiahnya seekor kambing."
+    },
+    {
+      "id": "q3",
+      "prompt": "Uçurtması ne kadar havada kaldı?",
+      "options": [
+        "6 saat",
+        "7 dakika",
+        "3 dakika",
+        "3 saat"
+      ],
+      "answer": 3,
+      "feedback": "\"Tiga jam\" üç saat; altı metre uzunluğu.",
+      "evidence": "tetapi naga nenek tetap terbang selama tiga jam."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "uk-kolay-02",
+  "level": "UK",
+  "sublevel": "kolay",
+  "title": "Хата моєї тітки",
+  "titleLatin": "Hata moyeyi titkı",
+  "topic": "Ev",
+  "instructions": "Köyde bir ev anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Taras",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Моя тітка живе в селі, у білій хаті.",
+      "latin": "Moya titka jıve v seli, u biliy hati."
+    },
+    {
+      "speaker": "t",
+      "text": "У хаті дві кімнати й велика піч. Взимку на печі спить кіт.",
+      "latin": "U hati dvi kimnatı y velıka piç. Vzımku na peçi spıt kit."
+    },
+    {
+      "speaker": "t",
+      "text": "На столі лежить вишита скатертина.",
+      "latin": "Na stoli lejıt vışıta skatertına."
+    },
+    {
+      "speaker": "t",
+      "text": "Біля хати ростуть соняшники та вишні.",
+      "latin": "Bilya hatı rostut sonyaşnıkı ta vışni."
+    },
+    {
+      "speaker": "t",
+      "text": "У тітки немає машини, але є кінь.",
+      "latin": "U titkı nemaye maşını, ale ye kin."
+    },
+    {
+      "speaker": "t",
+      "text": "Кожного ранку я п'ю свіже молоко.",
+      "latin": "Kojnoho ranku ya pyu svije moloko."
+    },
+    {
+      "speaker": "t",
+      "text": "Увечері ми сидимо надворі й слухаємо жаб.",
+      "latin": "Uveçeri mı sıdımo nadvori y sluhayemo jab."
+    },
+    {
+      "speaker": "t",
+      "text": "Тітка каже, що жаби співають краще за мене!",
+      "latin": "Titka kaje, şço jabı spivayut kraşçe za mene!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kışın sobanın üstünde kim uyuyor?",
+      "options": [
+        "Teyze",
+        "Köpek",
+        "Taras",
+        "Kedi"
+      ],
+      "answer": 3,
+      "feedback": "\"Кіт\" kedi, \"піч\" büyük köy sobası.",
+      "evidence": "Взимку на печі спить кіт.",
+      "evidenceLatin": "Vzımku na peçi spıt kit."
+    },
+    {
+      "id": "q2",
+      "prompt": "Teyzenin neyi var?",
+      "options": [
+        "Atı",
+        "Arabası",
+        "Bisikleti",
+        "Traktörü"
+      ],
+      "answer": 0,
+      "feedback": "Arabası yok ama atı (кінь) var.",
+      "evidence": "У тітки немає машини, але є кінь.",
+      "evidenceLatin": "U titkı nemaye maşını, ale ye kin."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam neyi dinliyorlar?",
+      "options": [
+        "Kurbağaları",
+        "Kuşları",
+        "Şarkıcıyı",
+        "Radyoyu"
+      ],
+      "answer": 0,
+      "feedback": "\"Жаби\" kurbağalar.",
+      "evidence": "Увечері ми сидимо надворі й слухаємо жаб.",
+      "evidenceLatin": "Uveçeri mı sıdımo nadvori y sluhayemo jab."
+    }
+  ]
+}

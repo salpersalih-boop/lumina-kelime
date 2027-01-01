@@ -1,0 +1,133 @@
+{
+  "id": "id-orta-04",
+  "level": "ID",
+  "sublevel": "orta",
+  "title": "Di klinik",
+  "topic": "Sağlık",
+  "instructions": "Klinikte. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Selamat pagi. Sakit apa?"
+    },
+    {
+      "speaker": "p",
+      "text": "Kulit saya merah dan gatal, Dok."
+    },
+    {
+      "speaker": "d",
+      "text": "Sejak kapan?"
+    },
+    {
+      "speaker": "p",
+      "text": "Sejak dua hari yang lalu, setelah saya ke pantai."
+    },
+    {
+      "speaker": "d",
+      "text": "Apakah Anda memakai tabir surya?"
+    },
+    {
+      "speaker": "p",
+      "text": "Tidak. Hari itu mendung."
+    },
+    {
+      "speaker": "d",
+      "text": "Matahari tetap kuat walaupun mendung. Ini kulit terbakar."
+    },
+    {
+      "speaker": "p",
+      "text": "Apakah berbahaya?"
+    },
+    {
+      "speaker": "d",
+      "text": "Tidak, tetapi harus dijaga. Pakai krim ini pagi dan malam."
+    },
+    {
+      "speaker": "p",
+      "text": "Boleh mandi air panas?"
+    },
+    {
+      "speaker": "d",
+      "text": "Jangan, pakai air dingin saja. Dan minum banyak air."
+    },
+    {
+      "speaker": "p",
+      "text": "Saya guru renang. Bolehkah saya mengajar besok?"
+    },
+    {
+      "speaker": "d",
+      "text": "Tunggu lima hari. Setelah itu, pakai baju lengan panjang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın sorunu ne?",
+      "options": [
+        "Güneş yanığı",
+        "Böcek ısırığı",
+        "Alerji",
+        "Ateş"
+      ],
+      "answer": 0,
+      "feedback": "\"Kulit terbakar\" yanmış cilt.",
+      "evidence": "Ini kulit terbakar."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden krem sürmemiş?",
+      "options": [
+        "Unuttu",
+        "Sevmiyor",
+        "Kremi yoktu",
+        "Hava bulutluydu"
+      ],
+      "answer": 3,
+      "feedback": "\"Mendung\" bulutlu; güneş yine de yakar.",
+      "evidence": "Tidak. Hari itu mendung."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kremi ne zaman sürecek?",
+      "options": [
+        "Günde beş kez",
+        "Her saat",
+        "Sabah ve akşam",
+        "Yalnızca sabah"
+      ],
+      "answer": 2,
+      "feedback": "\"Pagi dan malam\".",
+      "evidence": "Pakai krim ini pagi dan malam."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç gün beklemeli?",
+      "options": [
+        "5",
+        "15",
+        "7",
+        "2"
+      ],
+      "answer": 0,
+      "feedback": "Yüzme öğretmeni; beş gün sonra çalışabilir.",
+      "evidence": "Tunggu lima hari."
+    }
+  ]
+}

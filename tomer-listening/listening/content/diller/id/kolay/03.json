@@ -1,0 +1,104 @@
+{
+  "id": "id-kolay-03",
+  "level": "ID",
+  "sublevel": "kolay",
+  "title": "Nasi goreng, satu!",
+  "topic": "Sipariş",
+  "instructions": "Sokak lokantasında kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "i": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Selamat malam! Mau makan apa?"
+    },
+    {
+      "speaker": "i",
+      "text": "Nasi goreng satu, Pak."
+    },
+    {
+      "speaker": "b",
+      "text": "Pedas atau tidak?"
+    },
+    {
+      "speaker": "i",
+      "text": "Sedikit saja."
+    },
+    {
+      "speaker": "b",
+      "text": "Pakai telur?"
+    },
+    {
+      "speaker": "i",
+      "text": "Ya, dua telur."
+    },
+    {
+      "speaker": "b",
+      "text": "Minumnya?"
+    },
+    {
+      "speaker": "i",
+      "text": "Es teh, tanpa gula."
+    },
+    {
+      "speaker": "b",
+      "text": "Semuanya dua puluh lima ribu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yemek ne kadar acı olacak?",
+      "options": [
+        "Hiç",
+        "Fark etmez",
+        "Biraz",
+        "Çok"
+      ],
+      "answer": 2,
+      "feedback": "\"Sedikit saja\" yalnızca biraz.",
+      "evidence": "Sedikit saja."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yumurta istiyor?",
+      "options": [
+        "Hiç",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "feedback": "\"Dua telur\" iki yumurta.",
+      "evidence": "Ya, dua telur."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne içiyor?",
+      "options": [
+        "Şekerli çay",
+        "Su",
+        "Kahve",
+        "Şekersiz buzlu çay"
+      ],
+      "answer": 3,
+      "feedback": "\"Tanpa gula\" şekersiz.",
+      "evidence": "Es teh, tanpa gula."
+    }
+  ]
+}

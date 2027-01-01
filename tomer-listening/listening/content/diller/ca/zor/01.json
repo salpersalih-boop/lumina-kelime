@@ -1,0 +1,106 @@
+{
+  "id": "ca-zor-01",
+  "level": "CA",
+  "sublevel": "zor",
+  "title": "Avís al mercat",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Atenció, clients! El mercat tanca avui a les dues perquè demà és festa."
+    },
+    {
+      "speaker": "a",
+      "text": "Les parades de peix fan descompte a partir de la una."
+    },
+    {
+      "speaker": "a",
+      "text": "L'ascensor del pàrquing no funciona; feu servir la rampa."
+    },
+    {
+      "speaker": "a",
+      "text": "Busquem els pares d'una nena amb vestit groc. És a informació menjant una mandarina."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Pazar bugün neden erken kapanıyor?",
+      "options": [
+        "Onarım var",
+        "Yarın tatil",
+        "Yağmur var",
+        "Elektrik kesik"
+      ],
+      "answer": 1,
+      "feedback": "\"Festa\" tatil, bayram.",
+      "evidence": "El mercat tanca avui a les dues perquè demà és festa."
+    },
+    {
+      "id": "q2",
+      "prompt": "Birden sonra nerede indirim var?",
+      "options": [
+        "Fırınlarda",
+        "Manavlarda",
+        "Balıkçılarda",
+        "Kasaplarda"
+      ],
+      "answer": 2,
+      "feedback": "\"Peix\" balık.",
+      "evidence": "Les parades de peix fan descompte a partir de la una."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne çalışmıyor?",
+      "options": [
+        "Otoparkın asansörü",
+        "Kasa",
+        "Rampa",
+        "Kapı"
+      ],
+      "answer": 0,
+      "feedback": "Rampa kullanılacak.",
+      "evidence": "L'ascensor del pàrquing no funciona"
+    },
+    {
+      "id": "q4",
+      "prompt": "Kız çocuğu ne giymiş?",
+      "options": [
+        "Sarı elbise",
+        "Yeşil elbise",
+        "Sarı şapka",
+        "Turuncu mont"
+      ],
+      "answer": 0,
+      "feedback": "\"Groc\" sarı.",
+      "evidence": "Busquem els pares d'una nena amb vestit groc."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kız şu an ne yapıyor?",
+      "options": [
+        "Ağlıyor",
+        "Uyuyor",
+        "Mandalina yiyor",
+        "Oynuyor"
+      ],
+      "answer": 2,
+      "feedback": "Danışmada bekliyor.",
+      "evidence": "És a informació menjant una mandarina."
+    }
+  ]
+}

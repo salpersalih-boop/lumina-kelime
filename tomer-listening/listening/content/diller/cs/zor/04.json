@@ -1,0 +1,158 @@
+{
+  "id": "cs-zor-04",
+  "level": "CS",
+  "sublevel": "zor",
+  "title": "Klavír v pátém patře",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Nakliye şirketiyle telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Görevli",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Bayan Bílá",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Stěhování Novák, prosím."
+    },
+    {
+      "speaker": "b",
+      "text": "Dobrý den, tady Bílá. Vaši muži přivezli dnes ráno klavír, ale není můj."
+    },
+    {
+      "speaker": "s",
+      "text": "Jak to víte?"
+    },
+    {
+      "speaker": "b",
+      "text": "Můj je černý a tenhle je bílý. A je na něm napsáno „Mateřská škola Sluníčko“."
+    },
+    {
+      "speaker": "s",
+      "text": "Ajaj. Takže váš klavír je asi ve školce."
+    },
+    {
+      "speaker": "b",
+      "text": "To znamená, že na něj teď hraje dvacet dětí?"
+    },
+    {
+      "speaker": "s",
+      "text": "Možná ano. Hned tam zavolám... Ano, je tam. Děti prý zpívají a nechtějí ho vrátit."
+    },
+    {
+      "speaker": "b",
+      "text": "Zítra večer mám koncert pro přátele! Potřebuji ho."
+    },
+    {
+      "speaker": "s",
+      "text": "Přijedeme zítra v deset dopoledne. Ale je tu problém: bydlíte v pátém patře a výtah je malý."
+    },
+    {
+      "speaker": "b",
+      "text": "Dnes to přece šlo."
+    },
+    {
+      "speaker": "s",
+      "text": "Dnes byli čtyři. Zítra mám jen dva muže, třetí má narozeniny."
+    },
+    {
+      "speaker": "b",
+      "text": "Pomůže můj syn, je vzpěrač."
+    },
+    {
+      "speaker": "s",
+      "text": "Výborně! Za tu chybu nebudete platit nic."
+    },
+    {
+      "speaker": "b",
+      "text": "Děkuji. A pozvěte na koncert i paní učitelku ze školky."
+    },
+    {
+      "speaker": "s",
+      "text": "A děti?"
+    },
+    {
+      "speaker": "b",
+      "text": "Děti raději ne!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Piyanonun yanlış olduğu nasıl anlaşıldı?",
+      "options": [
+        "Çok küçük",
+        "Kırık",
+        "Rengi ve üstündeki yazı farklı",
+        "Sesi kötü"
+      ],
+      "answer": 2,
+      "feedback": "Kendisininki siyah, gelen beyaz.",
+      "evidence": "Můj je černý a tenhle je bílý."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kendi piyanosu nerede?",
+      "options": [
+        "Komşuda",
+        "Kamyonda",
+        "Anaokulunda",
+        "Depoda"
+      ],
+      "answer": 2,
+      "feedback": "\"Mateřská škola\" anaokulu.",
+      "evidence": "Takže váš klavír je asi ve školce."
+    },
+    {
+      "id": "q3",
+      "prompt": "Piyanoya neden acil ihtiyacı var?",
+      "options": [
+        "Satacak",
+        "Oğlunun sınavı var",
+        "Ders veriyor",
+        "Yarın akşam konser veriyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Koncert pro přátele\" arkadaşlarına konser.",
+      "evidence": "Zítra večer mám koncert pro přátele!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Taşımaya kim yardım edecek?",
+      "options": [
+        "Öğretmen",
+        "Komşular",
+        "Dördüncü işçi",
+        "Halterci oğlu"
+      ],
+      "answer": 3,
+      "feedback": "\"Vzpěrač\" halterci.",
+      "evidence": "Pomůže můj syn, je vzpěrač."
+    },
+    {
+      "id": "q5",
+      "prompt": "Konsere kim davet edilmiyor?",
+      "options": [
+        "Çocuklar",
+        "Arkadaşları",
+        "Oğlu",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "\"Děti raději ne!\"",
+      "evidence": "Děti raději ne!"
+    }
+  ]
+}

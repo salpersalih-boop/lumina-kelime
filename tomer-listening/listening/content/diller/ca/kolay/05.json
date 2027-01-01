@@ -1,0 +1,96 @@
+{
+  "id": "ca-kolay-05",
+  "level": "CA",
+  "sublevel": "kolay",
+  "title": "El senyor Jordi i els llibres",
+  "topic": "İnsanlar",
+  "instructions": "Yaşlı bir kitapçı anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Mireia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "A la cantonada del meu carrer hi ha una parada de llibres vells. L'amo és el senyor Jordi. Té setanta-vuit anys i porta sempre un barret marró."
+    },
+    {
+      "speaker": "m",
+      "text": "Abans era conductor d'autobús. Llegia als semàfors, i de vegades els passatgers havien de cridar: «Jordi, és verd!»"
+    },
+    {
+      "speaker": "m",
+      "text": "Ara té tres mil llibres i una regla curiosa. Si compres un llibre trist, te'n regala un de divertit."
+    },
+    {
+      "speaker": "m",
+      "text": "Una vegada vaig trobar una carta dins d'una novel·la. Era una carta d'amor de l'any mil nou-cents cinquanta-dos. El senyor Jordi es va posar vermell. L'havia escrit ell!"
+    },
+    {
+      "speaker": "m",
+      "text": "La noia no la va rebre mai, perquè ell va vendre el llibre sense mirar."
+    },
+    {
+      "speaker": "m",
+      "text": "Vam buscar la senyora durant tres mesos. Es diu Carme i viu a Tarragona."
+    },
+    {
+      "speaker": "m",
+      "text": "Ara, per Sant Jordi, ella ve a la parada, i ell li regala una rosa."
+    },
+    {
+      "speaker": "m",
+      "text": "La carta? La Carme la va corregir. Diu que tenia quatre faltes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Jordi eskiden ne iş yapıyordu?",
+      "options": [
+        "Otobüs şoförü",
+        "Yazar",
+        "Postacı",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "Kırmızı ışıkta kitap okurmuş.",
+      "evidence": "Abans era conductor d'autobús."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hüzünlü kitap alana ne oluyor?",
+      "options": [
+        "Kahve ısmarlanıyor",
+        "Komik bir kitap hediye ediliyor",
+        "Gül veriliyor",
+        "İndirim yapılıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Divertit\" eğlenceli.",
+      "evidence": "Si compres un llibre trist, te'n regala un de divertit."
+    },
+    {
+      "id": "q3",
+      "prompt": "Romanın içindeki mektubu kim yazmış?",
+      "options": [
+        "Mireia",
+        "Carme",
+        "Bay Jordi",
+        "Bir yolcu"
+      ],
+      "answer": 2,
+      "feedback": "Kitabı içindeki mektupla satmış.",
+      "evidence": "L'havia escrit ell!"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "hr-kolay-03",
+  "level": "HR",
+  "sublevel": "kolay",
+  "title": "Na tržnici",
+  "topic": "Alışveriş",
+  "instructions": "Pazarda kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Izvolite, mladiću!"
+    },
+    {
+      "speaker": "k",
+      "text": "Dobar dan! Kilogram rajčica, molim."
+    },
+    {
+      "speaker": "p",
+      "text": "Za salatu ili za umak?"
+    },
+    {
+      "speaker": "k",
+      "text": "Za salatu. I malo svježeg sira."
+    },
+    {
+      "speaker": "p",
+      "text": "Želite li i smokve? Slatke su kao med."
+    },
+    {
+      "speaker": "k",
+      "text": "Može, pola kilograma."
+    },
+    {
+      "speaker": "p",
+      "text": "Sve zajedno jedanaest eura."
+    },
+    {
+      "speaker": "k",
+      "text": "Izvolite. Doviđenja!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Domatesler ne için?",
+      "options": [
+        "Sos",
+        "Salata",
+        "Kahvaltı",
+        "Çorba"
+      ],
+      "answer": 1,
+      "feedback": "\"Rajčica\" domates.",
+      "evidence": "Za salatu. I malo svježeg sira."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne kadar incir alıyor?",
+      "options": [
+        "2 kilo",
+        "1 kilo",
+        "Yarım kilo",
+        "Hiç"
+      ],
+      "answer": 2,
+      "feedback": "\"Pola kilograma\" yarım kilo.",
+      "evidence": "Može, pola kilograma."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "10 euro",
+        "12 euro",
+        "1 euro",
+        "11 euro"
+      ],
+      "answer": 3,
+      "feedback": "\"Jedanaest\" on bir, \"dvanaest\" on iki.",
+      "evidence": "Sve zajedno jedanaest eura."
+    }
+  ]
+}

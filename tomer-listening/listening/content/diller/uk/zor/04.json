@@ -1,0 +1,180 @@
+{
+  "id": "uk-zor-04",
+  "level": "UK",
+  "sublevel": "zor",
+  "title": "Дві однакові сукні",
+  "titleLatin": "Dvi odnakovi sukni",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Kuru temizlemeyle telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "h": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Bayan Koval",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Хімчистка «Сніжинка», слухаю вас.",
+      "latin": "Himçıstka «Snijınka», sluhayu vas."
+    },
+    {
+      "speaker": "k",
+      "text": "Добрий день, це Коваль. Я вчора забрала зелену сукню, але вона не моя.",
+      "latin": "Dobrıy den, tse Koval. Ya vçora zabrala zelenu suknyu, ale vona ne moya."
+    },
+    {
+      "speaker": "h",
+      "text": "Дивно. Вона ж зелена?",
+      "latin": "Dıvno. Vona j zelena?"
+    },
+    {
+      "speaker": "k",
+      "text": "Зелена, але на три розміри більша. Я в ній схожа на палатку!",
+      "latin": "Zelena, ale na trı rozmirı bilşa. Ya v niy shoja na palatku!"
+    },
+    {
+      "speaker": "h",
+      "text": "Вибачте, будь ласка. Який номер на квитанції?",
+      "latin": "Vıbaçte, bud laska. Yakıy nomer na kvıtantsiyi?"
+    },
+    {
+      "speaker": "k",
+      "text": "Сімсот вісім.",
+      "latin": "Simsot visim."
+    },
+    {
+      "speaker": "h",
+      "text": "А на сукні?",
+      "latin": "A na sukni?"
+    },
+    {
+      "speaker": "k",
+      "text": "Сімсот вісімнадцять.",
+      "latin": "Simsot visimnadtsyat."
+    },
+    {
+      "speaker": "h",
+      "text": "Усе зрозуміло. Ваша сукня в іншої клієнтки. Я їй подзвоню.",
+      "latin": "Use zrozumilo. Vaşa suknya v inşoyi kliyentkı. Ya yiy podzvonyu."
+    },
+    {
+      "speaker": "k",
+      "text": "Тільки швидко! Сьогодні о сьомій у мене виступ, я співаю в опері.",
+      "latin": "Tilkı şvıdko! Sohodni o somiy u mene vıstup, ya spivayu v operi."
+    },
+    {
+      "speaker": "h",
+      "text": "Ого! Зачекайте хвилинку... Вона каже, що не могла застебнути сукню й дуже засмутилася. Думала, що поправилася!",
+      "latin": "Oho! Zaçekayte hvılınku... Vona kaje, şço ne mohla zastebnutı suknyu y duje zasmutılasya. Dumala, şço popravılasya!"
+    },
+    {
+      "speaker": "k",
+      "text": "Бідна жінка! Скажіть їй, що все гаразд.",
+      "latin": "Bidna jinka! Skajit yiy, şço vse harazd."
+    },
+    {
+      "speaker": "h",
+      "text": "Вона живе поруч із театром і принесе сукню о п'ятій.",
+      "latin": "Vona jıve poruç iz teatrom i prınese suknyu o pyatiy."
+    },
+    {
+      "speaker": "k",
+      "text": "Чудово! Я залишу їй два квитки на касі.",
+      "latin": "Çudovo! Ya zalışu yiy dva kvıtkı na kasi."
+    },
+    {
+      "speaker": "h",
+      "text": "А ми повернемо вам гроші за чистку.",
+      "latin": "A mı povernemo vam hroşi za çıstku."
+    },
+    {
+      "speaker": "k",
+      "text": "Дякую. І перевіряйте, будь ласка, номери двічі!",
+      "latin": "Dyakuyu. İ pereviryayte, bud laska, nomerı dviçi!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Elbisenin sorunu ne?",
+      "options": [
+        "Kirli",
+        "Çok büyük",
+        "Rengi farklı",
+        "Yırtık"
+      ],
+      "answer": 1,
+      "feedback": "İkisi de yeşil ama üç beden büyük.",
+      "evidence": "Зелена, але на три розміри більша.",
+      "evidenceLatin": "Zelena, ale na trı rozmirı bilşa."
+    },
+    {
+      "id": "q2",
+      "prompt": "Karışıklık neden oldu?",
+      "options": [
+        "Görevli yeni",
+        "Numaralar benziyor",
+        "İsimler aynı",
+        "Fiş kayboldu"
+      ],
+      "answer": 1,
+      "feedback": "708 ve 718.",
+      "evidence": "Сімсот вісімнадцять.",
+      "evidenceLatin": "Simsot visimnadtsyat."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bayan Koval bu akşam ne yapacak?",
+      "options": [
+        "Düğüne gidecek",
+        "Dans edecek",
+        "Opera izleyecek",
+        "Operada şarkı söyleyecek"
+      ],
+      "answer": 3,
+      "feedback": "\"Виступ\" sahne, gösteri.",
+      "evidence": "Сьогодні о сьомій у мене виступ, я співаю в опері.",
+      "evidenceLatin": "Sohodni o somiy u mene vıstup, ya spivayu v operi."
+    },
+    {
+      "id": "q4",
+      "prompt": "Diğer kadın neden üzülmüştü?",
+      "options": [
+        "Kilo aldığını sandı",
+        "Para ödedi",
+        "Geç kaldı",
+        "Elbisesi kayboldu"
+      ],
+      "answer": 0,
+      "feedback": "\"Поправилася\" kilo aldı.",
+      "evidence": "Думала, що поправилася!",
+      "evidenceLatin": "Dumala, şço popravılasya!"
+    },
+    {
+      "id": "q5",
+      "prompt": "Bayan Koval ona ne bırakacak?",
+      "options": [
+        "Çiçek",
+        "Para",
+        "İki bilet",
+        "Elbise"
+      ],
+      "answer": 2,
+      "feedback": "\"Квитки\" biletler.",
+      "evidence": "Я залишу їй два квитки на касі.",
+      "evidenceLatin": "Ya zalışu yiy dva kvıtkı na kasi."
+    }
+  ]
+}

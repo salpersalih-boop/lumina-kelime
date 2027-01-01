@@ -12,9 +12,12 @@ const SUBS = ['kolay', 'orta', 'zor'];
 const EXPECTED = { ES: { kolay: 10, orta: 10, zor: 10 }, PT: { kolay: 10, orta: 10, zor: 10 }, EN: { kolay: 10, orta: 10, zor: 10 }, FR: { kolay: 10, orta: 10, zor: 10 },
   DE: { kolay: 10, orta: 10, zor: 10 }, IT: { kolay: 10, orta: 10, zor: 10 },
   RU: { kolay: 10, orta: 10, zor: 10 }, AR: { kolay: 10, orta: 10, zor: 10 }, ZH: { kolay: 10, orta: 10, zor: 10 },
-  HI: { kolay: 5, orta: 5, zor: 5 }, NL: { kolay: 5, orta: 5, zor: 5 }, PL: { kolay: 5, orta: 5, zor: 5 }, EL: { kolay: 5, orta: 5, zor: 5 }, JA: { kolay: 5, orta: 5, zor: 5 }, KO: { kolay: 5, orta: 5, zor: 5 } };
+  HI: { kolay: 5, orta: 5, zor: 5 }, NL: { kolay: 5, orta: 5, zor: 5 }, PL: { kolay: 5, orta: 5, zor: 5 }, EL: { kolay: 5, orta: 5, zor: 5 }, JA: { kolay: 5, orta: 5, zor: 5 }, KO: { kolay: 5, orta: 5, zor: 5 },
+  SV: { kolay: 5, orta: 5, zor: 5 }, NO: { kolay: 5, orta: 5, zor: 5 }, DA: { kolay: 5, orta: 5, zor: 5 },
+  CS: { kolay: 5, orta: 5, zor: 5 }, HU: { kolay: 5, orta: 5, zor: 5 }, UK: { kolay: 5, orta: 5, zor: 5 },
+  HR: { kolay: 5, orta: 5, zor: 5 }, ID: { kolay: 5, orta: 5, zor: 5 }, CA: { kolay: 5, orta: 5, zor: 5 } };
 /** Latin alfabesi kullanmayan diller: her satırda okunuş olmalı. */
-const WITH_LATIN = ['RU', 'AR', 'ZH', 'HI', 'EL', 'JA', 'KO'];
+const WITH_LATIN = ['RU', 'AR', 'ZH', 'HI', 'EL', 'JA', 'KO', 'UK'];
 const QUESTIONS = { kolay: 3, orta: 4, zor: 5 };
 const levelOf = id => manifest.levels.find(l => l.id === id);
 const setsOf = (lvl, sub) => Promise.all(levelOf(lvl).sets[sub].map(load));
@@ -31,7 +34,7 @@ test('diller: manifest "app" alanı ve dil bilgileri tam', () => {
 test('diller: tüm içerik dosyaları şemaya uyuyor ve audio.lang dile uyuyor', async () => {
   const { problems, checked } = await validateAll(CATALOGS.diller);
   assert.deepEqual(problems, []);
-  assert.ok(checked >= 360);
+  assert.ok(checked >= 495);
 });
 
 for (const lvl of Object.keys(EXPECTED)) {

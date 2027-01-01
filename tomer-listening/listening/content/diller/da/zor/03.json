@@ -1,0 +1,122 @@
+{
+  "id": "da-zor-03",
+  "level": "DA",
+  "sublevel": "zor",
+  "title": "Podcast: et år med hygge",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Signe",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hej, jeg hedder Signe, og det her er podcasten «Små ting»."
+    },
+    {
+      "speaker": "s",
+      "text": "Sidste år skete der noget pinligt. Min nabo døde, og jeg opdagede det først efter to uger. Vi boede dør om dør i otte år, og jeg kendte ikke hans fornavn."
+    },
+    {
+      "speaker": "s",
+      "text": "Derfor satte jeg en seddel op i opgangen: «Suppe hos mig hver torsdag klokken seks. Tag din egen skål med.»"
+    },
+    {
+      "speaker": "s",
+      "text": "Den første torsdag lavede jeg suppe til tyve. Der kom én. Det var en dreng på ni år, som havde glemt sin nøgle."
+    },
+    {
+      "speaker": "s",
+      "text": "Jeg troede, at ideen var død. Men drengen fortalte det til sin mor, og hun fortalte det til alle. Efter en måned sad der folk på trappen med deres skåle!"
+    },
+    {
+      "speaker": "s",
+      "text": "Det sværeste var ikke maden. Det sværeste var at lade være med at gøre rent først. Jeg besluttede, at gæsterne gerne måtte se mit rod."
+    },
+    {
+      "speaker": "s",
+      "text": "I dag skiftes vi. Ahmed på anden sal laver linsesuppe, og Inger på femogfirs synger for os."
+    },
+    {
+      "speaker": "s",
+      "text": "Mit råd: Vent ikke, til du har flotte tallerkener. Folk kommer ikke for tallerkenernes skyld."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Signe buna neden başladı?",
+      "options": [
+        "Yeni taşındı",
+        "Komşusunun öldüğünü geç öğrendi",
+        "Yalnız kaldı",
+        "Aşçı olmak istedi"
+      ],
+      "answer": 1,
+      "feedback": "Sekiz yıllık komşusunun adını bile bilmiyormuş.",
+      "evidence": "Min nabo døde, og jeg opdagede det først efter to uger."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk perşembe kim geldi?",
+      "options": [
+        "Anahtarını unutan bir çocuk",
+        "Yirmi kişi",
+        "Yaşlı bir kadın",
+        "Hiç kimse"
+      ],
+      "answer": 0,
+      "feedback": "Yirmi kişilik çorba yapmış, bir kişi gelmiş.",
+      "evidence": "Det var en dreng på ni år, som havde glemt sin nøgle."
+    },
+    {
+      "id": "q3",
+      "prompt": "Misafirler yanında ne getiriyor?",
+      "options": [
+        "Kendi kâsesini",
+        "Çiçek",
+        "Sandalye",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "\"Skål\" kâse.",
+      "evidence": "Tag din egen skål med."
+    },
+    {
+      "id": "q4",
+      "prompt": "Onun için en zor olan neydi?",
+      "options": [
+        "Önce temizlik yapmamak",
+        "İnsanları çağırmak",
+        "Çorba pişirmek",
+        "Para bulmak"
+      ],
+      "answer": 0,
+      "feedback": "Misafirlerin dağınıklığı görmesine izin vermiş.",
+      "evidence": "Det sværeste var at lade være med at gøre rent først."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Az kişi çağırmak",
+        "Güzel tabakları beklememek",
+        "Çok yemek yapmak",
+        "Evi süslemek"
+      ],
+      "answer": 1,
+      "feedback": "İnsanlar tabak için gelmiyor.",
+      "evidence": "Vent ikke, til du har flotte tallerkener."
+    }
+  ]
+}

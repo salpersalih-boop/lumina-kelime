@@ -1,0 +1,174 @@
+{
+  "id": "hu-zor-04",
+  "level": "HU",
+  "sublevel": "zor",
+  "title": "A torta és a tűzoltók",
+  "topic": "Telefon",
+  "instructions": "Acil gibi görünen bir telefon. Ne oldu, nasıl çözüldü? Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "İtfaiye",
+      "voice": "male"
+    },
+    "i": {
+      "name": "Bayan Ilona",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Tűzoltóság, miben segíthetek?"
+    },
+    {
+      "speaker": "i",
+      "text": "Jó napot! Szabó Ilona vagyok. Nincs tűz, de bajban vagyok."
+    },
+    {
+      "speaker": "t",
+      "text": "Mi történt, asszonyom?"
+    },
+    {
+      "speaker": "i",
+      "text": "Kizártam magam az erkélyre. Az ajtó becsukódott, és bent sül a torta!"
+    },
+    {
+      "speaker": "t",
+      "text": "Mióta sül?"
+    },
+    {
+      "speaker": "i",
+      "text": "Negyven perce. Öt perc múlva kész. Utána elég!"
+    },
+    {
+      "speaker": "t",
+      "text": "Hányadik emeleten lakik?"
+    },
+    {
+      "speaker": "i",
+      "text": "A harmadikon, a Virág utca hatban."
+    },
+    {
+      "speaker": "t",
+      "text": "Van otthon valaki?"
+    },
+    {
+      "speaker": "i",
+      "text": "Csak a papagájom. Ő beszél, de ajtót nem tud nyitni."
+    },
+    {
+      "speaker": "t",
+      "text": "Egy autónk két utcára van önöktől. Három perc múlva ott lesznek."
+    },
+    {
+      "speaker": "i",
+      "text": "Köszönöm! Hozzanak létrát!"
+    },
+    {
+      "speaker": "t",
+      "text": "Természetesen. Van önön kabát? Nulla fok van."
+    },
+    {
+      "speaker": "i",
+      "text": "Nincs, de körbetekertem magam a szőnyeggel."
+    },
+    {
+      "speaker": "t",
+      "text": "Nagyon okos. Maradjon a vonalban."
+    },
+    {
+      "speaker": "i",
+      "text": "Már látom őket! Integetek! Jaj, a szomszédok is integetnek."
+    },
+    {
+      "speaker": "t",
+      "text": "Jól van, asszonyom. Ha bejutnak, először a sütőt kapcsolják ki."
+    },
+    {
+      "speaker": "i",
+      "text": "Hányan jönnek?"
+    },
+    {
+      "speaker": "t",
+      "text": "Négyen. Miért kérdezi?"
+    },
+    {
+      "speaker": "i",
+      "text": "Mert akkor nyolc szelet tortát vágok. Két szelet fejenként!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bayan Ilona'nın sorunu ne?",
+      "options": [
+        "Anahtarı kayboldu",
+        "Evde yangın var",
+        "Balkonda mahsur kaldı",
+        "Asansörde kaldı"
+      ],
+      "answer": 2,
+      "feedback": "\"Erkély\" balkon; kapı kapanmış.",
+      "evidence": "Kizártam magam az erkélyre."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden acelesi var?",
+      "options": [
+        "Misafir geliyor",
+        "Yağmur yağıyor",
+        "Papağan hasta",
+        "Fırında pasta var"
+      ],
+      "answer": 3,
+      "feedback": "Beş dakika sonra pişecek, sonra yanacak.",
+      "evidence": "és bent sül a torta!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Üşümemek için ne yaptı?",
+      "options": [
+        "Çay içti",
+        "Halıya sarındı",
+        "Zıpladı",
+        "Mont giydi"
+      ],
+      "answer": 1,
+      "feedback": "\"Szőnyeg\" halı.",
+      "evidence": "de körbetekertem magam a szőnyeggel."
+    },
+    {
+      "id": "q4",
+      "prompt": "İtfaiyeciler içeri girince önce ne yapacak?",
+      "options": [
+        "Fırını kapatacak",
+        "Kapıyı onaracak",
+        "Pasta yiyecek",
+        "Papağanı alacak"
+      ],
+      "answer": 0,
+      "feedback": "\"Sütő\" fırın.",
+      "evidence": "először a sütőt kapcsolják ki."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kaç dilim pasta kesecek?",
+      "options": [
+        "2",
+        "6",
+        "4",
+        "8"
+      ],
+      "answer": 3,
+      "feedback": "Dört kişiye ikişer dilim.",
+      "evidence": "Mert akkor nyolc szelet tortát vágok."
+    }
+  ]
+}

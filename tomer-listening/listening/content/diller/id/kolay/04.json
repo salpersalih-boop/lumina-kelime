@@ -1,0 +1,100 @@
+{
+  "id": "id-kolay-04",
+  "level": "ID",
+  "sublevel": "kolay",
+  "title": "Hari Pak Budi",
+  "topic": "Günlük hayat",
+  "instructions": "Bay Budi'nin bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Pak Budi bangun jam setengah lima pagi."
+    },
+    {
+      "speaker": "n",
+      "text": "Dia salat, lalu minum kopi hitam."
+    },
+    {
+      "speaker": "n",
+      "text": "Jam enam dia pergi ke pasar dengan sepeda motor."
+    },
+    {
+      "speaker": "n",
+      "text": "Pak Budi tukang kebun di sebuah sekolah."
+    },
+    {
+      "speaker": "n",
+      "text": "Dia menanam bunga dan menyiram pohon."
+    },
+    {
+      "speaker": "n",
+      "text": "Siang hari sangat panas, jadi dia istirahat di bawah pohon mangga."
+    },
+    {
+      "speaker": "n",
+      "text": "Jam tiga dia pulang."
+    },
+    {
+      "speaker": "n",
+      "text": "Sore hari dia bermain catur dengan tetangga."
+    },
+    {
+      "speaker": "n",
+      "text": "Dia tidur jam sembilan malam."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bay Budi kaçta kalkıyor?",
+      "options": [
+        "04.00",
+        "05.00",
+        "05.30",
+        "04.30"
+      ],
+      "answer": 3,
+      "feedback": "\"Setengah lima\" beşe yarım kala: 04.30.",
+      "evidence": "Pak Budi bangun jam setengah lima pagi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Bahçıvan",
+        "Şoför",
+        "Pazarcı",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "\"Tukang kebun\" bahçıvan.",
+      "evidence": "Pak Budi tukang kebun di sebuah sekolah."
+    },
+    {
+      "id": "q3",
+      "prompt": "Komşusuyla ne oynuyor?",
+      "options": [
+        "Futbol",
+        "Satranç",
+        "Tavla",
+        "Kâğıt"
+      ],
+      "answer": 1,
+      "feedback": "\"Catur\" satranç.",
+      "evidence": "Sore hari dia bermain catur dengan tetangga."
+    }
+  ]
+}

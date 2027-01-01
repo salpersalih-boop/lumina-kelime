@@ -1,0 +1,126 @@
+{
+  "id": "no-zor-03",
+  "level": "NO",
+  "sublevel": "zor",
+  "title": "Podkast: ute hver dag",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Kaja",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Hei, du hører på podkasten «Ett skritt til», og jeg er Kaja."
+    },
+    {
+      "speaker": "k",
+      "text": "I Norge sier vi at det ikke finnes dårlig vær, bare dårlige klær. Men jeg er programmerer, og jeg satt inne hele dagen. En dag spurte sønnen min: «Mamma, er du allergisk mot ute?»"
+    },
+    {
+      "speaker": "k",
+      "text": "Det gjorde litt vondt. Så jeg bestemte meg for å spise lunsj ute hver dag i ett år."
+    },
+    {
+      "speaker": "k",
+      "text": "Den første uka regnet det fem dager. Brødskiva mi ble til suppe."
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg trodde kulda ville være verst. Det var den ikke. Det verste var måkene! En av dem tok hele lunsjen min, og dagen etter kom den tilbake med en venn."
+    },
+    {
+      "speaker": "k",
+      "text": "Men så skjedde noe fint. Kollegene mine så meg gjennom vinduet og ble nysgjerrige. Først kom én, så tre. Nå er vi elleve stykker, og sjefen har kjøpt en benk."
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg sover bedre, og jeg får de beste ideene mine der ute."
+    },
+    {
+      "speaker": "k",
+      "text": "Ble jeg syk? Bare én gang, og det var etter en fest innendørs."
+    },
+    {
+      "speaker": "k",
+      "text": "Rådet mitt er enkelt: Ikke se på værmeldingen. Gå ut først, og tenk etterpå."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaja buna neden başladı?",
+      "options": [
+        "Doktoru önerdi",
+        "Ofisi kapandı",
+        "Oğlunun bir sorusu yüzünden",
+        "Patronu istedi"
+      ],
+      "answer": 2,
+      "feedback": "Oğlu \"Dışarıya alerjin mi var?\" diye sormuş.",
+      "evidence": "«Mamma, er du allergisk mot ute?»"
+    },
+    {
+      "id": "q2",
+      "prompt": "En kötü şey neydi?",
+      "options": [
+        "Rüzgâr",
+        "Martılar",
+        "Soğuk",
+        "Yağmur"
+      ],
+      "answer": 1,
+      "feedback": "\"Måkene\" martılar; soğuğu en kötüsü sanmıştı.",
+      "evidence": "Det verste var måkene!"
+    },
+    {
+      "id": "q3",
+      "prompt": "İş arkadaşları ne yaptı?",
+      "options": [
+        "Ona katıldı",
+        "Onunla dalga geçti",
+        "Şikâyet etti",
+        "Fark etmedi"
+      ],
+      "answer": 0,
+      "feedback": "Şimdi on bir kişiler.",
+      "evidence": "Nå er vi elleve stykker, og sjefen har kjøpt en benk."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman hasta oldu?",
+      "options": [
+        "Kapalı yerde bir partiden sonra",
+        "Kışın dışarıda",
+        "Hiç",
+        "Yağmurlu ilk hafta"
+      ],
+      "answer": 0,
+      "feedback": "\"Innendørs\" kapalı yerde.",
+      "evidence": "Bare én gang, og det var etter en fest innendørs."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Hava durumuna bakmadan çıkmak",
+        "Arkadaşla çıkmak",
+        "Yazın başlamak",
+        "İyi kıyafet almak"
+      ],
+      "answer": 0,
+      "feedback": "Önce çık, sonra düşün.",
+      "evidence": "Ikke se på værmeldingen."
+    }
+  ]
+}

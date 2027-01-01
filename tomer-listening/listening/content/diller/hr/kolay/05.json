@@ -1,0 +1,92 @@
+{
+  "id": "hr-kolay-05",
+  "level": "HR",
+  "sublevel": "kolay",
+  "title": "Barba Ante i njegova barka",
+  "topic": "İnsanlar",
+  "instructions": "Yaşlı bir denizci anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Marija",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "U našoj luci svi poznaju barba Antu. Ima osamdeset godina, bijelu bradu i uvijek nosi istu plavu kapu."
+    },
+    {
+      "speaker": "m",
+      "text": "Nekad je bio kuhar na velikom brodu. Plovio je do Brazila i Japana."
+    },
+    {
+      "speaker": "m",
+      "text": "Sada ima malu drvenu barku i jedno pravilo: nikad ne lovi ribu u petak. Petkom razgovara s morem. Tako on kaže."
+    },
+    {
+      "speaker": "m",
+      "text": "Jednog petka vidio je turista koji se bojao jer mu se pokvario čamac. Barba Ante ga je polako vratio u luku i skuhao mu ručak. Turist je bio slavni pjevač, ali barba Ante to nije znao. Pitao ga je: „A što ti, sinko, radiš u životu?“"
+    },
+    {
+      "speaker": "m",
+      "text": "Pjevač je kasnije napisao pjesmu o njemu. Svira je svaki radio na obali."
+    },
+    {
+      "speaker": "m",
+      "text": "Barba Ante je nije volio. „Prebrza je“, rekao je, „more ne ide tako brzo.“"
+    },
+    {
+      "speaker": "m",
+      "text": "Ja mu svake nedjelje nosim kolače, a on meni priča o Japanu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ante amca eskiden ne iş yapıyordu?",
+      "options": [
+        "Şarkıcı",
+        "Gemide aşçı",
+        "Balıkçı",
+        "Kaptan"
+      ],
+      "answer": 1,
+      "feedback": "\"Kuhar\" aşçı.",
+      "evidence": "Nekad je bio kuhar na velikom brodu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi gün balık tutmuyor?",
+      "options": [
+        "Pazar",
+        "Pazartesi",
+        "Cuma",
+        "Cumartesi"
+      ],
+      "answer": 2,
+      "feedback": "\"Petak\" cuma; o gün denizle konuşuyormuş.",
+      "evidence": "nikad ne lovi ribu u petak."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kurtardığı turist kimdi?",
+      "options": [
+        "Bir aşçı",
+        "Ünlü bir şarkıcı",
+        "Bir gazeteci",
+        "Bir Japon"
+      ],
+      "answer": 1,
+      "feedback": "\"Slavni pjevač\" ünlü şarkıcı; hakkında şarkı yazmış.",
+      "evidence": "Turist je bio slavni pjevač, ali barba Ante to nije znao."
+    }
+  ]
+}

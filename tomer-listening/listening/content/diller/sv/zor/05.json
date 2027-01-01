@@ -1,0 +1,150 @@
+{
+  "id": "sv-zor-05",
+  "level": "SV",
+  "sublevel": "zor",
+  "title": "Möt isbyggaren",
+  "topic": "Röportaj",
+  "instructions": "Buz otelinde çalışan bir heykeltıraşla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "n": {
+      "name": "Nils",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "I dag träffar jag Nils Åkerman, trettiofem år, som bygger rum av is på ett hotell i norr. Nils, hur blev du isbyggare?"
+    },
+    {
+      "speaker": "n",
+      "text": "Jag var snickare. En vinter fanns det inget jobb, så jag ringde till ishotellet. De frågade om jag kunde arbeta i minus åtta grader. Jag sa ja, och sedan köpte jag varma kalsonger."
+    },
+    {
+      "speaker": "r",
+      "text": "Var kommer isen ifrån?"
+    },
+    {
+      "speaker": "n",
+      "text": "Från älven. Vi sågar stora block i mars och sparar dem i ett kallt hus hela sommaren."
+    },
+    {
+      "speaker": "r",
+      "text": "Hur lång tid tar ett rum?"
+    },
+    {
+      "speaker": "n",
+      "text": "Ungefär två veckor. Det roligaste rummet jag har gjort var ett bibliotek. Alla böcker var av is."
+    },
+    {
+      "speaker": "r",
+      "text": "Kan man verkligen sova där?"
+    },
+    {
+      "speaker": "n",
+      "text": "Ja, på renskinn och i en tjock sovsäck. De flesta sover bra, men ingen sover länge!"
+    },
+    {
+      "speaker": "r",
+      "text": "I april smälter allt. Är inte det sorgligt?"
+    },
+    {
+      "speaker": "n",
+      "text": "Folk frågar alltid det. Nej, jag tycker om det. Ett trähus måste man reparera i hundra år. Min is går hem till älven igen."
+    },
+    {
+      "speaker": "r",
+      "text": "Vad är svårast?"
+    },
+    {
+      "speaker": "n",
+      "text": "Att inte ha bråttom. Om du hugger för snabbt spricker blocket, och då har du förlorat tre dagar."
+    },
+    {
+      "speaker": "r",
+      "text": "Vad gör du på sommaren?"
+    },
+    {
+      "speaker": "n",
+      "text": "Då bygger jag trappor av trä. Och jag dricker aldrig något med is i!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Nils eskiden ne iş yapıyordu?",
+      "options": [
+        "Marangoz",
+        "Balıkçı",
+        "Kütüphaneci",
+        "Otelci"
+      ],
+      "answer": 0,
+      "feedback": "\"Snickare\" marangoz.",
+      "evidence": "Jag var snickare."
+    },
+    {
+      "id": "q2",
+      "prompt": "Buz nereden geliyor?",
+      "options": [
+        "Dağdan",
+        "Denizden",
+        "Fabrikadan",
+        "Nehirden"
+      ],
+      "answer": 3,
+      "feedback": "\"Älv\" nehir; martta kesip yaz boyu saklıyorlar.",
+      "evidence": "Från älven."
+    },
+    {
+      "id": "q3",
+      "prompt": "En eğlenceli odası neydi?",
+      "options": [
+        "Buzdan gemi",
+        "Buzdan kitaplı kütüphane",
+        "Buzdan mutfak",
+        "Buzdan orman"
+      ],
+      "answer": 1,
+      "feedback": "Bütün kitaplar buzdanmış.",
+      "evidence": "Det roligaste rummet jag har gjort var ett bibliotek."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otelin erimesi hakkında ne düşünüyor?",
+      "options": [
+        "Çok üzülüyor",
+        "Engellemek istiyor",
+        "Hoşuna gidiyor",
+        "Umursamıyor"
+      ],
+      "answer": 2,
+      "feedback": "Buz nehre, evine dönüyor.",
+      "evidence": "Nej, jag tycker om det."
+    },
+    {
+      "id": "q5",
+      "prompt": "Hızlı çalışırsa ne olur?",
+      "options": [
+        "Patronu kızar",
+        "Blok çatlar",
+        "Eli üşür",
+        "Buz erir"
+      ],
+      "answer": 1,
+      "feedback": "\"Spricker\" çatlar; üç gün kaybolur.",
+      "evidence": "Om du hugger för snabbt spricker blocket"
+    }
+  ]
+}

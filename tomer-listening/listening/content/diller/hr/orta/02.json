@@ -1,0 +1,113 @@
+{
+  "id": "hr-orta-02",
+  "level": "HR",
+  "sublevel": "orta",
+  "title": "More ili planina?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Ana",
+      "voice": "female"
+    },
+    "f": {
+      "name": "Filip",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Idemo li u subotu na more?"
+    },
+    {
+      "speaker": "f",
+      "text": "Opet? Izgorio sam prošli put!"
+    },
+    {
+      "speaker": "a",
+      "text": "Onda na planinu, tamo je hladnije."
+    },
+    {
+      "speaker": "f",
+      "text": "Može! Je li teško?"
+    },
+    {
+      "speaker": "a",
+      "text": "Ne, samo dva sata hoda."
+    },
+    {
+      "speaker": "f",
+      "text": "U koliko krećemo?"
+    },
+    {
+      "speaker": "a",
+      "text": "U sedam, s autobusnog kolodvora."
+    },
+    {
+      "speaker": "f",
+      "text": "Ja nosim sendviče, ti nosi kremu za sunce!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Filip neden denize gitmek istemiyor?",
+      "options": [
+        "Kalabalık",
+        "Yüzemiyor",
+        "Geçen sefer yandı",
+        "Uzak"
+      ],
+      "answer": 2,
+      "feedback": "\"Izgorio sam\" yandım.",
+      "evidence": "Opet? Izgorio sam prošli put!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Nereye gidecekler?",
+      "options": [
+        "Adaya",
+        "Denize",
+        "Müzeye",
+        "Dağa"
+      ],
+      "answer": 3,
+      "feedback": "\"Planina\" dağ.",
+      "evidence": "Onda na planinu, tamo je hladnije."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nereden hareket edecekler?",
+      "options": [
+        "Limandan",
+        "Otogardan",
+        "Tren garından",
+        "Ana'nın evinden"
+      ],
+      "answer": 1,
+      "feedback": "\"Autobusni kolodvor\" otogar.",
+      "evidence": "U sedam, s autobusnog kolodvora."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ana ne getirecek?",
+      "options": [
+        "Güneş kremi",
+        "Harita",
+        "Sandviç",
+        "Su"
+      ],
+      "answer": 0,
+      "feedback": "\"Krema za sunce\".",
+      "evidence": "ti nosi kremu za sunce!"
+    }
+  ]
+}

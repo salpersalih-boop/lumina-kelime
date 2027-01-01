@@ -1,0 +1,126 @@
+{
+  "id": "ca-zor-03",
+  "level": "CA",
+  "sublevel": "zor",
+  "title": "Podcast: un any sense pressa",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "g": {
+      "name": "Gemma",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "g",
+      "text": "Hola, soc la Gemma, i això és «Passes petites»."
+    },
+    {
+      "speaker": "g",
+      "text": "Jo era la persona que premia el botó de l'ascensor cinc vegades. Ho feia tot corrents: menjar, parlar, fins i tot descansar."
+    },
+    {
+      "speaker": "g",
+      "text": "Un dia vaig arribar al dentista i em van dir: «Senyora, la seva visita és demà.» Havia corregut per arribar un dia abans!"
+    },
+    {
+      "speaker": "g",
+      "text": "Aquella tarda vaig decidir caminar més a poc a poc que tothom durant un any. Només això."
+    },
+    {
+      "speaker": "g",
+      "text": "Al principi la gent em passava pel costat i sospirava. Un senyor de noranta anys em va avançar!"
+    },
+    {
+      "speaker": "g",
+      "text": "Em pensava que arribaria tard a tot arreu. Doncs no: trigava quatre minuts més. Quatre! Tota la vida corrent per quatre minuts."
+    },
+    {
+      "speaker": "g",
+      "text": "Vaig descobrir que el meu carrer té onze balcons amb flors, i que el forner xiula òpera."
+    },
+    {
+      "speaker": "g",
+      "text": "Un dia vaig córrer, ho confesso. Perdia l'avió. El vaig agafar, però em vaig deixar la maleta al taxi."
+    },
+    {
+      "speaker": "g",
+      "text": "El meu consell: no aneu lents amb tot. Trieu una sola cosa i feu-la a poc a poc. Jo, ara, em menjo la mandarina grill a grill."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gemma nasıl biriydi?",
+      "options": [
+        "Hep geç kalırdı",
+        "Her şeyi aceleyle yapardı",
+        "Çok sakindi",
+        "Çok yavaştı"
+      ],
+      "answer": 1,
+      "feedback": "Asansör düğmesine beş kez basarmış.",
+      "evidence": "Ho feia tot corrents"
+    },
+    {
+      "id": "q2",
+      "prompt": "Dişçide ne oldu?",
+      "options": [
+        "Geç kalmıştı",
+        "Dişçi yoktu",
+        "Dişi çekildi",
+        "Bir gün erken gitmişti"
+      ],
+      "answer": 3,
+      "feedback": "Randevusu ertesi günmüş.",
+      "evidence": "«Senyora, la seva visita és demà.»"
+    },
+    {
+      "id": "q3",
+      "prompt": "Yavaş yürümek kaç dakika fark ettirdi?",
+      "options": [
+        "40",
+        "11",
+        "14",
+        "4"
+      ],
+      "answer": 3,
+      "feedback": "Her yere geç kalacağını sanmıştı.",
+      "evidence": "trigava quatre minuts més."
+    },
+    {
+      "id": "q4",
+      "prompt": "Koştuğu gün ne unuttu?",
+      "options": [
+        "Telefonunu",
+        "Biletini",
+        "Bavulunu",
+        "Anahtarını"
+      ],
+      "answer": 2,
+      "feedback": "Uçağa yetişmiş ama bavul takside kalmış.",
+      "evidence": "però em vaig deixar la maleta al taxi."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Taksiye binmek",
+        "Her şeyi yavaş yapmak",
+        "Tek bir şeyi yavaş yapmak",
+        "Erken çıkmak"
+      ],
+      "answer": 2,
+      "feedback": "\"Una sola cosa\" tek bir şey.",
+      "evidence": "Trieu una sola cosa i feu-la a poc a poc."
+    }
+  ]
+}

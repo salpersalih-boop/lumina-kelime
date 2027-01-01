@@ -1,0 +1,157 @@
+{
+  "id": "cs-orta-03",
+  "level": "CS",
+  "sublevel": "orta",
+  "title": "Byt ve třetím patře",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "e": {
+      "name": "Emre",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Dobrý den, pojďte dál. Prosím, přezujte se."
+    },
+    {
+      "speaker": "e",
+      "text": "Dobrý den. Mám si vzít tyto pantofle?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ano, ty modré. Tak, tohle je kuchyň."
+    },
+    {
+      "speaker": "e",
+      "text": "Je hezká. Funguje trouba?"
+    },
+    {
+      "speaker": "m",
+      "text": "Trouba ano, ale myčka ne. Opravíme ji příští týden."
+    },
+    {
+      "speaker": "e",
+      "text": "A kolik stojí nájem?"
+    },
+    {
+      "speaker": "m",
+      "text": "Osmnáct tisíc korun měsíčně. Voda a topení jsou v ceně, elektřina ne."
+    },
+    {
+      "speaker": "e",
+      "text": "Je tu výtah?"
+    },
+    {
+      "speaker": "m",
+      "text": "Není, ale je to jen třetí patro. Budete mít dobrou kondici!"
+    },
+    {
+      "speaker": "e",
+      "text": "To mi nevadí, běhám maratony."
+    },
+    {
+      "speaker": "m",
+      "text": "Ve sklepě máte místo na kolo."
+    },
+    {
+      "speaker": "e",
+      "text": "Výborně. A jací jsou sousedé?"
+    },
+    {
+      "speaker": "m",
+      "text": "Nad vámi bydlí pan Dvořák. Ráno zpívá operu, ale zpívá krásně."
+    },
+    {
+      "speaker": "e",
+      "text": "V kolik hodin?"
+    },
+    {
+      "speaker": "m",
+      "text": "V půl osmé."
+    },
+    {
+      "speaker": "e",
+      "text": "To už stejně vstávám. Budu mít budík zdarma!"
+    },
+    {
+      "speaker": "m",
+      "text": "Ještě něco: v domě se nesmí kouřit."
+    },
+    {
+      "speaker": "e",
+      "text": "Nekouřím. Kdy se můžu nastěhovat?"
+    },
+    {
+      "speaker": "m",
+      "text": "Prvního února. Klíče vám dá pan Dvořák, já budu u moře."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mutfakta ne çalışmıyor?",
+      "options": [
+        "Işık",
+        "Bulaşık makinesi",
+        "Buzdolabı",
+        "Fırın"
+      ],
+      "answer": 1,
+      "feedback": "\"Myčka\" bulaşık makinesi.",
+      "evidence": "Trouba ano, ale myčka ne."
+    },
+    {
+      "id": "q2",
+      "prompt": "Asansör olmaması Emre için neden sorun değil?",
+      "options": [
+        "Birinci katta",
+        "Maraton koşuyor",
+        "Az eşyası var",
+        "Bisikleti var"
+      ],
+      "answer": 1,
+      "feedback": "\"Běhám maratony\".",
+      "evidence": "To mi nevadí, běhám maratony."
+    },
+    {
+      "id": "q3",
+      "prompt": "Komşu sabah kaçta şarkı söylüyor?",
+      "options": [
+        "07.30",
+        "08.30",
+        "08.00",
+        "07.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Půl osmé\" sekize yarım kala: 07.30.",
+      "evidence": "V půl osmé."
+    },
+    {
+      "id": "q4",
+      "prompt": "Anahtarı kim verecek?",
+      "options": [
+        "Yönetici",
+        "Bay Dvořák",
+        "Posta",
+        "Ev sahibi"
+      ],
+      "answer": 1,
+      "feedback": "Ev sahibi denizde olacak.",
+      "evidence": "Klíče vám dá pan Dvořák, já budu u moře."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "sv-kolay-02",
+  "level": "SV",
+  "sublevel": "kolay",
+  "title": "Den röda stugan",
+  "topic": "Ev",
+  "instructions": "Bir yazlık ev anlatılıyor. Eşyalara ve kurallara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Oskar",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Min familj har en liten röd stuga vid en sjö."
+    },
+    {
+      "speaker": "o",
+      "text": "Stugan har två rum och ett kök, men ingen dusch."
+    },
+    {
+      "speaker": "o",
+      "text": "Vi badar i sjön i stället. Även när det är kallt!"
+    },
+    {
+      "speaker": "o",
+      "text": "Toaletten är ute i ett litet hus. På natten behöver man en ficklampa."
+    },
+    {
+      "speaker": "o",
+      "text": "Det finns ingen teve, så vi spelar kort."
+    },
+    {
+      "speaker": "o",
+      "text": "I skogen plockar vi blåbär och svamp."
+    },
+    {
+      "speaker": "o",
+      "text": "Min mormor bakar paj av blåbären."
+    },
+    {
+      "speaker": "o",
+      "text": "Varje sommar är vi där i fyra veckor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Duş",
+        "Masa",
+        "Mutfak",
+        "Oda"
+      ],
+      "answer": 0,
+      "feedback": "\"Ingen dusch\" duş yok; gölde yıkanıyorlar.",
+      "evidence": "Stugan har två rum och ett kök, men ingen dusch."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece neden el feneri gerekiyor?",
+      "options": [
+        "Elektrik yok",
+        "Ormana gidiyorlar",
+        "Tuvalet dışarıda",
+        "Balık tutuyorlar"
+      ],
+      "answer": 2,
+      "feedback": "\"Toaletten är ute\": tuvalet dışarıda.",
+      "evidence": "Toaletten är ute i ett litet hus."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyükannesi ne yapıyor?",
+      "options": [
+        "Mantar çorbası",
+        "Reçel",
+        "Ekmek",
+        "Yaban mersinli turta"
+      ],
+      "answer": 3,
+      "feedback": "\"Blåbär\" yaban mersini.",
+      "evidence": "Min mormor bakar paj av blåbären."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "hr-kolay-01",
+  "level": "HR",
+  "sublevel": "kolay",
+  "title": "Bok, ja sam Ivana",
+  "topic": "Tanışma",
+  "instructions": "Ivana kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Ivana",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Bok! Ja sam Ivana."
+    },
+    {
+      "speaker": "i",
+      "text": "Imam trideset četiri godine."
+    },
+    {
+      "speaker": "i",
+      "text": "Rođena sam u Splitu, ali sada živim u Zagrebu."
+    },
+    {
+      "speaker": "i",
+      "text": "Radim kao vozačica hitne pomoći."
+    },
+    {
+      "speaker": "i",
+      "text": "Volim more, glazbu i palačinke."
+    },
+    {
+      "speaker": "i",
+      "text": "Imam sina. On ima pet godina."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ivana şimdi nerede yaşıyor?",
+      "options": [
+        "Dubrovnik'te",
+        "Split'te",
+        "Zadar'da",
+        "Zagreb'de"
+      ],
+      "answer": 3,
+      "feedback": "Splitli ama şimdi Zagreb'de.",
+      "evidence": "ali sada živim u Zagrebu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Ambulans şoförü",
+        "Müzisyen",
+        "Aşçı",
+        "Doktor"
+      ],
+      "answer": 0,
+      "feedback": "\"Hitna pomoć\" ambulans, acil yardım.",
+      "evidence": "Radim kao vozačica hitne pomoći."
+    },
+    {
+      "id": "q3",
+      "prompt": "Oğlu kaç yaşında?",
+      "options": [
+        "34",
+        "4",
+        "15",
+        "5"
+      ],
+      "answer": 3,
+      "feedback": "\"Pet godina\" beş yaş.",
+      "evidence": "Imam sina. On ima pet godina."
+    }
+  ]
+}

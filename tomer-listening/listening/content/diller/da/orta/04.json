@@ -1,0 +1,137 @@
+{
+  "id": "da-orta-04",
+  "level": "DA",
+  "sublevel": "orta",
+  "title": "Hos optikeren",
+  "topic": "Sağlık",
+  "instructions": "Gözlükçüde göz muayenesi. Sorun ve çözüm ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Gözlükçü",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Hej, hvad kan jeg hjælpe med?"
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg tror, jeg har brug for briller. Jeg får ondt i hovedet."
+    },
+    {
+      "speaker": "o",
+      "text": "Hvornår sker det?"
+    },
+    {
+      "speaker": "k",
+      "text": "Når jeg læser om aftenen."
+    },
+    {
+      "speaker": "o",
+      "text": "Sæt dig her. Kan du læse den øverste linje?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, let nok."
+    },
+    {
+      "speaker": "o",
+      "text": "Og den nederste?"
+    },
+    {
+      "speaker": "k",
+      "text": "Er der en nederste?"
+    },
+    {
+      "speaker": "o",
+      "text": "Ha ha! Ja. Du har brug for læsebriller, men ikke til at køre bil."
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg underviser i dansk, så jeg læser meget."
+    },
+    {
+      "speaker": "o",
+      "text": "Så anbefaler jeg også bedre lys på dit skrivebord."
+    },
+    {
+      "speaker": "k",
+      "text": "Hvor længe tager det at lave brillerne?"
+    },
+    {
+      "speaker": "o",
+      "text": "En uge. Vælg en ramme: Den røde klæder dig."
+    },
+    {
+      "speaker": "k",
+      "text": "Mine elever vil grine, men jeg tager den!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşterinin şikâyeti ne?",
+      "options": [
+        "Baş dönmesi",
+        "Göz kızarıklığı",
+        "Baş ağrısı",
+        "Uykusuzluk"
+      ],
+      "answer": 2,
+      "feedback": "\"Ondt i hovedet\" baş ağrısı.",
+      "evidence": "Jeg får ondt i hovedet."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gözlük ne için gerekli?",
+      "options": [
+        "Araba kullanmak",
+        "Her zaman",
+        "Televizyon",
+        "Okumak"
+      ],
+      "answer": 3,
+      "feedback": "\"Læsebriller\" okuma gözlüğü.",
+      "evidence": "Du har brug for læsebriller, men ikke til at køre bil."
+    },
+    {
+      "id": "q3",
+      "prompt": "Gözlükçü ayrıca ne öneriyor?",
+      "options": [
+        "İlaç",
+        "Erken uyumak",
+        "Daha iyi ışık",
+        "Daha az okumak"
+      ],
+      "answer": 2,
+      "feedback": "\"Bedre lys\" daha iyi ışık.",
+      "evidence": "Så anbefaler jeg også bedre lys på dit skrivebord."
+    },
+    {
+      "id": "q4",
+      "prompt": "Gözlük ne zaman hazır?",
+      "options": [
+        "Yarın",
+        "1 saat sonra",
+        "1 ay sonra",
+        "1 hafta sonra"
+      ],
+      "answer": 3,
+      "feedback": "\"En uge\" bir hafta.",
+      "evidence": "En uge."
+    }
+  ]
+}

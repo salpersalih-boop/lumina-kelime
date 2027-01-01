@@ -1,0 +1,100 @@
+{
+  "id": "hu-kolay-04",
+  "level": "HU",
+  "sublevel": "kolay",
+  "title": "Gábor egy napja",
+  "topic": "Günlük hayat",
+  "instructions": "Gábor'un bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Gábor reggel fél hétkor kel."
+    },
+    {
+      "speaker": "n",
+      "text": "Először megeteti a halait. Húsz hala van."
+    },
+    {
+      "speaker": "n",
+      "text": "Reggelire vajas kenyeret eszik és kakaót iszik."
+    },
+    {
+      "speaker": "n",
+      "text": "Gábor orvos egy gyerekkórházban."
+    },
+    {
+      "speaker": "n",
+      "text": "Metróval megy dolgozni, és útközben keresztrejtvényt fejt."
+    },
+    {
+      "speaker": "n",
+      "text": "Délben levest eszik, mert leves nélkül nincs ebéd!"
+    },
+    {
+      "speaker": "n",
+      "text": "Öt órakor végez."
+    },
+    {
+      "speaker": "n",
+      "text": "Este a feleségével táncolni jár."
+    },
+    {
+      "speaker": "n",
+      "text": "Tizenegykor fekszik le."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gábor kaçta kalkıyor?",
+      "options": [
+        "06.30",
+        "06.00",
+        "07.00",
+        "07.30"
+      ],
+      "answer": 0,
+      "feedback": "\"Fél hét\" yediye yarım kala: 06.30.",
+      "evidence": "Gábor reggel fél hétkor kel."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Akvaryumda",
+        "Çocuk hastanesinde",
+        "Metroda",
+        "Lokantada"
+      ],
+      "answer": 1,
+      "feedback": "\"Gyerekkórház\" çocuk hastanesi.",
+      "evidence": "Gábor orvos egy gyerekkórházban."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "Yemek pişiriyor",
+        "Bulmaca çözüyor",
+        "Dansa gidiyor",
+        "Balık tutuyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Táncolni jár\" dansa gidiyor.",
+      "evidence": "Este a feleségével táncolni jár."
+    }
+  ]
+}

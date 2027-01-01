@@ -1,0 +1,137 @@
+{
+  "id": "id-orta-01",
+  "level": "ID",
+  "sublevel": "orta",
+  "title": "Pesan meja untuk keluarga",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "h": {
+      "name": "Bay Hadi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restoran Sari Laut, selamat siang!"
+    },
+    {
+      "speaker": "h",
+      "text": "Selamat siang. Saya mau pesan meja untuk hari Minggu."
+    },
+    {
+      "speaker": "r",
+      "text": "Untuk berapa orang?"
+    },
+    {
+      "speaker": "h",
+      "text": "Lima belas orang. Eh, maaf, delapan belas. Keluarga saya besar!"
+    },
+    {
+      "speaker": "r",
+      "text": "Jam berapa, Pak?"
+    },
+    {
+      "speaker": "h",
+      "text": "Jam dua belas siang."
+    },
+    {
+      "speaker": "r",
+      "text": "Maaf, jam dua belas penuh. Jam satu bagaimana?"
+    },
+    {
+      "speaker": "h",
+      "text": "Boleh. Apakah ada tempat untuk anak-anak?"
+    },
+    {
+      "speaker": "r",
+      "text": "Ada, dan ada kolam ikan juga."
+    },
+    {
+      "speaker": "h",
+      "text": "Bagus! Ibu saya tidak makan udang, dia alergi."
+    },
+    {
+      "speaker": "r",
+      "text": "Baik, saya catat. Mau pesan makanan sekarang?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ya, tiga ikan bakar besar."
+    },
+    {
+      "speaker": "r",
+      "text": "Untuk delapan belas orang, sebaiknya lima, Pak."
+    },
+    {
+      "speaker": "h",
+      "text": "Baiklah, lima!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "18",
+        "12",
+        "15",
+        "8"
+      ],
+      "answer": 0,
+      "feedback": "\"Delapan belas\" on sekiz.",
+      "evidence": "Eh, maaf, delapan belas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon kaçta?",
+      "options": [
+        "11.00",
+        "13.00",
+        "14.00",
+        "12.00"
+      ],
+      "answer": 1,
+      "feedback": "On iki dolu, bir uygun.",
+      "evidence": "Jam satu bagaimana?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Annesi ne yiyemiyor?",
+      "options": [
+        "Acı",
+        "Yumurta",
+        "Karides",
+        "Balık"
+      ],
+      "answer": 2,
+      "feedback": "\"Udang\" karides.",
+      "evidence": "Ibu saya tidak makan udang, dia alergi."
+    },
+    {
+      "id": "q4",
+      "prompt": "Sonunda kaç balık söylüyor?",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "15"
+      ],
+      "answer": 2,
+      "feedback": "Garson üç yerine beş öneriyor.",
+      "evidence": "Baiklah, lima!"
+    }
+  ]
+}

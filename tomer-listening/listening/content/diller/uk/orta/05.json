@@ -1,0 +1,156 @@
+{
+  "id": "uk-orta-05",
+  "level": "UK",
+  "sublevel": "orta",
+  "title": "Нічний потяг до Карпат",
+  "titleLatin": "Niçnıy potyah do Karpat",
+  "topic": "Yolculuk",
+  "instructions": "Tren bileti alınıyor. Saat, yer ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Добрий день, мені потрібен квиток до Яремча.",
+      "latin": "Dobrıy den, meni potriben kvıtok do Yaremça."
+    },
+    {
+      "speaker": "k",
+      "text": "Прямого потяга сьогодні немає. Є нічний до Івано-Франківська, а далі автобусом.",
+      "latin": "Pryamoho potyaha sohodni nemaye. Ye niçnıy do İvano-Frankivska, a dali avtobusom."
+    },
+    {
+      "speaker": "p",
+      "text": "О котрій він відправляється?",
+      "latin": "O kotriy vin vidpravlyayetsya?"
+    },
+    {
+      "speaker": "k",
+      "text": "О двадцять другій тридцять. Прибуває о сьомій ранку.",
+      "latin": "O dvadtsyat druhiy trıdtsyat. Prıbuvaye o somiy ranku."
+    },
+    {
+      "speaker": "p",
+      "text": "Добре. Мені нижнє місце, будь ласка.",
+      "latin": "Dobre. Meni nıjnye mistse, bud laska."
+    },
+    {
+      "speaker": "k",
+      "text": "Нижніх немає, тільки верхнє біля туалету.",
+      "latin": "Nıjnih nemaye, tilkı verhnye bilya tualetu."
+    },
+    {
+      "speaker": "p",
+      "text": "Ой, а в іншому вагоні?",
+      "latin": "Oy, a v inşomu vahoni?"
+    },
+    {
+      "speaker": "k",
+      "text": "Є нижнє в жіночому купе, але дорожче, шістсот гривень.",
+      "latin": "Ye nıjnye v jinoçomu kupe, ale dorojçe, şistsot hrıven."
+    },
+    {
+      "speaker": "p",
+      "text": "Беру! Чай у потязі є?",
+      "latin": "Beru! Çay u potyazi ye?"
+    },
+    {
+      "speaker": "k",
+      "text": "Звичайно! У гарних склянках.",
+      "latin": "Zvıçayno! U harnıh sklyankah."
+    },
+    {
+      "speaker": "p",
+      "text": "А коли йде автобус?",
+      "latin": "A kolı yde avtobus?"
+    },
+    {
+      "speaker": "k",
+      "text": "Кожні пів години. Дорога займає півтори години.",
+      "latin": "Kojni piv hodını. Doroha zaymaye pivtorı hodını."
+    },
+    {
+      "speaker": "p",
+      "text": "Чи є в горах сніг?",
+      "latin": "Çı ye v horah snih?"
+    },
+    {
+      "speaker": "k",
+      "text": "Вчора випало двадцять сантиметрів.",
+      "latin": "Vçora vıpalo dvadtsyat santımetriv."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden otobüse de binecek?",
+      "options": [
+        "Tren pahalı",
+        "Otobüs hızlı",
+        "Doğrudan tren yok",
+        "Tren bozuk"
+      ],
+      "answer": 2,
+      "feedback": "\"Прямого потяга немає\".",
+      "evidence": "Прямого потяга сьогодні немає.",
+      "evidenceLatin": "Pryamoho potyaha sohodni nemaye."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gece treni kaçta kalkıyor?",
+      "options": [
+        "22.30",
+        "20.30",
+        "07.00",
+        "23.30"
+      ],
+      "answer": 0,
+      "feedback": "\"Двадцять друга тридцять\".",
+      "evidence": "О двадцять другій тридцять. Прибуває о сьомій ранку.",
+      "evidenceLatin": "O dvadtsyat druhiy trıdtsyat. Prıbuvaye o somiy ranku."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi yeri alıyor?",
+      "options": [
+        "Üst yatak",
+        "Koltuk",
+        "Kadın kompartımanında alt yatak",
+        "Tuvalet yanında üst yatak"
+      ],
+      "answer": 2,
+      "feedback": "\"Жіноче купе\" kadın kompartımanı.",
+      "evidence": "Є нижнє в жіночому купе, але дорожче, шістсот гривень.",
+      "evidenceLatin": "Ye nıjnye v jinoçomu kupe, ale dorojçe, şistsot hrıven."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otobüs ne sıklıkta var?",
+      "options": [
+        "Bir buçuk saatte bir",
+        "Günde bir",
+        "Saatte bir",
+        "Yarım saatte bir"
+      ],
+      "answer": 3,
+      "feedback": "Bir buçuk saat yolun süresi.",
+      "evidence": "Кожні пів години.",
+      "evidenceLatin": "Kojni piv hodını."
+    }
+  ]
+}

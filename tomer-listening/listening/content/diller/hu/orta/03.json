@@ -1,0 +1,153 @@
+{
+  "id": "hu-orta-03",
+  "level": "HU",
+  "sublevel": "orta",
+  "title": "Kiadó lakás Pesten",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Defne",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Jó napot, jöjjön be! Ez egy százéves ház."
+    },
+    {
+      "speaker": "d",
+      "text": "Jó napot! Milyen magas a mennyezet!"
+    },
+    {
+      "speaker": "t",
+      "text": "Négy méter. Télen ezért kicsit hideg van, de nyáron kellemes."
+    },
+    {
+      "speaker": "d",
+      "text": "Mennyi a bérleti díj?"
+    },
+    {
+      "speaker": "t",
+      "text": "Kétszázezer forint havonta. A közös költség benne van, a gáz és a villany nincs."
+    },
+    {
+      "speaker": "d",
+      "text": "Van mosógép?"
+    },
+    {
+      "speaker": "t",
+      "text": "Van, de hangos. Este nyolc után ne használja, kérem."
+    },
+    {
+      "speaker": "d",
+      "text": "Értem. Ezek a bútorok maradnak?"
+    },
+    {
+      "speaker": "t",
+      "text": "Az ágy és a zongora marad. A szekrényt elviszem, az anyámé volt."
+    },
+    {
+      "speaker": "d",
+      "text": "A zongora marad? Nagyon szeretek zongorázni!"
+    },
+    {
+      "speaker": "t",
+      "text": "Ennek örülök, mert nem fér ki az ajtón! Harminc éve próbáljuk."
+    },
+    {
+      "speaker": "d",
+      "text": "És hogyan hozták be?"
+    },
+    {
+      "speaker": "t",
+      "text": "Az ablakon, daruval. Akkor az egész utca nézte."
+    },
+    {
+      "speaker": "d",
+      "text": "Milyenek a szomszédok?"
+    },
+    {
+      "speaker": "t",
+      "text": "Lent egy cukrászda van. Zárás előtt olcsóbban adják a süteményt."
+    },
+    {
+      "speaker": "d",
+      "text": "Ez veszélyes! Mikor költözhetek be?"
+    },
+    {
+      "speaker": "t",
+      "text": "Május elsején. Két havi kaució kell."
+    },
+    {
+      "speaker": "d",
+      "text": "Rendben, kiveszem a lakást. A zongora miatt és a sütemény miatt!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Daire kışın neden serin?",
+      "options": [
+        "Tavan çok yüksek",
+        "Pencere kırık",
+        "Zemin katta",
+        "Isıtma yok"
+      ],
+      "answer": 0,
+      "feedback": "\"Mennyezet\" tavan, dört metre.",
+      "evidence": "Négy méter. Télen ezért kicsit hideg van"
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiraya ne dahil?",
+      "options": [
+        "Gaz",
+        "Elektrik",
+        "Ortak gider",
+        "Hepsi"
+      ],
+      "answer": 2,
+      "feedback": "\"Közös költség\" aidat.",
+      "evidence": "A közös költség benne van, a gáz és a villany nincs."
+    },
+    {
+      "id": "q3",
+      "prompt": "Piyano neden evde kalıyor?",
+      "options": [
+        "Komşunun",
+        "Kapıdan sığmıyor",
+        "Satılık",
+        "Bozuk"
+      ],
+      "answer": 1,
+      "feedback": "Pencereden vinçle sokulmuş.",
+      "evidence": "mert nem fér ki az ajtón!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Alt katta ne var?",
+      "options": [
+        "Kafe",
+        "Müzik okulu",
+        "Market",
+        "Pastane"
+      ],
+      "answer": 3,
+      "feedback": "\"Cukrászda\" pastane.",
+      "evidence": "Lent egy cukrászda van."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "sv-zor-04",
+  "level": "SV",
+  "sublevel": "zor",
+  "title": "Hyllan som var för lång",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Mobilya mağazasıyla telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Bayan Ek",
+      "voice": "female"
+    },
+    "s": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Möbelhuset, du talar med Anton."
+    },
+    {
+      "speaker": "k",
+      "text": "Hej, jag heter Karin Ek. Jag köpte en bokhylla hos er i går och har byggt i fem timmar."
+    },
+    {
+      "speaker": "s",
+      "text": "Oj! Är det något som fattas?"
+    },
+    {
+      "speaker": "k",
+      "text": "Tvärtom. Jag har elva skruvar och en dörr kvar!"
+    },
+    {
+      "speaker": "s",
+      "text": "En dörr? Bokhyllan har ingen dörr."
+    },
+    {
+      "speaker": "k",
+      "text": "Det var det jag trodde. Dessutom är den två och en halv meter hög. Mitt tak är två och trettio."
+    },
+    {
+      "speaker": "s",
+      "text": "Jag förstår. Kan du läsa numret på kartongen?"
+    },
+    {
+      "speaker": "k",
+      "text": "Fyra, noll, sju, sju."
+    },
+    {
+      "speaker": "s",
+      "text": "Det är ett klädskåp, inte en bokhylla. Du fick fel kartong på lagret. Jag är hemskt ledsen."
+    },
+    {
+      "speaker": "k",
+      "text": "Fem timmar! Min man sa hela tiden att det såg ut som ett skåp."
+    },
+    {
+      "speaker": "s",
+      "text": "Vi hämtar skåpet på onsdag och tar med rätt hylla. Det kostar ingenting."
+    },
+    {
+      "speaker": "k",
+      "text": "Måste jag ta isär det?"
+    },
+    {
+      "speaker": "s",
+      "text": "Nej, det gör vi. Och vi bygger hyllan åt dig också."
+    },
+    {
+      "speaker": "k",
+      "text": "Tack! Då bjuder jag på kaffe."
+    },
+    {
+      "speaker": "s",
+      "text": "Och du får ett presentkort på trehundra kronor."
+    },
+    {
+      "speaker": "k",
+      "text": "Snällt. Men säg inget till min man!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bayan Ek'in elinde ne fazla kaldı?",
+      "options": [
+        "11 vida ve bir kapı",
+        "Hiçbir şey",
+        "5 vida",
+        "İki raf"
+      ],
+      "answer": 0,
+      "feedback": "\"Skruvar\" vidalar, \"dörr\" kapı.",
+      "evidence": "Jag har elva skruvar och en dörr kvar!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Aslında ne kurmuş?",
+      "options": [
+        "Masa",
+        "Kitaplık",
+        "Gardırop",
+        "Yatak"
+      ],
+      "answer": 2,
+      "feedback": "\"Klädskåp\" gardırop.",
+      "evidence": "Det är ett klädskåp, inte en bokhylla."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hata nerede oldu?",
+      "options": [
+        "Numara silinmişti",
+        "Yanlış okudu",
+        "Kocası karıştırdı",
+        "Depoda yanlış kutu verildi"
+      ],
+      "answer": 3,
+      "feedback": "\"Lager\" depo.",
+      "evidence": "Du fick fel kartong på lagret."
+    },
+    {
+      "id": "q4",
+      "prompt": "Dolabı kim sökecek?",
+      "options": [
+        "Komşusu",
+        "Mağaza çalışanları",
+        "Kocası",
+        "Bayan Ek"
+      ],
+      "answer": 1,
+      "feedback": "\"Nej, det gör vi\": biz yaparız.",
+      "evidence": "Nej, det gör vi."
+    },
+    {
+      "id": "q5",
+      "prompt": "Bayan Ek neyi gizlemek istiyor?",
+      "options": [
+        "Adresini",
+        "Fiyatı",
+        "Kocasının haklı olduğunu",
+        "Kazayı"
+      ],
+      "answer": 2,
+      "feedback": "Kocası baştan \"dolaba benziyor\" demiş.",
+      "evidence": "Min man sa hela tiden att det såg ut som ett skåp."
+    }
+  ]
+}

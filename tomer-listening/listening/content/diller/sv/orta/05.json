@@ -1,0 +1,129 @@
+{
+  "id": "sv-orta-05",
+  "level": "SV",
+  "sublevel": "orta",
+  "title": "Nattåget till Abisko",
+  "topic": "Yolculuk",
+  "instructions": "Gece treni için bilet. Saat, yer ve hava durumuna dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "t": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Hej, jag vill åka till Abisko och se norrskenet."
+    },
+    {
+      "speaker": "t",
+      "text": "Roligt! Vilken dag?"
+    },
+    {
+      "speaker": "p",
+      "text": "På torsdag."
+    },
+    {
+      "speaker": "t",
+      "text": "Nattåget går kvart över sex på kvällen och kommer fram klockan elva nästa dag."
+    },
+    {
+      "speaker": "p",
+      "text": "Så länge? Det är ju sjutton timmar!"
+    },
+    {
+      "speaker": "t",
+      "text": "Ja, Sverige är långt. Vill du ha sittplats eller säng?"
+    },
+    {
+      "speaker": "p",
+      "text": "Säng, absolut."
+    },
+    {
+      "speaker": "t",
+      "text": "Det kostar åttahundra kronor."
+    },
+    {
+      "speaker": "p",
+      "text": "Okej. Finns det mat på tåget?"
+    },
+    {
+      "speaker": "t",
+      "text": "Ja, men restaurangen stänger klockan nio."
+    },
+    {
+      "speaker": "p",
+      "text": "Hur är vädret där uppe?"
+    },
+    {
+      "speaker": "t",
+      "text": "Minus tjugo och klar himmel. Perfekt för norrsken, men ta med varma skor!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden gidiyor?",
+      "options": [
+        "Ailesi için",
+        "Kuzey ışıklarını görmek için",
+        "Kayak için",
+        "İş için"
+      ],
+      "answer": 1,
+      "feedback": "\"Norrsken\" kuzey ışıkları.",
+      "evidence": "jag vill åka till Abisko och se norrskenet."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tren kaçta kalkıyor?",
+      "options": [
+        "17.45",
+        "06.15",
+        "18.15",
+        "23.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Kvart över sex\" altıyı çeyrek geçe, akşam.",
+      "evidence": "Nattåget går kvart över sex på kvällen"
+    },
+    {
+      "id": "q3",
+      "prompt": "Restoran kaçta kapanıyor?",
+      "options": [
+        "19.00",
+        "20.00",
+        "21.00",
+        "23.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Klockan nio\" dokuzda.",
+      "evidence": "Ja, men restaurangen stänger klockan nio."
+    },
+    {
+      "id": "q4",
+      "prompt": "Görevli ne götürmesini söylüyor?",
+      "options": [
+        "Yemek",
+        "Uyku tulumu",
+        "El feneri",
+        "Sıcak ayakkabı"
+      ],
+      "answer": 3,
+      "feedback": "\"Varma skor\" sıcak tutan ayakkabı.",
+      "evidence": "men ta med varma skor!"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "no-kolay-03",
+  "level": "NO",
+  "sublevel": "kolay",
+  "title": "På fisketorget",
+  "topic": "Alışveriş",
+  "instructions": "Balık pazarında kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "God dag! Hva skal det være?"
+    },
+    {
+      "speaker": "k",
+      "text": "Hva er ferskt i dag?"
+    },
+    {
+      "speaker": "f",
+      "text": "Laksen kom i morges."
+    },
+    {
+      "speaker": "k",
+      "text": "Da tar jeg en halv kilo laks."
+    },
+    {
+      "speaker": "f",
+      "text": "Noe mer?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, ti reker."
+    },
+    {
+      "speaker": "f",
+      "text": "Hundre og førti kroner."
+    },
+    {
+      "speaker": "k",
+      "text": "Kan jeg få en pose?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri hangi balığı alıyor?",
+      "options": [
+        "Morina",
+        "Ton balığı",
+        "Ringa",
+        "Somon"
+      ],
+      "answer": 3,
+      "feedback": "\"Laks\" somon.",
+      "evidence": "Da tar jeg en halv kilo laks."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç karides alıyor?",
+      "options": [
+        "4",
+        "2",
+        "20",
+        "10"
+      ],
+      "answer": 3,
+      "feedback": "\"Ti\" on, \"reker\" karides.",
+      "evidence": "Ja, ti reker."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "140 kron",
+        "114 kron",
+        "40 kron",
+        "104 kron"
+      ],
+      "answer": 0,
+      "feedback": "\"Hundre og førti\" yüz kırk.",
+      "evidence": "Hundre og førti kroner."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "no-orta-04",
+  "level": "NO",
+  "sublevel": "orta",
+  "title": "På legevakta",
+  "topic": "Sağlık",
+  "instructions": "Acil serviste. Kaza, sorun ve tavsiyeler.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Hva har skjedd?"
+    },
+    {
+      "speaker": "p",
+      "text": "Jeg falt på isen utenfor huset. Håndleddet gjør vondt."
+    },
+    {
+      "speaker": "l",
+      "text": "Høyre eller venstre?"
+    },
+    {
+      "speaker": "p",
+      "text": "Venstre. Heldigvis, for jeg er høyrehendt."
+    },
+    {
+      "speaker": "l",
+      "text": "Kan du bevege fingrene?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ja, men det gjør vondt."
+    },
+    {
+      "speaker": "l",
+      "text": "Vi tar et bilde... Ja, det er brukket, men det er et lite brudd."
+    },
+    {
+      "speaker": "p",
+      "text": "Å nei. Må jeg opereres?"
+    },
+    {
+      "speaker": "l",
+      "text": "Nei, du får gips i fire uker."
+    },
+    {
+      "speaker": "p",
+      "text": "Kan jeg jobbe? Jeg er pianolærer."
+    },
+    {
+      "speaker": "l",
+      "text": "Du kan undervise, men ikke spille selv."
+    },
+    {
+      "speaker": "p",
+      "text": "Elevene mine blir glade!"
+    },
+    {
+      "speaker": "l",
+      "text": "Ta en smertestillende før du legger deg hvis det trengs. Og strø sand foran døra!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hasta nasıl yaralandı?",
+      "options": [
+        "Buzda düştü",
+        "Merdivenden düştü",
+        "Kayakta düştü",
+        "Piyano düştü"
+      ],
+      "answer": 0,
+      "feedback": "\"Is\" buz.",
+      "evidence": "Jeg falt på isen utenfor huset."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Yalnızca morluk",
+        "Parmağı çıkmış",
+        "Küçük bir kırık",
+        "Kesik"
+      ],
+      "answer": 2,
+      "feedback": "\"Brukket\" kırık; sol bilek.",
+      "evidence": "Ja, det er brukket, men det er et lite brudd."
+    },
+    {
+      "id": "q3",
+      "prompt": "Alçı kaç hafta kalacak?",
+      "options": [
+        "14",
+        "2",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "feedback": "\"Gips\" alçı.",
+      "evidence": "Nei, du får gips i fire uker."
+    },
+    {
+      "id": "q4",
+      "prompt": "Doktor evin önü için ne öneriyor?",
+      "options": [
+        "Işık takmak",
+        "Kar küremek",
+        "Kum dökmek",
+        "Halı sermek"
+      ],
+      "answer": 2,
+      "feedback": "\"Strø sand\" kum serpmek.",
+      "evidence": "Og strø sand foran døra!"
+    }
+  ]
+}

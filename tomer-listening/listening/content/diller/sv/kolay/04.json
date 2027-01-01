@@ -1,0 +1,100 @@
+{
+  "id": "sv-kolay-04",
+  "level": "SV",
+  "sublevel": "kolay",
+  "title": "Amirs vardag",
+  "topic": "Günlük hayat",
+  "instructions": "Amir'in bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Amir vaknar klockan halv sex."
+    },
+    {
+      "speaker": "n",
+      "text": "Han äter gröt med äpple och dricker te."
+    },
+    {
+      "speaker": "n",
+      "text": "Han är tågförare och kör tåg mellan Uppsala och Stockholm."
+    },
+    {
+      "speaker": "n",
+      "text": "På vintern är det mörkt när han börjar och mörkt när han slutar."
+    },
+    {
+      "speaker": "n",
+      "text": "Klockan tre är han ledig."
+    },
+    {
+      "speaker": "n",
+      "text": "Då hämtar han sin dotter på förskolan."
+    },
+    {
+      "speaker": "n",
+      "text": "De går till biblioteket eller åker skridskor."
+    },
+    {
+      "speaker": "n",
+      "text": "På kvällen lagar hans fru mat, och Amir diskar."
+    },
+    {
+      "speaker": "n",
+      "text": "Klockan nio sover han redan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Amir kaçta uyanıyor?",
+      "options": [
+        "05.30",
+        "06.30",
+        "05.00",
+        "06.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Halv sex\" altıya yarım kala: 05.30.",
+      "evidence": "Amir vaknar klockan halv sex."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Kütüphaneci",
+        "Tren makinisti",
+        "Aşçı",
+        "Öğretmen"
+      ],
+      "answer": 1,
+      "feedback": "\"Tågförare\" makinist.",
+      "evidence": "Han är tågförare och kör tåg mellan Uppsala och Stockholm."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam ne yapıyor?",
+      "options": [
+        "Yemek yapıyor",
+        "Bulaşık yıkıyor",
+        "Paten kayıyor",
+        "Kitap okuyor"
+      ],
+      "answer": 1,
+      "feedback": "Yemeği eşi yapıyor, bulaşığı Amir yıkıyor.",
+      "evidence": "På kvällen lagar hans fru mat, och Amir diskar."
+    }
+  ]
+}

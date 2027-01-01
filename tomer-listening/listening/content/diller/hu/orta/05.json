@@ -1,0 +1,137 @@
+{
+  "id": "hu-orta-05",
+  "level": "HU",
+  "sublevel": "orta",
+  "title": "Vonat a Balatonra",
+  "topic": "Yolculuk",
+  "instructions": "Gişede tren bileti. Saat, yer ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "u": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "p": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "u",
+      "text": "Jó napot! Két jegyet kérek Siófokra, mára."
+    },
+    {
+      "speaker": "p",
+      "text": "Oda-vissza?"
+    },
+    {
+      "speaker": "u",
+      "text": "Igen, vissza holnap este."
+    },
+    {
+      "speaker": "p",
+      "text": "A következő vonat tíz perc múlva indul, de azon már csak állóhely van."
+    },
+    {
+      "speaker": "u",
+      "text": "És utána?"
+    },
+    {
+      "speaker": "p",
+      "text": "Negyed tizenkettőkor. Azon van ülőhely."
+    },
+    {
+      "speaker": "u",
+      "text": "Akkor azt kérem. Az egyik utas gyerek, hétéves."
+    },
+    {
+      "speaker": "p",
+      "text": "A gyereknek ingyenes. Összesen négyezer forint."
+    },
+    {
+      "speaker": "u",
+      "text": "Nagyszerű! Vihetünk gumicsónakot?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ha nincs felfújva, igen."
+    },
+    {
+      "speaker": "u",
+      "text": "Melyik vágányról indul?"
+    },
+    {
+      "speaker": "p",
+      "text": "A hetedikről. De figyelje a táblát, néha változik."
+    },
+    {
+      "speaker": "u",
+      "text": "Köszönöm!"
+    },
+    {
+      "speaker": "p",
+      "text": "Jó fürdést! A víz huszonöt fokos."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden ilk trene binmiyorlar?",
+      "options": [
+        "Kaçırdılar",
+        "Çok pahalı",
+        "Siófok'a gitmiyor",
+        "Yalnızca ayakta yer var"
+      ],
+      "answer": 3,
+      "feedback": "\"Állóhely\" ayakta yer.",
+      "evidence": "de azon már csak állóhely van."
+    },
+    {
+      "id": "q2",
+      "prompt": "Trenleri kaçta kalkıyor?",
+      "options": [
+        "11.15",
+        "12.15",
+        "10.10",
+        "11.45"
+      ],
+      "answer": 0,
+      "feedback": "\"Negyed tizenkettő\" on birin on beşi: 11.15. On ikiyi çeyrek geçe değil!",
+      "evidence": "Negyed tizenkettőkor. Azon van ülőhely."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çocuk ne ödüyor?",
+      "options": [
+        "2.000 forint",
+        "700 forint",
+        "4.000 forint",
+        "Hiçbir şey"
+      ],
+      "answer": 3,
+      "feedback": "\"Ingyenes\" ücretsiz.",
+      "evidence": "A gyereknek ingyenes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Şişme bot nasıl götürülebilir?",
+      "options": [
+        "Ek ücretle",
+        "Bagaj vagonunda",
+        "Havası inikse",
+        "Götürülemez"
+      ],
+      "answer": 2,
+      "feedback": "\"Felfújva\" şişirilmiş.",
+      "evidence": "Ha nincs felfújva, igen."
+    }
+  ]
+}

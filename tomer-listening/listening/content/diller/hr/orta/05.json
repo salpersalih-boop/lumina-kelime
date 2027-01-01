@@ -1,0 +1,137 @@
+{
+  "id": "hr-orta-05",
+  "level": "HR",
+  "sublevel": "orta",
+  "title": "Trajekt za Hvar",
+  "topic": "Yolculuk",
+  "instructions": "Limanda feribot bileti. Saat, araba ve fiyat.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Dobar dan! Kada ide sljedeći trajekt za Hvar?"
+    },
+    {
+      "speaker": "s",
+      "text": "Za dvadeset minuta, ali za automobile više nema mjesta."
+    },
+    {
+      "speaker": "p",
+      "text": "A sljedeći?"
+    },
+    {
+      "speaker": "s",
+      "text": "U pola tri. Morate doći barem sat ranije."
+    },
+    {
+      "speaker": "p",
+      "text": "Koliko je karta za auto i dvije osobe?"
+    },
+    {
+      "speaker": "s",
+      "text": "Pedeset dva eura."
+    },
+    {
+      "speaker": "p",
+      "text": "Skupo! A bez auta?"
+    },
+    {
+      "speaker": "s",
+      "text": "Dvanaest eura, i brzi brod ide odmah."
+    },
+    {
+      "speaker": "p",
+      "text": "Gdje mogu ostaviti auto?"
+    },
+    {
+      "speaker": "s",
+      "text": "Na parkiralištu iza crkve, deset eura na dan."
+    },
+    {
+      "speaker": "p",
+      "text": "Dobro, onda idemo bez auta."
+    },
+    {
+      "speaker": "s",
+      "text": "Pametno. Na Hvaru su ulice uske."
+    },
+    {
+      "speaker": "p",
+      "text": "A kako ćemo do hotela?"
+    },
+    {
+      "speaker": "s",
+      "text": "Pješice. Sve je blizu, samo su stube strme!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "İlk feribota neden binemiyorlar?",
+      "options": [
+        "Bozuk",
+        "Kaçırdılar",
+        "Arabalara yer yok",
+        "Çok pahalı"
+      ],
+      "answer": 2,
+      "feedback": "\"Trajekt\" araba vapuru.",
+      "evidence": "ali za automobile više nema mjesta."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sonraki araba vapuru kaçta?",
+      "options": [
+        "15.00",
+        "14.30",
+        "14.00",
+        "15.30"
+      ],
+      "answer": 1,
+      "feedback": "\"Pola tri\" üçe yarım kala: 14.30.",
+      "evidence": "U pola tri. Morate doći barem sat ranije."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sonunda ne yapıyorlar?",
+      "options": [
+        "Arabasız gidiyorlar",
+        "Araba kiralıyorlar",
+        "Vazgeçiyorlar",
+        "Bekliyorlar"
+      ],
+      "answer": 0,
+      "feedback": "Araba kilisenin arkasındaki otoparkta kalıyor.",
+      "evidence": "Dobro, onda idemo bez auta."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otele nasıl gidecekler?",
+      "options": [
+        "Taksiyle",
+        "Bisikletle",
+        "Otobüsle",
+        "Yürüyerek"
+      ],
+      "answer": 3,
+      "feedback": "\"Pješice\" yürüyerek.",
+      "evidence": "Pješice. Sve je blizu, samo su stube strme!"
+    }
+  ]
+}

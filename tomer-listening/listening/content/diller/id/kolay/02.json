@@ -1,0 +1,96 @@
+{
+  "id": "id-kolay-02",
+  "level": "ID",
+  "sublevel": "kolay",
+  "title": "Rumah di atas air",
+  "topic": "Ev",
+  "instructions": "Su üstünde bir ev anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Agus",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Rumah saya ada di atas air, di desa nelayan."
+    },
+    {
+      "speaker": "a",
+      "text": "Rumah ini dari kayu dan warnanya biru."
+    },
+    {
+      "speaker": "a",
+      "text": "Ada dua kamar tidur, dapur, dan teras kecil."
+    },
+    {
+      "speaker": "a",
+      "text": "Kami tidak punya mobil. Kami punya perahu!"
+    },
+    {
+      "speaker": "a",
+      "text": "Anak-anak pergi ke sekolah dengan perahu."
+    },
+    {
+      "speaker": "a",
+      "text": "Dari teras, ayah saya memancing ikan untuk makan malam."
+    },
+    {
+      "speaker": "a",
+      "text": "Kucing kami sangat senang tinggal di sini."
+    },
+    {
+      "speaker": "a",
+      "text": "Malam hari, saya tidur dan mendengar suara air."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ev hangi malzemeden?",
+      "options": [
+        "Cam",
+        "Taş",
+        "Tuğla",
+        "Ahşap"
+      ],
+      "answer": 3,
+      "feedback": "\"Kayu\" ahşap.",
+      "evidence": "Rumah ini dari kayu dan warnanya biru."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çocuklar okula nasıl gidiyor?",
+      "options": [
+        "Kayıkla",
+        "Arabayla",
+        "Yürüyerek",
+        "Otobüsle"
+      ],
+      "answer": 0,
+      "feedback": "\"Perahu\" kayık.",
+      "evidence": "Anak-anak pergi ke sekolah dengan perahu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Baba terastan ne yapıyor?",
+      "options": [
+        "Yüzüyor",
+        "Balık tutuyor",
+        "Yemek pişiriyor",
+        "Uyuyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Memancing ikan\" balık tutmak.",
+      "evidence": "Dari teras, ayah saya memancing ikan untuk makan malam."
+    }
+  ]
+}

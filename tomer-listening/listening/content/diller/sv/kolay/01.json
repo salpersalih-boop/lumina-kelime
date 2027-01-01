@@ -1,0 +1,88 @@
+{
+  "id": "sv-kolay-01",
+  "level": "SV",
+  "sublevel": "kolay",
+  "title": "Hej, jag heter Elsa",
+  "topic": "Tanışma",
+  "instructions": "Elsa kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Elsa",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Hej! Jag heter Elsa."
+    },
+    {
+      "speaker": "e",
+      "text": "Jag är tjugosju år gammal."
+    },
+    {
+      "speaker": "e",
+      "text": "Jag kommer från Kiruna, men nu bor jag i Göteborg."
+    },
+    {
+      "speaker": "e",
+      "text": "Jag jobbar som brandman."
+    },
+    {
+      "speaker": "e",
+      "text": "Jag gillar kaffe och långa promenader."
+    },
+    {
+      "speaker": "e",
+      "text": "Jag har en katt som heter Sill."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Elsa şimdi nerede yaşıyor?",
+      "options": [
+        "Göteborg'da",
+        "Malmö'de",
+        "Kiruna'da",
+        "Stockholm'de"
+      ],
+      "answer": 0,
+      "feedback": "Kirunalı ama şimdi Göteborg'da yaşıyor.",
+      "evidence": "men nu bor jag i Göteborg."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Garson",
+        "İtfaiyeci",
+        "Veteriner",
+        "Öğretmen"
+      ],
+      "answer": 1,
+      "feedback": "\"Brandman\" itfaiyeci.",
+      "evidence": "Jag jobbar som brandman."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "20",
+        "72",
+        "27",
+        "17"
+      ],
+      "answer": 2,
+      "feedback": "\"Tjugosju\" yirmi yedi.",
+      "evidence": "Jag är tjugosju år gammal."
+    }
+  ]
+}

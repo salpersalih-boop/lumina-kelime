@@ -1,0 +1,113 @@
+{
+  "id": "uk-kolay-04",
+  "level": "UK",
+  "sublevel": "kolay",
+  "title": "День Миколи",
+  "titleLatin": "Den Mıkolı",
+  "topic": "Günlük hayat",
+  "instructions": "Mıkola'nın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Микола прокидається о шостій годині.",
+      "latin": "Mıkola prokıdayetsya o şostiy hodıni."
+    },
+    {
+      "speaker": "n",
+      "text": "Він бігає в парку зі своїм сином.",
+      "latin": "Vin bihaye v parku zi svoyim sınom."
+    },
+    {
+      "speaker": "n",
+      "text": "На сніданок вони їдять кашу з медом.",
+      "latin": "Na snidanok vonı yidyat kaşu z medom."
+    },
+    {
+      "speaker": "n",
+      "text": "О восьмій Микола їде на роботу метро. Станція дуже глибока, тому він читає на ескалаторі.",
+      "latin": "O vosmiy Mıkola yide na robotu metro. Stantsiya duje hlıboka, tomu vin çıtaye na eskalatori."
+    },
+    {
+      "speaker": "n",
+      "text": "Микола працює в музеї. Він охоронець.",
+      "latin": "Mıkola pratsyuye v muzeyi. Vin ohoronets."
+    },
+    {
+      "speaker": "n",
+      "text": "О першій годині він обідає борщем.",
+      "latin": "O perşiy hodıni vin obidaye borşçem."
+    },
+    {
+      "speaker": "n",
+      "text": "О п'ятій музей зачиняється.",
+      "latin": "O pyatiy muzey zaçınyayetsya."
+    },
+    {
+      "speaker": "n",
+      "text": "Увечері Микола малює. Він вчиться в картин!",
+      "latin": "Uveçeri Mıkola malyuye. Vin vçıtsya v kartın!"
+    },
+    {
+      "speaker": "n",
+      "text": "Він лягає спати об одинадцятій.",
+      "latin": "Vin lyahaye spatı ob odınadtsyatiy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mıkola metroda nerede kitap okuyor?",
+      "options": [
+        "Girişte",
+        "Peronda",
+        "Yürüyen merdivende",
+        "Trende"
+      ],
+      "answer": 2,
+      "feedback": "İstasyon çok derin.",
+      "evidence": "тому він читає на ескалаторі.",
+      "evidenceLatin": "tomu vin çıtaye na eskalatori."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Ressam",
+        "Müze güvenlikçisi",
+        "Antrenör",
+        "Rehber"
+      ],
+      "answer": 1,
+      "feedback": "\"Охоронець\" güvenlik görevlisi.",
+      "evidence": "Микола працює в музеї. Він охоронець.",
+      "evidenceLatin": "Mıkola pratsyuye v muzeyi. Vin ohoronets."
+    },
+    {
+      "id": "q3",
+      "prompt": "Müze kaçta kapanıyor?",
+      "options": [
+        "20.00",
+        "17.00",
+        "18.00",
+        "13.00"
+      ],
+      "answer": 1,
+      "feedback": "\"О п'ятій\" beşte.",
+      "evidence": "О п'ятій музей зачиняється.",
+      "evidenceLatin": "O pyatiy muzey zaçınyayetsya."
+    }
+  ]
+}

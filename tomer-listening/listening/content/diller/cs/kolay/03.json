@@ -1,0 +1,100 @@
+{
+  "id": "cs-kolay-03",
+  "level": "CS",
+  "sublevel": "kolay",
+  "title": "V cukrárně",
+  "topic": "Sipariş",
+  "instructions": "Pastanede kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "z": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Dobrý den! Co si dáte?"
+    },
+    {
+      "speaker": "z",
+      "text": "Jeden větrník a dva čaje, prosím."
+    },
+    {
+      "speaker": "p",
+      "text": "S citronem?"
+    },
+    {
+      "speaker": "z",
+      "text": "Jeden s citronem, jeden s mlékem."
+    },
+    {
+      "speaker": "p",
+      "text": "Budete sedět venku?"
+    },
+    {
+      "speaker": "z",
+      "text": "Ne, uvnitř. Prší."
+    },
+    {
+      "speaker": "p",
+      "text": "Sto třicet korun."
+    },
+    {
+      "speaker": "z",
+      "text": "Tady je sto padesát. To je v pořádku."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç çay istiyor?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 3,
+      "feedback": "\"Dva čaje\" iki çay.",
+      "evidence": "Jeden větrník a dva čaje, prosím."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden içeride oturuyorlar?",
+      "options": [
+        "Soğuk",
+        "Yağmur yağıyor",
+        "Gürültülü",
+        "Dışarısı dolu"
+      ],
+      "answer": 1,
+      "feedback": "\"Prší\" yağmur yağıyor.",
+      "evidence": "Ne, uvnitř. Prší."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hesap ne kadar?",
+      "options": [
+        "113 kron",
+        "130 kron",
+        "150 kron",
+        "30 kron"
+      ],
+      "answer": 1,
+      "feedback": "150 veriyor, üstü bahşiş.",
+      "evidence": "Sto třicet korun."
+    }
+  ]
+}

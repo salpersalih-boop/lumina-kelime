@@ -1,0 +1,158 @@
+{
+  "id": "hu-zor-05",
+  "level": "HU",
+  "sublevel": "zor",
+  "title": "Interjú egy mozigépésszel",
+  "topic": "Röportaj",
+  "instructions": "Gezici sinema yapan bir kadınla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Luca",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "A vendégem Luca Farkas. Harmincegy éves, és egy régi busszal járja a falvakat. A buszban mozi van! Luca, honnan jött az ötlet?"
+    },
+    {
+      "speaker": "l",
+      "text": "A falunkban bezárt a mozi, amikor nyolcéves voltam. Az utolsó filmnél elszakadt a szalag, és soha nem tudtam meg a végét. Húsz évvel később megkerestem azt a filmet."
+    },
+    {
+      "speaker": "r",
+      "text": "És jó volt a vége?"
+    },
+    {
+      "speaker": "l",
+      "text": "Borzasztó! De akkor már megvolt a busz."
+    },
+    {
+      "speaker": "r",
+      "text": "Hány ember fér be?"
+    },
+    {
+      "speaker": "l",
+      "text": "Huszonnégy. Régen iskolabusz volt. A vezetőülésből vetítek."
+    },
+    {
+      "speaker": "r",
+      "text": "Mennyibe kerül egy jegy?"
+    },
+    {
+      "speaker": "l",
+      "text": "Amennyit adnak. Volt, aki tojással fizetett. Egyszer kaptam egy élő kacsát is. Ő most velem utazik."
+    },
+    {
+      "speaker": "r",
+      "text": "Mi a legnehezebb?"
+    },
+    {
+      "speaker": "l",
+      "text": "A tél. A busz fűtése gyenge, ezért mindenki takarót hoz. De ilyenkor ülnek a legközelebb egymáshoz."
+    },
+    {
+      "speaker": "r",
+      "text": "Nem félsz, hogy mindenki otthon néz filmet?"
+    },
+    {
+      "speaker": "l",
+      "text": "Otthon megállítod a filmet, és kimész a konyhába. Nálam együtt nevetnek. Ez más."
+    },
+    {
+      "speaker": "r",
+      "text": "Melyik este volt a legszebb?"
+    },
+    {
+      "speaker": "l",
+      "text": "Egy faluban csak egy néző jött, egy idős bácsi. Megkérdeztem, hogy elmaradjon-e. Azt mondta: „Kislányom, én ezen a filmen kértem meg a feleségem kezét.” Kétszer néztük meg."
+    },
+    {
+      "speaker": "r",
+      "text": "Mit tervezel?"
+    },
+    {
+      "speaker": "l",
+      "text": "Egy második buszt. Azt a kacsa vezeti majd!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Luca çocukken neyi öğrenemedi?",
+      "options": [
+        "Otobüs kullanmayı",
+        "Filmin sonunu",
+        "Sinemanın adını",
+        "Okumayı"
+      ],
+      "answer": 1,
+      "feedback": "Film şeridi kopmuş, köyün sineması kapanmış.",
+      "evidence": "és soha nem tudtam meg a végét."
+    },
+    {
+      "id": "q2",
+      "prompt": "Otobüs eskiden neydi?",
+      "options": [
+        "Okul servisi",
+        "Kütüphane",
+        "Turist otobüsü",
+        "Ambulans"
+      ],
+      "answer": 0,
+      "feedback": "\"Iskolabusz\" okul servisi.",
+      "evidence": "Régen iskolabusz volt."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bilet nasıl ödeniyor?",
+      "options": [
+        "Herkes istediği kadar",
+        "24 forint",
+        "Ücretsiz",
+        "Yalnızca yumurtayla"
+      ],
+      "answer": 0,
+      "feedback": "Yumurta ve canlı ördek verenler olmuş.",
+      "evidence": "Amennyit adnak."
+    },
+    {
+      "id": "q4",
+      "prompt": "Evde film izlemekten farkı ne?",
+      "options": [
+        "Filmler yeni",
+        "Ekran büyük",
+        "Birlikte gülünüyor",
+        "Ucuz"
+      ],
+      "answer": 2,
+      "feedback": "\"Együtt nevetnek\".",
+      "evidence": "Nálam együtt nevetnek."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yaşlı adam için film neden önemliydi?",
+      "options": [
+        "Filmde oynamıştı",
+        "İlk filmiydi",
+        "O filmde evlenme teklif etmişti",
+        "Babası çekmişti"
+      ],
+      "answer": 2,
+      "feedback": "Filmi iki kez izlemişler.",
+      "evidence": "én ezen a filmen kértem meg a feleségem kezét."
+    }
+  ]
+}

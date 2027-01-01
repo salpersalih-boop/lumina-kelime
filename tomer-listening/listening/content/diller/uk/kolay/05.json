@@ -1,0 +1,108 @@
+{
+  "id": "uk-kolay-05",
+  "level": "UK",
+  "sublevel": "kolay",
+  "title": "Баба Марія та її вареники",
+  "titleLatin": "Baba Mariya ta yiyi varenıkı",
+  "topic": "İnsanlar",
+  "instructions": "Yaşlı bir komşu anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sofiya",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "На нашому поверсі живе баба Марія. Їй вісімдесят один рік, але вона ходить швидше за мене.",
+      "latin": "Na naşomu poversi jıve baba Mariya. Yiy visimdesyat odın rik, ale vona hodıt şvıdşe za mene."
+    },
+    {
+      "speaker": "s",
+      "text": "Колись вона була вчителькою географії. Вона ніколи не виїжджала за кордон, але знає всі столиці світу.",
+      "latin": "Kolıs vona bula vçıtelkoyu heohrafiyi. Vona nikolı ne vıyijdjala za kordon, ale znaye vsi stolıtsi svitu."
+    },
+    {
+      "speaker": "s",
+      "text": "На стіні в неї висить велика карта. Коли до будинку приїжджає нова родина, вона питає, звідки вони, і ставить на карту маленький прапорець.",
+      "latin": "Na stini v neyi vısıt velıka karta. Kolı do budınku prıyijdjaye nova rodına, vona pıtaye, zvidkı vonı, i stavıt na kartu malenkıy praporets."
+    },
+    {
+      "speaker": "s",
+      "text": "Щонеділі баба Марія готує вареники. Вона робить рівно сто штук і роздає їх сусідам.",
+      "latin": "Şçonedili baba Mariya hotuye varenıkı. Vona robıt rivno sto ştuk i rozdaye yih susidam."
+    },
+    {
+      "speaker": "s",
+      "text": "В одному варенику завжди лежить горошок перцю. Хто його знайде, той миє посуд!",
+      "latin": "V odnomu varenıku zavjdı lejıt horoşok pertsyu. Hto yoho znayde, toy mıye posud!"
+    },
+    {
+      "speaker": "s",
+      "text": "Минулої неділі перець знайшов наш директор школи. Він мив посуд цілу годину, а ми всі дивилися.",
+      "latin": "Mınuloyi nedili perets znayşov naş dırektor şkolı. Vin mıv posud tsilu hodınu, a mı vsi dıvılısya."
+    },
+    {
+      "speaker": "s",
+      "text": "Баба Марія не має онуків, але діти з усього будинку називають її бабусею.",
+      "latin": "Baba Mariya ne maye onukiv, ale ditı z usoho budınku nazıvayut yiyi babuseyu."
+    },
+    {
+      "speaker": "s",
+      "text": "На день народження ми подарували їй квиток на літак до Стамбула. Вона довго мовчала, а потім сказала: «Нарешті я перевірю карту».",
+      "latin": "Na den narodjennya mı podaruvalı yiy kvıtok na litak do Stambula. Vona dovho movçala, a potim skazala: «Nareşti ya pereviryu kartu»."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mariya nine eskiden ne iş yapıyordu?",
+      "options": [
+        "Pilot",
+        "Coğrafya öğretmeni",
+        "Okul müdürü",
+        "Aşçı"
+      ],
+      "answer": 1,
+      "feedback": "Hiç yurt dışına çıkmamış ama tüm başkentleri biliyor.",
+      "evidence": "Колись вона була вчителькою географії.",
+      "evidenceLatin": "Kolıs vona bula vçıtelkoyu heohrafiyi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Karabiberi bulan ne yapıyor?",
+      "options": [
+        "Yemek pişiriyor",
+        "Bulaşıkları yıkıyor",
+        "Ödül alıyor",
+        "Şarkı söylüyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Миє посуд\" bulaşık yıkıyor.",
+      "evidence": "Хто його знайде, той миє посуд!",
+      "evidenceLatin": "Hto yoho znayde, toy mıye posud!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Doğum gününde ne hediye ettiler?",
+      "options": [
+        "Tencere",
+        "Yeni bir harita",
+        "İstanbul uçak bileti",
+        "Pasta"
+      ],
+      "answer": 2,
+      "feedback": "\"Квиток на літак\" uçak bileti.",
+      "evidence": "ми подарували їй квиток на літак до Стамбула.",
+      "evidenceLatin": "mı podaruvalı yiy kvıtok na litak do Stambula."
+    }
+  ]
+}

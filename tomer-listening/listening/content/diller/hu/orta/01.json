@@ -1,0 +1,141 @@
+{
+  "id": "hu-orta-01",
+  "level": "HU",
+  "sublevel": "orta",
+  "title": "Asztal a Duna mellett",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Bayan Kiss",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Halászcsárda, jó napot kívánok!"
+    },
+    {
+      "speaker": "k",
+      "text": "Jó napot! Szeretnék asztalt foglalni vasárnapra."
+    },
+    {
+      "speaker": "p",
+      "text": "Hány személyre?"
+    },
+    {
+      "speaker": "k",
+      "text": "Kilenc főre. Bocsánat, csak nyolcra. A nagypapa otthon nézi a meccset."
+    },
+    {
+      "speaker": "p",
+      "text": "Hány órára?"
+    },
+    {
+      "speaker": "k",
+      "text": "Délután egyre."
+    },
+    {
+      "speaker": "p",
+      "text": "Egykor sajnos tele vagyunk. Fél három megfelel?"
+    },
+    {
+      "speaker": "k",
+      "text": "Igen, addig sétálunk egyet."
+    },
+    {
+      "speaker": "p",
+      "text": "Bent vagy kint szeretnének ülni?"
+    },
+    {
+      "speaker": "k",
+      "text": "Kint, közel a vízhez. De sok a szúnyog?"
+    },
+    {
+      "speaker": "p",
+      "text": "Nappal nincs. Van valami kérésük?"
+    },
+    {
+      "speaker": "k",
+      "text": "A lányom nem eszik halat."
+    },
+    {
+      "speaker": "p",
+      "text": "Semmi baj, van csirke is. És a halászlé csípős legyen?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nagyon!"
+    },
+    {
+      "speaker": "p",
+      "text": "Rendben. A nagypapának is csomagolunk egy adagot."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "3"
+      ],
+      "answer": 0,
+      "feedback": "Dede evde maç izleyecek.",
+      "evidence": "Bocsánat, csak nyolcra."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon kaçta?",
+      "options": [
+        "13.00",
+        "14.00",
+        "15.30",
+        "14.30"
+      ],
+      "answer": 3,
+      "feedback": "\"Fél három\" üçe yarım kala: 14.30.",
+      "evidence": "Fél három megfelel?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Kızı ne yemiyor?",
+      "options": [
+        "Acı",
+        "Çorba",
+        "Tavuk",
+        "Balık"
+      ],
+      "answer": 3,
+      "feedback": "\"Hal\" balık.",
+      "evidence": "A lányom nem eszik halat."
+    },
+    {
+      "id": "q4",
+      "prompt": "Dede için ne yapılacak?",
+      "options": [
+        "Masa ayrılacak",
+        "Hiçbir şey",
+        "Bir porsiyon paketlenecek",
+        "Televizyon açılacak"
+      ],
+      "answer": 2,
+      "feedback": "\"Csomagolunk egy adagot\".",
+      "evidence": "A nagypapának is csomagolunk egy adagot."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hr-zor-02",
+  "level": "HR",
+  "sublevel": "zor",
+  "title": "Večernje vijesti",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Spiker",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Dobra večer, slijede vijesti dana."
+    },
+    {
+      "speaker": "v",
+      "text": "U Osijeku je otvorena prva škola za popravak stvari. Umirovljenici besplatno uče mlade kako popraviti bicikl, toster ili hlače."
+    },
+    {
+      "speaker": "v",
+      "text": "Delfin koji je ušao u luku u Zadru pušten je na otvoreno more. Tri dana pratio je isti trajekt jer mu se, kažu znanstvenici, sviđao zvuk motora."
+    },
+    {
+      "speaker": "v",
+      "text": "Cesta prema Plitvicama zatvorena je zbog snijega, a autobusi voze preko Karlovca."
+    },
+    {
+      "speaker": "v",
+      "text": "Maslinovo ulje je poskupjelo, a mandarine su jeftinije nego lani."
+    },
+    {
+      "speaker": "v",
+      "text": "Hrvatski vaterpolisti pobijedili su Srbiju deset osam."
+    },
+    {
+      "speaker": "v",
+      "text": "Vrijeme: sutra bura na moru, a u unutrašnjosti magla do podneva."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yeni okulda ne öğretiliyor?",
+      "options": [
+        "Yüzmek",
+        "Eşya onarmak",
+        "Yemek yapmak",
+        "Yabancı dil"
+      ],
+      "answer": 1,
+      "feedback": "Emekliler gençlere ücretsiz öğretiyor.",
+      "evidence": "U Osijeku je otvorena prva škola za popravak stvari."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yunus neden feribotu izledi?",
+      "options": [
+        "Yaralıydı",
+        "Motor sesini sevdi",
+        "Açtı",
+        "Yolunu kaybetti"
+      ],
+      "answer": 1,
+      "feedback": "\"Zvuk motora\" motor sesi.",
+      "evidence": "jer mu se, kažu znanstvenici, sviđao zvuk motora."
+    },
+    {
+      "id": "q3",
+      "prompt": "Plitvice yolu neden kapalı?",
+      "options": [
+        "Kar",
+        "Sis",
+        "Kaza",
+        "Onarım"
+      ],
+      "answer": 0,
+      "feedback": "\"Snijeg\" kar.",
+      "evidence": "Cesta prema Plitvicama zatvorena je zbog snijega"
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi ucuzladı?",
+      "options": [
+        "Mandalina",
+        "Zeytinyağı",
+        "Balık",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "\"Jeftinije nego lani\" geçen yıldan ucuz.",
+      "evidence": "a mandarine su jeftinije nego lani."
+    },
+    {
+      "id": "q5",
+      "prompt": "Su topu maçı nasıl bitti?",
+      "options": [
+        "8-6 Hırvatistan",
+        "8-10 Sırbistan",
+        "10-10",
+        "10-8 Hırvatistan"
+      ],
+      "answer": 3,
+      "feedback": "\"Deset osam\".",
+      "evidence": "Hrvatski vaterpolisti pobijedili su Srbiju deset osam."
+    }
+  ]
+}

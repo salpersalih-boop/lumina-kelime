@@ -1,0 +1,133 @@
+{
+  "id": "cs-orta-05",
+  "level": "CS",
+  "sublevel": "orta",
+  "title": "Autobus do Krumlova",
+  "topic": "Yolculuk",
+  "instructions": "Otobüs bileti alınıyor. Saat, yer ve fiyata dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "c": {
+      "name": "Yolcu",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "c",
+      "text": "Dobrý den, jeden lístek do Českého Krumlova."
+    },
+    {
+      "speaker": "p",
+      "text": "Na dnešek? Všechno je vyprodané."
+    },
+    {
+      "speaker": "c",
+      "text": "To je škoda. A zítra?"
+    },
+    {
+      "speaker": "p",
+      "text": "Zítra jede autobus v devět a v jednu."
+    },
+    {
+      "speaker": "c",
+      "text": "Ten v devět, prosím."
+    },
+    {
+      "speaker": "p",
+      "text": "Zbývá místo vzadu, nebo vedle řidiče."
+    },
+    {
+      "speaker": "c",
+      "text": "Vedle řidiče, vzadu je mi špatně."
+    },
+    {
+      "speaker": "p",
+      "text": "Dobře. Dvě stě dvacet korun."
+    },
+    {
+      "speaker": "c",
+      "text": "Mám studentský průkaz."
+    },
+    {
+      "speaker": "p",
+      "text": "Pak je to jen sto deset."
+    },
+    {
+      "speaker": "c",
+      "text": "Skvělé! Jak dlouho cesta trvá?"
+    },
+    {
+      "speaker": "p",
+      "text": "Necelé tři hodiny. V autobuse je káva zdarma, ale není tam toaleta."
+    },
+    {
+      "speaker": "c",
+      "text": "Tak raději bez kávy!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden bugün gidemiyor?",
+      "options": [
+        "Çok geç",
+        "Yol kapalı",
+        "Biletler tükenmiş",
+        "Otobüs bozuk"
+      ],
+      "answer": 2,
+      "feedback": "\"Vyprodané\" tükenmiş.",
+      "evidence": "Na dnešek? Všechno je vyprodané."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nereye oturuyor?",
+      "options": [
+        "Sürücünün yanına",
+        "Arkaya",
+        "Ortaya",
+        "Pencere kenarına"
+      ],
+      "answer": 0,
+      "feedback": "Arkada midesi bulanıyor.",
+      "evidence": "Vedle řidiče, vzadu je mi špatně."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kadar ödüyor?",
+      "options": [
+        "120 kron",
+        "210 kron",
+        "220 kron",
+        "110 kron"
+      ],
+      "answer": 3,
+      "feedback": "Öğrenciye yarı fiyat.",
+      "evidence": "Pak je to jen sto deset."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden kahve içmeyecek?",
+      "options": [
+        "Kahve sevmiyor",
+        "Kahve pahalı",
+        "Kahve soğuk",
+        "Otobüste tuvalet yok"
+      ],
+      "answer": 3,
+      "feedback": "\"Není tam toaleta\".",
+      "evidence": "V autobuse je káva zdarma, ale není tam toaleta."
+    }
+  ]
+}

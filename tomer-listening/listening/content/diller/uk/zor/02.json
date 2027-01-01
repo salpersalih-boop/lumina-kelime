@@ -1,0 +1,131 @@
+{
+  "id": "uk-zor-02",
+  "level": "UK",
+  "sublevel": "zor",
+  "title": "Вечірній випуск новин",
+  "titleLatin": "Veçirniy vıpusk novın",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Добрий вечір! В ефірі новини.",
+      "latin": "Dobrıy veçir! V efiri novını."
+    },
+    {
+      "speaker": "v",
+      "text": "У Чернівцях відкрили бібліотеку, де замість книжок можна «взяти» людину. Відвідувачі пів години слухають історію моряка, лікарки чи циркового артиста.",
+      "latin": "U Çernivtsyah vidkrılı biblioteku, de zamist knıjok mojna «vzyatı» lyudınu. Vidviduvaçi piv hodını sluhayut istoriyu moryaka, likarkı çı tsırkovoho artısta."
+    },
+    {
+      "speaker": "v",
+      "text": "У Полтаві завершили ремонт мосту на два місяці раніше, ніж планували. Рух відновлять у понеділок.",
+      "latin": "U Poltavi zaverşılı remont mostu na dva misyatsi ranişe, nij planuvalı. Ruh vidnovlyat u ponedilok."
+    },
+    {
+      "speaker": "v",
+      "text": "Лелека на ім'я Степан повернувся до свого села вже десятий рік поспіль. Мешканці зустріли його з оркестром.",
+      "latin": "Leleka na imya Stepan povernuvsya do svoho sela vje desyatıy rik pospil. Meşkantsi zustrilı yoho z orkestrom."
+    },
+    {
+      "speaker": "v",
+      "text": "Гречка подешевшала, а цибуля подорожчала майже вдвічі.",
+      "latin": "Hreçka podeşevşala, a tsıbulya podorojçala mayje vdviçi."
+    },
+    {
+      "speaker": "v",
+      "text": "У спорті: українська гімнастка здобула срібло на чемпіонаті Європи.",
+      "latin": "U sporti: ukrayinska himnastka zdobula sriblo na çempionati Yevropı."
+    },
+    {
+      "speaker": "v",
+      "text": "І про погоду: завтра тепло, до двадцяти градусів, але ввечері можлива гроза.",
+      "latin": "İ pro pohodu: zavtra teplo, do dvadtsyatı hradusiv, ale vveçeri mojlıva hroza."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kütüphanenin özelliği ne?",
+      "options": [
+        "Gece açık",
+        "İnsanların hikâyeleri dinleniyor",
+        "Kitaplar satılıyor",
+        "Yalnızca çocuk kitapları var"
+      ],
+      "answer": 1,
+      "feedback": "Kitap yerine insan \"ödünç alınıyor\".",
+      "evidence": "де замість книжок можна «взяти» людину.",
+      "evidenceLatin": "de zamist knıjok mojna «vzyatı» lyudınu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Köprü onarımı nasıl bitti?",
+      "options": [
+        "İki ay erken",
+        "Bitmedi",
+        "Tam zamanında",
+        "İki ay geç"
+      ],
+      "answer": 0,
+      "feedback": "\"Раніше\" daha erken.",
+      "evidence": "У Полтаві завершили ремонт мосту на два місяці раніше, ніж планували.",
+      "evidenceLatin": "U Poltavi zaverşılı remont mostu na dva misyatsi ranişe, nij planuvalı."
+    },
+    {
+      "id": "q3",
+      "prompt": "Stepan kim?",
+      "options": [
+        "Denizci",
+        "Leylek",
+        "Belediye başkanı",
+        "Müzisyen"
+      ],
+      "answer": 1,
+      "feedback": "\"Лелека\" leylek.",
+      "evidence": "Лелека на ім'я Степан повернувся до свого села",
+      "evidenceLatin": "Leleka na imya Stepan povernuvsya do svoho sela"
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Karabuğday",
+        "Patates",
+        "Ekmek",
+        "Soğan"
+      ],
+      "answer": 3,
+      "feedback": "\"Цибуля\" soğan.",
+      "evidence": "а цибуля подорожчала майже вдвічі.",
+      "evidenceLatin": "a tsıbulya podorojçala mayje vdviçi."
+    },
+    {
+      "id": "q5",
+      "prompt": "Jimnastikçi hangi madalyayı aldı?",
+      "options": [
+        "Hiçbiri",
+        "Gümüş",
+        "Altın",
+        "Bronz"
+      ],
+      "answer": 1,
+      "feedback": "\"Срібло\" gümüş.",
+      "evidence": "українська гімнастка здобула срібло на чемпіонаті Європи.",
+      "evidenceLatin": "ukrayinska himnastka zdobula sriblo na çempionati Yevropı."
+    }
+  ]
+}

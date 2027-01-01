@@ -1,0 +1,96 @@
+{
+  "id": "cs-kolay-02",
+  "level": "CS",
+  "sublevel": "kolay",
+  "title": "Náš dům u řeky",
+  "topic": "Ev",
+  "instructions": "Nehir kenarında bir ev anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Ondra",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Bydlíme v malém žlutém domě u řeky."
+    },
+    {
+      "speaker": "o",
+      "text": "Dole je kuchyň a obývací pokoj. Nahoře jsou dvě ložnice."
+    },
+    {
+      "speaker": "o",
+      "text": "Ve sklepě máme brambory, jablka a maminčinu marmeládu."
+    },
+    {
+      "speaker": "o",
+      "text": "Nemáme garáž, ale máme loďku."
+    },
+    {
+      "speaker": "o",
+      "text": "Na zahradě běhají čtyři slepice. Jedna se jmenuje Královna."
+    },
+    {
+      "speaker": "o",
+      "text": "Královna spí někdy na našem autě."
+    },
+    {
+      "speaker": "o",
+      "text": "V létě se koupeme v řece a večer pečeme klobásy."
+    },
+    {
+      "speaker": "o",
+      "text": "V zimě řeka zamrzne a my na ní bruslíme."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evin neyi yok?",
+      "options": [
+        "Garajı",
+        "Bodrumu",
+        "Mutfağı",
+        "Bahçesi"
+      ],
+      "answer": 0,
+      "feedback": "\"Nemáme garáž\": garajımız yok, ama kayıkları var.",
+      "evidence": "Nemáme garáž, ale máme loďku."
+    },
+    {
+      "id": "q2",
+      "prompt": "\"Kraliçe\" kim?",
+      "options": [
+        "Bir kedi",
+        "Anneleri",
+        "Bir tavuk",
+        "Kayıkları"
+      ],
+      "answer": 2,
+      "feedback": "\"Slepice\" tavuk.",
+      "evidence": "Na zahradě běhají čtyři slepice. Jedna se jmenuje Královna."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kışın nehirde ne yapıyorlar?",
+      "options": [
+        "Buz pateni",
+        "Yüzme",
+        "Balık avı",
+        "Hiçbir şey"
+      ],
+      "answer": 0,
+      "feedback": "\"Bruslíme\" paten kayıyoruz.",
+      "evidence": "V zimě řeka zamrzne a my na ní bruslíme."
+    }
+  ]
+}

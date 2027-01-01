@@ -1,0 +1,158 @@
+{
+  "id": "id-zor-05",
+  "level": "ID",
+  "sublevel": "zor",
+  "title": "Wawancara dengan penyelamat penyu",
+  "topic": "Röportaj",
+  "instructions": "Deniz kaplumbağalarını koruyan bir gençle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Made",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Tamu kita hari ini Made Suardana, tiga puluh tahun, penyelamat penyu di Bali. Made, sejak kapan Anda menyukai penyu?"
+    },
+    {
+      "speaker": "m",
+      "text": "Jujur saja, dulu saya menjual telurnya. Ayah dan kakek saya juga. Waktu itu kami tidak tahu apa-apa."
+    },
+    {
+      "speaker": "t",
+      "text": "Lalu apa yang berubah?"
+    },
+    {
+      "speaker": "m",
+      "text": "Suatu malam saya mengambil telur, dan induk penyu itu melihat saya. Matanya basah. Orang bilang itu hanya garam, tetapi saya pulang dengan tangan kosong."
+    },
+    {
+      "speaker": "t",
+      "text": "Apa kata ayah Anda?"
+    },
+    {
+      "speaker": "m",
+      "text": "Dia marah selama satu tahun. Sekarang dia penjaga pantai yang paling galak!"
+    },
+    {
+      "speaker": "t",
+      "text": "Bagaimana cara kerja Anda?"
+    },
+    {
+      "speaker": "m",
+      "text": "Kami memindahkan telur ke tempat yang aman. Setelah dua bulan, bayi penyu menetas, dan kami melepas mereka saat matahari terbenam."
+    },
+    {
+      "speaker": "t",
+      "text": "Mengapa tidak siang hari?"
+    },
+    {
+      "speaker": "m",
+      "text": "Karena burung lapar di siang hari. Dan pasirnya terlalu panas."
+    },
+    {
+      "speaker": "t",
+      "text": "Berapa banyak yang selamat?"
+    },
+    {
+      "speaker": "m",
+      "text": "Dari seribu, mungkin satu menjadi dewasa. Karena itu setiap telur penting."
+    },
+    {
+      "speaker": "t",
+      "text": "Apa masalah terbesar sekarang?"
+    },
+    {
+      "speaker": "m",
+      "text": "Lampu hotel. Bayi penyu mengikuti cahaya. Mereka mengira lampu itu bulan, lalu berjalan ke arah yang salah. Sekarang empat hotel mematikan lampunya setiap malam."
+    },
+    {
+      "speaker": "t",
+      "text": "Apa pesan Anda untuk turis?"
+    },
+    {
+      "speaker": "m",
+      "text": "Lihat, tetapi jangan sentuh. Dan jangan menyalakan lampu ponsel. Foto yang gelap juga kenangan yang bagus."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Made eskiden ne yapıyordu?",
+      "options": [
+        "Otelde çalışıyordu",
+        "Kaplumbağa yumurtası satıyordu",
+        "Balık satıyordu",
+        "Turist gezdiriyordu"
+      ],
+      "answer": 1,
+      "feedback": "Babası ve dedesi de aynı işi yapmış.",
+      "evidence": "Jujur saja, dulu saya menjual telurnya."
+    },
+    {
+      "id": "q2",
+      "prompt": "Babası şimdi ne yapıyor?",
+      "options": [
+        "Sahili koruyor",
+        "Hâlâ kızgın",
+        "Otel işletiyor",
+        "Yumurta satıyor"
+      ],
+      "answer": 0,
+      "feedback": "Bir yıl kızmış, şimdi en sert bekçi.",
+      "evidence": "Sekarang dia penjaga pantai yang paling galak!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Yavrular neden gün batımında bırakılıyor?",
+      "options": [
+        "Gündüz kuşlar aç, kum sıcak",
+        "Gündüz uyuyorlar",
+        "Deniz sakin",
+        "Turistler gece geliyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Burung lapar\" aç kuşlar.",
+      "evidence": "Karena burung lapar di siang hari."
+    },
+    {
+      "id": "q4",
+      "prompt": "Otel ışıkları neden sorun?",
+      "options": [
+        "Kuşları çekiyor",
+        "Turistler uyuyamıyor",
+        "Yavrular ışığı ay sanıyor",
+        "Elektrik pahalı"
+      ],
+      "answer": 2,
+      "feedback": "Yanlış yöne gidiyorlar.",
+      "evidence": "Mereka mengira lampu itu bulan, lalu berjalan ke arah yang salah."
+    },
+    {
+      "id": "q5",
+      "prompt": "Turistlere ne diyor?",
+      "options": [
+        "Gündüz gelin",
+        "Dokunmayın, ışık yakmayın",
+        "Gelmeyin",
+        "Yumurta alın"
+      ],
+      "answer": 1,
+      "feedback": "Karanlık fotoğraf da güzel bir anı.",
+      "evidence": "Lihat, tetapi jangan sentuh."
+    }
+  ]
+}

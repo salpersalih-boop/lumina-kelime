@@ -1,0 +1,171 @@
+{
+  "id": "uk-orta-03",
+  "level": "UK",
+  "sublevel": "orta",
+  "title": "Квартира з видом на парк",
+  "titleLatin": "Kvartıra z vıdom na park",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "a": {
+      "name": "Ayşe",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Добрий день, заходьте! Обережно, тут низькі двері.",
+      "latin": "Dobrıy den, zahodte! Oberejno, tut nızki dveri."
+    },
+    {
+      "speaker": "a",
+      "text": "Ой! Дякую, вже знаю.",
+      "latin": "Oy! Dyakuyu, vje znayu."
+    },
+    {
+      "speaker": "h",
+      "text": "Вибачте! Усі спочатку б'ються головою. Ось кімната, вікна на парк.",
+      "latin": "Vıbaçte! Usi spoçatku byutsya holovoyu. Os kimnata, vikna na park."
+    },
+    {
+      "speaker": "a",
+      "text": "Дуже гарно. А меблі залишаються?",
+      "latin": "Duje harno. A mebli zalışayutsya?"
+    },
+    {
+      "speaker": "h",
+      "text": "Так, усі, крім крісла. Це крісло мого діда.",
+      "latin": "Tak, usi, krim krisla. Tse krislo moho dida."
+    },
+    {
+      "speaker": "a",
+      "text": "Зрозуміло. Скільки коштує оренда?",
+      "latin": "Zrozumilo. Skilkı koştuye orenda?"
+    },
+    {
+      "speaker": "h",
+      "text": "Дванадцять тисяч гривень на місяць. Комунальні платите окремо.",
+      "latin": "Dvanadtsyat tısyaç hrıven na misyats. Komunalni platıte okremo."
+    },
+    {
+      "speaker": "a",
+      "text": "А опалення добре працює?",
+      "latin": "A opalennya dobre pratsyuye?"
+    },
+    {
+      "speaker": "h",
+      "text": "Так, але я ще залишу вам обігрівач. Буває холодно в листопаді, поки не ввімкнуть опалення.",
+      "latin": "Tak, ale ya şçe zalışu vam obihrivaç. Buvaye holodno v lıstopadi, pokı ne vvimknut opalennya."
+    },
+    {
+      "speaker": "a",
+      "text": "Дякую. Чи є поруч магазин?",
+      "latin": "Dyakuyu. Çı ye poruç mahazın?"
+    },
+    {
+      "speaker": "h",
+      "text": "Базар за рогом. Купуйте сир у пані Галини, скажіть, що ви від мене.",
+      "latin": "Bazar za rohom. Kupuyte sır u pani Halını, skajit, şço vı vid mene."
+    },
+    {
+      "speaker": "a",
+      "text": "Домовилися! А можна повісити картини?",
+      "latin": "Domovılısya! A mojna povisıtı kartını?"
+    },
+    {
+      "speaker": "h",
+      "text": "Можна, але стіни старі. Краще покличте мене, я сам заб'ю цвяхи.",
+      "latin": "Mojna, ale stinı stari. Kraşçe poklıçte mene, ya sam zabyu tsvyahı."
+    },
+    {
+      "speaker": "a",
+      "text": "Ви дуже добрий господар.",
+      "latin": "Vı duje dobrıy hospodar."
+    },
+    {
+      "speaker": "h",
+      "text": "Я просто боюся за стіни! Коли хочете переїхати?",
+      "latin": "Ya prosto boyusya za stinı! Kolı hoçete pereyihatı?"
+    },
+    {
+      "speaker": "a",
+      "text": "У четвер, якщо можна.",
+      "latin": "U çetver, yakşço mojna."
+    },
+    {
+      "speaker": "h",
+      "text": "Краще в п'ятницю. У четвер приїде майстер ремонтувати кран.",
+      "latin": "Kraşçe v pyatnıtsyu. U çetver prıyide mayster remontuvatı kran."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Girerken ne oluyor?",
+      "options": [
+        "Ayşe düşüyor",
+        "Köpek havlıyor",
+        "Ayşe başını çarpıyor",
+        "Kapı açılmıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Низькі двері\" alçak kapı.",
+      "evidence": "Усі спочатку б'ються головою.",
+      "evidenceLatin": "Usi spoçatku byutsya holovoyu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Hangi eşya gidiyor?",
+      "options": [
+        "Dedenin koltuğu",
+        "Masa",
+        "Isıtıcı",
+        "Yatak"
+      ],
+      "answer": 0,
+      "feedback": "\"Крісло\" koltuk.",
+      "evidence": "Так, усі, крім крісла. Це крісло мого діда.",
+      "evidenceLatin": "Tak, usi, krim krisla. Tse krislo moho dida."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ev sahibi neden çivileri kendisi çakmak istiyor?",
+      "options": [
+        "Duvarlar eski",
+        "Çekici yok",
+        "Ayşe bilmiyor",
+        "Para istiyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Стіни старі\".",
+      "evidence": "Можна, але стіни старі.",
+      "evidenceLatin": "Mojna, ale stinı stari."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ayşe ne zaman taşınacak?",
+      "options": [
+        "Kasım",
+        "Cuma",
+        "Yarın",
+        "Perşembe"
+      ],
+      "answer": 1,
+      "feedback": "Perşembe musluk tamir edilecek.",
+      "evidence": "Краще в п'ятницю.",
+      "evidenceLatin": "Kraşçe v pyatnıtsyu."
+    }
+  ]
+}

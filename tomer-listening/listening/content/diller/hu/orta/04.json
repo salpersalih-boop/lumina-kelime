@@ -1,0 +1,133 @@
+{
+  "id": "hu-orta-04",
+  "level": "HU",
+  "sublevel": "orta",
+  "title": "A fogorvosnál",
+  "topic": "Sağlık",
+  "instructions": "Dişçide. Sorun ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Dişçi",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Hasta",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Jó napot, foglaljon helyet! Mi a panasza?"
+    },
+    {
+      "speaker": "b",
+      "text": "Letört egy darab a fogamból."
+    },
+    {
+      "speaker": "o",
+      "text": "Mit evett?"
+    },
+    {
+      "speaker": "b",
+      "text": "A nagymamám kiflijét. Háromnapos volt."
+    },
+    {
+      "speaker": "o",
+      "text": "Értem. Nagyon fáj?"
+    },
+    {
+      "speaker": "b",
+      "text": "Nem fáj, de csúnya, és holnap fényképeznek az egyetemen."
+    },
+    {
+      "speaker": "o",
+      "text": "Nyissa ki a száját! Ez csak egy kis darab, ma meg tudom csinálni."
+    },
+    {
+      "speaker": "b",
+      "text": "Hála istennek! Mennyi ideig tart?"
+    },
+    {
+      "speaker": "o",
+      "text": "Félóra. Nem kell injekció."
+    },
+    {
+      "speaker": "b",
+      "text": "És mikor ehetek?"
+    },
+    {
+      "speaker": "o",
+      "text": "Egy óra múlva. De kávét ma ne igyon, mert elszíneződik a fog."
+    },
+    {
+      "speaker": "b",
+      "text": "Kávé nélkül? Az a legnehezebb!"
+    },
+    {
+      "speaker": "o",
+      "text": "És a kiflit mártsa teába!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Dişinden parça koptu",
+        "Dişi çürük",
+        "Dişi ağrıyor",
+        "Diş eti kanıyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Letört egy darab\" bir parça koptu.",
+      "evidence": "Letört egy darab a fogamból."
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden acelesi var?",
+      "options": [
+        "Yarın sınavı var",
+        "Yarın fotoğraf çekilecek",
+        "Yola çıkıyor",
+        "Çok ağrıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Fényképeznek\" fotoğraf çekiyorlar.",
+      "evidence": "és holnap fényképeznek az egyetemen."
+    },
+    {
+      "id": "q3",
+      "prompt": "İşlem ne kadar sürecek?",
+      "options": [
+        "3 gün",
+        "30 dakika",
+        "10 dakika",
+        "1 saat"
+      ],
+      "answer": 1,
+      "feedback": "\"Félóra\" yarım saat; bir saat sonra yiyebilir.",
+      "evidence": "Félóra. Nem kell injekció."
+    },
+    {
+      "id": "q4",
+      "prompt": "Bugün ne içmemeli?",
+      "options": [
+        "Çay",
+        "Süt",
+        "Kahve",
+        "Su"
+      ],
+      "answer": 2,
+      "feedback": "Dişin rengini değiştirir.",
+      "evidence": "De kávét ma ne igyon, mert elszíneződik a fog."
+    }
+  ]
+}
