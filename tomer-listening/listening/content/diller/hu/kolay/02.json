@@ -1,0 +1,96 @@
+{
+  "id": "hu-kolay-02",
+  "level": "HU",
+  "sublevel": "kolay",
+  "title": "A nagymama háza",
+  "topic": "Ev",
+  "instructions": "Köyde bir ev anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Bence",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "A nagymamám egy régi, fehér házban lakik falun."
+    },
+    {
+      "speaker": "b",
+      "text": "A házban három szoba van és egy nagy konyha."
+    },
+    {
+      "speaker": "b",
+      "text": "A falon piros paprika lóg. Nagyon szép!"
+    },
+    {
+      "speaker": "b",
+      "text": "A konyhában mindig szól a rádió."
+    },
+    {
+      "speaker": "b",
+      "text": "Nincs internet, de van egy kút az udvaron."
+    },
+    {
+      "speaker": "b",
+      "text": "A kertben paradicsom, szőlő és két körtefa van."
+    },
+    {
+      "speaker": "b",
+      "text": "A kutya neve Bodri. Ő fél a macskától!"
+    },
+    {
+      "speaker": "b",
+      "text": "Nyáron kint alszunk a teraszon, mert bent túl meleg van."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Duvarda ne asılı?",
+      "options": [
+        "Resimler",
+        "Üzüm",
+        "Saat",
+        "Kırmızı biber"
+      ],
+      "answer": 3,
+      "feedback": "\"Piros paprika\" kırmızı biber.",
+      "evidence": "A falon piros paprika lóg."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Kuyu",
+        "Mutfak",
+        "Radyo",
+        "İnternet"
+      ],
+      "answer": 3,
+      "feedback": "\"Nincs\" yok demek.",
+      "evidence": "Nincs internet, de van egy kút az udvaron."
+    },
+    {
+      "id": "q3",
+      "prompt": "Köpek kimden korkuyor?",
+      "options": [
+        "Kediden",
+        "Sudan",
+        "Büyükanneden",
+        "Gürültüden"
+      ],
+      "answer": 0,
+      "feedback": "\"Macska\" kedi.",
+      "evidence": "Ő fél a macskától!"
+    }
+  ]
+}

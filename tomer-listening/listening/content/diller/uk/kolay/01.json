@@ -1,0 +1,98 @@
+{
+  "id": "uk-kolay-01",
+  "level": "UK",
+  "sublevel": "kolay",
+  "title": "Привіт, я Оксана",
+  "titleLatin": "Prıvit, ya Oksana",
+  "topic": "Tanışma",
+  "instructions": "Oksana kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "o": {
+      "name": "Oksana",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Привіт! Мене звати Оксана.",
+      "latin": "Prıvit! Mene zvatı Oksana."
+    },
+    {
+      "speaker": "o",
+      "text": "Мені двадцять шість років.",
+      "latin": "Meni dvadtsyat şist rokiv."
+    },
+    {
+      "speaker": "o",
+      "text": "Я з Одеси, але зараз живу у Львові.",
+      "latin": "Ya z Odesı, ale zaraz jıvu u Lvovi."
+    },
+    {
+      "speaker": "o",
+      "text": "Я працюю в пекарні й печу хліб.",
+      "latin": "Ya pratsyuyu v pekarni y peçu hlib."
+    },
+    {
+      "speaker": "o",
+      "text": "Я люблю море, каву та старі пісні.",
+      "latin": "Ya lyublyu more, kavu ta stari pisni."
+    },
+    {
+      "speaker": "o",
+      "text": "У мене є велика собака. Її звати Хмара.",
+      "latin": "U mene ye velıka sobaka. Yiyi zvatı Hmara."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Oksana şimdi nerede yaşıyor?",
+      "options": [
+        "Odesa'da",
+        "Harkiv'de",
+        "Kiev'de",
+        "Lviv'de"
+      ],
+      "answer": 3,
+      "feedback": "Odesalı ama şimdi Lviv'de (Львів).",
+      "evidence": "але зараз живу у Львові.",
+      "evidenceLatin": "ale zaraz jıvu u Lvovi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Fırında",
+        "Kafede",
+        "Okulda",
+        "Limanda"
+      ],
+      "answer": 0,
+      "feedback": "\"Пекарня\" fırın.",
+      "evidence": "Я працюю в пекарні й печу хліб.",
+      "evidenceLatin": "Ya pratsyuyu v pekarni y peçu hlib."
+    },
+    {
+      "id": "q3",
+      "prompt": "\"Hmara\" kim?",
+      "options": [
+        "Arkadaşı",
+        "Köpeği",
+        "Kedisi",
+        "Kız kardeşi"
+      ],
+      "answer": 1,
+      "feedback": "\"Хмара\" bulut demek.",
+      "evidence": "У мене є велика собака. Її звати Хмара.",
+      "evidenceLatin": "U mene ye velıka sobaka. Yiyi zvatı Hmara."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "sv-orta-02",
+  "level": "SV",
+  "sublevel": "orta",
+  "title": "Bastu eller bio?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Maja",
+      "voice": "female"
+    },
+    "v": {
+      "name": "Viktor",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Ska vi gå på bio i kväll?"
+    },
+    {
+      "speaker": "v",
+      "text": "Jag har redan sett allt! Vi kan väl bada bastu?"
+    },
+    {
+      "speaker": "m",
+      "text": "Gärna! Hos dig?"
+    },
+    {
+      "speaker": "v",
+      "text": "Nej, min är trasig. Vi går till badhuset."
+    },
+    {
+      "speaker": "m",
+      "text": "När stänger de?"
+    },
+    {
+      "speaker": "v",
+      "text": "Klockan tio. Ska vi ses klockan åtta?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ja. Jag tar med handdukar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Yemeğe çıkacaklar",
+        "Evde oturacaklar",
+        "Sinemaya gidecekler",
+        "Saunaya gidecekler"
+      ],
+      "answer": 3,
+      "feedback": "\"Bastu\" sauna.",
+      "evidence": "Vi kan väl bada bastu?"
+    },
+    {
+      "id": "q2",
+      "prompt": "Neden Viktor'un evine gitmiyorlar?",
+      "options": [
+        "Ev uzak",
+        "Saunası bozuk",
+        "Ev küçük",
+        "Ailesi evde"
+      ],
+      "answer": 1,
+      "feedback": "\"Trasig\" bozuk.",
+      "evidence": "Nej, min är trasig."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "19.00",
+        "22.00",
+        "20.00",
+        "18.00"
+      ],
+      "answer": 2,
+      "feedback": "On, tesisin kapanış saati.",
+      "evidence": "Ska vi ses klockan åtta?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Maja ne getirecek?",
+      "options": [
+        "Yiyecek",
+        "Havlu",
+        "Bilet",
+        "Sabun"
+      ],
+      "answer": 1,
+      "feedback": "\"Handdukar\" havlular.",
+      "evidence": "Jag tar med handdukar."
+    }
+  ]
+}

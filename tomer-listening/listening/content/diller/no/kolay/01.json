@@ -1,0 +1,88 @@
+{
+  "id": "no-kolay-01",
+  "level": "NO",
+  "sublevel": "kolay",
+  "title": "Hei, jeg er Ingrid",
+  "topic": "Tanışma",
+  "instructions": "Ingrid kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "Ingrid",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Hei! Jeg heter Ingrid."
+    },
+    {
+      "speaker": "i",
+      "text": "Jeg er tjueto år."
+    },
+    {
+      "speaker": "i",
+      "text": "Jeg kommer fra Tromsø, men jeg bor i Bergen nå."
+    },
+    {
+      "speaker": "i",
+      "text": "I Bergen regner det nesten hver dag!"
+    },
+    {
+      "speaker": "i",
+      "text": "Jeg studerer biologi og jobber på akvariet."
+    },
+    {
+      "speaker": "i",
+      "text": "Jeg liker å gå på ski og å synge i kor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ingrid şimdi nerede yaşıyor?",
+      "options": [
+        "Tromsø'de",
+        "Trondheim'da",
+        "Oslo'da",
+        "Bergen'de"
+      ],
+      "answer": 3,
+      "feedback": "Tromsølu ama şimdi Bergen'de.",
+      "evidence": "men jeg bor i Bergen nå."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bergen'de hava nasıl?",
+      "options": [
+        "Neredeyse her gün yağmurlu",
+        "Çok sıcak",
+        "Çok karlı",
+        "Hep güneşli"
+      ],
+      "answer": 0,
+      "feedback": "\"Regner\" yağmur yağıyor.",
+      "evidence": "I Bergen regner det nesten hver dag!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Koroda",
+        "Akvaryumda",
+        "Kayak merkezinde",
+        "Hastanede"
+      ],
+      "answer": 1,
+      "feedback": "Biyoloji okuyor, akvaryumda çalışıyor.",
+      "evidence": "Jeg studerer biologi og jobber på akvariet."
+    }
+  ]
+}

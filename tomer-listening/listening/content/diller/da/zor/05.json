@@ -1,0 +1,158 @@
+{
+  "id": "da-zor-05",
+  "level": "DA",
+  "sublevel": "zor",
+  "title": "Interview med en fugletæller",
+  "topic": "Röportaj",
+  "instructions": "Küçük bir adada kuş gözlemcisiyle röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Karla",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "I dag besøger jeg Karla Winther. Hun er syvogtyve år og tæller fugle på en ø med kun otte beboere. Karla, hvorfor tæller man fugle?"
+    },
+    {
+      "speaker": "k",
+      "text": "Fordi de fortæller os, hvordan havet har det. Hvis der er færre fugle, er der også færre fisk."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvordan endte du her?"
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg var barista i Aarhus. En dag landede en træt lille fugl på vores bord udenfor. Jeg slog den op og læste, at den var fløjet fra Afrika. Den vejede mindre end et brev!"
+    },
+    {
+      "speaker": "v",
+      "text": "Og så sagde du op?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nej, først tog jeg et kursus om aftenen i to år. Mine venner sov, og jeg lærte fuglestemmer."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvordan er en morgen her?"
+    },
+    {
+      "speaker": "k",
+      "text": "Jeg står op før solen. Jeg fanger fuglene i et net, sætter en lille ring på benet og slipper dem igen. Det tager et halvt minut."
+    },
+    {
+      "speaker": "v",
+      "text": "Har du fundet en fugl igen?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja! En svale kom tilbage tre år i træk. Jeg kaldte den Mormor, for den skældte altid ud på mig."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvad gør I om vinteren, når færgen ikke sejler?"
+    },
+    {
+      "speaker": "k",
+      "text": "Så spiser vi det, vi har. En jul fik vi fiskefrikadeller og dåseananas. Det var den bedste jul."
+    },
+    {
+      "speaker": "v",
+      "text": "Er der noget, du savner?"
+    },
+    {
+      "speaker": "k",
+      "text": "God kaffe! Det er lidt pinligt for en barista."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvad kan vi andre gøre for fuglene?"
+    },
+    {
+      "speaker": "k",
+      "text": "Lad et hjørne af haven være rodet. Fugle elsker rod."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kuşlar neden sayılıyor?",
+      "options": [
+        "Turistler için",
+        "Avlanmak için",
+        "Denizin durumunu gösteriyorlar",
+        "Kaybolmasınlar diye"
+      ],
+      "answer": 2,
+      "feedback": "Az kuş, az balık demek.",
+      "evidence": "Fordi de fortæller os, hvordan havet har det."
+    },
+    {
+      "id": "q2",
+      "prompt": "Karla'nın ilgisi nasıl başladı?",
+      "options": [
+        "Kafede Afrika'dan gelen bir kuş gördü",
+        "Bir film izledi",
+        "Okulda öğrendi",
+        "Babası kuşçuydu"
+      ],
+      "answer": 0,
+      "feedback": "Kuş bir mektuptan hafifmiş.",
+      "evidence": "En dag landede en træt lille fugl på vores bord udenfor."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yakaladığı kuşa ne yapıyor?",
+      "options": [
+        "Besliyor",
+        "Halka takıp bırakıyor",
+        "Kafese koyuyor",
+        "Fotoğraflıyor"
+      ],
+      "answer": 1,
+      "feedback": "\"Ring på benet\" ayağa halka.",
+      "evidence": "sætter en lille ring på benet og slipper dem igen."
+    },
+    {
+      "id": "q4",
+      "prompt": "\"Mormor\" kim?",
+      "options": [
+        "Teknesi",
+        "Her yıl dönen bir kırlangıç",
+        "Büyükannesi",
+        "Komşusu"
+      ],
+      "answer": 1,
+      "feedback": "\"Svale\" kırlangıç; hep ona söyleniyormuş.",
+      "evidence": "En svale kom tilbage tre år i træk."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuşlar için ne öneriyor?",
+      "options": [
+        "Kafes yapmak",
+        "Ağaç kesmemek",
+        "Bahçenin bir köşesini dağınık bırakmak",
+        "Yem satın almak"
+      ],
+      "answer": 2,
+      "feedback": "\"Rod\" dağınıklık.",
+      "evidence": "Lad et hjørne af haven være rodet."
+    }
+  ]
+}

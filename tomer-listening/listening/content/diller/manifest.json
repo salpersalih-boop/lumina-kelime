@@ -188,6 +188,114 @@
         "orta": ["ko/orta/01.json", "ko/orta/02.json", "ko/orta/03.json", "ko/orta/04.json", "ko/orta/05.json"],
         "zor": ["ko/zor/01.json", "ko/zor/02.json", "ko/zor/03.json", "ko/zor/04.json", "ko/zor/05.json"]
       }
+    },
+    {
+      "id": "SV",
+      "name": "İsveççe",
+      "label": "İsveççe",
+      "flag": "🇸🇪",
+      "lang": "sv-SE",
+      "sets": {
+        "kolay": ["sv/kolay/01.json", "sv/kolay/02.json", "sv/kolay/03.json", "sv/kolay/04.json", "sv/kolay/05.json"],
+        "orta": ["sv/orta/01.json", "sv/orta/02.json", "sv/orta/03.json", "sv/orta/04.json", "sv/orta/05.json"],
+        "zor": ["sv/zor/01.json", "sv/zor/02.json", "sv/zor/03.json", "sv/zor/04.json", "sv/zor/05.json"]
+      }
+    },
+    {
+      "id": "NO",
+      "name": "Norveççe",
+      "label": "Norveççe",
+      "flag": "🇳🇴",
+      "lang": "nb-NO",
+      "sets": {
+        "kolay": ["no/kolay/01.json", "no/kolay/02.json", "no/kolay/03.json", "no/kolay/04.json", "no/kolay/05.json"],
+        "orta": ["no/orta/01.json", "no/orta/02.json", "no/orta/03.json", "no/orta/04.json", "no/orta/05.json"],
+        "zor": ["no/zor/01.json", "no/zor/02.json", "no/zor/03.json", "no/zor/04.json", "no/zor/05.json"]
+      }
+    },
+    {
+      "id": "DA",
+      "name": "Danca",
+      "label": "Danca",
+      "flag": "🇩🇰",
+      "lang": "da-DK",
+      "sets": {
+        "kolay": ["da/kolay/01.json", "da/kolay/02.json", "da/kolay/03.json", "da/kolay/04.json", "da/kolay/05.json"],
+        "orta": ["da/orta/01.json", "da/orta/02.json", "da/orta/03.json", "da/orta/04.json", "da/orta/05.json"],
+        "zor": ["da/zor/01.json", "da/zor/02.json", "da/zor/03.json", "da/zor/04.json", "da/zor/05.json"]
+      }
+    },
+    {
+      "id": "CS",
+      "name": "Çekçe",
+      "label": "Çekçe",
+      "flag": "🇨🇿",
+      "lang": "cs-CZ",
+      "sets": {
+        "kolay": ["cs/kolay/01.json", "cs/kolay/02.json", "cs/kolay/03.json", "cs/kolay/04.json", "cs/kolay/05.json"],
+        "orta": ["cs/orta/01.json", "cs/orta/02.json", "cs/orta/03.json", "cs/orta/04.json", "cs/orta/05.json"],
+        "zor": ["cs/zor/01.json", "cs/zor/02.json", "cs/zor/03.json", "cs/zor/04.json", "cs/zor/05.json"]
+      }
+    },
+    {
+      "id": "HU",
+      "name": "Macarca",
+      "label": "Macarca",
+      "flag": "🇭🇺",
+      "lang": "hu-HU",
+      "sets": {
+        "kolay": ["hu/kolay/01.json", "hu/kolay/02.json", "hu/kolay/03.json", "hu/kolay/04.json", "hu/kolay/05.json"],
+        "orta": ["hu/orta/01.json", "hu/orta/02.json", "hu/orta/03.json", "hu/orta/04.json", "hu/orta/05.json"],
+        "zor": ["hu/zor/01.json", "hu/zor/02.json", "hu/zor/03.json", "hu/zor/04.json", "hu/zor/05.json"]
+      }
+    },
+    {
+      "id": "UK",
+      "name": "Ukraynaca",
+      "label": "Ukraynaca",
+      "flag": "🇺🇦",
+      "lang": "uk-UA",
+      "sets": {
+        "kolay": ["uk/kolay/01.json", "uk/kolay/02.json", "uk/kolay/03.json", "uk/kolay/04.json", "uk/kolay/05.json"],
+        "orta": ["uk/orta/01.json", "uk/orta/02.json", "uk/orta/03.json", "uk/orta/04.json", "uk/orta/05.json"],
+        "zor": ["uk/zor/01.json", "uk/zor/02.json", "uk/zor/03.json", "uk/zor/04.json", "uk/zor/05.json"]
+      }
+    },
+    {
+      "id": "HR",
+      "name": "Hırvatça",
+      "label": "Hırvatça",
+      "flag": "🇭🇷",
+      "lang": "hr-HR",
+      "sets": {
+        "kolay": ["hr/kolay/01.json", "hr/kolay/02.json", "hr/kolay/03.json", "hr/kolay/04.json", "hr/kolay/05.json"],
+        "orta": ["hr/orta/01.json", "hr/orta/02.json", "hr/orta/03.json", "hr/orta/04.json", "hr/orta/05.json"],
+        "zor": ["hr/zor/01.json", "hr/zor/02.json", "hr/zor/03.json", "hr/zor/04.json", "hr/zor/05.json"]
+      }
+    },
+    {
+      "id": "ID",
+      "name": "Endonezce",
+      "label": "Endonezce",
+      "flag": "🇮🇩",
+      "lang": "id-ID",
+      "sets": {
+        "kolay": ["id/kolay/01.json", "id/kolay/02.json", "id/kolay/03.json", "id/kolay/04.json", "id/kolay/05.json"],
+        "orta": ["id/orta/01.json", "id/orta/02.json", "id/orta/03.json", "id/orta/04.json", "id/orta/05.json"],
+        "zor": ["id/zor/01.json", "id/zor/02.json", "id/zor/03.json", "id/zor/04.json", "id/zor/05.json"]
+      }
+    },
+    {
+      "id": "CA",
+      "name": "Katalanca",
+      "label": "Katalanca",
+      "flag": "🇦🇩",
+      "lang": "ca-ES",
+      "sets": {
+        "kolay": ["ca/kolay/01.json", "ca/kolay/02.json", "ca/kolay/03.json", "ca/kolay/04.json", "ca/kolay/05.json"],
+        "orta": ["ca/orta/01.json", "ca/orta/02.json", "ca/orta/03.json", "ca/orta/04.json", "ca/orta/05.json"],
+        "zor": ["ca/zor/01.json", "ca/zor/02.json", "ca/zor/03.json", "ca/zor/04.json", "ca/zor/05.json"]
+      }
     }
   ]
 }

@@ -1,0 +1,157 @@
+{
+  "id": "ca-orta-03",
+  "level": "CA",
+  "sublevel": "orta",
+  "title": "Un pis a Gràcia",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "e": {
+      "name": "Ece",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Endavant, endavant! Compte amb el gat de la veïna, sempre entra."
+    },
+    {
+      "speaker": "e",
+      "text": "Bon dia! Que maco, el terra."
+    },
+    {
+      "speaker": "a",
+      "text": "Són rajoles de fa cent anys. No les freguis amb lleixiu, si us plau."
+    },
+    {
+      "speaker": "e",
+      "text": "No, és clar. Quantes habitacions hi ha?"
+    },
+    {
+      "speaker": "a",
+      "text": "Dues, i un balcó petit. Hi caben dues cadires i una planta."
+    },
+    {
+      "speaker": "e",
+      "text": "Quant és el lloguer?"
+    },
+    {
+      "speaker": "a",
+      "text": "Nou-cents euros, amb l'aigua inclosa. La llum i el gas, a part."
+    },
+    {
+      "speaker": "e",
+      "text": "Hi ha rentadora?"
+    },
+    {
+      "speaker": "a",
+      "text": "Sí, i forn nou. Però no hi ha microones."
+    },
+    {
+      "speaker": "e",
+      "text": "No passa res. És un carrer tranquil?"
+    },
+    {
+      "speaker": "a",
+      "text": "Tot l'any, menys una setmana a l'agost. Per la festa major hi ha música fins a les tres de la matinada!"
+    },
+    {
+      "speaker": "e",
+      "text": "Ui! I vostè què fa aquella setmana?"
+    },
+    {
+      "speaker": "a",
+      "text": "Jo toco la trompeta. El soroll soc jo!"
+    },
+    {
+      "speaker": "e",
+      "text": "Ha, ha! Doncs baixaré a ballar."
+    },
+    {
+      "speaker": "a",
+      "text": "Així m'agrada. Els veïns guarnim el carrer junts. Saps retallar paper?"
+    },
+    {
+      "speaker": "e",
+      "text": "Sí, soc mestra d'infantil!"
+    },
+    {
+      "speaker": "a",
+      "text": "Contractada! Vull dir... el pis és teu."
+    },
+    {
+      "speaker": "e",
+      "text": "Gràcies! Quan puc venir?"
+    },
+    {
+      "speaker": "a",
+      "text": "El dia u. El gat ja t'espera."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Zemin için ne rica ediyor?",
+      "options": [
+        "Ayakkabı giymemesini",
+        "Çamaşır suyu kullanmamasını",
+        "Halı sermesini",
+        "Boyamasını"
+      ],
+      "answer": 1,
+      "feedback": "\"Lleixiu\" çamaşır suyu; karolar yüz yıllık.",
+      "evidence": "No les freguis amb lleixiu, si us plau."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kiraya ne dahil?",
+      "options": [
+        "Elektrik",
+        "Gaz",
+        "Su",
+        "Hepsi"
+      ],
+      "answer": 2,
+      "feedback": "\"Amb l'aigua inclosa\".",
+      "evidence": "Nou-cents euros, amb l'aigua inclosa."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sokak ne zaman gürültülü?",
+      "options": [
+        "Ağustosta bir hafta",
+        "Her gece",
+        "Hafta sonları",
+        "Kışın"
+      ],
+      "answer": 0,
+      "feedback": "\"Festa major\" mahalle şenliği.",
+      "evidence": "Tot l'any, menys una setmana a l'agost."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ece ne iş yapıyor?",
+      "options": [
+        "Müzisyen",
+        "Dansçı",
+        "Terzi",
+        "Anaokulu öğretmeni"
+      ],
+      "answer": 3,
+      "feedback": "\"Mestra d'infantil\"; kâğıt kesmeyi biliyor.",
+      "evidence": "Sí, soc mestra d'infantil!"
+    }
+  ]
+}

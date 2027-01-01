@@ -1,0 +1,113 @@
+{
+  "id": "no-orta-02",
+  "level": "NO",
+  "sublevel": "orta",
+  "title": "Tur på søndag?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Thea",
+      "voice": "female"
+    },
+    "e": {
+      "name": "Emil",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Blir du med på tur på søndag?"
+    },
+    {
+      "speaker": "e",
+      "text": "Hvor langt er det?"
+    },
+    {
+      "speaker": "t",
+      "text": "Bare femten kilometer."
+    },
+    {
+      "speaker": "e",
+      "text": "Bare? Jeg har ikke gode sko!"
+    },
+    {
+      "speaker": "t",
+      "text": "Da tar vi den korte turen rundt vannet."
+    },
+    {
+      "speaker": "e",
+      "text": "Perfekt. Når?"
+    },
+    {
+      "speaker": "t",
+      "text": "Klokka ti ved kirka. Jeg tar med kakao."
+    },
+    {
+      "speaker": "e",
+      "text": "Og jeg tar med appelsiner."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Emil neden uzun yürüyüş istemiyor?",
+      "options": [
+        "İyi ayakkabısı yok",
+        "Hasta",
+        "Zamanı yok",
+        "Yağmur var"
+      ],
+      "answer": 0,
+      "feedback": "\"Sko\" ayakkabı.",
+      "evidence": "Jeg har ikke gode sko!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Sonunda nereye gidecekler?",
+      "options": [
+        "Kiliseye",
+        "Kafeye",
+        "Dağın tepesine",
+        "Gölün çevresine"
+      ],
+      "answer": 3,
+      "feedback": "\"Rundt vannet\" suyun, gölün çevresi.",
+      "evidence": "Da tar vi den korte turen rundt vannet."
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "İstasyonda",
+        "Gölde",
+        "Kilisede",
+        "Thea'nın evinde"
+      ],
+      "answer": 2,
+      "feedback": "\"Ved kirka\" kilisenin yanında.",
+      "evidence": "Klokka ti ved kirka."
+    },
+    {
+      "id": "q4",
+      "prompt": "Thea ne getirecek?",
+      "options": [
+        "Kakao",
+        "Portakal",
+        "Ayakkabı",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "Portakal Emil'den.",
+      "evidence": "Jeg tar med kakao."
+    }
+  ]
+}

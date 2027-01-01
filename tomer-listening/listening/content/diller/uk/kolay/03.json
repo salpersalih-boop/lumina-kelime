@@ -1,0 +1,112 @@
+{
+  "id": "uk-kolay-03",
+  "level": "UK",
+  "sublevel": "kolay",
+  "title": "У кав'ярні",
+  "titleLatin": "U kavyarni",
+  "topic": "Sipariş",
+  "instructions": "Kafede kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Barista",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Добрий день! Що бажаєте?",
+      "latin": "Dobrıy den! Şço bajayete?"
+    },
+    {
+      "speaker": "k",
+      "text": "Каву з молоком і сирник, будь ласка.",
+      "latin": "Kavu z molokom i sırnık, bud laska."
+    },
+    {
+      "speaker": "b",
+      "text": "Сирник із варенням чи зі сметаною?",
+      "latin": "Sırnık iz varennyam çı zi smetanoyu?"
+    },
+    {
+      "speaker": "k",
+      "text": "З варенням.",
+      "latin": "Z varennyam."
+    },
+    {
+      "speaker": "b",
+      "text": "Кава тут чи з собою?",
+      "latin": "Kava tut çı z soboyu?"
+    },
+    {
+      "speaker": "k",
+      "text": "З собою, я поспішаю.",
+      "latin": "Z soboyu, ya pospişayu."
+    },
+    {
+      "speaker": "b",
+      "text": "Сто сорок гривень.",
+      "latin": "Sto sorok hrıven."
+    },
+    {
+      "speaker": "k",
+      "text": "Карткою, будь ласка.",
+      "latin": "Kartkoyu, bud laska."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri kahvesini nasıl istiyor?",
+      "options": [
+        "Soğuk",
+        "Şekerli",
+        "Sütlü",
+        "Sade"
+      ],
+      "answer": 2,
+      "feedback": "\"З молоком\" sütlü.",
+      "evidence": "Каву з молоком і сирник, будь ласка.",
+      "evidenceLatin": "Kavu z molokom i sırnık, bud laska."
+    },
+    {
+      "id": "q2",
+      "prompt": "Peynirli tatlıyı neyle istiyor?",
+      "options": [
+        "Çikolatayla",
+        "Ekşi kremayla",
+        "Reçelle",
+        "Balla"
+      ],
+      "answer": 2,
+      "feedback": "\"Варення\" reçel.",
+      "evidence": "З варенням.",
+      "evidenceLatin": "Z varennyam."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kahveyi neden paket istiyor?",
+      "options": [
+        "Arkadaşına",
+        "Hava güzel",
+        "Yer yok",
+        "Acelesi var"
+      ],
+      "answer": 3,
+      "feedback": "\"Поспішаю\" acelem var.",
+      "evidence": "З собою, я поспішаю.",
+      "evidenceLatin": "Z soboyu, ya pospişayu."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cs-orta-01",
+  "level": "CS",
+  "sublevel": "orta",
+  "title": "Rezervace v hospodě",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Lokanta",
+      "voice": "male"
+    },
+    "z": {
+      "name": "Bayan Malá",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Hospoda U Medvěda, dobrý den!"
+    },
+    {
+      "speaker": "z",
+      "text": "Dobrý den, chtěla bych rezervovat stůl na pátek."
+    },
+    {
+      "speaker": "h",
+      "text": "Pro kolik lidí?"
+    },
+    {
+      "speaker": "z",
+      "text": "Pro deset. Vlastně ne, pro dvanáct. Přijedou i bratranci."
+    },
+    {
+      "speaker": "h",
+      "text": "Na kdy?"
+    },
+    {
+      "speaker": "z",
+      "text": "Na sedm hodin večer."
+    },
+    {
+      "speaker": "h",
+      "text": "V sedm tu hraje kapela a bude hluk. Nevadí vám to?"
+    },
+    {
+      "speaker": "z",
+      "text": "Babička špatně slyší, ta bude ráda! Ale raději v šest."
+    },
+    {
+      "speaker": "h",
+      "text": "Dobře, v šest. Chcete jíst něco speciálního?"
+    },
+    {
+      "speaker": "z",
+      "text": "Svíčkovou pro všechny. Jen můj bratr nejí maso."
+    },
+    {
+      "speaker": "h",
+      "text": "Pro něj uděláme smažený sýr."
+    },
+    {
+      "speaker": "z",
+      "text": "Výborně. Můžeme přivést psa?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ano, dostane i vodu zdarma."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "12",
+        "10",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "feedback": "Önce on diyor, kuzenlerle on iki.",
+      "evidence": "Vlastně ne, pro dvanáct."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon kaçta?",
+      "options": [
+        "17.00",
+        "20.00",
+        "19.00",
+        "18.00"
+      ],
+      "answer": 3,
+      "feedback": "Yedide müzik var, altıyı seçiyor.",
+      "evidence": "Ale raději v šest."
+    },
+    {
+      "id": "q3",
+      "prompt": "Erkek kardeşi ne yiyecek?",
+      "options": [
+        "Çorba",
+        "Balık",
+        "Et",
+        "Kızarmış peynir"
+      ],
+      "answer": 3,
+      "feedback": "\"Smažený sýr\"; et yemiyor.",
+      "evidence": "Pro něj uděláme smažený sýr."
+    },
+    {
+      "id": "q4",
+      "prompt": "Köpek gelebilir mi?",
+      "options": [
+        "Ücretli",
+        "Evet, su da verilecek",
+        "Yalnızca bahçeye",
+        "Hayır"
+      ],
+      "answer": 1,
+      "feedback": "\"Zdarma\" bedava.",
+      "evidence": "Ano, dostane i vodu zdarma."
+    }
+  ]
+}

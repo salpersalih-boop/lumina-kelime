@@ -1,0 +1,104 @@
+{
+  "id": "no-kolay-05",
+  "level": "NO",
+  "sublevel": "kolay",
+  "title": "Bestefar og båten Anna",
+  "topic": "İnsanlar",
+  "instructions": "Bir dede ve teknesi anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Håkon",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Bestefaren min heter Torbjørn. Han er syttisju år og bor i Lofoten."
+    },
+    {
+      "speaker": "h",
+      "text": "Han har vært fisker hele livet. Hendene hans er store og harde."
+    },
+    {
+      "speaker": "h",
+      "text": "Båten hans er hvit og heter Anna. Det er også navnet til bestemor."
+    },
+    {
+      "speaker": "h",
+      "text": "Hun sier at han snakker mer med båten enn med henne!"
+    },
+    {
+      "speaker": "h",
+      "text": "Hver morgen ser bestefar på himmelen og sier hvordan været blir. Han har nesten alltid rett. Værmeldingen på radioen tar oftere feil."
+    },
+    {
+      "speaker": "h",
+      "text": "En gang falt han i vannet i januar. En sel kom og svømte rundt ham til hjelpen kom. Etter det fisker han aldri der selene spiser."
+    },
+    {
+      "speaker": "h",
+      "text": "Bestefar liker ikke supermarkeder. «Fisk i plast er ikke fisk», sier han."
+    },
+    {
+      "speaker": "h",
+      "text": "I sommer lærte han meg å kjøre båten. Jeg var så nervøs at jeg kjørte rett på brygga."
+    },
+    {
+      "speaker": "h",
+      "text": "Bestefar ble ikke sint. Han lo og sa: «Nå er du også en fisker.»"
+    },
+    {
+      "speaker": "h",
+      "text": "Det lille merket på båten er der fortsatt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Teknenin adı kimin adıyla aynı?",
+      "options": [
+        "Köpeğin",
+        "Adanın",
+        "Büyükannenin",
+        "Annesinin"
+      ],
+      "answer": 2,
+      "feedback": "Teknenin adı Anna, büyükannenin de.",
+      "evidence": "Det er også navnet til bestemor."
+    },
+    {
+      "id": "q2",
+      "prompt": "Dede suya düşünce yanına kim geldi?",
+      "options": [
+        "Bir yunus",
+        "Bir fok",
+        "Büyükanne",
+        "Bir köpek"
+      ],
+      "answer": 1,
+      "feedback": "\"Sel\" fok.",
+      "evidence": "En sel kom og svømte rundt ham til hjelpen kom."
+    },
+    {
+      "id": "q3",
+      "prompt": "Håkon tekneyi kullanırken ne oldu?",
+      "options": [
+        "Yakıt bitti",
+        "Kayboldu",
+        "Denize düştü",
+        "İskeleye çarptı"
+      ],
+      "answer": 3,
+      "feedback": "\"Brygga\" iskele; dede gülmüş.",
+      "evidence": "Jeg var så nervøs at jeg kjørte rett på brygga."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "ca-zor-04",
+  "level": "CA",
+  "sublevel": "zor",
+  "title": "El sofà al balcó",
+  "topic": "Telefon",
+  "instructions": "Mobilya taşıma şirketiyle telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "t": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "v": {
+      "name": "Bay Vidal",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Transports Ràpid, bona tarda."
+    },
+    {
+      "speaker": "v",
+      "text": "Bona tarda, soc en Vidal. Els seus nois m'han portat un sofà aquest matí."
+    },
+    {
+      "speaker": "t",
+      "text": "I hi ha algun problema?"
+    },
+    {
+      "speaker": "v",
+      "text": "Sí. És al balcó."
+    },
+    {
+      "speaker": "t",
+      "text": "Com diu?"
+    },
+    {
+      "speaker": "v",
+      "text": "No passava per la porta, i el van pujar per fora amb una corda. Ara és al balcó i no entra per la finestra!"
+    },
+    {
+      "speaker": "t",
+      "text": "Vaja! Quant fa de llarg?"
+    },
+    {
+      "speaker": "v",
+      "text": "Dos metres trenta."
+    },
+    {
+      "speaker": "t",
+      "text": "I la finestra?"
+    },
+    {
+      "speaker": "v",
+      "text": "Un metre vuitanta. He mesurat el menjador, però no la finestra."
+    },
+    {
+      "speaker": "t",
+      "text": "No és el primer, senyor Vidal. Les potes es poden treure?"
+    },
+    {
+      "speaker": "v",
+      "text": "Espera... Sí! Van amb cargols."
+    },
+    {
+      "speaker": "t",
+      "text": "Doncs traieu-les i gireu el sofà de costat. Potser passarà."
+    },
+    {
+      "speaker": "v",
+      "text": "La meva filla ja s'hi ha assegut. Diu que es veu el mar!"
+    },
+    {
+      "speaker": "t",
+      "text": "Si no funciona, demà venim i el desmuntem. Són quaranta euros."
+    },
+    {
+      "speaker": "v",
+      "text": "I si plou aquesta nit?"
+    },
+    {
+      "speaker": "t",
+      "text": "Tapeu-lo amb un plàstic."
+    },
+    {
+      "speaker": "v",
+      "text": "Sap què? Fa bon temps tota la setmana. El deixem al balcó fins diumenge!"
+    },
+    {
+      "speaker": "t",
+      "text": "Com vulgui. Ens convida a un cafè?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kanepe şimdi nerede?",
+      "options": [
+        "Salonda",
+        "Merdivende",
+        "Balkonda",
+        "Sokakta"
+      ],
+      "answer": 2,
+      "feedback": "Kapıdan geçmeyince iple çekmişler.",
+      "evidence": "Ara és al balcó i no entra per la finestra!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Bay Vidal neyi ölçmeyi unuttu?",
+      "options": [
+        "Yemek odasını",
+        "Balkonu",
+        "Kanepeyi",
+        "Pencereyi"
+      ],
+      "answer": 3,
+      "feedback": "\"Finestra\" pencere.",
+      "evidence": "He mesurat el menjador, però no la finestra."
+    },
+    {
+      "id": "q3",
+      "prompt": "Görevli önce ne öneriyor?",
+      "options": [
+        "Pencereyi sökmeyi",
+        "Beklemeyi",
+        "Geri göndermeyi",
+        "Ayaklarını söküp yan çevirmeyi"
+      ],
+      "answer": 3,
+      "feedback": "\"Potes\" ayaklar, \"cargols\" vidalar.",
+      "evidence": "Doncs traieu-les i gireu el sofà de costat."
+    },
+    {
+      "id": "q4",
+      "prompt": "Söküp takmak ne kadar?",
+      "options": [
+        "40 euro",
+        "Ücretsiz",
+        "14 euro",
+        "80 euro"
+      ],
+      "answer": 0,
+      "feedback": "\"Quaranta\" kırk.",
+      "evidence": "Són quaranta euros."
+    },
+    {
+      "id": "q5",
+      "prompt": "Aile neye karar veriyor?",
+      "options": [
+        "Yarın söktürmeye",
+        "Kanepeyi pazara kadar balkonda bırakmaya",
+        "Yenisini almaya",
+        "Kanepeyi satmaya"
+      ],
+      "answer": 1,
+      "feedback": "Balkondan deniz görünüyor ve hava güzel.",
+      "evidence": "El deixem al balcó fins diumenge!"
+    }
+  ]
+}

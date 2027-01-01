@@ -1,0 +1,109 @@
+{
+  "id": "id-orta-02",
+  "level": "ID",
+  "sublevel": "orta",
+  "title": "Hujan lagi!",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Rina",
+      "voice": "female"
+    },
+    "t": {
+      "name": "Tono",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Ayo main bulu tangkis sore ini!"
+    },
+    {
+      "speaker": "t",
+      "text": "Lihat ke luar, hujan deras!"
+    },
+    {
+      "speaker": "r",
+      "text": "Lagi? Kalau begitu, main di gedung olahraga?"
+    },
+    {
+      "speaker": "t",
+      "text": "Di sana selalu penuh. Masak bersama saja di rumahku."
+    },
+    {
+      "speaker": "r",
+      "text": "Setuju! Masak apa?"
+    },
+    {
+      "speaker": "t",
+      "text": "Bakso. Kamu beli mi, ya."
+    },
+    {
+      "speaker": "r",
+      "text": "Oke. Jam lima aku datang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Neden dışarıda oynamıyorlar?",
+      "options": [
+        "Rüzgâr var",
+        "Karanlık",
+        "Çok sıcak",
+        "Çok yağmur var"
+      ],
+      "answer": 3,
+      "feedback": "\"Hujan deras\" şiddetli yağmur.",
+      "evidence": "Lihat ke luar, hujan deras!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Birlikte yemek pişirecekler",
+        "Badminton oynayacaklar",
+        "Ders çalışacaklar",
+        "Film izleyecekler"
+      ],
+      "answer": 0,
+      "feedback": "\"Masak bersama\".",
+      "evidence": "Masak bersama saja di rumahku."
+    },
+    {
+      "id": "q3",
+      "prompt": "Rina ne alacak?",
+      "options": [
+        "İçecek",
+        "Raket",
+        "Et",
+        "Erişte"
+      ],
+      "answer": 3,
+      "feedback": "\"Mi\" erişte.",
+      "evidence": "Bakso. Kamu beli mi, ya."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "15.00",
+        "17.00",
+        "18.00",
+        "05.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Jam lima\" saat beş, akşamüstü.",
+      "evidence": "Oke. Jam lima aku datang."
+    }
+  ]
+}

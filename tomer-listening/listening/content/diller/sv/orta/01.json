@@ -1,0 +1,133 @@
+{
+  "id": "sv-orta-01",
+  "level": "SV",
+  "sublevel": "orta",
+  "title": "Ett bord på lördag",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "n": {
+      "name": "Bay Nilsson",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restaurang Fyren, god dag!"
+    },
+    {
+      "speaker": "n",
+      "text": "Hej! Jag vill boka ett bord på lördag."
+    },
+    {
+      "speaker": "r",
+      "text": "För hur många?"
+    },
+    {
+      "speaker": "n",
+      "text": "Fyra personer. Nej, vänta, sju. Min bror kommer med sin familj."
+    },
+    {
+      "speaker": "r",
+      "text": "Vilken tid passar?"
+    },
+    {
+      "speaker": "n",
+      "text": "Klockan sju."
+    },
+    {
+      "speaker": "r",
+      "text": "Tyvärr är det fullt då. Kan ni komma halv sex?"
+    },
+    {
+      "speaker": "n",
+      "text": "Ja, det går bra. Barnen blir ändå hungriga tidigt."
+    },
+    {
+      "speaker": "r",
+      "text": "Har någon en allergi?"
+    },
+    {
+      "speaker": "n",
+      "text": "Ja, min son tål inte fisk."
+    },
+    {
+      "speaker": "r",
+      "text": "Oj, vi är en fiskrestaurang! Men vi har köttbullar också."
+    },
+    {
+      "speaker": "n",
+      "text": "Perfekt, det är hans favorit. Kan vi sitta vid fönstret?"
+    },
+    {
+      "speaker": "r",
+      "text": "Ja, jag skriver upp det. Välkomna!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 3,
+      "feedback": "Önce dört diyor, kardeşinin ailesiyle yedi oluyor.",
+      "evidence": "Nej, vänta, sju."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon saat kaçta?",
+      "options": [
+        "17.30",
+        "19.00",
+        "18.30",
+        "17.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Halv sex\" 17.30.",
+      "evidence": "Kan ni komma halv sex?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Oğlu ne yiyemiyor?",
+      "options": [
+        "Fıstık",
+        "Köfte",
+        "Süt",
+        "Balık"
+      ],
+      "answer": 3,
+      "feedback": "\"Tål inte fisk\": balık dokunuyor.",
+      "evidence": "Ja, min son tål inte fisk."
+    },
+    {
+      "id": "q4",
+      "prompt": "Oğlu ne yiyecek?",
+      "options": [
+        "Pizza",
+        "Çorba",
+        "Köfte",
+        "Balık"
+      ],
+      "answer": 2,
+      "feedback": "\"Köttbullar\" İsveç köftesi.",
+      "evidence": "Men vi har köttbullar också."
+    }
+  ]
+}

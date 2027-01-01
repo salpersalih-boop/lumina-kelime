@@ -1,0 +1,141 @@
+{
+  "id": "hr-orta-01",
+  "level": "HR",
+  "sublevel": "orta",
+  "title": "Stol na terasi",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "g": {
+      "name": "Bayan Horvat",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Konoba Galeb, dobra večer!"
+    },
+    {
+      "speaker": "g",
+      "text": "Dobra večer! Htjela bih rezervirati stol za sutra."
+    },
+    {
+      "speaker": "k",
+      "text": "Za koliko osoba?"
+    },
+    {
+      "speaker": "g",
+      "text": "Za pet. Ne, za četiri, muž radi."
+    },
+    {
+      "speaker": "k",
+      "text": "U koliko sati?"
+    },
+    {
+      "speaker": "g",
+      "text": "U osam."
+    },
+    {
+      "speaker": "k",
+      "text": "U osam je terasa puna, ima mjesta unutra."
+    },
+    {
+      "speaker": "g",
+      "text": "A ranije, na terasi?"
+    },
+    {
+      "speaker": "k",
+      "text": "U šest i trideset."
+    },
+    {
+      "speaker": "g",
+      "text": "Odlično, gledat ćemo zalazak sunca. Imate li svježu ribu?"
+    },
+    {
+      "speaker": "k",
+      "text": "Imamo, brat je ulovi ujutro."
+    },
+    {
+      "speaker": "g",
+      "text": "Jedna prijateljica je vegetarijanka."
+    },
+    {
+      "speaker": "k",
+      "text": "Za nju imamo tjesteninu s tartufima."
+    },
+    {
+      "speaker": "g",
+      "text": "Savršeno! Možemo li platiti karticom?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nažalost, samo gotovinom."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "feedback": "Kocası çalışıyor.",
+      "evidence": "Ne, za četiri, muž radi."
+    },
+    {
+      "id": "q2",
+      "prompt": "Rezervasyon kaçta?",
+      "options": [
+        "19.30",
+        "18.00",
+        "18.30",
+        "20.00"
+      ],
+      "answer": 2,
+      "feedback": "Terasta oturmak için erken geliyorlar.",
+      "evidence": "U šest i trideset."
+    },
+    {
+      "id": "q3",
+      "prompt": "Vejetaryen arkadaşı ne yiyecek?",
+      "options": [
+        "Pizza",
+        "Balık",
+        "Salata",
+        "Trüflü makarna"
+      ],
+      "answer": 3,
+      "feedback": "\"Tjestenina\" makarna, \"tartufi\" yer mantarı.",
+      "evidence": "Za nju imamo tjesteninu s tartufima."
+    },
+    {
+      "id": "q4",
+      "prompt": "Nasıl ödenecek?",
+      "options": [
+        "Nakit",
+        "Kartla",
+        "Önceden",
+        "Telefonla"
+      ],
+      "answer": 0,
+      "feedback": "\"Gotovina\" nakit.",
+      "evidence": "Nažalost, samo gotovinom."
+    }
+  ]
+}

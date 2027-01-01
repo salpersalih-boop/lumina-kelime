@@ -333,7 +333,7 @@ Her soruda Türkçe açıklama ve metindeki kanıt cümlesi bulunur. Kontrol son
 
 TÖMER seviyelerinden bağımsız ikinci katalog: dil kartları → Kolay / Orta / Zor → metinler. Metinler hedef dilde, sorular ve şıklar Türkçe (`questionLang: "tr"`); kanıt cümlesi hedef dilde. Manifest'teki her dil `id` (iki harf), `label`, `flag`, `lang` (sesin dili; her setin `audio.lang` değeri bununla eşleşmeli) taşır. İçeriği olmayan diller "Yakında" olarak görünür.
 
-Şu an İspanyolca, Portekizce, İngilizce, Fransızca, Almanca, İtalyanca, Rusça, Arapça ve Çincede 10'ar Kolay (3 soru), Orta (4 soru, diyalog) ve Zor (5 soru, 3 dinleme hakkı) metin var; Hintçe, Felemenkçe, Lehçe, Yunanca, Japonca ve Korecede her zorlukta 5'er metin var; her zorlukta kısa, orta ve uzun metin karışık.
+Şu an İspanyolca, Portekizce, İngilizce, Fransızca, Almanca, İtalyanca, Rusça, Arapça ve Çincede 10'ar Kolay (3 soru), Orta (4 soru, diyalog) ve Zor (5 soru, 3 dinleme hakkı) metin var; Hintçe, Felemenkçe, Lehçe, Yunanca, Japonca, Korece, İsveççe, Norveççe, Danca, Çekçe, Macarca, Ukraynaca, Hırvatça, Endonezce ve Katalancada her zorlukta 5'er metin var; her zorlukta kısa, orta ve uzun metin karışık.
 
 ### İspanyolca (es-ES)
 
@@ -551,7 +551,7 @@ Yaygın dillerde 30 (10/10/10), az bilinen dillerde 15 (5/5/5) metin hedeflenir.
 
 Güncel Chrome, Edge, Safari ve Firefox. TTS sesleri işletim sistemine bağlıdır. Ses bulunamazsa oynatıcı anlaşılır bir hata mesajı gösterir; bu durumda setlere `audio.src` ile kayıt eklenebilir.
 
-### Okunuş (Rusça, Arapça, Çince, Hintçe, Yunanca, Japonca, Korece)
+### Okunuş (Rusça, Arapça, Çince, Hintçe, Yunanca, Japonca, Korece, Ukraynaca)
 
 Set JSON'unda isteğe bağlı `titleLatin`, `script[].latin` ve `questions[].evidenceLatin` alanları Latin harfleriyle okunuşu taşır; metnin, başlığın ve kanıt cümlesinin altında gösterilir. Rusça Türkçe harflerle yaklaşık yazılır, Çince pinyindir, Arapça harekeli metinden üretilir (kelime sonu harekeleri durak okunuşuna göre çoğunlukla yazılmaz).
 
@@ -659,3 +659,93 @@ Set JSON'unda isteğe bağlı `titleLatin`, `script[].latin` ve `questions[].evi
 | 3 | 분식집에서 | 방을 구해요 | 팟캐스트: 할아버지의 라디오 |
 | 4 | 수진 씨의 월요일 | 약국에서 | 바뀐 택배 |
 | 5 | 시장의 김 할머니 | 제주도 가는 비행기 | 섬마을 버스 기사 인터뷰 |
+
+### İsveççe (sv-SE)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Hej, jag heter Elsa | Ett bord på lördag | Meddelande på färjan |
+| 2 | Den röda stugan | Bastu eller bio? | Kvällens nyheter |
+| 3 | En fika, tack! | En lägenhet i Malmö | Podd: jag pratade med alla |
+| 4 | Amirs vardag | Hos veterinären | Hyllan som var för lång |
+| 5 | Greta och älgen | Nattåget till Abisko | Möt isbyggaren |
+
+### Norveççe (nb-NO)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Hei, jeg er Ingrid | Bord til bursdagen | Melding fra skiheisen |
+| 2 | Hytta på fjellet | Tur på søndag? | Nyheter klokka sju |
+| 3 | På fisketorget | Rom i kollektiv | Podkast: ute hver dag |
+| 4 | Dagen til Solveig | På legevakta | Feil koffert hjem |
+| 5 | Bestefar og båten Anna | Hurtigruten nordover | Samtale med en reingjeter |
+
+### Danca (da-DK)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Hej, jeg hedder Mikkel | Bord ved havnen | Besked i svømmehallen |
+| 2 | Kolonihaven | Skal vi i Tivoli? | Aftenens nyheder |
+| 3 | Ved pølsevognen | Værelse til leje | Podcast: et år med hygge |
+| 4 | Lones mandag | Hos optikeren | Den forsvundne pakke |
+| 5 | Fru Holm og telefonen | Færgen til Bornholm | Interview med en fugletæller |
+
+### Çekçe (cs-CZ)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Ahoj, já jsem Tereza | Rezervace v hospodě | Hlášení v metru |
+| 2 | Náš dům u řeky | Hrad, nebo bazén? | Večerní zprávy |
+| 3 | V cukrárně | Byt ve třetím patře | Podcast: rok bez výtahu |
+| 4 | Karlův pracovní den | U doktorky | Klavír v pátém patře |
+| 5 | Dědeček houbař | Autobus do Krumlova | Rozhovor s loutkářkou |
+
+### Macarca (hu-HU)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Szia, Eszter vagyok | Asztal a Duna mellett | Hirdetmény a fürdőben |
+| 2 | A nagymama háza | Mit csinálunk este? | Esti hírek |
+| 3 | Lángos a strandon | Kiadó lakás Pesten | Podcast: egy év rossz rajzokkal |
+| 4 | Gábor egy napja | A fogorvosnál | A torta és a tűzoltók |
+| 5 | Sándor bácsi, a sakkozó | Vonat a Balatonra | Interjú egy mozigépésszel |
+
+### Ukraynaca (uk-UA)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Привіт, я Оксана | Столик на ювілей | Оголошення в супермаркеті |
+| 2 | Хата моєї тітки | Лижі чи ковзани? | Вечірній випуск новин |
+| 3 | У кав'ярні | Квартира з видом на парк | Подкаст: рік без скарг |
+| 4 | День Миколи | Прийом у лікарки | Дві однакові сукні |
+| 5 | Баба Марія та її вареники | Нічний потяг до Карпат | Розмова з дзвонарем |
+
+### Hırvatça (hr-HR)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Bok, ja sam Ivana | Stol na terasi | Obavijest na plaži |
+| 2 | Kuća na otoku | More ili planina? | Večernje vijesti |
+| 3 | Na tržnici | Stan u Zagrebu | Podcast: jedan dan tišine |
+| 4 | Petrin dan | Kod liječnice | Mačka u stroju |
+| 5 | Barba Ante i njegova barka | Trajekt za Hvar | Razgovor s čuvaricom medvjeda |
+
+### Endonezce (id-ID)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Halo, nama saya Putri | Pesan meja untuk keluarga | Pengumuman di kebun binatang |
+| 2 | Rumah di atas air | Hujan lagi! | Berita malam |
+| 3 | Nasi goreng, satu! | Mencari kamar kos | Podcast: naik bus yang salah |
+| 4 | Hari Pak Budi | Di klinik | Durian di dalam paket |
+| 5 | Nenek dan layang-layang | Kereta ke Yogyakarta | Wawancara dengan penyelamat penyu |
+
+### Katalanca (ca-ES)
+
+| # | Kolay | Orta | Zor |
+|---|---|---|---|
+| 1 | Hola, em dic Laia | Taula per a la calçotada | Avís al mercat |
+| 2 | La masia dels avis | Concert o platja? | Notícies del vespre |
+| 3 | A la fleca | Un pis a Gràcia | Podcast: un any sense pressa |
+| 4 | El dia de la Montse | A cal veterinari | El sofà al balcó |
+| 5 | El senyor Jordi i els llibres | El tren cremallera | Entrevista amb una castellera |

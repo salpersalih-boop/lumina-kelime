@@ -1,0 +1,88 @@
+{
+  "id": "id-kolay-01",
+  "level": "ID",
+  "sublevel": "kolay",
+  "title": "Halo, nama saya Putri",
+  "topic": "Tanışma",
+  "instructions": "Putri kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Putri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Halo! Nama saya Putri."
+    },
+    {
+      "speaker": "p",
+      "text": "Umur saya dua puluh dua tahun."
+    },
+    {
+      "speaker": "p",
+      "text": "Saya berasal dari Bali, tetapi sekarang saya tinggal di Jakarta."
+    },
+    {
+      "speaker": "p",
+      "text": "Saya kuliah hukum di universitas."
+    },
+    {
+      "speaker": "p",
+      "text": "Saya suka menari dan makan mangga."
+    },
+    {
+      "speaker": "p",
+      "text": "Saya punya tiga kakak laki-laki."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Putri şimdi nerede yaşıyor?",
+      "options": [
+        "Jakarta'da",
+        "Bali'de",
+        "Yogyakarta'da",
+        "Bandung'da"
+      ],
+      "answer": 0,
+      "feedback": "Balili ama şimdi Jakarta'da.",
+      "evidence": "tetapi sekarang saya tinggal di Jakarta."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne okuyor?",
+      "options": [
+        "Tıp",
+        "Dans",
+        "Hukuk",
+        "Tarih"
+      ],
+      "answer": 2,
+      "feedback": "\"Hukum\" hukuk; Türkçeyle aynı kökten.",
+      "evidence": "Saya kuliah hukum di universitas."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç ağabeyi var?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 1,
+      "feedback": "\"Kakak laki-laki\" ağabey.",
+      "evidence": "Saya punya tiga kakak laki-laki."
+    }
+  ]
+}

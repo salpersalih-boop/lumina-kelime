@@ -1,0 +1,157 @@
+{
+  "id": "hr-orta-03",
+  "level": "HR",
+  "sublevel": "orta",
+  "title": "Stan u Zagrebu",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, eşya ve kurallar.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "m": {
+      "name": "Mert",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Dobar dan, uđite! Oprostite, lift je malen."
+    },
+    {
+      "speaker": "m",
+      "text": "Nema problema. Na kojem smo katu?"
+    },
+    {
+      "speaker": "v",
+      "text": "Na četvrtom. Ovo je dnevni boravak, a tamo je spavaća soba."
+    },
+    {
+      "speaker": "m",
+      "text": "Jako lijepo. Čuje li se tramvaj?"
+    },
+    {
+      "speaker": "v",
+      "text": "Čuje se, prvi ide u pet ujutro. Ali poslije tjedan dana ga više nećete čuti."
+    },
+    {
+      "speaker": "m",
+      "text": "Dobro. Koliko iznosi najam?"
+    },
+    {
+      "speaker": "v",
+      "text": "Šesto pedeset eura mjesečno, režije su posebno."
+    },
+    {
+      "speaker": "m",
+      "text": "Ostaje li namještaj?"
+    },
+    {
+      "speaker": "v",
+      "text": "Ostaje sve osim slika. Slike je naslikao moj pokojni muž."
+    },
+    {
+      "speaker": "m",
+      "text": "Razumijem. Jako su lijepe."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvala vam. Znate što? Jednu ću vam ostaviti, onu s morem."
+    },
+    {
+      "speaker": "m",
+      "text": "To je prekrasno! Pazit ću na nju."
+    },
+    {
+      "speaker": "v",
+      "text": "Imate li kućne ljubimce?"
+    },
+    {
+      "speaker": "m",
+      "text": "Imam kornjaču."
+    },
+    {
+      "speaker": "v",
+      "text": "Kornjaču! Ona sigurno ne smeta susjedima."
+    },
+    {
+      "speaker": "m",
+      "text": "Ne, ona je najtiši stanar na svijetu."
+    },
+    {
+      "speaker": "v",
+      "text": "Kada želite useliti?"
+    },
+    {
+      "speaker": "m",
+      "text": "Petnaestog ožujka."
+    },
+    {
+      "speaker": "v",
+      "text": "Dogovoreno. Donesite osobnu iskaznicu i kornjaču, želim je upoznati!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "İlk tramvay kaçta geçiyor?",
+      "options": [
+        "06.00",
+        "07.00",
+        "04.00",
+        "05.00"
+      ],
+      "answer": 3,
+      "feedback": "\"U pet ujutro\" sabah beşte.",
+      "evidence": "Čuje se, prvi ide u pet ujutro."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tablolar neden evde kalmıyor?",
+      "options": [
+        "Duvar boyanacak",
+        "Ölen kocası yapmış",
+        "Satılmış",
+        "Çok pahalı"
+      ],
+      "answer": 1,
+      "feedback": "\"Pokojni muž\" rahmetli kocam; birini yine de bırakıyor.",
+      "evidence": "Slike je naslikao moj pokojni muž."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mert'in hangi hayvanı var?",
+      "options": [
+        "Papağan",
+        "Kedi",
+        "Kaplumbağa",
+        "Köpek"
+      ],
+      "answer": 2,
+      "feedback": "\"Kornjača\" kaplumbağa.",
+      "evidence": "Imam kornjaču."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman taşınacak?",
+      "options": [
+        "15 Mayıs",
+        "1 Mart",
+        "5 Mart",
+        "15 Mart"
+      ],
+      "answer": 3,
+      "feedback": "\"Ožujak\" Hırvatçada mart.",
+      "evidence": "Petnaestog ožujka."
+    }
+  ]
+}

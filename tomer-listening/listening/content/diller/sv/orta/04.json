@@ -1,0 +1,133 @@
+{
+  "id": "sv-orta-04",
+  "level": "SV",
+  "sublevel": "orta",
+  "title": "Hos veterinären",
+  "topic": "Hayvan sağlığı",
+  "instructions": "Veterinerde. Köpeğin sorunu ve tavsiyeler.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Veteriner",
+      "voice": "female"
+    },
+    "e": {
+      "name": "Köpek sahibi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Hej! Vad har hänt med hunden?"
+    },
+    {
+      "speaker": "e",
+      "text": "Hon äter inte och ligger bara på golvet."
+    },
+    {
+      "speaker": "v",
+      "text": "Sedan när?"
+    },
+    {
+      "speaker": "e",
+      "text": "Sedan i går kväll. Vi hade kalas för min son."
+    },
+    {
+      "speaker": "v",
+      "text": "Jaha. Kan hon ha ätit något konstigt?"
+    },
+    {
+      "speaker": "e",
+      "text": "Det saknas en halv tårta... och tre strumpor."
+    },
+    {
+      "speaker": "v",
+      "text": "Strumpor! Då tar vi en röntgenbild. Ett ögonblick."
+    },
+    {
+      "speaker": "e",
+      "text": "Är det farligt?"
+    },
+    {
+      "speaker": "v",
+      "text": "Titta här, det finns en strumpa i magen. Den är liten, så den kommer nog ut själv."
+    },
+    {
+      "speaker": "e",
+      "text": "Vad ska jag göra?"
+    },
+    {
+      "speaker": "v",
+      "text": "Ge henne mycket vatten och lite ris i dag. Kom tillbaka i morgon."
+    },
+    {
+      "speaker": "e",
+      "text": "Och de andra två strumporna?"
+    },
+    {
+      "speaker": "v",
+      "text": "Leta under sängen!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Köpek ne zamandan beri hasta?",
+      "options": [
+        "Bu sabahtan",
+        "Dün akşamdan",
+        "Bir haftadır",
+        "Üç gündür"
+      ],
+      "answer": 1,
+      "feedback": "\"I går kväll\" dün akşam.",
+      "evidence": "Sedan i går kväll."
+    },
+    {
+      "id": "q2",
+      "prompt": "Köpeğin karnında ne var?",
+      "options": [
+        "Bir çorap",
+        "Bir kemik",
+        "Bir balon",
+        "Bir oyuncak"
+      ],
+      "answer": 0,
+      "feedback": "\"Strumpa\" çorap.",
+      "evidence": "det finns en strumpa i magen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bugün ne yemeli?",
+      "options": [
+        "Pirinç",
+        "Pasta",
+        "Et",
+        "Ekmek"
+      ],
+      "answer": 0,
+      "feedback": "Bol su ve biraz pirinç.",
+      "evidence": "Ge henne mycket vatten och lite ris i dag."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne zaman geri gelecek?",
+      "options": [
+        "Gerek yok",
+        "Yarın",
+        "Haftaya",
+        "Akşam"
+      ],
+      "answer": 1,
+      "feedback": "\"I morgon\" yarın.",
+      "evidence": "Kom tillbaka i morgon."
+    }
+  ]
+}

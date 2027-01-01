@@ -1,0 +1,133 @@
+{
+  "id": "ca-orta-01",
+  "level": "CA",
+  "sublevel": "orta",
+  "title": "Taula per a la calçotada",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Bayan Soler",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restaurant Can Roca Blanca, digui?"
+    },
+    {
+      "speaker": "s",
+      "text": "Bon dia! Voldria reservar taula per dissabte."
+    },
+    {
+      "speaker": "r",
+      "text": "Per a quantes persones?"
+    },
+    {
+      "speaker": "s",
+      "text": "Som onze. No, perdó, catorze, també venen els veïns."
+    },
+    {
+      "speaker": "r",
+      "text": "A quina hora?"
+    },
+    {
+      "speaker": "s",
+      "text": "A la una."
+    },
+    {
+      "speaker": "r",
+      "text": "A la una fem la primera tanda, però és plena. A les tres us va bé?"
+    },
+    {
+      "speaker": "s",
+      "text": "És tard per als nens... Hi ha lloc diumenge a la una?"
+    },
+    {
+      "speaker": "r",
+      "text": "Sí, diumenge sí."
+    },
+    {
+      "speaker": "s",
+      "text": "Perfecte, doncs diumenge. Voldríem calçots i carn a la brasa."
+    },
+    {
+      "speaker": "r",
+      "text": "Molt bé. Hi ha algun vegetarià?"
+    },
+    {
+      "speaker": "s",
+      "text": "Sí, dos."
+    },
+    {
+      "speaker": "r",
+      "text": "Per a ells farem albergínia. I porteu roba vella, que us embrutareu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "13",
+        "4",
+        "11",
+        "14"
+      ],
+      "answer": 3,
+      "feedback": "Komşular da geliyor.",
+      "evidence": "No, perdó, catorze, també venen els veïns."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sonunda ne zaman gidecekler?",
+      "options": [
+        "Pazar 15.00'te",
+        "Cumartesi 15.00'te",
+        "Pazar 13.00'te",
+        "Cumartesi 13.00'te"
+      ],
+      "answer": 2,
+      "feedback": "Cumartesi dolu, üç çocuklar için geç.",
+      "evidence": "Perfecte, doncs diumenge."
+    },
+    {
+      "id": "q3",
+      "prompt": "Vejetaryenler ne yiyecek?",
+      "options": [
+        "Mantar",
+        "Salata",
+        "Makarna",
+        "Patlıcan"
+      ],
+      "answer": 3,
+      "feedback": "\"Albergínia\" patlıcan.",
+      "evidence": "Per a ells farem albergínia."
+    },
+    {
+      "id": "q4",
+      "prompt": "Neden eski kıyafet giymeliler?",
+      "options": [
+        "Üstleri kirlenecek",
+        "Kostüm partisi",
+        "Çalışacaklar",
+        "Dışarısı soğuk"
+      ],
+      "answer": 0,
+      "feedback": "\"Calçots\" közde soğan; elle yenir.",
+      "evidence": "I porteu roba vella, que us embrutareu!"
+    }
+  ]
+}

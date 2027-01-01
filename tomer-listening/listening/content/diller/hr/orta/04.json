@@ -1,0 +1,141 @@
+{
+  "id": "hr-orta-04",
+  "level": "HR",
+  "sublevel": "orta",
+  "title": "Kod liječnice",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Dobar dan, što vas muči?"
+    },
+    {
+      "speaker": "p",
+      "text": "Stao sam na morskog ježa."
+    },
+    {
+      "speaker": "l",
+      "text": "Jao! Kada?"
+    },
+    {
+      "speaker": "p",
+      "text": "Jučer popodne. Peta me jako boli."
+    },
+    {
+      "speaker": "l",
+      "text": "Pokažite mi nogu. Da, vidim pet bodlji."
+    },
+    {
+      "speaker": "p",
+      "text": "Hoće li boljeti kad ih izvadite?"
+    },
+    {
+      "speaker": "l",
+      "text": "Malo. Prvo ćemo nogu držati u toploj vodi."
+    },
+    {
+      "speaker": "p",
+      "text": "Moja baka kaže da treba staviti maslinovo ulje."
+    },
+    {
+      "speaker": "l",
+      "text": "Baka je u pravu, ulje pomaže. Ali neću reći da pomaže sve!"
+    },
+    {
+      "speaker": "p",
+      "text": "Mogu li sutra igrati nogomet?"
+    },
+    {
+      "speaker": "l",
+      "text": "Ne, pričekajte četiri dana."
+    },
+    {
+      "speaker": "p",
+      "text": "A more?"
+    },
+    {
+      "speaker": "l",
+      "text": "Može, ali u sandalama za plažu!"
+    },
+    {
+      "speaker": "p",
+      "text": "Kupit ću ih odmah."
+    },
+    {
+      "speaker": "l",
+      "text": "Ako noga pocrveni ili natekne, vratite se."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastaya ne olmuş?",
+      "options": [
+        "Cama basmış",
+        "Arı sokmuş",
+        "Deniz kestanesine basmış",
+        "Ayağını burkmuş"
+      ],
+      "answer": 2,
+      "feedback": "\"Morski jež\" deniz kestanesi.",
+      "evidence": "Stao sam na morskog ježa."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ayağında kaç diken var?",
+      "options": [
+        "5",
+        "15",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "feedback": "\"Pet bodlji\" beş diken.",
+      "evidence": "Da, vidim pet bodlji."
+    },
+    {
+      "id": "q3",
+      "prompt": "Büyükannesi ne öneriyor?",
+      "options": [
+        "Zeytinyağı",
+        "Limon",
+        "Bal",
+        "Soğuk su"
+      ],
+      "answer": 0,
+      "feedback": "Doktor da onaylıyor.",
+      "evidence": "Moja baka kaže da treba staviti maslinovo ulje."
+    },
+    {
+      "id": "q4",
+      "prompt": "Futbol için kaç gün beklemeli?",
+      "options": [
+        "5",
+        "1",
+        "14",
+        "4"
+      ],
+      "answer": 3,
+      "feedback": "\"Četiri dana\" dört gün.",
+      "evidence": "Ne, pričekajte četiri dana."
+    }
+  ]
+}

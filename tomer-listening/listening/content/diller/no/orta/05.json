@@ -1,0 +1,137 @@
+{
+  "id": "no-orta-05",
+  "level": "NO",
+  "sublevel": "orta",
+  "title": "Hurtigruten nordover",
+  "topic": "Yolculuk",
+  "instructions": "Gemi yolculuğu için bilgi alınıyor. Süre, kabin ve fiyat.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Görevli",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Hei, jeg vil ta båten fra Bergen til Kirkenes."
+    },
+    {
+      "speaker": "b",
+      "text": "Flott! Turen tar seks dager."
+    },
+    {
+      "speaker": "k",
+      "text": "Seks dager? Med fly tar det tre timer!"
+    },
+    {
+      "speaker": "b",
+      "text": "Ja, men fra flyet ser du ikke hval."
+    },
+    {
+      "speaker": "k",
+      "text": "Godt poeng. Når går båten?"
+    },
+    {
+      "speaker": "b",
+      "text": "Hver kveld klokka halv ni."
+    },
+    {
+      "speaker": "k",
+      "text": "Kan jeg ta turen i mai?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ja, og i mai er det lyst nesten hele natta."
+    },
+    {
+      "speaker": "k",
+      "text": "Hva koster en lugar?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ni tusen uten vindu, tolv tusen med vindu."
+    },
+    {
+      "speaker": "k",
+      "text": "Med vindu, selvfølgelig."
+    },
+    {
+      "speaker": "b",
+      "text": "Er maten viktig for deg? Frokost er inkludert, men ikke middag."
+    },
+    {
+      "speaker": "k",
+      "text": "Det er greit. Jeg kan kjøpe mat på land."
+    },
+    {
+      "speaker": "b",
+      "text": "Husk bare klokka. Båten venter ikke!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolculuk kaç gün sürüyor?",
+      "options": [
+        "6",
+        "12",
+        "9",
+        "3"
+      ],
+      "answer": 0,
+      "feedback": "Uçakla üç saat, gemiyle altı gün.",
+      "evidence": "Turen tar seks dager."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gemi kaçta kalkıyor?",
+      "options": [
+        "08.30",
+        "20.30",
+        "21.30",
+        "20.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Halv ni\" dokuza yarım kala, akşam 20.30.",
+      "evidence": "Hver kveld klokka halv ni."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangi kabini seçiyor?",
+      "options": [
+        "Penceresiz, 12.000",
+        "Penceresiz, 9.000",
+        "Pencereli, 9.000",
+        "Pencereli, 12.000"
+      ],
+      "answer": 3,
+      "feedback": "\"Med vindu\" pencereli.",
+      "evidence": "Ni tusen uten vindu, tolv tusen med vindu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Fiyata ne dahil?",
+      "options": [
+        "Hiçbiri",
+        "Kahvaltı",
+        "Akşam yemeği",
+        "Her öğün"
+      ],
+      "answer": 1,
+      "feedback": "\"Frokost\" kahvaltı.",
+      "evidence": "Frokost er inkludert, men ikke middag."
+    }
+  ]
+}

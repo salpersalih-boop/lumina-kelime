@@ -1,0 +1,141 @@
+{
+  "id": "ca-orta-04",
+  "level": "CA",
+  "sublevel": "orta",
+  "title": "A cal veterinari",
+  "topic": "Hayvan sağlığı",
+  "instructions": "Veterinerde bir papağan. Sorun ve tavsiyeler.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "v": {
+      "name": "Veteriner",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Papağan sahibi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Bon dia! Què li passa, al lloro?"
+    },
+    {
+      "speaker": "c",
+      "text": "Fa tres dies que no parla. Abans parlava tot el dia."
+    },
+    {
+      "speaker": "v",
+      "text": "Menja bé?"
+    },
+    {
+      "speaker": "c",
+      "text": "Sí, menja pipes i poma."
+    },
+    {
+      "speaker": "v",
+      "text": "Ha canviat alguna cosa a casa?"
+    },
+    {
+      "speaker": "c",
+      "text": "Doncs... hem comprat un altaveu intel·ligent."
+    },
+    {
+      "speaker": "v",
+      "text": "Ah! I el lloro li parlava?"
+    },
+    {
+      "speaker": "c",
+      "text": "Sí, li demanava música a les tres de la matinada! I l'altaveu li contestava."
+    },
+    {
+      "speaker": "v",
+      "text": "I ara?"
+    },
+    {
+      "speaker": "c",
+      "text": "L'hem desconnectat, perquè no dormíem."
+    },
+    {
+      "speaker": "v",
+      "text": "Doncs ja ho entenc: està trist. Ha perdut un amic."
+    },
+    {
+      "speaker": "c",
+      "text": "I què hem de fer?"
+    },
+    {
+      "speaker": "v",
+      "text": "Parleu-li vosaltres, mitja hora cada dia. I poseu-li la ràdio al matí."
+    },
+    {
+      "speaker": "c",
+      "text": "I si torna a demanar música de nit?"
+    },
+    {
+      "speaker": "v",
+      "text": "Tapeu la gàbia amb un drap!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Papağanın sorunu ne?",
+      "options": [
+        "Yemek yemiyor",
+        "Uçamıyor",
+        "Tüyleri dökülüyor",
+        "Üç gündür konuşmuyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Lloro\" papağan.",
+      "evidence": "Fa tres dies que no parla."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne değişmişti?",
+      "options": [
+        "Bebek doğdu",
+        "Akıllı hoparlör alındı",
+        "Taşındılar",
+        "Yeni kafes alındı"
+      ],
+      "answer": 1,
+      "feedback": "\"Altaveu\" hoparlör; papağan ondan müzik istermiş.",
+      "evidence": "hem comprat un altaveu intel·ligent."
+    },
+    {
+      "id": "q3",
+      "prompt": "Papağan neden üzgün?",
+      "options": [
+        "Arkadaşını kaybetti",
+        "Hasta",
+        "Aç",
+        "Üşüyor"
+      ],
+      "answer": 0,
+      "feedback": "Hoparlörü kapatmışlar.",
+      "evidence": "està trist. Ha perdut un amic."
+    },
+    {
+      "id": "q4",
+      "prompt": "Gece müzik isterse ne yapmalı?",
+      "options": [
+        "Yem vermeli",
+        "Radyoyu açmalı",
+        "Kafesi örtmeli",
+        "Dışarı çıkarmalı"
+      ],
+      "answer": 2,
+      "feedback": "\"Drap\" bez, örtü.",
+      "evidence": "Tapeu la gàbia amb un drap!"
+    }
+  ]
+}

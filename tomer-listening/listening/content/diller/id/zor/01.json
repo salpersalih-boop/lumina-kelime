@@ -1,0 +1,110 @@
+{
+  "id": "id-zor-01",
+  "level": "ID",
+  "sublevel": "zor",
+  "title": "Pengumuman di kebun binatang",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Perhatian! Kandang gajah ditutup hari ini karena ada bayi gajah yang baru lahir."
+    },
+    {
+      "speaker": "p",
+      "text": "Pertunjukan burung dimulai lima belas menit lagi di taman utara."
+    },
+    {
+      "speaker": "p",
+      "text": "Jangan memberi makan monyet. Mereka suka mengambil kacamata!"
+    },
+    {
+      "speaker": "p",
+      "text": "Payung dapat dipinjam gratis di pintu masuk."
+    },
+    {
+      "speaker": "p",
+      "text": "Kami tutup jam empat sore."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Fil bölümü neden kapalı?",
+      "options": [
+        "Fil hasta",
+        "Yavru fil doğdu",
+        "Yağmur var",
+        "Onarım var"
+      ],
+      "answer": 1,
+      "feedback": "\"Bayi gajah\" yavru fil.",
+      "evidence": "karena ada bayi gajah yang baru lahir."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuş gösterisi ne zaman?",
+      "options": [
+        "5 dakika sonra",
+        "Saat 16.00'da",
+        "15 dakika sonra",
+        "Yarın"
+      ],
+      "answer": 2,
+      "feedback": "\"Lima belas menit lagi\".",
+      "evidence": "Pertunjukan burung dimulai lima belas menit lagi di taman utara."
+    },
+    {
+      "id": "q3",
+      "prompt": "Maymunlar ne almayı seviyor?",
+      "options": [
+        "Şapka",
+        "Şemsiye",
+        "Telefon",
+        "Gözlük"
+      ],
+      "answer": 3,
+      "feedback": "\"Kacamata\" gözlük.",
+      "evidence": "Mereka suka mengambil kacamata!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Girişte ne ödünç verilebiliyor?",
+      "options": [
+        "Bisiklet",
+        "Şemsiye",
+        "Gözlük",
+        "Dürbün"
+      ],
+      "answer": 1,
+      "feedback": "\"Payung\" şemsiye.",
+      "evidence": "Payung dapat dipinjam gratis di pintu masuk."
+    },
+    {
+      "id": "q5",
+      "prompt": "Bahçe kaçta kapanıyor?",
+      "options": [
+        "17.00",
+        "16.00",
+        "15.00",
+        "14.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Jam empat sore\".",
+      "evidence": "Kami tutup jam empat sore."
+    }
+  ]
+}

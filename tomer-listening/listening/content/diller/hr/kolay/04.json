@@ -1,0 +1,100 @@
+{
+  "id": "hr-kolay-04",
+  "level": "HR",
+  "sublevel": "kolay",
+  "title": "Petrin dan",
+  "topic": "Günlük hayat",
+  "instructions": "Petra'nın bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Petra ustaje u pola šest."
+    },
+    {
+      "speaker": "n",
+      "text": "Prvo pije kavu na balkonu i gleda more."
+    },
+    {
+      "speaker": "n",
+      "text": "U sedam sati ide na posao brodom."
+    },
+    {
+      "speaker": "n",
+      "text": "Petra je učiteljica na malom otoku. U školi ima samo šest učenika."
+    },
+    {
+      "speaker": "n",
+      "text": "U podne svi zajedno jedu juhu."
+    },
+    {
+      "speaker": "n",
+      "text": "U dva sata nastava završava."
+    },
+    {
+      "speaker": "n",
+      "text": "Poslije posla Petra pliva, čak i u studenome."
+    },
+    {
+      "speaker": "n",
+      "text": "Navečer ispravlja zadaće i sluša radio."
+    },
+    {
+      "speaker": "n",
+      "text": "U deset sati ide spavati."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Petra kaçta kalkıyor?",
+      "options": [
+        "06.30",
+        "05.00",
+        "05.30",
+        "07.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Pola šest\" altıya yarım kala: 05.30.",
+      "evidence": "Petra ustaje u pola šest."
+    },
+    {
+      "id": "q2",
+      "prompt": "İşe nasıl gidiyor?",
+      "options": [
+        "Otobüsle",
+        "Gemiyle",
+        "Bisikletle",
+        "Arabayla"
+      ],
+      "answer": 1,
+      "feedback": "\"Brod\" gemi.",
+      "evidence": "U sedam sati ide na posao brodom."
+    },
+    {
+      "id": "q3",
+      "prompt": "Okulda kaç öğrenci var?",
+      "options": [
+        "60",
+        "16",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "feedback": "\"Šest učenika\" altı öğrenci.",
+      "evidence": "U školi ima samo šest učenika."
+    }
+  ]
+}

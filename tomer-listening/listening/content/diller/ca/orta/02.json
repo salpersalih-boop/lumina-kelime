@@ -1,0 +1,113 @@
+{
+  "id": "ca-orta-02",
+  "level": "CA",
+  "sublevel": "orta",
+  "title": "Concert o platja?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Núria",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Biel",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Divendres hi ha un concert gratuït a la plaça!"
+    },
+    {
+      "speaker": "b",
+      "text": "Divendres treballo fins a les deu."
+    },
+    {
+      "speaker": "n",
+      "text": "Quina llàstima! I diumenge?"
+    },
+    {
+      "speaker": "b",
+      "text": "Diumenge podem anar a la platja amb tren."
+    },
+    {
+      "speaker": "n",
+      "text": "D'acord, però d'hora!"
+    },
+    {
+      "speaker": "b",
+      "text": "A dos quarts de nou a l'estació?"
+    },
+    {
+      "speaker": "n",
+      "text": "Perfecte. Jo porto el para-sol."
+    },
+    {
+      "speaker": "b",
+      "text": "I jo, la truita de patates."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Biel neden konsere gelemiyor?",
+      "options": [
+        "Müzik sevmiyor",
+        "Çalışıyor",
+        "Parası yok",
+        "Hasta"
+      ],
+      "answer": 1,
+      "feedback": "Cuma ona kadar çalışıyor.",
+      "evidence": "Divendres treballo fins a les deu."
+    },
+    {
+      "id": "q2",
+      "prompt": "Pazar ne yapacaklar?",
+      "options": [
+        "Gezmeye çıkacaklar",
+        "Yemek pişirecekler",
+        "Konsere gidecekler",
+        "Plaja gidecekler"
+      ],
+      "answer": 3,
+      "feedback": "\"Platja\" plaj.",
+      "evidence": "Diumenge podem anar a la platja amb tren."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "08.30",
+        "08.00",
+        "09.30",
+        "09.15"
+      ],
+      "answer": 0,
+      "feedback": "\"Dos quarts de nou\" dokuza iki çeyrek: 08.30. Katalancaya özgü!",
+      "evidence": "A dos quarts de nou a l'estació?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Núria ne getirecek?",
+      "options": [
+        "Su",
+        "Havlu",
+        "Güneş şemsiyesi",
+        "Omlet"
+      ],
+      "answer": 2,
+      "feedback": "\"Para-sol\" güneş şemsiyesi.",
+      "evidence": "Jo porto el para-sol."
+    }
+  ]
+}

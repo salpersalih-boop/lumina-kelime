@@ -1,0 +1,126 @@
+{
+  "id": "id-zor-03",
+  "level": "ID",
+  "sublevel": "zor",
+  "title": "Podcast: naik bus yang salah",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "id-ID",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "y": {
+      "name": "Yudi",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "y",
+      "text": "Halo, saya Yudi, dan ini podcast “Langkah Kecil”."
+    },
+    {
+      "speaker": "y",
+      "text": "Saya orang yang selalu punya rencana. Saya menulis semuanya, bahkan jam berapa saya akan tertawa. Oke, itu bohong, tetapi hampir benar."
+    },
+    {
+      "speaker": "y",
+      "text": "Tahun lalu saya naik bus yang salah. Saya tertidur dan bangun di desa yang tidak saya kenal. Ponsel saya mati."
+    },
+    {
+      "speaker": "y",
+      "text": "Saya panik. Lalu seorang ibu memberi saya teh dan pisang goreng. Anaknya sedang menikah hari itu, dan saya menjadi tamu. Saya menari sampai malam!"
+    },
+    {
+      "speaker": "y",
+      "text": "Setelah itu saya membuat keputusan: sekali sebulan, saya naik bus tanpa tahu tujuannya."
+    },
+    {
+      "speaker": "y",
+      "text": "Saya kira saya akan menemukan pantai yang indah. Ternyata, kebanyakan tempatnya biasa saja. Yang luar biasa adalah orangnya."
+    },
+    {
+      "speaker": "y",
+      "text": "Pernah gagal? Tentu. Pada bulan Mei saya tiba di tempat pembuangan sampah. Tetapi di sana saya bertemu seorang seniman yang membuat patung dari botol bekas. Sekarang satu patungnya ada di kantor saya."
+    },
+    {
+      "speaker": "y",
+      "text": "Bos saya bilang saya lebih santai. Istri saya bilang saya lebih sering terlambat."
+    },
+    {
+      "speaker": "y",
+      "text": "Saran saya: simpan satu hari tanpa rencana. Tetapi isi dulu baterai ponsel kalian!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yudi normalde nasıl biri?",
+      "options": [
+        "Her şeyi planlıyor",
+        "Hep geç kalıyor",
+        "Utangaç",
+        "Çok rahat"
+      ],
+      "answer": 0,
+      "feedback": "\"Rencana\" plan.",
+      "evidence": "Saya orang yang selalu punya rencana."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yanlış otobüsle gittiği köyde ne vardı?",
+      "options": [
+        "Bir pazar",
+        "Bir festival",
+        "Bir yarış",
+        "Bir düğün"
+      ],
+      "answer": 3,
+      "feedback": "\"Menikah\" evlenmek.",
+      "evidence": "Anaknya sedang menikah hari itu, dan saya menjadi tamu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Gezilerinde onu en çok ne etkiledi?",
+      "options": [
+        "İnsanlar",
+        "Plajlar",
+        "Dağlar",
+        "Yemekler"
+      ],
+      "answer": 0,
+      "feedback": "Yerler çoğunlukla sıradanmış.",
+      "evidence": "Yang luar biasa adalah orangnya."
+    },
+    {
+      "id": "q4",
+      "prompt": "Mayıs ayında nereye vardı?",
+      "options": [
+        "Plaja",
+        "Ormana",
+        "Müzeye",
+        "Çöplüğe"
+      ],
+      "answer": 3,
+      "feedback": "Orada şişelerden heykel yapan bir sanatçıyla tanışmış.",
+      "evidence": "Pada bulan Mei saya tiba di tempat pembuangan sampah."
+    },
+    {
+      "id": "q5",
+      "prompt": "Dinleyicilere ne öneriyor?",
+      "options": [
+        "Otobüse binmemeyi",
+        "İşi bırakmayı",
+        "Plansız bir gün ayırmayı",
+        "Her şeyi yazmayı"
+      ],
+      "answer": 2,
+      "feedback": "Ama telefonu şarj ederek!",
+      "evidence": "simpan satu hari tanpa rencana."
+    }
+  ]
+}

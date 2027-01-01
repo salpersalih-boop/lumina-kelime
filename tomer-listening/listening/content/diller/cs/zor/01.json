@@ -1,0 +1,110 @@
+{
+  "id": "cs-zor-01",
+  "level": "CS",
+  "sublevel": "zor",
+  "title": "Hlášení v metru",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "h": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Vážení cestující, stanice Muzeum je dnes uzavřena."
+    },
+    {
+      "speaker": "h",
+      "text": "Vlaky tam projíždějí bez zastavení."
+    },
+    {
+      "speaker": "h",
+      "text": "Použijte prosím tramvaj číslo jedenáct."
+    },
+    {
+      "speaker": "h",
+      "text": "Uzavření trvá do osmi hodin večer."
+    },
+    {
+      "speaker": "h",
+      "text": "Jezdící schody na stanici Florenc nefungují, výtah ano."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Muzeum istasyonunda ne oluyor?",
+      "options": [
+        "Her şey normal",
+        "Yalnızca inilebiliyor",
+        "Trenler durmadan geçiyor",
+        "Trenler bekliyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Bez zastavení\" durmadan.",
+      "evidence": "Vlaky tam projíždějí bez zastavení."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yerine ne kullanılmalı?",
+      "options": [
+        "8 numaralı otobüs",
+        "11 numaralı tramvay",
+        "Taksi",
+        "12 numaralı tramvay"
+      ],
+      "answer": 1,
+      "feedback": "\"Číslo jedenáct\" on bir numara.",
+      "evidence": "Použijte prosím tramvaj číslo jedenáct."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kapalılık ne zaman bitiyor?",
+      "options": [
+        "11.00",
+        "18.00",
+        "20.00",
+        "Yarın"
+      ],
+      "answer": 2,
+      "feedback": "\"Do osmi hodin večer\".",
+      "evidence": "Uzavření trvá do osmi hodin večer."
+    },
+    {
+      "id": "q4",
+      "prompt": "Florenc'te ne çalışmıyor?",
+      "options": [
+        "Bilet makinesi",
+        "Kapılar",
+        "Asansör",
+        "Yürüyen merdiven"
+      ],
+      "answer": 3,
+      "feedback": "\"Jezdící schody\" yürüyen merdiven.",
+      "evidence": "Jezdící schody na stanici Florenc nefungují, výtah ano."
+    },
+    {
+      "id": "q5",
+      "prompt": "Florenc'te ne çalışıyor?",
+      "options": [
+        "Yürüyen merdiven",
+        "Tramvay",
+        "Hiçbiri",
+        "Asansör"
+      ],
+      "answer": 3,
+      "feedback": "\"Výtah\" asansör.",
+      "evidence": "výtah ano."
+    }
+  ]
+}

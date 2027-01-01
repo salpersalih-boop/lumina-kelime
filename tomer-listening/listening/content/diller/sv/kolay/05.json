@@ -1,0 +1,100 @@
+{
+  "id": "sv-kolay-05",
+  "level": "SV",
+  "sublevel": "kolay",
+  "title": "Greta och älgen",
+  "topic": "İnsanlar",
+  "instructions": "Yaşlı bir kadın ve alışılmadık misafiri. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Linnea",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Min granne Greta är åttiotre år och bor ensam nära skogen."
+    },
+    {
+      "speaker": "l",
+      "text": "Förr var hon sjuksköterska och åkte skidor till sina patienter."
+    },
+    {
+      "speaker": "l",
+      "text": "Nu är hon pensionär, men hon är aldrig ensam. Varje höst kommer en älg till hennes trädgård!"
+    },
+    {
+      "speaker": "l",
+      "text": "Älgen heter Gustav. Han är stor och lite lat."
+    },
+    {
+      "speaker": "l",
+      "text": "Gustav älskar Gretas äpplen. När äpplena ligger länge på marken blir de starka som vin. Då går älgen konstigt och somnar bakom garaget."
+    },
+    {
+      "speaker": "l",
+      "text": "En gång stod han framför dörren hela morgonen. Greta kunde inte gå ut, så hon ringde till affären och fick hem sin mat."
+    },
+    {
+      "speaker": "l",
+      "text": "Folk frågar om hon är rädd. Nej, säger hon, men man ska aldrig gå för nära."
+    },
+    {
+      "speaker": "l",
+      "text": "Förra året kom en tidning och tog en bild. Nu har Greta bilden i köket."
+    },
+    {
+      "speaker": "l",
+      "text": "Hon säger att Gustav är snyggare än hennes man var."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Greta eskiden ne iş yapıyordu?",
+      "options": [
+        "Bahçıvan",
+        "Kayak öğretmeni",
+        "Hemşire",
+        "Gazeteci"
+      ],
+      "answer": 2,
+      "feedback": "\"Sjuksköterska\" hemşire; hastalarına kayakla gidermiş.",
+      "evidence": "Förr var hon sjuksköterska och åkte skidor till sina patienter."
+    },
+    {
+      "id": "q2",
+      "prompt": "Gustav neyi seviyor?",
+      "options": [
+        "Havuçları",
+        "Elmaları",
+        "Mantarları",
+        "Ekmeği"
+      ],
+      "answer": 1,
+      "feedback": "\"Älg\" geyik türü (mus); elmalara geliyor.",
+      "evidence": "Gustav älskar Gretas äpplen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Greta neden bir gün evden çıkamadı?",
+      "options": [
+        "Geyik kapının önündeydi",
+        "Anahtarı kayboldu",
+        "Çok kar yağdı",
+        "Hastaydı"
+      ],
+      "answer": 0,
+      "feedback": "Yiyeceğini telefonla istemiş.",
+      "evidence": "En gång stod han framför dörren hela morgonen."
+    }
+  ]
+}

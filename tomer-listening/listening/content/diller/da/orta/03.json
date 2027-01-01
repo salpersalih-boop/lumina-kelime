@@ -1,0 +1,157 @@
+{
+  "id": "da-orta-03",
+  "level": "DA",
+  "sublevel": "orta",
+  "title": "Værelse til leje",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir oda geziliyor. Kira, kurallar ve ev sahibi.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "b": {
+      "name": "Ev sahibi",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Can",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "b",
+      "text": "Kom indenfor! Jeg hedder Birthe."
+    },
+    {
+      "speaker": "c",
+      "text": "Tak. Jeg hedder Can. Sikke et flot gammelt hus!"
+    },
+    {
+      "speaker": "b",
+      "text": "Det er fra attenhundredehalvfems. Gulvet larmer lidt."
+    },
+    {
+      "speaker": "c",
+      "text": "Det gør ikke noget. Er det værelset?"
+    },
+    {
+      "speaker": "b",
+      "text": "Ja. Der er seng, reol og skrivebord. Gardinerne må du selv købe."
+    },
+    {
+      "speaker": "c",
+      "text": "Hvad koster det?"
+    },
+    {
+      "speaker": "b",
+      "text": "Fire tusind om måneden med varme og internet."
+    },
+    {
+      "speaker": "c",
+      "text": "Det er billigt for København!"
+    },
+    {
+      "speaker": "b",
+      "text": "Ja, men jeg har et ønske. Jeg vil gerne have hjælp i haven to timer om ugen."
+    },
+    {
+      "speaker": "c",
+      "text": "Jeg kan godt lide at arbejde i haven. Min familie har oliventræer i Tyrkiet."
+    },
+    {
+      "speaker": "b",
+      "text": "Oliven! Her har vi kun æbler og mange snegle."
+    },
+    {
+      "speaker": "c",
+      "text": "Må jeg bruge køkkenet?"
+    },
+    {
+      "speaker": "b",
+      "text": "Selvfølgelig, men ikke søndag formiddag. Der bager jeg boller til hele vejen."
+    },
+    {
+      "speaker": "c",
+      "text": "Kan man få en bolle?"
+    },
+    {
+      "speaker": "b",
+      "text": "Den første er gratis!"
+    },
+    {
+      "speaker": "c",
+      "text": "Hvornår kan jeg flytte ind?"
+    },
+    {
+      "speaker": "b",
+      "text": "På mandag. Men du skal have en cykel. Har du det?"
+    },
+    {
+      "speaker": "c",
+      "text": "Nej, ikke endnu."
+    },
+    {
+      "speaker": "b",
+      "text": "Der står en i skuret. Den er lyserød, men den kører."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Can ne satın almalı?",
+      "options": [
+        "Masa",
+        "Kitaplık",
+        "Yatak",
+        "Perde"
+      ],
+      "answer": 3,
+      "feedback": "\"Gardiner\" perdeler.",
+      "evidence": "Gardinerne må du selv købe."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ev sahibi karşılığında ne istiyor?",
+      "options": [
+        "Ekmek pişirmesi",
+        "Haftada 2 saat bahçe yardımı",
+        "Kedi bakması",
+        "Alışveriş yapması"
+      ],
+      "answer": 1,
+      "feedback": "\"Haven\" bahçe.",
+      "evidence": "Jeg vil gerne have hjælp i haven to timer om ugen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Mutfak ne zaman kullanılamıyor?",
+      "options": [
+        "Cumartesi",
+        "Pazar öğleden önce",
+        "Her akşam",
+        "Pazartesi"
+      ],
+      "answer": 1,
+      "feedback": "O sırada tüm sokağa çörek pişiriyor.",
+      "evidence": "Selvfølgelig, men ikke søndag formiddag."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kulübedeki bisiklet nasıl?",
+      "options": [
+        "Yeni",
+        "Bozuk",
+        "Çok küçük",
+        "Pembe ama çalışıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Lyserød\" pembe.",
+      "evidence": "Den er lyserød, men den kører."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "hr-zor-04",
+  "level": "HR",
+  "sublevel": "zor",
+  "title": "Mačka u stroju",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Servisle telefon. Çamaşır makinesindeki garip sesin sırrı ne? Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Görevli",
+      "voice": "male"
+    },
+    "b": {
+      "name": "Bayan Babić",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Servis Brzi, dobar dan!"
+    },
+    {
+      "speaker": "b",
+      "text": "Dobar dan, Babić ovdje. Moja nova perilica proizvodi čudan zvuk."
+    },
+    {
+      "speaker": "s",
+      "text": "Kakav zvuk, gospođo?"
+    },
+    {
+      "speaker": "b",
+      "text": "Mijauče."
+    },
+    {
+      "speaker": "s",
+      "text": "Oprostite, što radi?"
+    },
+    {
+      "speaker": "b",
+      "text": "Mijauče! Kao mačka."
+    },
+    {
+      "speaker": "s",
+      "text": "Je li uključena?"
+    },
+    {
+      "speaker": "b",
+      "text": "Nije! Zato i zovem."
+    },
+    {
+      "speaker": "s",
+      "text": "Gospođo, imate li možda mačku?"
+    },
+    {
+      "speaker": "b",
+      "text": "Imam, Micu, ali ona spava na... Čekajte. Nije na kauču."
+    },
+    {
+      "speaker": "s",
+      "text": "Molim vas, ne uključujte stroj! Otvorite vrata."
+    },
+    {
+      "speaker": "b",
+      "text": "Ne mogu, zaključana su!"
+    },
+    {
+      "speaker": "s",
+      "text": "Mirno. Izvucite utikač i pričekajte dvije minute. Onda će se otključati."
+    },
+    {
+      "speaker": "b",
+      "text": "Izvukla sam ga. Mica, strpi se, ljubavi!"
+    },
+    {
+      "speaker": "s",
+      "text": "Jeste li tu?"
+    },
+    {
+      "speaker": "b",
+      "text": "Otvorila su se! Evo je, leži na mojem vunenom džemperu i gleda me ljutito."
+    },
+    {
+      "speaker": "s",
+      "text": "Hvala bogu! Je li dobro?"
+    },
+    {
+      "speaker": "b",
+      "text": "Jest, ali džemper nije."
+    },
+    {
+      "speaker": "s",
+      "text": "Uvijek pogledajte unutra prije pranja. Mačke vole tople rupe."
+    },
+    {
+      "speaker": "b",
+      "text": "Hoću. Koliko vam dugujem?"
+    },
+    {
+      "speaker": "s",
+      "text": "Ništa, ali pošaljite nam sliku Mice. Stavit ćemo je na zid!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Makinenin sorunu ne?",
+      "options": [
+        "Titriyor",
+        "Su akıtıyor",
+        "Miyavlıyor",
+        "Çalışmıyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Mijauče\" miyavlıyor.",
+      "evidence": "Mijauče! Kao mačka."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kapı nasıl açılacak?",
+      "options": [
+        "Servis gelecek",
+        "Anahtarla",
+        "Fiş çekilip iki dakika beklenecek",
+        "Zorlayarak"
+      ],
+      "answer": 2,
+      "feedback": "\"Utikač\" fiş.",
+      "evidence": "Izvucite utikač i pričekajte dvije minute."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kedi neyin üstünde yatıyordu?",
+      "options": [
+        "Kanepenin",
+        "Yün kazağın",
+        "Havlunun",
+        "Yatağın"
+      ],
+      "answer": 1,
+      "feedback": "\"Vuneni džemper\" yün kazak.",
+      "evidence": "leži na mojem vunenom džemperu i gleda me ljutito."
+    },
+    {
+      "id": "q4",
+      "prompt": "Görevlinin tavsiyesi ne?",
+      "options": [
+        "Yıkamadan önce içine bakmak",
+        "Kediyi dışarı çıkarmak",
+        "Yeni makine almak",
+        "Kapıyı kilitlemek"
+      ],
+      "answer": 0,
+      "feedback": "\"Pogledajte unutra\" içine bakın.",
+      "evidence": "Uvijek pogledajte unutra prije pranja."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ücret olarak ne istiyor?",
+      "options": [
+        "Hiçbir şey",
+        "Kazak",
+        "20 euro",
+        "Kedinin fotoğrafını"
+      ],
+      "answer": 3,
+      "feedback": "Fotoğrafı duvara asacaklar.",
+      "evidence": "Ništa, ali pošaljite nam sliku Mice."
+    }
+  ]
+}

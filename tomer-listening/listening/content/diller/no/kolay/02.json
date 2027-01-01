@@ -1,0 +1,96 @@
+{
+  "id": "no-kolay-02",
+  "level": "NO",
+  "sublevel": "kolay",
+  "title": "Hytta på fjellet",
+  "topic": "Ev",
+  "instructions": "Bir dağ evi anlatılıyor. Eşyalara ve kurallara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Sindre",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Vi har en gammel hytte på fjellet."
+    },
+    {
+      "speaker": "s",
+      "text": "Det går ingen vei dit. Om vinteren må vi gå på ski i to timer."
+    },
+    {
+      "speaker": "s",
+      "text": "Hytta har ikke strøm, så vi bruker stearinlys."
+    },
+    {
+      "speaker": "s",
+      "text": "I stua er det en stor peis. Der tørker vi alle sokkene."
+    },
+    {
+      "speaker": "s",
+      "text": "Vi henter vann fra bekken."
+    },
+    {
+      "speaker": "s",
+      "text": "Bestefar har skrevet en regel på døra: «Ingen telefon etter klokka seks!»"
+    },
+    {
+      "speaker": "s",
+      "text": "Om kvelden spiser vi vafler og forteller skumle historier."
+    },
+    {
+      "speaker": "s",
+      "text": "Jeg sover alltid best på hytta."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kışın eve nasıl gidiyorlar?",
+      "options": [
+        "İki saat kayakla",
+        "Arabayla",
+        "Trenle",
+        "Kızakla"
+      ],
+      "answer": 0,
+      "feedback": "\"Gå på ski\" kayakla gitmek; yol yok.",
+      "evidence": "Om vinteren må vi gå på ski i to timer."
+    },
+    {
+      "id": "q2",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Şömine",
+        "Yatak",
+        "Elektrik",
+        "Kapı"
+      ],
+      "answer": 2,
+      "feedback": "\"Strøm\" elektrik; mum kullanıyorlar.",
+      "evidence": "Hytta har ikke strøm, så vi bruker stearinlys."
+    },
+    {
+      "id": "q3",
+      "prompt": "Dedenin kuralı ne?",
+      "options": [
+        "Gürültü yapmamak",
+        "Altıdan sonra telefon yok",
+        "Ayakkabı çıkarmak",
+        "Erken yatmak"
+      ],
+      "answer": 1,
+      "feedback": "\"Ingen telefon etter klokka seks\".",
+      "evidence": "«Ingen telefon etter klokka seks!»"
+    }
+  ]
+}

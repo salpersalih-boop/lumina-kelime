@@ -1,0 +1,116 @@
+{
+  "id": "uk-orta-02",
+  "level": "UK",
+  "sublevel": "orta",
+  "title": "Лижі чи ковзани?",
+  "titleLatin": "Lıji çı kovzanı?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "i": {
+      "name": "İrına",
+      "voice": "female"
+    },
+    "d": {
+      "name": "Danılo",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "i",
+      "text": "Їдемо в неділю в гори на лижах?",
+      "latin": "Yidemo v nedilyu v horı na lıjah?"
+    },
+    {
+      "speaker": "d",
+      "text": "Я не вмію! Минулого разу я врізався в дерево.",
+      "latin": "Ya ne vmiyu! Mınuloho razu ya vrizavsya v derevo."
+    },
+    {
+      "speaker": "i",
+      "text": "Тоді на ковзани?",
+      "latin": "Todi na kovzanı?"
+    },
+    {
+      "speaker": "d",
+      "text": "На ковзанах я теж падаю, але там нема дерев.",
+      "latin": "Na kovzanah ya tej padayu, ale tam nema derev."
+    },
+    {
+      "speaker": "i",
+      "text": "Домовились! О третій біля ковзанки.",
+      "latin": "Domovılıs! O tretiy bilya kovzankı."
+    },
+    {
+      "speaker": "d",
+      "text": "Добре. Візьми пластир!",
+      "latin": "Dobre. Vizmı plastır!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Danılo neden kayağa gitmek istemiyor?",
+      "options": [
+        "Pahalı",
+        "Hasta",
+        "Çok soğuk",
+        "Kaymayı bilmiyor"
+      ],
+      "answer": 3,
+      "feedback": "Geçen sefer ağaca çarpmış.",
+      "evidence": "Я не вмію! Минулого разу я врізався в дерево.",
+      "evidenceLatin": "Ya ne vmiyu! Mınuloho razu ya vrizavsya v derevo."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Kayak",
+        "Sinema",
+        "Yürüyüş",
+        "Buz pateni"
+      ],
+      "answer": 3,
+      "feedback": "\"Ковзани\" buz pateni.",
+      "evidence": "Тоді на ковзани?",
+      "evidenceLatin": "Todi na kovzanı?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "03.00",
+        "17.00",
+        "15.00",
+        "13.00"
+      ],
+      "answer": 2,
+      "feedback": "\"О третій\" üçte.",
+      "evidence": "О третій біля ковзанки.",
+      "evidenceLatin": "O tretiy bilya kovzankı."
+    },
+    {
+      "id": "q4",
+      "prompt": "İrına ne getirmeli?",
+      "options": [
+        "Yara bandı",
+        "Kask",
+        "Eldiven",
+        "Çay"
+      ],
+      "answer": 0,
+      "feedback": "\"Пластир\" yara bandı.",
+      "evidence": "Добре. Візьми пластир!",
+      "evidenceLatin": "Dobre. Vizmı plastır!"
+    }
+  ]
+}

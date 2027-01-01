@@ -1,0 +1,96 @@
+{
+  "id": "cs-kolay-05",
+  "level": "CS",
+  "sublevel": "kolay",
+  "title": "Dědeček houbař",
+  "topic": "İnsanlar",
+  "instructions": "Mantar toplayan bir dede anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Anička",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Můj dědeček se jmenuje Václav a je mu sedmdesát šest let. Bydlí ve vesnici u lesa."
+    },
+    {
+      "speaker": "a",
+      "text": "Dříve byl pošťák a každý den chodil dvacet kilometrů pěšky. Proto má silné nohy."
+    },
+    {
+      "speaker": "a",
+      "text": "Teď je v důchodu a jeho velká láska jsou houby. Vstává v pět ráno, bere košík a starý klobouk a jde do lesa."
+    },
+    {
+      "speaker": "a",
+      "text": "Má tajné místo. Nikdo neví, kde to je, ani babička. Když se ho ptáme, říká: „Za velkým stromem.“ Ale v lese je velkých stromů tisíc!"
+    },
+    {
+      "speaker": "a",
+      "text": "Jednou za ním tajně šel soused. Dědeček to věděl, a tak chodil tři hodiny v kruhu. Soused byl velmi unavený a nenašel nic."
+    },
+    {
+      "speaker": "a",
+      "text": "Babička vaří z hub polévku a dědeček suší zbytek na peci."
+    },
+    {
+      "speaker": "a",
+      "text": "Když mi bylo deset let, vzal mě konečně s sebou. Slíbila jsem, že nic neřeknu."
+    },
+    {
+      "speaker": "a",
+      "text": "A tak vám to taky neřeknu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Dede eskiden ne iş yapıyordu?",
+      "options": [
+        "Şoför",
+        "Ormancı",
+        "Postacı",
+        "Aşçı"
+      ],
+      "answer": 2,
+      "feedback": "\"Pošťák\" postacı; her gün yirmi kilometre yürürmüş.",
+      "evidence": "Dříve byl pošťák"
+    },
+    {
+      "id": "q2",
+      "prompt": "Komşu neden mantar bulamadı?",
+      "options": [
+        "Yağmur yağdı",
+        "Mevsimi değildi",
+        "Dede onu daire çizerek gezdirdi",
+        "Kayboldu"
+      ],
+      "answer": 2,
+      "feedback": "\"V kruhu\" daire çizerek; üç saat.",
+      "evidence": "a tak chodil tři hodiny v kruhu."
+    },
+    {
+      "id": "q3",
+      "prompt": "Gizli yeri kim biliyor?",
+      "options": [
+        "Hiç kimse",
+        "Büyükanne",
+        "Komşu",
+        "Anička"
+      ],
+      "answer": 3,
+      "feedback": "On yaşındayken onu götürmüş, söylemeyeceğine söz vermiş.",
+      "evidence": "Když mi bylo deset let, vzal mě konečně s sebou."
+    }
+  ]
+}

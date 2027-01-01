@@ -1,0 +1,158 @@
+{
+  "id": "ca-zor-05",
+  "level": "CA",
+  "sublevel": "zor",
+  "title": "Entrevista amb una castellera",
+  "topic": "Röportaj",
+  "instructions": "İnsan kulesi yapan genç bir kadınla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "e": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "j": {
+      "name": "Jana",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Avui parlem amb la Jana Ferrer, trenta anys, que fa castells humans des de petita. Jana, quan vas pujar per primera vegada?"
+    },
+    {
+      "speaker": "j",
+      "text": "Als cinc anys. Era l'enxaneta, la nena que puja a dalt de tot i aixeca la mà. Vuit pisos de persones sota els meus peus!"
+    },
+    {
+      "speaker": "e",
+      "text": "No tenies por?"
+    },
+    {
+      "speaker": "j",
+      "text": "Dalt, no. Tenia por abans, al llit. Després vaig créixer, i un dia em van dir: «Jana, ja peses massa.» Vaig plorar una setmana."
+    },
+    {
+      "speaker": "e",
+      "text": "I vas deixar-ho?"
+    },
+    {
+      "speaker": "j",
+      "text": "No. Vaig baixar. Ara soc a baix, a la pinya, on ningú no et veu. I saps què? És més difícil. Dalt aguantes tu sola, a baix aguantes tothom."
+    },
+    {
+      "speaker": "e",
+      "text": "Què sents allà baix?"
+    },
+    {
+      "speaker": "j",
+      "text": "Res! No veus el castell. Només escoltes la música, i la melodia et diu en quin moment som."
+    },
+    {
+      "speaker": "e",
+      "text": "Qui pot entrar en una colla?"
+    },
+    {
+      "speaker": "j",
+      "text": "Tothom. Tenim metges, estudiants i un senyor japonès que va venir de vacances fa nou anys."
+    },
+    {
+      "speaker": "e",
+      "text": "Què passa quan el castell cau?"
+    },
+    {
+      "speaker": "j",
+      "text": "Caiem els uns sobre els altres. Per això som tants: la pinya és també el matalàs."
+    },
+    {
+      "speaker": "e",
+      "text": "De què treballes, fora d'aquí?"
+    },
+    {
+      "speaker": "j",
+      "text": "Soc enginyera de ponts. El meu cap diu que és lògic."
+    },
+    {
+      "speaker": "e",
+      "text": "I la teva filla, hi puja?"
+    },
+    {
+      "speaker": "j",
+      "text": "Té quatre anys i vol ser bombera. Jo no li dic res. Però l'altre dia la vaig trobar damunt de la nevera, aixecant la mà."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Jana beş yaşındayken ne yapıyordu?",
+      "options": [
+        "Kulenin en tepesine çıkıyordu",
+        "Müzik çalıyordu",
+        "En altta duruyordu",
+        "İzliyordu"
+      ],
+      "answer": 0,
+      "feedback": "\"Enxaneta\" tepeye çıkan çocuk.",
+      "evidence": "Era l'enxaneta, la nena que puja a dalt de tot i aixeca la mà."
+    },
+    {
+      "id": "q2",
+      "prompt": "Tepeye çıkmayı neden bıraktı?",
+      "options": [
+        "Düştü",
+        "Taşındı",
+        "Korktu",
+        "Büyüyüp ağırlaştı"
+      ],
+      "answer": 3,
+      "feedback": "\"Peses massa\" çok ağırsın.",
+      "evidence": "«Jana, ja peses massa.»"
+    },
+    {
+      "id": "q3",
+      "prompt": "Alttakiler kulenin durumunu nasıl anlıyor?",
+      "options": [
+        "Saatten",
+        "Müzikten",
+        "Ekrandan",
+        "Bağırışlardan"
+      ],
+      "answer": 1,
+      "feedback": "Kuleyi göremiyorlar, melodi haber veriyor.",
+      "evidence": "la melodia et diu en quin moment som."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kule neden kalabalık?",
+      "options": [
+        "Herkes ünlü olmak istiyor",
+        "Düşenlere yatak oluyorlar",
+        "Isınmak için",
+        "Kural böyle"
+      ],
+      "answer": 1,
+      "feedback": "\"Matalàs\" yatak, şilte.",
+      "evidence": "la pinya és també el matalàs."
+    },
+    {
+      "id": "q5",
+      "prompt": "Jana'nın asıl mesleği ne?",
+      "options": [
+        "Köprü mühendisi",
+        "İtfaiyeci",
+        "Doktor",
+        "Öğretmen"
+      ],
+      "answer": 0,
+      "feedback": "\"Enginyera de ponts\"; itfaiyeci olmak isteyen kızı.",
+      "evidence": "Soc enginyera de ponts."
+    }
+  ]
+}

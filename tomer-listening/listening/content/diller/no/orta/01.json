@@ -1,0 +1,137 @@
+{
+  "id": "no-orta-01",
+  "level": "NO",
+  "sublevel": "orta",
+  "title": "Bord til bursdagen",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "l": {
+      "name": "Bayan Lie",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restaurant Havgløtt, god kveld!"
+    },
+    {
+      "speaker": "l",
+      "text": "Hei! Jeg vil gjerne bestille bord til fredag."
+    },
+    {
+      "speaker": "r",
+      "text": "Hvor mange blir dere?"
+    },
+    {
+      "speaker": "l",
+      "text": "Åtte. Eller, nei, seks. To av dem er syke."
+    },
+    {
+      "speaker": "r",
+      "text": "Og når kommer dere?"
+    },
+    {
+      "speaker": "l",
+      "text": "Klokka sju, hvis det går."
+    },
+    {
+      "speaker": "r",
+      "text": "Da har vi dessverre bryllup. Lørdag klokka sju er ledig."
+    },
+    {
+      "speaker": "l",
+      "text": "Bursdagen er på fredag, men lørdag er greit."
+    },
+    {
+      "speaker": "r",
+      "text": "Fint. Hvem har bursdag?"
+    },
+    {
+      "speaker": "l",
+      "text": "Faren min, han blir åtti."
+    },
+    {
+      "speaker": "r",
+      "text": "Så hyggelig! Vil dere ha kake?"
+    },
+    {
+      "speaker": "l",
+      "text": "Ja takk, men uten nøtter. Søsteren min er allergisk."
+    },
+    {
+      "speaker": "r",
+      "text": "Det ordner vi. Og lys på kaka?"
+    },
+    {
+      "speaker": "l",
+      "text": "Ja, men ikke åtti!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "2"
+      ],
+      "answer": 1,
+      "feedback": "İki kişi hasta, sekizden altıya iniyor.",
+      "evidence": "Eller, nei, seks. To av dem er syke."
+    },
+    {
+      "id": "q2",
+      "prompt": "Cuma neden olmuyor?",
+      "options": [
+        "Babası çalışıyor",
+        "Kapalı",
+        "Restoranda düğün var",
+        "Yer pahalı"
+      ],
+      "answer": 2,
+      "feedback": "\"Bryllup\" düğün.",
+      "evidence": "Da har vi dessverre bryllup."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kim kaç yaşına giriyor?",
+      "options": [
+        "Babası 80",
+        "Kendisi 60",
+        "Babası 18",
+        "Kız kardeşi 8"
+      ],
+      "answer": 0,
+      "feedback": "\"Åtti\" seksen.",
+      "evidence": "Faren min, han blir åtti."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pasta nasıl olmalı?",
+      "options": [
+        "Çikolatasız",
+        "Mumsuz",
+        "Sütsüz",
+        "Kuruyemişsiz"
+      ],
+      "answer": 3,
+      "feedback": "\"Uten nøtter\" kuruyemişsiz.",
+      "evidence": "Ja takk, men uten nøtter."
+    }
+  ]
+}

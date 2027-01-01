@@ -1,0 +1,96 @@
+{
+  "id": "hu-kolay-05",
+  "level": "HU",
+  "sublevel": "kolay",
+  "title": "Sándor bácsi, a sakkozó",
+  "topic": "İnsanlar",
+  "instructions": "Kaplıcada satranç oynayan bir adam anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Dóra",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "A szomszédunkat Sándor bácsinak hívják. Hetvenkilenc éves, és nagyon vékony."
+    },
+    {
+      "speaker": "d",
+      "text": "Régen villanyszerelő volt. Ő javította a mozi lámpáit is, ezért minden filmet ingyen látott."
+    },
+    {
+      "speaker": "d",
+      "text": "Most minden nap a fürdőbe jár. Ott meleg vízben ül, és sakkozik a barátaival. Igen, a vízben! A tábla a vízen úszik."
+    },
+    {
+      "speaker": "d",
+      "text": "Azt mondja, hogy hideg fejjel és meleg lábbal jobban gondolkodik."
+    },
+    {
+      "speaker": "d",
+      "text": "Egyszer egy fiatal turista le akart vele játszani egy partit. A fiú országos bajnok volt, de ezt nem mondta meg. Sándor bácsi húsz perc alatt legyőzte."
+    },
+    {
+      "speaker": "d",
+      "text": "A fiú azóta minden évben visszajön, és mindig veszít."
+    },
+    {
+      "speaker": "d",
+      "text": "Télen Sándor bácsi fején sapka van, mert a fürdő kint van, és havazik."
+    },
+    {
+      "speaker": "d",
+      "text": "Engem is tanít. Még soha nem nyertem, de a múlt héten azt mondta: „Ez már majdnem jó volt.” Nagyon büszke voltam!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sándor amca eskiden ne iş yapıyordu?",
+      "options": [
+        "Sinemacı",
+        "Elektrikçi",
+        "Satranç öğretmeni",
+        "Yüzücü"
+      ],
+      "answer": 1,
+      "feedback": "\"Villanyszerelő\" elektrikçi.",
+      "evidence": "Régen villanyszerelő volt."
+    },
+    {
+      "id": "q2",
+      "prompt": "Satrancı nerede oynuyor?",
+      "options": [
+        "Evde",
+        "Kafede",
+        "Parkta",
+        "Sıcak suyun içinde"
+      ],
+      "answer": 3,
+      "feedback": "Budapeşte kaplıcalarında yaygın bir gelenek.",
+      "evidence": "Ott meleg vízben ül, és sakkozik a barátaival."
+    },
+    {
+      "id": "q3",
+      "prompt": "Genç turist aslında kimdi?",
+      "options": [
+        "Gazeteci",
+        "Torunu",
+        "Ülke şampiyonu",
+        "Acemi"
+      ],
+      "answer": 2,
+      "feedback": "\"Országos bajnok\" ülke şampiyonu; yine de yenilmiş.",
+      "evidence": "A fiú országos bajnok volt, de ezt nem mondta meg."
+    }
+  ]
+}

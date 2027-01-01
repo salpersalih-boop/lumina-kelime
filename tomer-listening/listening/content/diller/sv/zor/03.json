@@ -1,0 +1,122 @@
+{
+  "id": "sv-zor-03",
+  "level": "SV",
+  "sublevel": "zor",
+  "title": "Podd: jag pratade med alla",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "j": {
+      "name": "Johan",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "j",
+      "text": "Hej och välkomna till podden Lilla steget. Jag heter Johan."
+    },
+    {
+      "speaker": "j",
+      "text": "I Sverige pratar vi inte med främlingar. På bussen sitter man ensam, och helst med väskan på sätet bredvid."
+    },
+    {
+      "speaker": "j",
+      "text": "Men i januari flyttade min bästa vän, och jag insåg att jag inte hade pratat med någon på tre dagar. Då bestämde jag mig: jag ska prata med en ny person varje dag i en månad."
+    },
+    {
+      "speaker": "j",
+      "text": "Första dagen sa jag hej till en kvinna på bussen. Hon bytte plats!"
+    },
+    {
+      "speaker": "j",
+      "text": "Jag trodde att alla skulle tycka att jag var konstig. Men redan andra veckan hände något. En gammal man berättade om sitt liv i fyrtio minuter, och jag missade min hållplats."
+    },
+    {
+      "speaker": "j",
+      "text": "Det bästa var hissen. Min granne och jag har åkt i samma hiss i sex år. Nu vet jag att han också spelar schack. Vi spelar varje tisdag."
+    },
+    {
+      "speaker": "j",
+      "text": "Var det svårt? Ja, varje gång. Hjärtat slog lika fort den sista dagen som den första."
+    },
+    {
+      "speaker": "j",
+      "text": "Mitt råd: börja inte med vädret. Fråga om hjälp i stället. Folk älskar att hjälpa till."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Johan buna neden başladı?",
+      "options": [
+        "İşi gerektirdi",
+        "Bir iddiaya girdi",
+        "Yeni taşındı",
+        "Üç gündür kimseyle konuşmamıştı"
+      ],
+      "answer": 3,
+      "feedback": "En iyi arkadaşı taşınmış.",
+      "evidence": "jag insåg att jag inte hade pratat med någon på tre dagar."
+    },
+    {
+      "id": "q2",
+      "prompt": "İlk gün ne oldu?",
+      "options": [
+        "Kadın yerini değiştirdi",
+        "Otobüsü kaçırdı",
+        "Kimse yoktu",
+        "Kadınla arkadaş oldu"
+      ],
+      "answer": 0,
+      "feedback": "\"Hon bytte plats\".",
+      "evidence": "Hon bytte plats!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Durağını neden kaçırdı?",
+      "options": [
+        "Uyuyakaldı",
+        "Telefondaydı",
+        "Yaşlı bir adamı dinliyordu",
+        "Otobüs durmadı"
+      ],
+      "answer": 2,
+      "feedback": "Adam kırk dakika hayatını anlatmış.",
+      "evidence": "En gammal man berättade om sitt liv i fyrtio minuter"
+    },
+    {
+      "id": "q4",
+      "prompt": "Komşusuyla ne yapıyor?",
+      "options": [
+        "Her salı satranç oynuyor",
+        "Birlikte koşuyor",
+        "İşe gidiyor",
+        "Kahve içiyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Schack\" satranç.",
+      "evidence": "Nu vet jag att han också spelar schack."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Havadan söz etmek",
+        "Kahve ısmarlamak",
+        "Gülümsemek",
+        "Yardım isteyerek başlamak"
+      ],
+      "answer": 3,
+      "feedback": "İnsanlar yardım etmeyi sever.",
+      "evidence": "Fråga om hjälp i stället."
+    }
+  ]
+}

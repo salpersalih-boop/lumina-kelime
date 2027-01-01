@@ -1,0 +1,118 @@
+{
+  "id": "no-zor-02",
+  "level": "NO",
+  "sublevel": "zor",
+  "title": "Nyheter klokka sju",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "o": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "God kveld. Her er nyhetene."
+    },
+    {
+      "speaker": "o",
+      "text": "En liten kommune i Finnmark gir nå gratis hus til familier som vil flytte dit. Kravet er at barna begynner på den lokale skolen, som bare har ni elever."
+    },
+    {
+      "speaker": "o",
+      "text": "I Oslo er den siste bensinstasjonen i sentrum stengt. Der skal det bli en innendørs hage."
+    },
+    {
+      "speaker": "o",
+      "text": "En turist ringte nødnummeret fordi det ikke ble mørkt. Politiet forklarte at det er midnattssol."
+    },
+    {
+      "speaker": "o",
+      "text": "Lakseprisen faller, men prisen på poteter har steget etter en våt høst."
+    },
+    {
+      "speaker": "o",
+      "text": "Norges skijenter vant stafetten for fjerde gang på rad."
+    },
+    {
+      "speaker": "o",
+      "text": "Været i morgen: tåke langs kysten og fint vær på fjellet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ücretsiz evin şartı ne?",
+      "options": [
+        "Evi onarmak",
+        "Balıkçılık yapmak",
+        "Çocukların yerel okula gitmesi",
+        "On yıl kalmak"
+      ],
+      "answer": 2,
+      "feedback": "Okulda yalnızca dokuz öğrenci var.",
+      "evidence": "Kravet er at barna begynner på den lokale skolen"
+    },
+    {
+      "id": "q2",
+      "prompt": "Oslo'daki benzin istasyonunun yerine ne yapılacak?",
+      "options": [
+        "Okul",
+        "Otopark",
+        "Müze",
+        "Kapalı bahçe"
+      ],
+      "answer": 3,
+      "feedback": "\"Innendørs hage\" kapalı bahçe.",
+      "evidence": "Der skal det bli en innendørs hage."
+    },
+    {
+      "id": "q3",
+      "prompt": "Turist neden acil numarayı aradı?",
+      "options": [
+        "Hava kararmıyordu",
+        "Ayı gördü",
+        "Kayboldu",
+        "Hastalandı"
+      ],
+      "answer": 0,
+      "feedback": "\"Midnattssol\" gece yarısı güneşi.",
+      "evidence": "En turist ringte nødnummeret fordi det ikke ble mørkt."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangisi pahalandı?",
+      "options": [
+        "Somon",
+        "Ekmek",
+        "Süt",
+        "Patates"
+      ],
+      "answer": 3,
+      "feedback": "Somon ucuzladı, patates yağışlı sonbahardan pahalandı.",
+      "evidence": "men prisen på poteter har steget etter en våt høst."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın dağda hava nasıl?",
+      "options": [
+        "Sisli",
+        "Güzel",
+        "Karlı",
+        "Yağmurlu"
+      ],
+      "answer": 1,
+      "feedback": "Sis kıyıda.",
+      "evidence": "tåke langs kysten og fint vær på fjellet."
+    }
+  ]
+}

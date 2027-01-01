@@ -1,0 +1,100 @@
+{
+  "id": "sv-kolay-03",
+  "level": "SV",
+  "sublevel": "kolay",
+  "title": "En fika, tack!",
+  "topic": "Sipariş",
+  "instructions": "Kafede kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Satıcı",
+      "voice": "male"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hej! Vad vill du ha?"
+    },
+    {
+      "speaker": "k",
+      "text": "En kaffe och en kanelbulle, tack."
+    },
+    {
+      "speaker": "s",
+      "text": "Vill du ha mjölk i kaffet?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nej tack, svart."
+    },
+    {
+      "speaker": "s",
+      "text": "Ska du sitta här?"
+    },
+    {
+      "speaker": "k",
+      "text": "Nej, jag tar med det."
+    },
+    {
+      "speaker": "s",
+      "text": "Sextio kronor, tack."
+    },
+    {
+      "speaker": "k",
+      "text": "Varsågod. Hej då!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Müşteri kahveyi nasıl içiyor?",
+      "options": [
+        "Buzlu",
+        "Şekerli",
+        "Sütlü",
+        "Sütsüz"
+      ],
+      "answer": 3,
+      "feedback": "\"Svart\" siyah, yani sütsüz.",
+      "evidence": "Nej tack, svart."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kahvenin yanında ne alıyor?",
+      "options": [
+        "Elmalı kek",
+        "Sandviç",
+        "Tarçınlı çörek",
+        "Kurabiye"
+      ],
+      "answer": 2,
+      "feedback": "\"Kanelbulle\" tarçınlı çörek.",
+      "evidence": "En kaffe och en kanelbulle, tack."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "70 kron",
+        "16 kron",
+        "6 kron",
+        "60 kron"
+      ],
+      "answer": 3,
+      "feedback": "\"Sextio\" altmış, \"sexton\" on altı.",
+      "evidence": "Sextio kronor, tack."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "cs-kolay-01",
+  "level": "CS",
+  "sublevel": "kolay",
+  "title": "Ahoj, já jsem Tereza",
+  "topic": "Tanışma",
+  "instructions": "Tereza kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Tereza",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Ahoj! Já jsem Tereza."
+    },
+    {
+      "speaker": "t",
+      "text": "Je mi dvacet devět let."
+    },
+    {
+      "speaker": "t",
+      "text": "Jsem z Brna, ale teď bydlím v Praze."
+    },
+    {
+      "speaker": "t",
+      "text": "Pracuji jako hodinářka. Opravuji staré hodiny."
+    },
+    {
+      "speaker": "t",
+      "text": "Mám ráda čaj a tramvaje."
+    },
+    {
+      "speaker": "t",
+      "text": "Mluvím česky, německy a trochu turecky."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tereza şimdi nerede yaşıyor?",
+      "options": [
+        "Prag'da",
+        "Brno'da",
+        "Ostrava'da",
+        "Berlin'de"
+      ],
+      "answer": 0,
+      "feedback": "Brnolu ama şimdi Prag'da (Praha).",
+      "evidence": "ale teď bydlím v Praze."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Öğretmen",
+        "Tramvay sürücüsü",
+        "Çevirmen",
+        "Saat tamircisi"
+      ],
+      "answer": 3,
+      "feedback": "\"Hodinářka\" saatçi (kadın).",
+      "evidence": "Pracuji jako hodinářka."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "19",
+        "20",
+        "29",
+        "92"
+      ],
+      "answer": 2,
+      "feedback": "\"Dvacet devět\" yirmi dokuz.",
+      "evidence": "Je mi dvacet devět let."
+    }
+  ]
+}

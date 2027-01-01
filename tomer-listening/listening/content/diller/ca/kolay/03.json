@@ -1,0 +1,100 @@
+{
+  "id": "ca-kolay-03",
+  "level": "CA",
+  "sublevel": "kolay",
+  "title": "A la fleca",
+  "topic": "Sipariş",
+  "instructions": "Fırında kısa bir alışveriş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "f": {
+      "name": "Fırıncı",
+      "voice": "female"
+    },
+    "c": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "f",
+      "text": "Bon dia! Què vols?"
+    },
+    {
+      "speaker": "c",
+      "text": "Una barra de pa i dos croissants, si us plau."
+    },
+    {
+      "speaker": "f",
+      "text": "Els croissants, amb xocolata?"
+    },
+    {
+      "speaker": "c",
+      "text": "Un amb xocolata i l'altre normal."
+    },
+    {
+      "speaker": "f",
+      "text": "Alguna cosa més?"
+    },
+    {
+      "speaker": "c",
+      "text": "Un cafè amb llet per emportar."
+    },
+    {
+      "speaker": "f",
+      "text": "Són sis euros i mig."
+    },
+    {
+      "speaker": "c",
+      "text": "Aquí té. Adeu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kruvasan istiyor?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "1"
+      ],
+      "answer": 0,
+      "feedback": "\"Dos\" iki.",
+      "evidence": "Una barra de pa i dos croissants, si us plau."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kruvasanlar nasıl?",
+      "options": [
+        "Biri peynirli",
+        "İkisi çikolatalı",
+        "İkisi sade",
+        "Biri çikolatalı, biri sade"
+      ],
+      "answer": 3,
+      "feedback": "\"L'altre normal\" diğeri sade.",
+      "evidence": "Un amb xocolata i l'altre normal."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "5,50 euro",
+        "6 euro",
+        "7,50 euro",
+        "6,50 euro"
+      ],
+      "answer": 3,
+      "feedback": "\"Sis i mig\" altı buçuk.",
+      "evidence": "Són sis euros i mig."
+    }
+  ]
+}

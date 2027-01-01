@@ -1,0 +1,180 @@
+{
+  "id": "uk-zor-05",
+  "level": "UK",
+  "sublevel": "zor",
+  "title": "Розмова з дзвонарем",
+  "titleLatin": "Rozmova z dzvonarem",
+  "topic": "Röportaj",
+  "instructions": "Genç bir zangoçla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "z": {
+      "name": "Sunucu",
+      "voice": "female"
+    },
+    "r": {
+      "name": "Roman",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "z",
+      "text": "Сьогодні ми на вежі, на висоті шістдесяти метрів. Роман Гнатюк, тридцять років, дзвонар і годинникар. Романе, скільки тут сходів?",
+      "latin": "Sohodni mı na veji, na vısoti şistdesyatı metriv. Roman Hnatyuk, trıdtsyat rokiv, dzvonar i hodınnıkar. Romane, skilkı tut shodiv?"
+    },
+    {
+      "speaker": "r",
+      "text": "Триста п'ять. Я рахую їх щодня, щоб переконатися, що ніхто не вкрав!",
+      "latin": "Trısta pyat. Ya rahuyu yih şçodnya, şçob perekonatısya, şço nihto ne vkrav!"
+    },
+    {
+      "speaker": "z",
+      "text": "Як ви сюди потрапили?",
+      "latin": "Yak vı syudı potrapılı?"
+    },
+    {
+      "speaker": "r",
+      "text": "Я був барабанщиком у рок-гурті. Одного разу старий дзвонар прийшов поскаржитися на шум. Він послухав і сказав: «Ритм добрий, інструмент малий».",
+      "latin": "Ya buv barabanşçıkom u rok-hurti. Odnoho razu starıy dzvonar prıyşov poskarjıtısya na şum. Vin posluhav i skazav: «Rıtm dobrıy, instrument malıy»."
+    },
+    {
+      "speaker": "z",
+      "text": "І запропонував вам дзвони?",
+      "latin": "İ zaproponuvav vam dzvonı?"
+    },
+    {
+      "speaker": "r",
+      "text": "Так. Найбільший важить чотири тонни. Перший удар я відчув у зубах.",
+      "latin": "Tak. Naybilşıy vajıt çotırı tonnı. Perşıy udar ya vidçuv u zubah."
+    },
+    {
+      "speaker": "z",
+      "text": "Це небезпечно для вух?",
+      "latin": "Tse nebezpeçno dlya vuh?"
+    },
+    {
+      "speaker": "r",
+      "text": "Звичайно. Я завжди ношу навушники. Мій учитель не носив і тепер чує тільки дзвони.",
+      "latin": "Zvıçayno. Ya zavjdı noşu navuşnıkı. Miy uçıtel ne nosıv i teper çuye tilkı dzvonı."
+    },
+    {
+      "speaker": "z",
+      "text": "А годинник?",
+      "latin": "A hodınnık?"
+    },
+    {
+      "speaker": "r",
+      "text": "Він має двісті років. Щотижня я заводжу його вручну. Якщо запізнюся, все місто запізниться на роботу.",
+      "latin": "Vin maye dvisti rokiv. Şçotıjnya ya zavodju yoho vruçnu. Yakşço zapiznyusya, vse misto zapiznıtsya na robotu."
+    },
+    {
+      "speaker": "z",
+      "text": "Таке траплялося?",
+      "latin": "Take traplyalosya?"
+    },
+    {
+      "speaker": "r",
+      "text": "Один раз! Я закохався і забув. Годинник стояв чотири години, і один чоловік пропустив потяг. Тепер він мій найкращий друг.",
+      "latin": "Odın raz! Ya zakohavsya i zabuv. Hodınnık stoyav çotırı hodını, i odın çolovik propustıv potyah. Teper vin miy naykraşçıy druh."
+    },
+    {
+      "speaker": "z",
+      "text": "Чи не краще поставити електричний?",
+      "latin": "Çı ne kraşçe postavıtı elektrıçnıy?"
+    },
+    {
+      "speaker": "r",
+      "text": "Він точніший, але нікого не чекає. А цей старий трохи поспішає взимку й відстає влітку, як люди.",
+      "latin": "Vin toçnişıy, ale nikoho ne çekaye. A tsey starıy trohı pospişaye vzımku y vidstaye vlitku, yak lyudı."
+    },
+    {
+      "speaker": "z",
+      "text": "Про що ви мрієте?",
+      "latin": "Pro şço vı mriyete?"
+    },
+    {
+      "speaker": "r",
+      "text": "Зіграти з моїм колишнім гуртом. Вони внизу на площі, а я тут нагорі.",
+      "latin": "Zihratı z moyim kolışnim hurtom. Vonı vnızu na ploşçi, a ya tut nahori."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Roman eskiden ne yapıyordu?",
+      "options": [
+        "Saat satıyordu",
+        "Dağcıydı",
+        "Öğretmendi",
+        "Rock grubunda davulcuydu"
+      ],
+      "answer": 3,
+      "feedback": "\"Барабанщик\" davulcu.",
+      "evidence": "Я був барабанщиком у рок-гурті.",
+      "evidenceLatin": "Ya buv barabanşçıkom u rok-hurti."
+    },
+    {
+      "id": "q2",
+      "prompt": "Yaşlı zangoç gruba neden geldi?",
+      "options": [
+        "Davul almak için",
+        "Roman'ı aramak için",
+        "Gürültüden şikâyet etmek için",
+        "Müzik dinlemek için"
+      ],
+      "answer": 2,
+      "feedback": "\"Ritim iyi, çalgı küçük\" demiş.",
+      "evidence": "Одного разу старий дзвонар прийшов поскаржитися на шум.",
+      "evidenceLatin": "Odnoho razu starıy dzvonar prıyşov poskarjıtısya na şum."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kulaklarını nasıl koruyor?",
+      "options": [
+        "Uzaktan çalıyor",
+        "Kulaklık takıyor",
+        "Korumuyor",
+        "Pamuk koyuyor"
+      ],
+      "answer": 1,
+      "feedback": "Hocası takmamış, artık yalnızca çanları duyuyor.",
+      "evidence": "Я завжди ношу навушники.",
+      "evidenceLatin": "Ya zavjdı noşu navuşnıkı."
+    },
+    {
+      "id": "q4",
+      "prompt": "Saat bir kez neden durdu?",
+      "options": [
+        "Roman âşık olup unuttu",
+        "Çalındı",
+        "Fırtına çıktı",
+        "Bozuldu"
+      ],
+      "answer": 0,
+      "feedback": "\"Закохався\" âşık oldu.",
+      "evidence": "Я закохався і забув.",
+      "evidenceLatin": "Ya zakohavsya i zabuv."
+    },
+    {
+      "id": "q5",
+      "prompt": "Eski saati neden elektrikliye tercih ediyor?",
+      "options": [
+        "Daha ucuz",
+        "Daha doğru",
+        "Daha sessiz",
+        "İnsanlara benziyor"
+      ],
+      "answer": 3,
+      "feedback": "Kışın biraz ileri gider, yazın geri kalır.",
+      "evidence": "А цей старий трохи поспішає взимку й відстає влітку, як люди.",
+      "evidenceLatin": "A tsey starıy trohı pospişaye vzımku y vidstaye vlitku, yak lyudı."
+    }
+  ]
+}

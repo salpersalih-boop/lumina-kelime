@@ -1,0 +1,166 @@
+{
+  "id": "da-zor-04",
+  "level": "DA",
+  "sublevel": "zor",
+  "title": "Den forsvundne pakke",
+  "topic": "Müşteri hizmetleri",
+  "instructions": "Kayıp bir paket için telefon. Sorun ve çözüme dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "p": {
+      "name": "Görevli",
+      "voice": "female"
+    },
+    "j": {
+      "name": "Bay Juhl",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Pakkeservice, du taler med Camilla."
+    },
+    {
+      "speaker": "j",
+      "text": "Goddag, mit navn er Juhl. I skriver, at min pakke er afleveret, men jeg har ikke fået noget."
+    },
+    {
+      "speaker": "p",
+      "text": "Lad mig se. Der står, at den blev lagt «et sikkert sted» klokken ti."
+    },
+    {
+      "speaker": "j",
+      "text": "Hvad er et sikkert sted?"
+    },
+    {
+      "speaker": "p",
+      "text": "Det er for eksempel bag en blomst eller i et skur. Har du et skur?"
+    },
+    {
+      "speaker": "j",
+      "text": "Nej, jeg bor på fjerde sal."
+    },
+    {
+      "speaker": "p",
+      "text": "Et øjeblik, chaufføren har taget et billede. Jeg kan se en grøn spand med låg."
+    },
+    {
+      "speaker": "j",
+      "text": "En grøn spand? Det er jo skraldespanden i gården!"
+    },
+    {
+      "speaker": "p",
+      "text": "Åh nej. Hvornår bliver den tømt?"
+    },
+    {
+      "speaker": "j",
+      "text": "Om torsdagen. Og i dag er det... torsdag! Vent, jeg løber ned."
+    },
+    {
+      "speaker": "p",
+      "text": "Hallo? Er du der?"
+    },
+    {
+      "speaker": "j",
+      "text": "Jeg har den! Skraldebilen holdt lige ved porten."
+    },
+    {
+      "speaker": "p",
+      "text": "Puha! Er den hel?"
+    },
+    {
+      "speaker": "j",
+      "text": "Ja, men den lugter af fisk. Det er en gave til min kone."
+    },
+    {
+      "speaker": "p",
+      "text": "Det er jeg virkelig ked af. Du får pengene for fragten tilbage."
+    },
+    {
+      "speaker": "j",
+      "text": "Tak. Hvad med en lille hilsen til chaufføren?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ja?"
+    },
+    {
+      "speaker": "j",
+      "text": "Sig til ham, at naboen altid er hjemme!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Sorun ne?",
+      "options": [
+        "Paket teslim görünüyor ama gelmedi",
+        "Paket kırık geldi",
+        "Yanlış paket geldi",
+        "Paket pahalı"
+      ],
+      "answer": 0,
+      "feedback": "\"Afleveret\" teslim edildi.",
+      "evidence": "min pakke er afleveret, men jeg har ikke fået noget."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kurye paketi nereye koymuş?",
+      "options": [
+        "Kulübeye",
+        "Çiçeğin arkasına",
+        "Çöp kutusuna",
+        "Komşuya"
+      ],
+      "answer": 2,
+      "feedback": "\"Skraldespand\" çöp kutusu.",
+      "evidence": "Det er jo skraldespanden i gården!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Bay Juhl neden koşuyor?",
+      "options": [
+        "Kapı açık kaldı",
+        "Karısı geliyor",
+        "Yağmur başladı",
+        "Bugün çöp toplanıyor"
+      ],
+      "answer": 3,
+      "feedback": "Perşembe çöp günü.",
+      "evidence": "Og i dag er det... torsdag!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Paket ne durumda?",
+      "options": [
+        "Islanmış",
+        "Boş",
+        "Ezilmiş",
+        "Sağlam ama balık kokuyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Lugter af fisk\".",
+      "evidence": "Ja, men den lugter af fisk."
+    },
+    {
+      "id": "q5",
+      "prompt": "Şirket ne iade ediyor?",
+      "options": [
+        "Hediyenin parasını",
+        "Yeni bir hediye",
+        "Hiçbir şey",
+        "Kargo ücretini"
+      ],
+      "answer": 3,
+      "feedback": "\"Fragt\" kargo ücreti.",
+      "evidence": "Du får pengene for fragten tilbage."
+    }
+  ]
+}

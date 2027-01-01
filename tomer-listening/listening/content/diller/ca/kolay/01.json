@@ -1,0 +1,88 @@
+{
+  "id": "ca-kolay-01",
+  "level": "CA",
+  "sublevel": "kolay",
+  "title": "Hola, em dic Laia",
+  "topic": "Tanışma",
+  "instructions": "Laia kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Laia",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Hola! Em dic Laia."
+    },
+    {
+      "speaker": "l",
+      "text": "Tinc vint-i-cinc anys."
+    },
+    {
+      "speaker": "l",
+      "text": "Soc de Girona, però ara visc a Barcelona."
+    },
+    {
+      "speaker": "l",
+      "text": "Treballo en una llibreria petita."
+    },
+    {
+      "speaker": "l",
+      "text": "M'agrada escalar i menjar pa amb tomàquet."
+    },
+    {
+      "speaker": "l",
+      "text": "Visc amb dues amigues i un peix vermell."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Laia şimdi nerede yaşıyor?",
+      "options": [
+        "Madrid'de",
+        "Girona'da",
+        "Barselona'da",
+        "Valencia'da"
+      ],
+      "answer": 2,
+      "feedback": "Gironalı ama şimdi Barselona'da.",
+      "evidence": "però ara visc a Barcelona."
+    },
+    {
+      "id": "q2",
+      "prompt": "Nerede çalışıyor?",
+      "options": [
+        "Kütüphanede",
+        "Spor salonunda",
+        "Kitapçıda",
+        "Restoranda"
+      ],
+      "answer": 2,
+      "feedback": "\"Llibreria\" kitapçı; kütüphane \"biblioteca\".",
+      "evidence": "Treballo en una llibreria petita."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kiminle yaşıyor?",
+      "options": [
+        "Ailesiyle",
+        "İki arkadaşıyla",
+        "Kız kardeşiyle",
+        "Yalnız"
+      ],
+      "answer": 1,
+      "feedback": "\"Dues amigues\" iki kız arkadaş; bir de kırmızı balık.",
+      "evidence": "Visc amb dues amigues i un peix vermell."
+    }
+  ]
+}

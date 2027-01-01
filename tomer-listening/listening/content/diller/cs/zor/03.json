@@ -1,0 +1,126 @@
+{
+  "id": "cs-zor-03",
+  "level": "CS",
+  "sublevel": "zor",
+  "title": "Podcast: rok bez výtahu",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "l": {
+      "name": "Lenka",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Dobrý den, posloucháte podcast Malé změny a já jsem Lenka."
+    },
+    {
+      "speaker": "l",
+      "text": "Pracuji v osmém patře a loni v lednu jsem se ve výtahu zasekla. Byla jsem tam dvě hodiny s cizím pánem a jedním banánem."
+    },
+    {
+      "speaker": "l",
+      "text": "Druhý den jsem šla pěšky. A řekla jsem si: zkusím to celý rok."
+    },
+    {
+      "speaker": "l",
+      "text": "První týden jsem do kanceláře přišla úplně červená. Šéf se ptal, jestli volat doktora."
+    },
+    {
+      "speaker": "l",
+      "text": "Čekala jsem, že zhubnu. Nezhubla jsem ani kilo, protože jsem si za odměnu kupovala čokoládu. Ale přestala mě bolet záda."
+    },
+    {
+      "speaker": "l",
+      "text": "Nejzajímavější bylo něco jiného. Ve čtvrtém patře sedává u okna uklízečka, paní Jana. Píše detektivky! Dnes čtu její texty jako první."
+    },
+    {
+      "speaker": "l",
+      "text": "Jednou jsem podváděla. Nesla jsem dort pro třicet lidí, a to opravdu nešlo."
+    },
+    {
+      "speaker": "l",
+      "text": "A ten pán z výtahu? V červnu jsme se vzali. Na svatbě měl každý host na stole banán."
+    },
+    {
+      "speaker": "l",
+      "text": "Moje rada: nepočítejte schody. Počítejte lidi, které cestou potkáte."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Lenka asansörü neden bıraktı?",
+      "options": [
+        "İçinde mahsur kaldı",
+        "Doktoru önerdi",
+        "Asansör söküldü",
+        "Kilo vermek için"
+      ],
+      "answer": 0,
+      "feedback": "\"Zasekla\" sıkıştı; iki saat.",
+      "evidence": "loni v lednu jsem se ve výtahu zasekla."
+    },
+    {
+      "id": "q2",
+      "prompt": "Bir yılda ne değişti?",
+      "options": [
+        "Sırt ağrısı geçti",
+        "Çok kilo verdi",
+        "İşini bıraktı",
+        "Daha çok yoruldu"
+      ],
+      "answer": 0,
+      "feedback": "Çikolata yüzünden kilo vermemiş.",
+      "evidence": "Ale přestala mě bolet záda."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bayan Jana ne yazıyor?",
+      "options": [
+        "Polisiye",
+        "Haber",
+        "Yemek tarifi",
+        "Şiir"
+      ],
+      "answer": 0,
+      "feedback": "\"Detektivky\" polisiye romanlar.",
+      "evidence": "Píše detektivky!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Asansöre neden bir kez bindi?",
+      "options": [
+        "Hastaydı",
+        "30 kişilik pasta taşıyordu",
+        "Ayağı kırıktı",
+        "Geç kalmıştı"
+      ],
+      "answer": 1,
+      "feedback": "\"Dort\" pasta.",
+      "evidence": "Nesla jsem dort pro třicet lidí"
+    },
+    {
+      "id": "q5",
+      "prompt": "Asansördeki adamla ne oldu?",
+      "options": [
+        "Evlendiler",
+        "Bir daha görmedi",
+        "Kavga ettiler",
+        "İş arkadaşı oldular"
+      ],
+      "answer": 0,
+      "feedback": "\"Vzali jsme se\" evlendik.",
+      "evidence": "V červnu jsme se vzali."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "da-kolay-04",
+  "level": "DA",
+  "sublevel": "kolay",
+  "title": "Lones mandag",
+  "topic": "Günlük hayat",
+  "instructions": "Lone'nin pazartesisi. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Lone står op klokken kvart i syv."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun spiser rugbrød med ost og drikker sort kaffe."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun cykler til arbejde, for alle cykler i København."
+    },
+    {
+      "speaker": "n",
+      "text": "Lone er pædagog. Hun passer små børn i en skovbørnehave."
+    },
+    {
+      "speaker": "n",
+      "text": "Børnene er ude hele dagen, også i regnvejr."
+    },
+    {
+      "speaker": "n",
+      "text": "De spiser frokost under et stort træ."
+    },
+    {
+      "speaker": "n",
+      "text": "Klokken fire henter forældrene børnene."
+    },
+    {
+      "speaker": "n",
+      "text": "Lone er træt og har mudder på støvlerne."
+    },
+    {
+      "speaker": "n",
+      "text": "Om aftenen går hun i svømmehallen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Lone kaçta kalkıyor?",
+      "options": [
+        "06.45",
+        "07.15",
+        "07.00",
+        "06.15"
+      ],
+      "answer": 0,
+      "feedback": "\"Kvart i syv\" yediye çeyrek var.",
+      "evidence": "Lone står op klokken kvart i syv."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çocuklar günü nerede geçiriyor?",
+      "options": [
+        "Sınıfta",
+        "Dışarıda",
+        "Evde",
+        "Havuzda"
+      ],
+      "answer": 1,
+      "feedback": "\"Ude\" dışarıda; orman anaokulu.",
+      "evidence": "Børnene er ude hele dagen, også i regnvejr."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam nereye gidiyor?",
+      "options": [
+        "Sinemaya",
+        "Ormana",
+        "Yüzme havuzuna",
+        "Kafeye"
+      ],
+      "answer": 2,
+      "feedback": "\"Svømmehal\" yüzme havuzu.",
+      "evidence": "Om aftenen går hun i svømmehallen."
+    }
+  ]
+}

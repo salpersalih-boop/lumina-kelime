@@ -1,0 +1,126 @@
+{
+  "id": "hr-zor-03",
+  "level": "HR",
+  "sublevel": "zor",
+  "title": "Podcast: jedan dan tišine",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "d": {
+      "name": "Domagoj",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Pozdrav, ovo je podcast „Mali pomaci“, ja sam Domagoj i, da, radim na radiju. Govorim pet sati dnevno."
+    },
+    {
+      "speaker": "d",
+      "text": "Prošle zime izgubio sam glas. Liječnik mi je zabranio govoriti tri dana. Mislio sam da ću poludjeti."
+    },
+    {
+      "speaker": "d",
+      "text": "Prvi dan pisao sam poruke na papir. Žena je rekla da je to najljepši dan u našem braku. Mislim da se šalila."
+    },
+    {
+      "speaker": "d",
+      "text": "Drugi dan dogodilo se nešto čudno. Moja kći mi je pričala o školi cijeli sat. Inače priča dvije minute. Pitao sam je na papiru zašto. Odgovorila je: „Jer me ne prekidaš.“"
+    },
+    {
+      "speaker": "d",
+      "text": "To me pogodilo."
+    },
+    {
+      "speaker": "d",
+      "text": "Glas se vratio, ali ja sam zadržao jedan dan tišine, svaku prvu nedjelju u mjesecu."
+    },
+    {
+      "speaker": "d",
+      "text": "Nije uvijek lako. Jednom sam na tržnici pokazivao ribu rukama i kupio hobotnicu od četiri kilograma."
+    },
+    {
+      "speaker": "d",
+      "text": "Jesam li postao mudriji? Ne znam. Ali sada na radiju pitam više i govorim manje. Slušatelji su to primijetili."
+    },
+    {
+      "speaker": "d",
+      "text": "Moj savjet: ne morate šutjeti cijeli dan. Dovoljno je brojati do tri prije nego što odgovorite."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Domagoj ilk kez neden sustu?",
+      "options": [
+        "Tatildeydi",
+        "Eşi istedi",
+        "Sesini kaybetti",
+        "Bir iddia için"
+      ],
+      "answer": 2,
+      "feedback": "Doktor üç gün konuşmasını yasaklamış.",
+      "evidence": "Prošle zime izgubio sam glas."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kızı neden çok anlattı?",
+      "options": [
+        "Mutluydu",
+        "Ödevi vardı",
+        "Babası sözünü kesmiyordu",
+        "Annesi istedi"
+      ],
+      "answer": 2,
+      "feedback": "\"Ne prekidaš\" kesmiyorsun.",
+      "evidence": "„Jer me ne prekidaš.“"
+    },
+    {
+      "id": "q3",
+      "prompt": "Şimdi ne zaman susuyor?",
+      "options": [
+        "Her akşam",
+        "Ayda üç gün",
+        "Her pazar",
+        "Ayın ilk pazarı"
+      ],
+      "answer": 3,
+      "feedback": "\"Svaku prvu nedjelju u mjesecu\".",
+      "evidence": "ali ja sam zadržao jedan dan tišine, svaku prvu nedjelju u mjesecu."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pazarda ne oldu?",
+      "options": [
+        "Parasını kaybetti",
+        "Yanlışlıkla 4 kiloluk ahtapot aldı",
+        "Balık bulamadı",
+        "Konuşmak zorunda kaldı"
+      ],
+      "answer": 1,
+      "feedback": "\"Hobotnica\" ahtapot.",
+      "evidence": "i kupio hobotnicu od četiri kilograma."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Cevaptan önce üçe kadar saymak",
+        "Yazarak konuşmak",
+        "Bütün gün susmak",
+        "Çok soru sormak"
+      ],
+      "answer": 0,
+      "feedback": "\"Brojati do tri\".",
+      "evidence": "Dovoljno je brojati do tri prije nego što odgovorite."
+    }
+  ]
+}

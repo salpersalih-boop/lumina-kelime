@@ -1,0 +1,96 @@
+{
+  "id": "ca-kolay-02",
+  "level": "CA",
+  "sublevel": "kolay",
+  "title": "La masia dels avis",
+  "topic": "Ev",
+  "instructions": "Dağda bir çiftlik evi anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "p": {
+      "name": "Pau",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "p",
+      "text": "Els meus avis viuen en una masia, una casa gran de pedra al camp."
+    },
+    {
+      "speaker": "p",
+      "text": "La casa té sis habitacions i una cuina amb una taula molt llarga."
+    },
+    {
+      "speaker": "p",
+      "text": "A la paret hi ha un rellotge que no funciona."
+    },
+    {
+      "speaker": "p",
+      "text": "No hi ha piscina, però hi ha un riu a prop."
+    },
+    {
+      "speaker": "p",
+      "text": "Els avis tenen deu ovelles i un gos que es diu Tro."
+    },
+    {
+      "speaker": "p",
+      "text": "El Tro té por dels trons!"
+    },
+    {
+      "speaker": "p",
+      "text": "A la tardor busquem bolets al bosc."
+    },
+    {
+      "speaker": "p",
+      "text": "Quan fa fred, seiem davant del foc i mengem castanyes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Duvardaki saatin nesi var?",
+      "options": [
+        "Çok eski",
+        "Geri kalıyor",
+        "Çok sesli",
+        "Çalışmıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"No funciona\" çalışmıyor.",
+      "evidence": "A la paret hi ha un rellotge que no funciona."
+    },
+    {
+      "id": "q2",
+      "prompt": "Köpek neden korkuyor?",
+      "options": [
+        "Ateşten",
+        "Koyunlardan",
+        "Gök gürültüsünden",
+        "Nehirden"
+      ],
+      "answer": 2,
+      "feedback": "Adı \"Tro\" da gök gürültüsü demek!",
+      "evidence": "El Tro té por dels trons!"
+    },
+    {
+      "id": "q3",
+      "prompt": "Sonbaharda ne yapıyorlar?",
+      "options": [
+        "Mantar topluyorlar",
+        "Yüzüyorlar",
+        "Kayak yapıyorlar",
+        "Kestane satıyorlar"
+      ],
+      "answer": 0,
+      "feedback": "\"Bolets\" mantar.",
+      "evidence": "A la tardor busquem bolets al bosc."
+    }
+  ]
+}

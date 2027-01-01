@@ -1,0 +1,133 @@
+{
+  "id": "da-orta-01",
+  "level": "DA",
+  "sublevel": "orta",
+  "title": "Bord ved havnen",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "male"
+    },
+    "h": {
+      "name": "Bayan Hansen",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Restaurant Krabben, goddag!"
+    },
+    {
+      "speaker": "h",
+      "text": "Goddag, jeg vil gerne bestille et bord til i morgen."
+    },
+    {
+      "speaker": "r",
+      "text": "Hvor mange personer?"
+    },
+    {
+      "speaker": "h",
+      "text": "To. Nej, tre. Min svigermor kommer også."
+    },
+    {
+      "speaker": "r",
+      "text": "Hvad tid?"
+    },
+    {
+      "speaker": "h",
+      "text": "Klokken syv."
+    },
+    {
+      "speaker": "r",
+      "text": "Klokken syv er der kun plads udenfor. Det er lidt koldt, men vi har tæpper."
+    },
+    {
+      "speaker": "h",
+      "text": "Hm, min svigermor fryser altid. Er der plads indenfor senere?"
+    },
+    {
+      "speaker": "r",
+      "text": "Ja, klokken halv ni."
+    },
+    {
+      "speaker": "h",
+      "text": "Så tager vi den. Har I noget uden gluten?"
+    },
+    {
+      "speaker": "r",
+      "text": "Ja, næsten alle vores fiskeretter."
+    },
+    {
+      "speaker": "h",
+      "text": "Dejligt. Og kan man parkere?"
+    },
+    {
+      "speaker": "r",
+      "text": "Ikke ved havnen, men der er en parkeringsplads bag kirken."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "3",
+        "7",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "feedback": "Kayınvalidesi de geliyor.",
+      "evidence": "Nej, tre. Min svigermor kommer også."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat yedi neden uymuyor?",
+      "options": [
+        "Restoran kapalı",
+        "Yalnızca dışarıda yer var",
+        "Çalışıyor",
+        "Balık yok"
+      ],
+      "answer": 1,
+      "feedback": "Kayınvalidesi hep üşüyor.",
+      "evidence": "Klokken syv er der kun plads udenfor."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sonunda saat kaçta gidecekler?",
+      "options": [
+        "20.30",
+        "19.00",
+        "21.30",
+        "20.00"
+      ],
+      "answer": 0,
+      "feedback": "\"Halv ni\" dokuza yarım kala: 20.30.",
+      "evidence": "Ja, klokken halv ni."
+    },
+    {
+      "id": "q4",
+      "prompt": "Nereye park edilebilir?",
+      "options": [
+        "Restoranın önüne",
+        "İstasyona",
+        "Limana",
+        "Kilisenin arkasına"
+      ],
+      "answer": 3,
+      "feedback": "\"Bag kirken\" kilisenin arkasında.",
+      "evidence": "men der er en parkeringsplads bag kirken."
+    }
+  ]
+}

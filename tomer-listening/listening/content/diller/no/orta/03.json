@@ -1,0 +1,157 @@
+{
+  "id": "no-orta-03",
+  "level": "NO",
+  "sublevel": "orta",
+  "title": "Rom i kollektiv",
+  "topic": "Ev arama",
+  "instructions": "Ortak evde oda geziliyor. Kurallar, kira ve ev arkadaşları.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "a": {
+      "name": "Aksel",
+      "voice": "male"
+    },
+    "z": {
+      "name": "Zeynep",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Hei, kom inn! Dette er rommet."
+    },
+    {
+      "speaker": "z",
+      "text": "Det er lite, men koselig. Hvor mange bor her?"
+    },
+    {
+      "speaker": "a",
+      "text": "Vi er tre, og så har vi en papegøye."
+    },
+    {
+      "speaker": "z",
+      "text": "En papegøye?"
+    },
+    {
+      "speaker": "a",
+      "text": "Ja, han heter Kaptein. Han sier «god morgen» klokka fem. Hver dag."
+    },
+    {
+      "speaker": "z",
+      "text": "Å nei! Da trenger jeg ørepropper."
+    },
+    {
+      "speaker": "a",
+      "text": "Du får dem gratis av oss."
+    },
+    {
+      "speaker": "z",
+      "text": "Hva koster rommet?"
+    },
+    {
+      "speaker": "a",
+      "text": "Seks tusen i måneden. Strøm og internett er med."
+    },
+    {
+      "speaker": "z",
+      "text": "Er det møbler?"
+    },
+    {
+      "speaker": "a",
+      "text": "Seng og skrivebord, men ikke skap. Det står et gammelt skap i kjelleren, du kan få det."
+    },
+    {
+      "speaker": "z",
+      "text": "Fint. Hvordan gjør dere det med vasking?"
+    },
+    {
+      "speaker": "a",
+      "text": "Vi bytter på det. Den som glemmer uka si, må lage middag til alle."
+    },
+    {
+      "speaker": "z",
+      "text": "Det er en god regel! Har noen glemt det?"
+    },
+    {
+      "speaker": "a",
+      "text": "Jeg. Fire ganger. Derfor er jeg blitt flink til å lage taco."
+    },
+    {
+      "speaker": "z",
+      "text": "Ha ha! Kan jeg flytte inn neste lørdag?"
+    },
+    {
+      "speaker": "a",
+      "text": "Ja, da kan vi hjelpe deg å bære. Har du mange ting?"
+    },
+    {
+      "speaker": "z",
+      "text": "To kofferter og tretti planter."
+    },
+    {
+      "speaker": "a",
+      "text": "Planter? Da blir Kaptein glad!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaptein kim?",
+      "options": [
+        "Köpek",
+        "Papağan",
+        "Ev arkadaşı",
+        "Ev sahibi"
+      ],
+      "answer": 1,
+      "feedback": "\"Papegøye\" papağan.",
+      "evidence": "Vi er tre, og så har vi en papegøye."
+    },
+    {
+      "id": "q2",
+      "prompt": "Odada ne yok?",
+      "options": [
+        "Çalışma masası",
+        "Yatak",
+        "İnternet",
+        "Dolap"
+      ],
+      "answer": 3,
+      "feedback": "\"Skap\" dolap; bodrumda eski bir tane var.",
+      "evidence": "Seng og skrivebord, men ikke skap."
+    },
+    {
+      "id": "q3",
+      "prompt": "Temizlik sırasını unutan ne yapıyor?",
+      "options": [
+        "Para ödüyor",
+        "Herkese yemek pişiriyor",
+        "Papağana bakıyor",
+        "İki hafta temizliyor"
+      ],
+      "answer": 1,
+      "feedback": "Aksel dört kez unutmuş.",
+      "evidence": "Den som glemmer uka si, må lage middag til alle."
+    },
+    {
+      "id": "q4",
+      "prompt": "Zeynep'in neyi çok?",
+      "options": [
+        "Bitkisi",
+        "Ayakkabısı",
+        "Kitabı",
+        "Valizi"
+      ],
+      "answer": 0,
+      "feedback": "Otuz bitki.",
+      "evidence": "To kofferter og tretti planter."
+    }
+  ]
+}

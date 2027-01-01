@@ -1,0 +1,100 @@
+{
+  "id": "da-kolay-05",
+  "level": "DA",
+  "sublevel": "kolay",
+  "title": "Fru Holm og telefonen",
+  "topic": "İnsanlar",
+  "instructions": "Yaşlı bir komşu anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Emma",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Fru Holm bor over os. Hun er enoghalvfjerds år og går altid med hat."
+    },
+    {
+      "speaker": "e",
+      "text": "Hun har ni hatte, og den lilla er til søndag."
+    },
+    {
+      "speaker": "e",
+      "text": "Før var hun telefondame. Dengang skulle man ringe til hende, og så satte hun ledningerne sammen. Hun kendte alle stemmer i byen."
+    },
+    {
+      "speaker": "e",
+      "text": "«Jeg vidste, hvem der var forelsket, før de selv vidste det», siger hun."
+    },
+    {
+      "speaker": "e",
+      "text": "Nu har fru Holm selv fået en smartphone, men hun er ikke glad for den. «Den er klog, men den kan ikke lytte.»"
+    },
+    {
+      "speaker": "e",
+      "text": "Jeg hjælper hende hver onsdag. Jeg viser hende billeder og beskeder, og hun laver pandekager til mig."
+    },
+    {
+      "speaker": "e",
+      "text": "I sidste uge ringede telefonen, mens vi spiste. Det var en mand på firs år. Han sagde kun: «Godaften, er det centralen?»"
+    },
+    {
+      "speaker": "e",
+      "text": "Fru Holm blev helt rød i hovedet. Hun kendte stemmen med det samme."
+    },
+    {
+      "speaker": "e",
+      "text": "Nu drikker de kaffe sammen hver fredag. Og hun har købt hat nummer ti."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Bayan Holm eskiden ne iş yapıyordu?",
+      "options": [
+        "Telefon santral memuru",
+        "Şapkacı",
+        "Öğretmen",
+        "Aşçı"
+      ],
+      "answer": 0,
+      "feedback": "\"Telefondame\" santral memuresi.",
+      "evidence": "Før var hun telefondame."
+    },
+    {
+      "id": "q2",
+      "prompt": "Emma ona ne zaman yardım ediyor?",
+      "options": [
+        "Her gün",
+        "Çarşamba",
+        "Pazar",
+        "Cuma"
+      ],
+      "answer": 1,
+      "feedback": "\"Hver onsdag\" her çarşamba.",
+      "evidence": "Jeg hjælper hende hver onsdag."
+    },
+    {
+      "id": "q3",
+      "prompt": "Arayan adamı nasıl tanıdı?",
+      "options": [
+        "Fotoğrafından",
+        "Numarasından",
+        "Şapkasından",
+        "Sesinden"
+      ],
+      "answer": 3,
+      "feedback": "\"Stemmen\" ses.",
+      "evidence": "Hun kendte stemmen med det samme."
+    }
+  ]
+}

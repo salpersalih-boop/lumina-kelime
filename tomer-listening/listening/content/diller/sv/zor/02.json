@@ -1,0 +1,118 @@
+{
+  "id": "sv-zor-02",
+  "level": "SV",
+  "sublevel": "zor",
+  "title": "Kvällens nyheter",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "u": {
+      "name": "Spiker",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "u",
+      "text": "God kväll, här är kvällens nyheter."
+    },
+    {
+      "speaker": "u",
+      "text": "I Umeå har en skola flyttat starten till klockan tio. Eleverna sover mer och får bättre resultat, säger rektorn."
+    },
+    {
+      "speaker": "u",
+      "text": "En man i Lund fick tillbaka sin plånbok efter trettio år. Den låg bakom en vägg på biografen. Pengarna var kvar, men sedlarna är för gamla att använda."
+    },
+    {
+      "speaker": "u",
+      "text": "Priset på smör stiger igen, medan kaffet har blivit billigare."
+    },
+    {
+      "speaker": "u",
+      "text": "Polisen stoppade i dag en traktor på motorvägen. Föraren var tolv år och ville överraska sin farfar."
+    },
+    {
+      "speaker": "u",
+      "text": "Sverige vann handbollsmatchen mot Norge med ett mål."
+    },
+    {
+      "speaker": "u",
+      "text": "Vädret: snö i norr, regn i söder, och sol först på söndag."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Umeå'daki okulda ne değişti?",
+      "options": [
+        "Dersler onda başlıyor",
+        "Okul kapandı",
+        "Ödev kalktı",
+        "Dersler erken başlıyor"
+      ],
+      "answer": 0,
+      "feedback": "Öğrenciler daha çok uyuyor.",
+      "evidence": "I Umeå har en skola flyttat starten till klockan tio."
+    },
+    {
+      "id": "q2",
+      "prompt": "Cüzdan nerede bulundu?",
+      "options": [
+        "Sinemada duvarın arkasında",
+        "Gölde",
+        "Bir trende",
+        "Evin bodrumunda"
+      ],
+      "answer": 0,
+      "feedback": "\"Biograf\" sinema, \"vägg\" duvar.",
+      "evidence": "Den låg bakom en vägg på biografen."
+    },
+    {
+      "id": "q3",
+      "prompt": "Hangisi ucuzladı?",
+      "options": [
+        "Ekmek",
+        "Tereyağı",
+        "Süt",
+        "Kahve"
+      ],
+      "answer": 3,
+      "feedback": "Tereyağı (smör) pahalandı.",
+      "evidence": "medan kaffet har blivit billigare."
+    },
+    {
+      "id": "q4",
+      "prompt": "Traktörü kim kullanıyordu?",
+      "options": [
+        "Bir dede",
+        "12 yaşında bir çocuk",
+        "Bir çiftçi",
+        "Bir polis"
+      ],
+      "answer": 1,
+      "feedback": "Dedesine sürpriz yapmak istemiş.",
+      "evidence": "Föraren var tolv år och ville överraska sin farfar."
+    },
+    {
+      "id": "q5",
+      "prompt": "Güneş ne zaman çıkacak?",
+      "options": [
+        "Cumartesi",
+        "Pazartesi",
+        "Pazar",
+        "Yarın"
+      ],
+      "answer": 2,
+      "feedback": "\"Först på söndag\" ancak pazar günü.",
+      "evidence": "och sol först på söndag."
+    }
+  ]
+}

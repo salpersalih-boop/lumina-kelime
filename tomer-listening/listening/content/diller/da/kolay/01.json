@@ -1,0 +1,88 @@
+{
+  "id": "da-kolay-01",
+  "level": "DA",
+  "sublevel": "kolay",
+  "title": "Hej, jeg hedder Mikkel",
+  "topic": "Tanışma",
+  "instructions": "Mikkel kendini tanıtıyor. Yaşına, şehrine ve işine dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "m": {
+      "name": "Mikkel",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "m",
+      "text": "Hej! Jeg hedder Mikkel."
+    },
+    {
+      "speaker": "m",
+      "text": "Jeg er enogtredive år."
+    },
+    {
+      "speaker": "m",
+      "text": "Jeg kommer fra Aalborg, men jeg bor i København."
+    },
+    {
+      "speaker": "m",
+      "text": "Jeg er postbud og cykler hele dagen."
+    },
+    {
+      "speaker": "m",
+      "text": "Jeg har to børn og en hund."
+    },
+    {
+      "speaker": "m",
+      "text": "I weekenden bager jeg brød."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mikkel nerede yaşıyor?",
+      "options": [
+        "Odense'de",
+        "Kopenhag'da",
+        "Aalborg'da",
+        "Aarhus'ta"
+      ],
+      "answer": 1,
+      "feedback": "Aalborglu ama Kopenhag'da (København) yaşıyor.",
+      "evidence": "men jeg bor i København."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kaç yaşında?",
+      "options": [
+        "31",
+        "21",
+        "30",
+        "13"
+      ],
+      "answer": 0,
+      "feedback": "\"Enogtredive\": önce bir, sonra otuz; 31.",
+      "evidence": "Jeg er enogtredive år."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Fırıncı",
+        "Bisiklet tamircisi",
+        "Öğretmen",
+        "Postacı"
+      ],
+      "answer": 3,
+      "feedback": "\"Postbud\" postacı; ekmeği hafta sonu yapıyor.",
+      "evidence": "Jeg er postbud og cykler hele dagen."
+    }
+  ]
+}

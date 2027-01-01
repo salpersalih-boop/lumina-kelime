@@ -1,0 +1,161 @@
+{
+  "id": "uk-orta-04",
+  "level": "UK",
+  "sublevel": "orta",
+  "title": "Прийом у лікарки",
+  "titleLatin": "Prıyom u likarkı",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Добрий день! Що вас турбує?",
+      "latin": "Dobrıy den! Şço vas turbuye?"
+    },
+    {
+      "speaker": "p",
+      "text": "Я погано сплю вже два тижні.",
+      "latin": "Ya pohano splyu vje dva tıjni."
+    },
+    {
+      "speaker": "l",
+      "text": "О котрій ви лягаєте?",
+      "latin": "O kotriy vı lyahayete?"
+    },
+    {
+      "speaker": "p",
+      "text": "О дванадцятій, але засинаю о третій.",
+      "latin": "O dvanadtsyatiy, ale zasınayu o tretiy."
+    },
+    {
+      "speaker": "l",
+      "text": "Що ви робите перед сном?",
+      "latin": "Şço vı robıte pered snom?"
+    },
+    {
+      "speaker": "p",
+      "text": "Читаю новини в телефоні.",
+      "latin": "Çıtayu novını v telefoni."
+    },
+    {
+      "speaker": "l",
+      "text": "А скільки кави п'єте?",
+      "latin": "A skilkı kavı pyete?"
+    },
+    {
+      "speaker": "p",
+      "text": "П'ять чашок. Останню о восьмій вечора.",
+      "latin": "Pyat çaşok. Ostannyu o vosmiy veçora."
+    },
+    {
+      "speaker": "l",
+      "text": "Ось і відповідь! Ліки вам не потрібні.",
+      "latin": "Os i vidpovid! Likı vam ne potribni."
+    },
+    {
+      "speaker": "p",
+      "text": "А що потрібно?",
+      "latin": "A şço potribno?"
+    },
+    {
+      "speaker": "l",
+      "text": "Кава тільки до обіду. Телефон залишайте в іншій кімнаті.",
+      "latin": "Kava tilkı do obidu. Telefon zalışayte v inşiy kimnati."
+    },
+    {
+      "speaker": "p",
+      "text": "А будильник? Він у телефоні!",
+      "latin": "A budılnık? Vin u telefoni!"
+    },
+    {
+      "speaker": "l",
+      "text": "Купіть звичайний годинник. І гуляйте пів години ввечері.",
+      "latin": "Kupit zvıçaynıy hodınnık. İ hulyayte piv hodını vveçeri."
+    },
+    {
+      "speaker": "p",
+      "text": "Мій собака буде щасливий.",
+      "latin": "Miy sobaka bude şçaslıvıy."
+    },
+    {
+      "speaker": "l",
+      "text": "Прийдіть за місяць. Якщо не допоможе, зробимо аналізи.",
+      "latin": "Prıydit za misyats. Yakşço ne dopomoje, zrobımo analizı."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın sorunu ne?",
+      "options": [
+        "Öksürüyor",
+        "Kulağı ağrıyor",
+        "Başı dönüyor",
+        "Uyuyamıyor"
+      ],
+      "answer": 3,
+      "feedback": "\"Погано сплю\" kötü uyuyorum.",
+      "evidence": "Я погано сплю вже два тижні.",
+      "evidenceLatin": "Ya pohano splyu vje dva tıjni."
+    },
+    {
+      "id": "q2",
+      "prompt": "Günde kaç fincan kahve içiyor?",
+      "options": [
+        "8",
+        "12",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "feedback": "Sonuncusunu akşam sekizde.",
+      "evidence": "П'ять чашок. Останню о восьмій вечора.",
+      "evidenceLatin": "Pyat çaşok. Ostannyu o vosmiy veçora."
+    },
+    {
+      "id": "q3",
+      "prompt": "Doktor telefon için ne diyor?",
+      "options": [
+        "Sat",
+        "Başka odada bırak",
+        "Sessize al",
+        "Sabah kullan"
+      ],
+      "answer": 1,
+      "feedback": "\"В іншій кімнаті\".",
+      "evidence": "Телефон залишайте в іншій кімнаті.",
+      "evidenceLatin": "Telefon zalışayte v inşiy kimnati."
+    },
+    {
+      "id": "q4",
+      "prompt": "Akşam ne yapmalı?",
+      "options": [
+        "Duş almalı",
+        "Kitap okumalı",
+        "Süt içmeli",
+        "Yarım saat yürümeli"
+      ],
+      "answer": 3,
+      "feedback": "\"Гуляйте пів години\".",
+      "evidence": "І гуляйте пів години ввечері.",
+      "evidenceLatin": "İ hulyayte piv hodını vveçeri."
+    }
+  ]
+}

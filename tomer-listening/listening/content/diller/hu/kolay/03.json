@@ -1,0 +1,100 @@
+{
+  "id": "hu-kolay-03",
+  "level": "HU",
+  "sublevel": "kolay",
+  "title": "Lángos a strandon",
+  "topic": "Sipariş",
+  "instructions": "Plaj büfesinde kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "e": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "v": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "e",
+      "text": "Jó napot! Mit kér?"
+    },
+    {
+      "speaker": "v",
+      "text": "Két lángost kérek, sajttal."
+    },
+    {
+      "speaker": "e",
+      "text": "Tejföl is legyen rajta?"
+    },
+    {
+      "speaker": "v",
+      "text": "Az egyiken igen, a másikon nem."
+    },
+    {
+      "speaker": "e",
+      "text": "Inni valamit?"
+    },
+    {
+      "speaker": "v",
+      "text": "Egy limonádét, jég nélkül."
+    },
+    {
+      "speaker": "e",
+      "text": "Háromezer forint lesz."
+    },
+    {
+      "speaker": "v",
+      "text": "Tessék. Köszönöm!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç lángos istiyor?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "feedback": "\"Két\" iki; lángos kızarmış hamur.",
+      "evidence": "Két lángost kérek, sajttal."
+    },
+    {
+      "id": "q2",
+      "prompt": "İçeceği nasıl istiyor?",
+      "options": [
+        "Şekersiz",
+        "Buzlu",
+        "Buzsuz",
+        "Sıcak"
+      ],
+      "answer": 2,
+      "feedback": "\"Jég nélkül\" buzsuz.",
+      "evidence": "Egy limonádét, jég nélkül."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "2.000 forint",
+        "3.000 forint",
+        "13.000 forint",
+        "300 forint"
+      ],
+      "answer": 1,
+      "feedback": "\"Háromezer\" üç bin.",
+      "evidence": "Háromezer forint lesz."
+    }
+  ]
+}

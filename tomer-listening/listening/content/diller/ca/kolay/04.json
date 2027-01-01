@@ -1,0 +1,100 @@
+{
+  "id": "ca-kolay-04",
+  "level": "CA",
+  "sublevel": "kolay",
+  "title": "El dia de la Montse",
+  "topic": "Günlük hayat",
+  "instructions": "Montse'nin bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "La Montse es lleva a les set."
+    },
+    {
+      "speaker": "n",
+      "text": "Esmorza torrades amb oli i un suc de taronja."
+    },
+    {
+      "speaker": "n",
+      "text": "A les vuit surt de casa i va a la feina amb patinet."
+    },
+    {
+      "speaker": "n",
+      "text": "La Montse és arquitecta. Treballa en una oficina amb moltes plantes."
+    },
+    {
+      "speaker": "n",
+      "text": "Dina a les dues amb els companys."
+    },
+    {
+      "speaker": "n",
+      "text": "A les sis plega."
+    },
+    {
+      "speaker": "n",
+      "text": "Els dimarts i els dijous fa castells. Ella és petita, i per això puja a dalt de tot!"
+    },
+    {
+      "speaker": "n",
+      "text": "Sopa a les nou i mitja."
+    },
+    {
+      "speaker": "n",
+      "text": "Se'n va a dormir a mitjanit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Montse işe nasıl gidiyor?",
+      "options": [
+        "Bisikletle",
+        "Scooter'la",
+        "Yürüyerek",
+        "Metroyla"
+      ],
+      "answer": 1,
+      "feedback": "\"Patinet\" scooter.",
+      "evidence": "A les vuit surt de casa i va a la feina amb patinet."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Mimar",
+        "Bahçıvan",
+        "Öğretmen",
+        "Akrobat"
+      ],
+      "answer": 0,
+      "feedback": "\"Castells\" insan kulesi yapma geleneği; hobisi.",
+      "evidence": "La Montse és arquitecta."
+    },
+    {
+      "id": "q3",
+      "prompt": "Akşam yemeği kaçta?",
+      "options": [
+        "22.00",
+        "21.30",
+        "20.30",
+        "21.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Les nou i mitja\" dokuz buçuk.",
+      "evidence": "Sopa a les nou i mitja."
+    }
+  ]
+}

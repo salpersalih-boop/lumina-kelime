@@ -1,0 +1,146 @@
+{
+  "id": "uk-zor-03",
+  "level": "UK",
+  "sublevel": "zor",
+  "title": "Подкаст: рік без скарг",
+  "titleLatin": "Podkast: rik bez skarh",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "a": {
+      "name": "Andriy",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "a",
+      "text": "Привіт! Це подкаст «Крок за кроком», я Андрій.",
+      "latin": "Prıvit! Tse podkast «Krok za krokom», ya Andriy."
+    },
+    {
+      "speaker": "a",
+      "text": "Минулого року мій шестирічний син грав у «тата». Він сів на диван і сказав: «Ох, знову дощ. Ох, знову понеділок. Ох, яка погана кава».",
+      "latin": "Mınuloho roku miy şestıriçnıy sın hrav u «tata». Vin siv na dıvan i skazav: «Oh, znovu doşç. Oh, znovu ponedilok. Oh, yaka pohana kava»."
+    },
+    {
+      "speaker": "a",
+      "text": "Усі сміялися, а мені стало соромно.",
+      "latin": "Usi smiyalısya, a meni stalo soromno."
+    },
+    {
+      "speaker": "a",
+      "text": "Я вирішив: один місяць не скаржитися. За кожну скаргу я клав у банку двадцять гривень.",
+      "latin": "Ya vırişıv: odın misyats ne skarjıtısya. Za kojnu skarhu ya klav u banku dvadtsyat hrıven."
+    },
+    {
+      "speaker": "a",
+      "text": "За перший день я заплатив триста! Найважче було в заторах. Я думав, що проблема в місті, але банка показала: проблема в мені.",
+      "latin": "Za perşıy den ya zaplatıv trısta! Nayvajçe bulo v zatorah. Ya dumav, şço problema v misti, ale banka pokazala: problema v meni."
+    },
+    {
+      "speaker": "a",
+      "text": "На другому тижні я знайшов хитрість. Замість скарги я ставив питання. Не «знову черга», а «що цікавого я бачу в цій черзі?»",
+      "latin": "Na druhomu tıjni ya znayşov hıtrist. Zamist skarhı ya stavıv pıtannya. Ne «znovu çerha», a «şço tsikavoho ya baçu v tsiy çerzi?»"
+    },
+    {
+      "speaker": "a",
+      "text": "Дружина сказала, що я став дивний, але приємний.",
+      "latin": "Drujına skazala, şço ya stav dıvnıy, ale prıyemnıy."
+    },
+    {
+      "speaker": "a",
+      "text": "Чи можна ніколи не скаржитися? Ні, і не треба. Коли в мене болів зуб, я скаржився, і це було правильно.",
+      "latin": "Çı mojna nikolı ne skarjıtısya? Ni, i ne treba. Kolı v mene boliv zub, ya skarjıvsya, i tse bulo pravılno."
+    },
+    {
+      "speaker": "a",
+      "text": "За місяць у банці було дві тисячі. Ми купили синові намет, і тепер щоліта їздимо до озера.",
+      "latin": "Za misyats u bantsi bulo dvi tısyaçi. Mı kupılı sınovi namet, i teper şçolita yizdımo do ozera."
+    },
+    {
+      "speaker": "a",
+      "text": "Минулого тижня він знову грав у «тата». Сів на диван і сказав: «О, дощ! Буде багато грибів!»",
+      "latin": "Mınuloho tıjnya vin znovu hrav u «tata». Siv na dıvan i skazav: «O, doşç! Bude bahato hrıbiv!»"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Andriy neden utandı?",
+      "options": [
+        "Oğlu onun şikâyetlerini taklit etti",
+        "İşten atıldı",
+        "Komşusu güldü",
+        "Eşi kızdı"
+      ],
+      "answer": 0,
+      "feedback": "Çocuk \"baba\" oyununda hep yakınıyormuş.",
+      "evidence": "Він сів на диван і сказав: «Ох, знову дощ.",
+      "evidenceLatin": "Vin siv na dıvan i skazav: «Oh, znovu doşç."
+    },
+    {
+      "id": "q2",
+      "prompt": "Her şikâyette ne yapıyordu?",
+      "options": [
+        "Şınav çekiyordu",
+        "Deftere yazıyordu",
+        "Kavanoza para koyuyordu",
+        "Özür diliyordu"
+      ],
+      "answer": 2,
+      "feedback": "\"Банка\" burada kavanoz.",
+      "evidence": "За кожну скаргу я клав у банку двадцять гривень.",
+      "evidenceLatin": "Za kojnu skarhu ya klav u banku dvadtsyat hrıven."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bulduğu hile neydi?",
+      "options": [
+        "Yürümek",
+        "Susmak",
+        "Müzik dinlemek",
+        "Şikâyet yerine soru sormak"
+      ],
+      "answer": 3,
+      "feedback": "\"Ставив питання\" soru soruyordum.",
+      "evidence": "Замість скарги я ставив питання.",
+      "evidenceLatin": "Zamist skarhı ya stavıv pıtannya."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hangi şikâyeti doğru buluyor?",
+      "options": [
+        "Diş ağrısı",
+        "Trafik",
+        "Kötü kahve",
+        "Yağmur"
+      ],
+      "answer": 0,
+      "feedback": "Gerçek sorun için şikâyet etmek doğru.",
+      "evidence": "Коли в мене болів зуб, я скаржився, і це було правильно.",
+      "evidenceLatin": "Kolı v mene boliv zub, ya skarjıvsya, i tse bulo pravılno."
+    },
+    {
+      "id": "q5",
+      "prompt": "Parayla ne aldılar?",
+      "options": [
+        "Bisiklet",
+        "Kahve makinesi",
+        "Çadır",
+        "Kanepe"
+      ],
+      "answer": 2,
+      "feedback": "\"Намет\" çadır.",
+      "evidence": "Ми купили синові намет",
+      "evidenceLatin": "Mı kupılı sınovi namet"
+    }
+  ]
+}

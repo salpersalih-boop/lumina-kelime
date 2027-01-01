@@ -1,0 +1,113 @@
+{
+  "id": "da-orta-02",
+  "level": "DA",
+  "sublevel": "orta",
+  "title": "Skal vi i Tivoli?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Laura",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Anton",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Skal vi i Tivoli på lørdag?"
+    },
+    {
+      "speaker": "a",
+      "text": "Det er så dyrt! Hvad med stranden?"
+    },
+    {
+      "speaker": "l",
+      "text": "Det er november, Anton!"
+    },
+    {
+      "speaker": "a",
+      "text": "Man kan godt bade i november."
+    },
+    {
+      "speaker": "l",
+      "text": "Du er skør. Hvad med at spille brætspil hos mig?"
+    },
+    {
+      "speaker": "a",
+      "text": "Okay. Hvornår?"
+    },
+    {
+      "speaker": "l",
+      "text": "Klokken seks. Tag chips med."
+    },
+    {
+      "speaker": "a",
+      "text": "Og håndklæde, hvis du skifter mening!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Anton neden Tivoli'yi istemiyor?",
+      "options": [
+        "Kapalı",
+        "Uzak",
+        "Pahalı",
+        "Kalabalık"
+      ],
+      "answer": 2,
+      "feedback": "\"Dyrt\" pahalı.",
+      "evidence": "Det er så dyrt!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Sonunda ne yapacaklar?",
+      "options": [
+        "Tivoli'ye gidecekler",
+        "Kutu oyunu oynayacaklar",
+        "Denize girecekler",
+        "Film izleyecekler"
+      ],
+      "answer": 1,
+      "feedback": "\"Brætspil\" kutu oyunu.",
+      "evidence": "Hvad med at spille brætspil hos mig?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Nerede buluşacaklar?",
+      "options": [
+        "Kafede",
+        "Anton'un evinde",
+        "Laura'nın evinde",
+        "Plajda"
+      ],
+      "answer": 2,
+      "feedback": "\"Hos mig\" benim evimde.",
+      "evidence": "Hvad med at spille brætspil hos mig?"
+    },
+    {
+      "id": "q4",
+      "prompt": "Anton ne getirmeli?",
+      "options": [
+        "Oyun",
+        "İçecek",
+        "Cips",
+        "Mont"
+      ],
+      "answer": 2,
+      "feedback": "\"Tag chips med\".",
+      "evidence": "Tag chips med."
+    }
+  ]
+}

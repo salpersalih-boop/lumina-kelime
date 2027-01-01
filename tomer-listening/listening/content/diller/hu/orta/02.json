@@ -1,0 +1,113 @@
+{
+  "id": "hu-orta-02",
+  "level": "HU",
+  "sublevel": "orta",
+  "title": "Mit csinálunk este?",
+  "topic": "Plan yapma",
+  "instructions": "İki arkadaş plan yapıyor. Son karar ne?",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Nóra",
+      "voice": "female"
+    },
+    "a": {
+      "name": "Ádám",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Eljössz ma este koncertre?"
+    },
+    {
+      "speaker": "a",
+      "text": "Fáj a fülem a tegnapi koncert után!"
+    },
+    {
+      "speaker": "n",
+      "text": "Akkor társasjáték nálam?"
+    },
+    {
+      "speaker": "a",
+      "text": "Jó ötlet! Ki jön még?"
+    },
+    {
+      "speaker": "n",
+      "text": "Zsófi és a bátyja."
+    },
+    {
+      "speaker": "a",
+      "text": "Hányra menjek?"
+    },
+    {
+      "speaker": "n",
+      "text": "Hétre. Hozz széket, csak három van!"
+    },
+    {
+      "speaker": "a",
+      "text": "Rendben, széket és pogácsát is hozok."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Ádám neden konsere gitmek istemiyor?",
+      "options": [
+        "Kulağı ağrıyor",
+        "Parası yok",
+        "Çalışıyor",
+        "Müziği sevmiyor"
+      ],
+      "answer": 0,
+      "feedback": "\"Fül\" kulak.",
+      "evidence": "Fáj a fülem a tegnapi koncert után!"
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yapacaklar?",
+      "options": [
+        "Yemeğe çıkacaklar",
+        "Kutu oyunu oynayacaklar",
+        "Film izleyecekler",
+        "Konsere gidecekler"
+      ],
+      "answer": 1,
+      "feedback": "\"Társasjáték\" kutu oyunu.",
+      "evidence": "Akkor társasjáték nálam?"
+    },
+    {
+      "id": "q3",
+      "prompt": "Kaçta buluşacaklar?",
+      "options": [
+        "20.00",
+        "19.00",
+        "18.00",
+        "17.00"
+      ],
+      "answer": 1,
+      "feedback": "\"Hétre\" yediye.",
+      "evidence": "Hétre. Hozz széket, csak három van!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ádám neden sandalye getiriyor?",
+      "options": [
+        "Sırtı ağrıyor",
+        "Nóra istemiyor",
+        "Yalnızca üç sandalye var",
+        "Hediye"
+      ],
+      "answer": 2,
+      "feedback": "Dört kişi olacaklar.",
+      "evidence": "Hozz széket, csak három van!"
+    }
+  ]
+}

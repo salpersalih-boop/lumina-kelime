@@ -1,0 +1,110 @@
+{
+  "id": "sv-zor-01",
+  "level": "SV",
+  "sublevel": "zor",
+  "title": "Meddelande på färjan",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "k": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "k",
+      "text": "Kära passagerare! Vi kommer till Gotland om tjugo minuter."
+    },
+    {
+      "speaker": "k",
+      "text": "Alla som har bil går nu till däck tre."
+    },
+    {
+      "speaker": "k",
+      "text": "Ni som går till fots väntar på däck sju."
+    },
+    {
+      "speaker": "k",
+      "text": "Starta inte motorn innan portarna öppnas."
+    },
+    {
+      "speaker": "k",
+      "text": "Någon har glömt en blå barnvagn vid kiosken."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Gemi ne zaman varıyor?",
+      "options": [
+        "20 dakika sonra",
+        "3 saat sonra",
+        "Vardı",
+        "12 dakika sonra"
+      ],
+      "answer": 0,
+      "feedback": "\"Om tjugo minuter\".",
+      "evidence": "Vi kommer till Gotland om tjugo minuter."
+    },
+    {
+      "id": "q2",
+      "prompt": "Arabası olanlar nereye gitmeli?",
+      "options": [
+        "Büfeye",
+        "7. güverteye",
+        "Kaptana",
+        "3. güverteye"
+      ],
+      "answer": 3,
+      "feedback": "\"Däck\" güverte.",
+      "evidence": "Alla som har bil går nu till däck tre."
+    },
+    {
+      "id": "q3",
+      "prompt": "Yayalar nerede bekliyor?",
+      "options": [
+        "3. güvertede",
+        "Arabada",
+        "7. güvertede",
+        "Kapıda"
+      ],
+      "answer": 2,
+      "feedback": "\"Till fots\" yürüyerek.",
+      "evidence": "Ni som går till fots väntar på däck sju."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne yapılmamalı?",
+      "options": [
+        "Yemek yemek",
+        "Kapılar açılmadan motoru çalıştırmak",
+        "Fotoğraf çekmek",
+        "Kapıyı açmak"
+      ],
+      "answer": 1,
+      "feedback": "\"Starta inte motorn\".",
+      "evidence": "Starta inte motorn innan portarna öppnas."
+    },
+    {
+      "id": "q5",
+      "prompt": "Ne unutulmuş?",
+      "options": [
+        "Mavi çanta",
+        "Bebek arabası",
+        "Çocuk ceketi",
+        "Bisiklet"
+      ],
+      "answer": 1,
+      "feedback": "\"Barnvagn\" bebek arabası.",
+      "evidence": "Någon har glömt en blå barnvagn vid kiosken."
+    }
+  ]
+}

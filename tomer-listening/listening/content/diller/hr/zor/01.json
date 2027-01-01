@@ -1,0 +1,110 @@
+{
+  "id": "hr-zor-01",
+  "level": "HR",
+  "sublevel": "zor",
+  "title": "Obavijest na plaži",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "s": {
+      "name": "Anons",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Poštovani kupači, zbog jakog vjetra istaknuta je crvena zastava."
+    },
+    {
+      "speaker": "s",
+      "text": "Kupanje je zabranjeno do daljnjega."
+    },
+    {
+      "speaker": "s",
+      "text": "Djeca se mogu igrati na igralištu iza kafića."
+    },
+    {
+      "speaker": "s",
+      "text": "Nađen je dječji plavi naočnjak za ronjenje."
+    },
+    {
+      "speaker": "s",
+      "text": "Sljedeća obavijest je u četiri sata."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi bayrak çekildi?",
+      "options": [
+        "Mavi",
+        "Kırmızı",
+        "Yeşil",
+        "Sarı"
+      ],
+      "answer": 1,
+      "feedback": "\"Crvena zastava\" kırmızı bayrak.",
+      "evidence": "zbog jakog vjetra istaknuta je crvena zastava."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne yasak?",
+      "options": [
+        "Yemek yemek",
+        "Denize girmek",
+        "Top oynamak",
+        "Park etmek"
+      ],
+      "answer": 1,
+      "feedback": "\"Kupanje\" denize girmek.",
+      "evidence": "Kupanje je zabranjeno do daljnjega."
+    },
+    {
+      "id": "q3",
+      "prompt": "Çocuklar nerede oynayabilir?",
+      "options": [
+        "Kumsalda",
+        "Otoparkta",
+        "İskelede",
+        "Kafenin arkasında"
+      ],
+      "answer": 3,
+      "feedback": "\"Iza kafića\".",
+      "evidence": "Djeca se mogu igrati na igralištu iza kafića."
+    },
+    {
+      "id": "q4",
+      "prompt": "Ne bulunmuş?",
+      "options": [
+        "Dalış gözlüğü",
+        "Çocuk ayakkabısı",
+        "Mavi havlu",
+        "Şapka"
+      ],
+      "answer": 0,
+      "feedback": "\"Za ronjenje\" dalış için.",
+      "evidence": "Nađen je dječji plavi naočnjak za ronjenje."
+    },
+    {
+      "id": "q5",
+      "prompt": "Sonraki duyuru ne zaman?",
+      "options": [
+        "14.00",
+        "04.00",
+        "16.00",
+        "Yarın"
+      ],
+      "answer": 2,
+      "feedback": "\"U četiri sata\" dörtte.",
+      "evidence": "Sljedeća obavijest je u četiri sata."
+    }
+  ]
+}

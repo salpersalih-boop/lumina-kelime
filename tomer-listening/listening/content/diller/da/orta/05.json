@@ -1,0 +1,137 @@
+{
+  "id": "da-orta-05",
+  "level": "DA",
+  "sublevel": "orta",
+  "title": "Færgen til Bornholm",
+  "topic": "Yolculuk",
+  "instructions": "Otobüs ve feribot bileti. Saat, aktarma ve fiyat.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "t": {
+      "name": "Yolcu",
+      "voice": "male"
+    },
+    "s": {
+      "name": "Görevli",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "t",
+      "text": "Hej, hvordan kommer jeg til Bornholm?"
+    },
+    {
+      "speaker": "s",
+      "text": "Du kan tage bussen gennem Sverige og så færgen."
+    },
+    {
+      "speaker": "t",
+      "text": "Gennem Sverige? Men Bornholm er jo dansk!"
+    },
+    {
+      "speaker": "s",
+      "text": "Ja, men øen ligger tættere på Sverige."
+    },
+    {
+      "speaker": "t",
+      "text": "Sjovt! Skal jeg have pas med?"
+    },
+    {
+      "speaker": "s",
+      "text": "Ja, tag det med for en sikkerheds skyld."
+    },
+    {
+      "speaker": "t",
+      "text": "Hvornår kører bussen?"
+    },
+    {
+      "speaker": "s",
+      "text": "Klokken ti minutter over otte. Hele turen tager tre en halv time."
+    },
+    {
+      "speaker": "t",
+      "text": "Og prisen?"
+    },
+    {
+      "speaker": "s",
+      "text": "To hundrede og tredive kroner for en enkeltbillet."
+    },
+    {
+      "speaker": "t",
+      "text": "Kan jeg have min cykel med?"
+    },
+    {
+      "speaker": "s",
+      "text": "På færgen ja, men ikke i bussen. Du kan leje en cykel på øen."
+    },
+    {
+      "speaker": "t",
+      "text": "Godt. Hvad skal jeg se?"
+    },
+    {
+      "speaker": "s",
+      "text": "Spis røget sild, og kør ud til borgen ved solnedgang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Yolcu neden şaşırıyor?",
+      "options": [
+        "Yol İsveç'ten geçiyor",
+        "Feribot yok",
+        "Yol kısa",
+        "Bilet pahalı"
+      ],
+      "answer": 0,
+      "feedback": "Ada Danimarka'nın ama İsveç'e daha yakın.",
+      "evidence": "Du kan tage bussen gennem Sverige og så færgen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Otobüs kaçta kalkıyor?",
+      "options": [
+        "10.08",
+        "08.00",
+        "08.10",
+        "07.50"
+      ],
+      "answer": 2,
+      "feedback": "\"Ti minutter over otte\" sekizi on geçe.",
+      "evidence": "Klokken ti minutter over otte."
+    },
+    {
+      "id": "q3",
+      "prompt": "Bisiklet hakkında hangisi doğru?",
+      "options": [
+        "Otobüse alınmıyor",
+        "Ücretsiz veriliyor",
+        "Her yerde serbest",
+        "Feribota alınmıyor"
+      ],
+      "answer": 0,
+      "feedback": "Feribotta serbest, otobüste değil.",
+      "evidence": "På færgen ja, men ikke i bussen."
+    },
+    {
+      "id": "q4",
+      "prompt": "Görevli ne yemesini öneriyor?",
+      "options": [
+        "Somon",
+        "Füme ringa",
+        "Sosisli",
+        "Elmalı kek"
+      ],
+      "answer": 1,
+      "feedback": "\"Røget sild\" füme ringa.",
+      "evidence": "Spis røget sild, og kør ud til borgen ved solnedgang."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "ca-zor-02",
+  "level": "CA",
+  "sublevel": "zor",
+  "title": "Notícies del vespre",
+  "topic": "Haberler",
+  "instructions": "Akşam haberleri. Her haberin ayrıntısını ayrı tut. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "ca-ES",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "n": {
+      "name": "Spiker",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Bon vespre, aquestes són les notícies."
+    },
+    {
+      "speaker": "n",
+      "text": "A Lleida, els avis d'una residència han gravat un disc de rap. Els diners serviran per comprar un autobús adaptat."
+    },
+    {
+      "speaker": "n",
+      "text": "El metro de Barcelona obrirà tota la nit també els divendres, a partir del mes vinent."
+    },
+    {
+      "speaker": "n",
+      "text": "Un porc senglar ha entrat en una biblioteca de Sabadell. No ha fet mal a ningú, però s'ha menjat un llibre de cuina."
+    },
+    {
+      "speaker": "n",
+      "text": "L'oli baixa de preu, però els tomàquets s'encareixen per la sequera."
+    },
+    {
+      "speaker": "n",
+      "text": "En hoquei patins, el Reus ha guanyat la final per quatre a tres."
+    },
+    {
+      "speaker": "n",
+      "text": "I el temps: demà, vent fort a la costa i neu per sobre dels mil metres."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Huzurevindekiler ne yaptı?",
+      "options": [
+        "Kitap yazdı",
+        "Rap albümü kaydetti",
+        "Yarış düzenledi",
+        "Film çekti"
+      ],
+      "answer": 1,
+      "feedback": "\"Disc de rap\"; parayla otobüs alınacak.",
+      "evidence": "els avis d'una residència han gravat un disc de rap."
+    },
+    {
+      "id": "q2",
+      "prompt": "Metroda ne değişecek?",
+      "options": [
+        "Cuma geceleri de açık olacak",
+        "Cuma kapalı olacak",
+        "Yeni hat açılacak",
+        "Ücretsiz olacak"
+      ],
+      "answer": 0,
+      "feedback": "\"Tota la nit\" bütün gece.",
+      "evidence": "El metro de Barcelona obrirà tota la nit també els divendres"
+    },
+    {
+      "id": "q3",
+      "prompt": "Yaban domuzu ne yedi?",
+      "options": [
+        "Ekmek",
+        "Çiçekler",
+        "Koltuk",
+        "Yemek kitabı"
+      ],
+      "answer": 3,
+      "feedback": "\"Llibre de cuina\" yemek kitabı.",
+      "evidence": "però s'ha menjat un llibre de cuina."
+    },
+    {
+      "id": "q4",
+      "prompt": "Domates neden pahalandı?",
+      "options": [
+        "Fırtına",
+        "Kuraklık",
+        "Grev",
+        "Don"
+      ],
+      "answer": 1,
+      "feedback": "\"Sequera\" kuraklık.",
+      "evidence": "però els tomàquets s'encareixen per la sequera."
+    },
+    {
+      "id": "q5",
+      "prompt": "Yarın nereye kar yağacak?",
+      "options": [
+        "Kıyıya",
+        "Her yere",
+        "1000 metrenin üstüne",
+        "Barselona'ya"
+      ],
+      "answer": 2,
+      "feedback": "Kıyıda kuvvetli rüzgâr var.",
+      "evidence": "neu per sobre dels mil metres."
+    }
+  ]
+}

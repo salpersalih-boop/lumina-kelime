@@ -1,0 +1,153 @@
+{
+  "id": "sv-orta-03",
+  "level": "SV",
+  "sublevel": "orta",
+  "title": "En lägenhet i Malmö",
+  "topic": "Ev arama",
+  "instructions": "Kiralık bir daire geziliyor. Kira, kurallar ve taşınma.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "sv-SE",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "h": {
+      "name": "Ev sahibi",
+      "voice": "male"
+    },
+    "d": {
+      "name": "Deniz",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "h",
+      "text": "Välkommen! Ta av dig skorna, är du snäll."
+    },
+    {
+      "speaker": "d",
+      "text": "Självklart. Vilket ljust vardagsrum!"
+    },
+    {
+      "speaker": "h",
+      "text": "Ja, och från balkongen ser man bron till Danmark."
+    },
+    {
+      "speaker": "d",
+      "text": "Fantastiskt! Ingår möblerna?"
+    },
+    {
+      "speaker": "h",
+      "text": "Soffan och bordet ingår. Sängen måste du köpa själv."
+    },
+    {
+      "speaker": "d",
+      "text": "Okej. Vad är hyran?"
+    },
+    {
+      "speaker": "h",
+      "text": "Nio tusen kronor i månaden. Värme och vatten ingår, men inte el."
+    },
+    {
+      "speaker": "d",
+      "text": "Finns det en tvättmaskin?"
+    },
+    {
+      "speaker": "h",
+      "text": "Inte i lägenheten. Tvättstugan ligger i källaren. Man bokar tid på en lista."
+    },
+    {
+      "speaker": "d",
+      "text": "En lista?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ja, och du måste städa efter dig. Annars får du en arg lapp av fru Berg!"
+    },
+    {
+      "speaker": "d",
+      "text": "Jag lovar att städa. Får jag spela piano?"
+    },
+    {
+      "speaker": "h",
+      "text": "Ja, men inte efter klockan tio på kvällen."
+    },
+    {
+      "speaker": "d",
+      "text": "Det låter rättvist. Hur långt är det till stationen?"
+    },
+    {
+      "speaker": "h",
+      "text": "Tio minuter med cykel. Alla cyklar här."
+    },
+    {
+      "speaker": "d",
+      "text": "När kan jag flytta in?"
+    },
+    {
+      "speaker": "h",
+      "text": "Den första mars. Vi målar köket nu. Vilken färg vill du ha?"
+    },
+    {
+      "speaker": "d",
+      "text": "Får jag välja? Gult, tack!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Deniz ne satın almalı?",
+      "options": [
+        "Yatak",
+        "Bisiklet",
+        "Masa",
+        "Kanepe"
+      ],
+      "answer": 0,
+      "feedback": "\"Säng\" yatak.",
+      "evidence": "Sängen måste du köpa själv."
+    },
+    {
+      "id": "q2",
+      "prompt": "Çamaşır nerede yıkanıyor?",
+      "options": [
+        "Banyoda",
+        "Komşuda",
+        "Bodrumdaki ortak çamaşırhanede",
+        "Dairede"
+      ],
+      "answer": 2,
+      "feedback": "\"Tvättstuga\" ortak çamaşırhane, \"källare\" bodrum.",
+      "evidence": "Tvättstugan ligger i källaren."
+    },
+    {
+      "id": "q3",
+      "prompt": "Temizlik yapılmazsa ne olur?",
+      "options": [
+        "Anahtar alınır",
+        "Kira artar",
+        "Ceza ödenir",
+        "Kızgın bir not gelir"
+      ],
+      "answer": 3,
+      "feedback": "\"En arg lapp\" kızgın bir not.",
+      "evidence": "Annars får du en arg lapp av fru Berg!"
+    },
+    {
+      "id": "q4",
+      "prompt": "Ev sahibi neyi seçtiriyor?",
+      "options": [
+        "Kanepeyi",
+        "Taşınma gününü",
+        "Odayı",
+        "Mutfağın rengini"
+      ],
+      "answer": 3,
+      "feedback": "Deniz sarıyı seçiyor.",
+      "evidence": "Vi målar köket nu. Vilken färg vill du ha?"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "cs-zor-05",
+  "level": "CS",
+  "sublevel": "zor",
+  "title": "Rozhovor s loutkářkou",
+  "topic": "Röportaj",
+  "instructions": "Genç bir kuklacıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "r": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "v": {
+      "name": "Viola",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Mým hostem je Viola Šimková. Je jí třicet dva let a vyrábí loutky. Violo, jak jste začala?"
+    },
+    {
+      "speaker": "v",
+      "text": "Jako dítě jsem koktala. Ve škole se mi smáli, a tak jsem raději mlčela. Pak mi dědeček vyrobil ze dřeva čerta. Zjistila jsem, že když mluví čert, nekoktám."
+    },
+    {
+      "speaker": "r",
+      "text": "To je neuvěřitelné! Co jste studovala?"
+    },
+    {
+      "speaker": "v",
+      "text": "Chemii. Rodiče chtěli jistou práci. Pracovala jsem tři roky v laboratoři a pod stolem jsem měla krabici s loutkami."
+    },
+    {
+      "speaker": "r",
+      "text": "Jak dlouho trvá jedna loutka?"
+    },
+    {
+      "speaker": "v",
+      "text": "Asi měsíc. Nejtěžší jsou ruce. Obličej může být ošklivý, ale špatné ruce nikdo neodpustí."
+    },
+    {
+      "speaker": "r",
+      "text": "Kde hrajete?"
+    },
+    {
+      "speaker": "v",
+      "text": "V divadle, v nemocnicích a v létě na starém nákladním autě. Jezdíme po vesnicích, kde už není ani obchod."
+    },
+    {
+      "speaker": "r",
+      "text": "Dívají se dnešní děti vůbec ještě na loutky? Mají přece telefony."
+    },
+    {
+      "speaker": "v",
+      "text": "Prvních pět minut hledají, kde se to zapíná. Potom zapomenou, že drží telefon."
+    },
+    {
+      "speaker": "r",
+      "text": "Stalo se vám na jevišti něco nečekaného?"
+    },
+    {
+      "speaker": "v",
+      "text": "Jednou princezně upadla hlava. Bylo ticho. A čert řekl: „Konečně mě poslouchá!“ Lidé se smáli pět minut."
+    },
+    {
+      "speaker": "r",
+      "text": "Koktáte ještě někdy?"
+    },
+    {
+      "speaker": "v",
+      "text": "Ano, když telefonuji na úřad. Čerta bohužel vzít k telefonu nemůžu."
+    },
+    {
+      "speaker": "r",
+      "text": "A váš sen?"
+    },
+    {
+      "speaker": "v",
+      "text": "Chci naučit mluvit loutkami děti, které mluvit nechtějí."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Viola çocukken neden susuyordu?",
+      "options": [
+        "Kekeliyordu",
+        "Utangaçtı",
+        "Yeni taşınmıştı",
+        "Hastaydı"
+      ],
+      "answer": 0,
+      "feedback": "\"Koktala jsem\" kekeliyordum; kukla konuşunca kekelemiyormuş.",
+      "evidence": "Jako dítě jsem koktala."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne okudu?",
+      "options": [
+        "Resim",
+        "Kimya",
+        "Tiyatro",
+        "Tıp"
+      ],
+      "answer": 1,
+      "feedback": "Ailesi güvenli bir iş istemiş.",
+      "evidence": "Chemii. Rodiče chtěli jistou práci."
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuklada en zor kısım ne?",
+      "options": [
+        "Giysi",
+        "Yüz",
+        "Ayaklar",
+        "Eller"
+      ],
+      "answer": 3,
+      "feedback": "\"Ruce\" eller.",
+      "evidence": "Nejtěžší jsou ruce."
+    },
+    {
+      "id": "q4",
+      "prompt": "Prensesin başı düşünce ne oldu?",
+      "options": [
+        "Perde kapandı",
+        "Şeytan kukla şaka yaptı",
+        "Çocuklar ağladı",
+        "Oyun bitti"
+      ],
+      "answer": 1,
+      "feedback": "\"Sonunda beni dinliyor!\" demiş.",
+      "evidence": "A čert řekl: „Konečně mě poslouchá!“"
+    },
+    {
+      "id": "q5",
+      "prompt": "Hayali ne?",
+      "options": [
+        "Büyük bir tiyatro",
+        "Film çekmek",
+        "Konuşmak istemeyen çocuklara yardım",
+        "Kimyaya dönmek"
+      ],
+      "answer": 2,
+      "feedback": "Kendi hikâyesiyle aynı.",
+      "evidence": "Chci naučit mluvit loutkami děti, které mluvit nechtějí."
+    }
+  ]
+}

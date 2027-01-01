@@ -1,0 +1,96 @@
+{
+  "id": "hr-kolay-02",
+  "level": "HR",
+  "sublevel": "kolay",
+  "title": "Kuća na otoku",
+  "topic": "Ev",
+  "instructions": "Adada bir taş ev anlatılıyor. Ayrıntılara dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hr-HR",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "l": {
+      "name": "Luka",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "l",
+      "text": "Moj djed ima kamenu kuću na otoku Braču."
+    },
+    {
+      "speaker": "l",
+      "text": "Kuća je stara dvjesto godina i ima plave prozore."
+    },
+    {
+      "speaker": "l",
+      "text": "Unutra su dvije sobe i mala kuhinja."
+    },
+    {
+      "speaker": "l",
+      "text": "Nema klime, ali debeli zidovi čuvaju hladnoću."
+    },
+    {
+      "speaker": "l",
+      "text": "Ispred kuće raste velika smokva. Ispod nje ručamo."
+    },
+    {
+      "speaker": "l",
+      "text": "Iza kuće su masline i jedan magarac. Zove se Profesor."
+    },
+    {
+      "speaker": "l",
+      "text": "Do plaže hodamo sedam minuta."
+    },
+    {
+      "speaker": "l",
+      "text": "Navečer nema buke, čuju se samo cvrčci."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Evde ne yok?",
+      "options": [
+        "Klima",
+        "Mutfak",
+        "Pencere",
+        "Oda"
+      ],
+      "answer": 0,
+      "feedback": "Kalın duvarlar serin tutuyor.",
+      "evidence": "Nema klime, ali debeli zidovi čuvaju hladnoću."
+    },
+    {
+      "id": "q2",
+      "prompt": "Öğle yemeğini nerede yiyorlar?",
+      "options": [
+        "Mutfakta",
+        "İncir ağacının altında",
+        "Balkonda",
+        "Plajda"
+      ],
+      "answer": 1,
+      "feedback": "\"Smokva\" incir.",
+      "evidence": "Ispred kuće raste velika smokva. Ispod nje ručamo."
+    },
+    {
+      "id": "q3",
+      "prompt": "\"Profesör\" kim?",
+      "options": [
+        "Eşek",
+        "Köpek",
+        "Komşu",
+        "Dede"
+      ],
+      "answer": 0,
+      "feedback": "\"Magarac\" eşek.",
+      "evidence": "Iza kuće su masline i jedan magarac. Zove se Profesor."
+    }
+  ]
+}

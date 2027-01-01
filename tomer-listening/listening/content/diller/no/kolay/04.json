@@ -1,0 +1,100 @@
+{
+  "id": "no-kolay-04",
+  "level": "NO",
+  "sublevel": "kolay",
+  "title": "Dagen til Solveig",
+  "topic": "Günlük hayat",
+  "instructions": "Solveig'in bir günü. Saatlere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "n": {
+      "name": "Anlatıcı",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "n",
+      "text": "Solveig står opp klokka sju."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun spiser brødskive med brunost. Det er en søt, brun ost."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun tar ferja til jobben. Turen varer i tjue minutter, og hun strikker hele veien."
+    },
+    {
+      "speaker": "n",
+      "text": "Solveig er tannlege på en liten øy."
+    },
+    {
+      "speaker": "n",
+      "text": "Klokka halv tolv spiser hun matpakke med de andre."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun er ferdig klokka fire."
+    },
+    {
+      "speaker": "n",
+      "text": "Etter middag går hun tur, også når det blåser."
+    },
+    {
+      "speaker": "n",
+      "text": "Om kvelden leser hun krim."
+    },
+    {
+      "speaker": "n",
+      "text": "Hun legger seg klokka elleve."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Feribotta ne yapıyor?",
+      "options": [
+        "Kitap okuyor",
+        "Kahvaltı ediyor",
+        "Örgü örüyor",
+        "Uyuyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Strikker\" örgü örüyor; polisiyeyi akşam okuyor.",
+      "evidence": "og hun strikker hele veien."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ne iş yapıyor?",
+      "options": [
+        "Öğretmen",
+        "Diş hekimi",
+        "Kaptan",
+        "Yazar"
+      ],
+      "answer": 1,
+      "feedback": "\"Tannlege\" diş hekimi.",
+      "evidence": "Solveig er tannlege på en liten øy."
+    },
+    {
+      "id": "q3",
+      "prompt": "Öğle yemeğini kaçta yiyor?",
+      "options": [
+        "12.00",
+        "12.30",
+        "11.30",
+        "16.00"
+      ],
+      "answer": 2,
+      "feedback": "\"Halv tolv\" on ikiye yarım kala: 11.30.",
+      "evidence": "Klokka halv tolv spiser hun matpakke med de andre."
+    }
+  ]
+}

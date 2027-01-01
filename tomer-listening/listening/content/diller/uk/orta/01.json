@@ -1,0 +1,151 @@
+{
+  "id": "uk-orta-01",
+  "level": "UK",
+  "sublevel": "orta",
+  "title": "Столик на ювілей",
+  "titleLatin": "Stolık na yuviley",
+  "topic": "Restoran",
+  "instructions": "Telefonda rezervasyon. Değişen bilgilere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "r": {
+      "name": "Restoran",
+      "voice": "female"
+    },
+    "b": {
+      "name": "Bay Bondar",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "r",
+      "text": "Ресторан «Калина», добрий вечір!",
+      "latin": "Restoran «Kalına», dobrıy veçir!"
+    },
+    {
+      "speaker": "b",
+      "text": "Добрий вечір! Хочу замовити стіл на суботу.",
+      "latin": "Dobrıy veçir! Hoçu zamovıtı stil na subotu."
+    },
+    {
+      "speaker": "r",
+      "text": "На скільки осіб?",
+      "latin": "Na skilkı osib?"
+    },
+    {
+      "speaker": "b",
+      "text": "На десять. Ні, вибачте, на одинадцять. Донька прийде з нареченим.",
+      "latin": "Na desyat. Ni, vıbaçte, na odınadtsyat. Donka prıyde z nareçenım."
+    },
+    {
+      "speaker": "r",
+      "text": "О котрій годині?",
+      "latin": "O kotriy hodıni?"
+    },
+    {
+      "speaker": "b",
+      "text": "О шостій.",
+      "latin": "O şostiy."
+    },
+    {
+      "speaker": "r",
+      "text": "О шостій у нас весілля у великому залі. Є маленький зал, але з сьомої.",
+      "latin": "O şostiy u nas vesillya u velıkomu zali. Ye malenkıy zal, ale z somoyi."
+    },
+    {
+      "speaker": "b",
+      "text": "Добре, о сьомій. Там тихо?",
+      "latin": "Dobre, o somiy. Tam tıho?"
+    },
+    {
+      "speaker": "r",
+      "text": "Так, музику майже не чути.",
+      "latin": "Tak, muzıku mayje ne çutı."
+    },
+    {
+      "speaker": "b",
+      "text": "Чудово. У моїх батьків ювілей, п'ятдесят років разом.",
+      "latin": "Çudovo. U moyih batkiv yuviley, pyatdesyat rokiv razom."
+    },
+    {
+      "speaker": "r",
+      "text": "Вітаю! Приготувати торт?",
+      "latin": "Vitayu! Prıhotuvatı tort?"
+    },
+    {
+      "speaker": "b",
+      "text": "Так, але без шоколаду, мама його не їсть.",
+      "latin": "Tak, ale bez şokoladu, mama yoho ne yist."
+    },
+    {
+      "speaker": "r",
+      "text": "Записала. А для молодят буде сюрприз від ресторану!",
+      "latin": "Zapısala. A dlya molodyat bude syurprız vid restoranu!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç kişi gelecekler?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "7"
+      ],
+      "answer": 1,
+      "feedback": "Kızı nişanlısıyla geliyor.",
+      "evidence": "Ні, вибачте, на одинадцять.",
+      "evidenceLatin": "Ni, vıbaçte, na odınadtsyat."
+    },
+    {
+      "id": "q2",
+      "prompt": "Saat altı neden uymuyor?",
+      "options": [
+        "Konser var",
+        "Çalışıyor",
+        "Kapalı",
+        "Düğün var"
+      ],
+      "answer": 3,
+      "feedback": "\"Весілля\" düğün.",
+      "evidence": "О шостій у нас весілля у великому залі.",
+      "evidenceLatin": "O şostiy u nas vesillya u velıkomu zali."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne kutlanıyor?",
+      "options": [
+        "Anne babasının 50. evlilik yılı",
+        "Kızının düğünü",
+        "Annesinin doğum günü",
+        "Mezuniyet"
+      ],
+      "answer": 0,
+      "feedback": "\"П'ятдесят років разом\".",
+      "evidence": "У моїх батьків ювілей, п'ятдесят років разом.",
+      "evidenceLatin": "U moyih batkiv yuviley, pyatdesyat rokiv razom."
+    },
+    {
+      "id": "q4",
+      "prompt": "Pastada ne olmamalı?",
+      "options": [
+        "Çikolata",
+        "Fındık",
+        "Meyve",
+        "Süt"
+      ],
+      "answer": 0,
+      "feedback": "\"Без шоколаду\" çikolatasız.",
+      "evidence": "Так, але без шоколаду, мама його не їсть.",
+      "evidenceLatin": "Tak, ale bez şokoladu, mama yoho ne yist."
+    }
+  ]
+}

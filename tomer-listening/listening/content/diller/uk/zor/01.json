@@ -1,0 +1,121 @@
+{
+  "id": "uk-zor-01",
+  "level": "UK",
+  "sublevel": "zor",
+  "title": "Оголошення в супермаркеті",
+  "titleLatin": "Oholoşennya v supermarketi",
+  "topic": "Duyuru",
+  "instructions": "Kısa ama bilgi yoğun bir duyuru. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "uk-UA",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "o": {
+      "name": "Anons",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "o",
+      "text": "Шановні покупці! Магазин зачиняється за пів години.",
+      "latin": "Şanovni pokuptsi! Mahazın zaçınyayetsya za piv hodını."
+    },
+    {
+      "speaker": "o",
+      "text": "Сьогодні після восьмої вечора хліб дешевший удвічі.",
+      "latin": "Sohodni pislya vosmoyi veçora hlib deşevşıy udviçi."
+    },
+    {
+      "speaker": "o",
+      "text": "Третя каса працює тільки для карток.",
+      "latin": "Tretya kasa pratsyuye tilkı dlya kartok."
+    },
+    {
+      "speaker": "o",
+      "text": "Власника синього автомобіля просимо вимкнути фари.",
+      "latin": "Vlasnıka sınoho avtomobilya prosımo vımknutı farı."
+    },
+    {
+      "speaker": "o",
+      "text": "Завтра ми відчиняємося на годину пізніше, о дев'ятій.",
+      "latin": "Zavtra mı vidçınyayemosya na hodınu piznişe, o devyatiy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Mağaza ne zaman kapanıyor?",
+      "options": [
+        "Saat 20.00'de",
+        "Yarım saat sonra",
+        "Saat 21.00'de",
+        "Bir saat sonra"
+      ],
+      "answer": 1,
+      "feedback": "\"За пів години\".",
+      "evidence": "Магазин зачиняється за пів години.",
+      "evidenceLatin": "Mahazın zaçınyayetsya za piv hodını."
+    },
+    {
+      "id": "q2",
+      "prompt": "Sekizden sonra ne yarı fiyat?",
+      "options": [
+        "Et",
+        "Süt",
+        "Meyve",
+        "Ekmek"
+      ],
+      "answer": 3,
+      "feedback": "\"Удвічі дешевший\" iki kat ucuz.",
+      "evidence": "Сьогодні після восьмої вечора хліб дешевший удвічі.",
+      "evidenceLatin": "Sohodni pislya vosmoyi veçora hlib deşevşıy udviçi."
+    },
+    {
+      "id": "q3",
+      "prompt": "3. kasanın özelliği ne?",
+      "options": [
+        "Yalnızca kart",
+        "Kapalı",
+        "Yalnızca nakit",
+        "Yaşlılara öncelik"
+      ],
+      "answer": 0,
+      "feedback": "\"Тільки для карток\".",
+      "evidence": "Третя каса працює тільки для карток.",
+      "evidenceLatin": "Tretya kasa pratsyuye tilkı dlya kartok."
+    },
+    {
+      "id": "q4",
+      "prompt": "Mavi arabanın sahibi ne yapmalı?",
+      "options": [
+        "Arabayı çekmeli",
+        "Kapıyı kilitlemeli",
+        "Farları kapatmalı",
+        "Kasaya gelmeli"
+      ],
+      "answer": 2,
+      "feedback": "\"Фари\" farlar.",
+      "evidence": "Власника синього автомобіля просимо вимкнути фари.",
+      "evidenceLatin": "Vlasnıka sınoho avtomobilya prosımo vımknutı farı."
+    },
+    {
+      "id": "q5",
+      "prompt": "Mağaza normalde kaçta açılıyor?",
+      "options": [
+        "10.00",
+        "07.00",
+        "08.00",
+        "09.00"
+      ],
+      "answer": 2,
+      "feedback": "Yarın bir saat geç, dokuzda; demek ki normali sekiz.",
+      "evidence": "Завтра ми відчиняємося на годину пізніше, о дев'ятій.",
+      "evidenceLatin": "Zavtra mı vidçınyayemosya na hodınu piznişe, o devyatiy."
+    }
+  ]
+}

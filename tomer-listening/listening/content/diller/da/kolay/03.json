@@ -1,0 +1,100 @@
+{
+  "id": "da-kolay-03",
+  "level": "DA",
+  "sublevel": "kolay",
+  "title": "Ved pølsevognen",
+  "topic": "Sipariş",
+  "instructions": "Sosisçide kısa bir sipariş.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "da-DK",
+    "rate": 0.85,
+    "maxPlays": null
+  },
+  "speakers": {
+    "s": {
+      "name": "Satıcı",
+      "voice": "female"
+    },
+    "k": {
+      "name": "Müşteri",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "s",
+      "text": "Hej! Hvad skal det være?"
+    },
+    {
+      "speaker": "k",
+      "text": "To hotdogs, tak."
+    },
+    {
+      "speaker": "s",
+      "text": "Med det hele?"
+    },
+    {
+      "speaker": "k",
+      "text": "Ja, men uden løg på den ene."
+    },
+    {
+      "speaker": "s",
+      "text": "Noget at drikke?"
+    },
+    {
+      "speaker": "k",
+      "text": "En kakaomælk."
+    },
+    {
+      "speaker": "s",
+      "text": "Det bliver femoghalvfems kroner."
+    },
+    {
+      "speaker": "k",
+      "text": "Værsgo. Hav en god dag!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Kaç sosisli istiyor?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "answer": 2,
+      "feedback": "\"To\" iki.",
+      "evidence": "To hotdogs, tak."
+    },
+    {
+      "id": "q2",
+      "prompt": "Birinde ne olmayacak?",
+      "options": [
+        "Soğan",
+        "Hardal",
+        "Ketçap",
+        "Turşu"
+      ],
+      "answer": 0,
+      "feedback": "\"Uden løg\" soğansız.",
+      "evidence": "Ja, men uden løg på den ene."
+    },
+    {
+      "id": "q3",
+      "prompt": "Toplam ne kadar?",
+      "options": [
+        "45 kron",
+        "59 kron",
+        "55 kron",
+        "95 kron"
+      ],
+      "answer": 3,
+      "feedback": "\"Femoghalvfems\" doksan beş; \"halvfems\" doksan demek.",
+      "evidence": "Det bliver femoghalvfems kroner."
+    }
+  ]
+}

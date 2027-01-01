@@ -1,0 +1,130 @@
+{
+  "id": "hu-zor-03",
+  "level": "HU",
+  "sublevel": "zor",
+  "title": "Podcast: egy év rossz rajzokkal",
+  "topic": "Podcast",
+  "instructions": "Kişisel bir deneyim. Beklenti ile gerçeği ayır. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "hu-HU",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "z": {
+      "name": "Zoltán",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "z",
+      "text": "Sziasztok, Zoltán vagyok, és ez a „Kis lépések” podcast."
+    },
+    {
+      "speaker": "z",
+      "text": "Gyerekkoromban a tanárom azt mondta, hogy nem tudok rajzolni. Harmincöt évig elhittem neki."
+    },
+    {
+      "speaker": "z",
+      "text": "Tavaly a kislányom megkért, hogy rajzoljak egy lovat. Lerajzoltam. Ő megnézte, és azt mondta: „Milyen szép asztal!”"
+    },
+    {
+      "speaker": "z",
+      "text": "Nevettünk, de aznap este vettem egy füzetet. Elhatároztam, hogy egy évig minden nap rajzolok valamit. Nem szépet, csak valamit."
+    },
+    {
+      "speaker": "z",
+      "text": "Azt hittem, az időhiány lesz a gond. De tíz perc mindig van. Az igazi gond a szégyen volt: a villamoson eltakartam a füzetet a kezemmel."
+    },
+    {
+      "speaker": "z",
+      "text": "Márciusban egy idős néni odahajolt hozzám, és azt kérdezte: „Lerajzolna engem is?” Borzasztó rajz lett. Ő mégis elkérte, és kitette a hűtőjére."
+    },
+    {
+      "speaker": "z",
+      "text": "Azóta nem takarom el a füzetet."
+    },
+    {
+      "speaker": "z",
+      "text": "Jól rajzolok most? Nem. De másképp nézek. Tudom, milyen színű a hó délután ötkor."
+    },
+    {
+      "speaker": "z",
+      "text": "A tanácsom: ne radírozzatok! A hiba is a rajz része."
+    },
+    {
+      "speaker": "z",
+      "text": "És a ló? Most már kutyának látszik. Ez is haladás!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Zoltán yıllarca neden çizmedi?",
+      "options": [
+        "Sevmiyordu",
+        "Zamanı yoktu",
+        "Kalemi yoktu",
+        "Öğretmeni yeteneksiz olduğunu söyledi"
+      ],
+      "answer": 3,
+      "feedback": "Otuz beş yıl ona inanmış.",
+      "evidence": "a tanárom azt mondta, hogy nem tudok rajzolni."
+    },
+    {
+      "id": "q2",
+      "prompt": "Kızı at resmini ne sandı?",
+      "options": [
+        "Ağaç",
+        "Ev",
+        "Köpek",
+        "Masa"
+      ],
+      "answer": 3,
+      "feedback": "\"Asztal\" masa.",
+      "evidence": "„Milyen szép asztal!”"
+    },
+    {
+      "id": "q3",
+      "prompt": "Asıl sorun neydi?",
+      "options": [
+        "Para",
+        "Utanmak",
+        "Yorgunluk",
+        "Zaman"
+      ],
+      "answer": 1,
+      "feedback": "\"Szégyen\" utanç; defteri eliyle kapatıyormuş.",
+      "evidence": "Az igazi gond a szégyen volt"
+    },
+    {
+      "id": "q4",
+      "prompt": "Yaşlı kadın resmi ne yaptı?",
+      "options": [
+        "Attı",
+        "Buzdolabına astı",
+        "Sattı",
+        "Geri verdi"
+      ],
+      "answer": 1,
+      "feedback": "\"Hűtő\" buzdolabı.",
+      "evidence": "Ő mégis elkérte, és kitette a hűtőjére."
+    },
+    {
+      "id": "q5",
+      "prompt": "Tavsiyesi ne?",
+      "options": [
+        "Her gün bir saat çizmek",
+        "At çizmek",
+        "Ders almak",
+        "Silgi kullanmamak"
+      ],
+      "answer": 3,
+      "feedback": "\"Ne radírozzatok!\" silmeyin.",
+      "evidence": "A tanácsom: ne radírozzatok!"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "cs-orta-04",
+  "level": "CS",
+  "sublevel": "orta",
+  "title": "U doktorky",
+  "topic": "Sağlık",
+  "instructions": "Doktorda. Belirtilere ve tavsiyelere dikkat et.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "cs-CZ",
+    "rate": 0.95,
+    "maxPlays": null
+  },
+  "speakers": {
+    "d": {
+      "name": "Doktor",
+      "voice": "female"
+    },
+    "p": {
+      "name": "Hasta",
+      "voice": "male"
+    }
+  },
+  "script": [
+    {
+      "speaker": "d",
+      "text": "Dobrý den, co vás trápí?"
+    },
+    {
+      "speaker": "p",
+      "text": "Bolí mě pravé rameno."
+    },
+    {
+      "speaker": "d",
+      "text": "Jak dlouho?"
+    },
+    {
+      "speaker": "p",
+      "text": "Od neděle. Hrál jsem tenis poprvé po deseti letech."
+    },
+    {
+      "speaker": "d",
+      "text": "A jak dlouho jste hrál?"
+    },
+    {
+      "speaker": "p",
+      "text": "Čtyři hodiny. Chtěl jsem porazit syna."
+    },
+    {
+      "speaker": "d",
+      "text": "A porazil jste ho?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ne. Ani jednou!"
+    },
+    {
+      "speaker": "d",
+      "text": "Zvedněte ruku. Bolí to?"
+    },
+    {
+      "speaker": "p",
+      "text": "Ano, trochu."
+    },
+    {
+      "speaker": "d",
+      "text": "Je to jen unavený sval. Dávejte si na něj studený obklad, dvakrát denně."
+    },
+    {
+      "speaker": "p",
+      "text": "Můžu pracovat? Jsem malíř pokojů."
+    },
+    {
+      "speaker": "d",
+      "text": "Tři dny raději ne."
+    },
+    {
+      "speaker": "p",
+      "text": "A tenis?"
+    },
+    {
+      "speaker": "d",
+      "text": "Za měsíc. A začněte jednou hodinou!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hastanın neresi ağrıyor?",
+      "options": [
+        "Sol omzu",
+        "Dizi",
+        "Sağ omzu",
+        "Sırtı"
+      ],
+      "answer": 2,
+      "feedback": "\"Pravé rameno\" sağ omuz.",
+      "evidence": "Bolí mě pravé rameno."
+    },
+    {
+      "id": "q2",
+      "prompt": "Ağrının nedeni ne?",
+      "options": [
+        "Soğuk",
+        "Düşmek",
+        "Boya yapmak",
+        "Uzun süre tenis"
+      ],
+      "answer": 3,
+      "feedback": "On yıl sonra ilk kez dört saat oynamış.",
+      "evidence": "Hrál jsem tenis poprvé po deseti letech."
+    },
+    {
+      "id": "q3",
+      "prompt": "Ne uygulamalı?",
+      "options": [
+        "Günde iki kez soğuk kompres",
+        "Sıcak su",
+        "Bandaj",
+        "Krem"
+      ],
+      "answer": 0,
+      "feedback": "\"Studený obklad\" soğuk kompres.",
+      "evidence": "Dávejte si na něj studený obklad, dvakrát denně."
+    },
+    {
+      "id": "q4",
+      "prompt": "Kaç gün çalışmamalı?",
+      "options": [
+        "10",
+        "3",
+        "2",
+        "30"
+      ],
+      "answer": 1,
+      "feedback": "\"Tři dny raději ne\".",
+      "evidence": "Tři dny raději ne."
+    }
+  ]
+}

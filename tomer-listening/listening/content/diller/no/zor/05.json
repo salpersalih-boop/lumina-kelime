@@ -1,0 +1,158 @@
+{
+  "id": "no-zor-05",
+  "level": "NO",
+  "sublevel": "zor",
+  "title": "Samtale med en reingjeter",
+  "topic": "Röportaj",
+  "instructions": "Genç bir ren geyiği çobanıyla röportaj. Sebep ve sonuçlara dikkat et. Bu metni en fazla 3 kez dinleyebilirsin.",
+  "questionLang": "tr",
+  "audio": {
+    "src": null,
+    "lang": "nb-NO",
+    "rate": 1.0,
+    "maxPlays": 3
+  },
+  "speakers": {
+    "v": {
+      "name": "Sunucu",
+      "voice": "male"
+    },
+    "m": {
+      "name": "Máret",
+      "voice": "female"
+    }
+  },
+  "script": [
+    {
+      "speaker": "v",
+      "text": "Gjesten vår er Máret Sara, tjueåtte år, reingjeter i Finnmark. Máret, hvor mange reinsdyr har du?"
+    },
+    {
+      "speaker": "m",
+      "text": "Det spør man aldri en same om! Det er som å spørre hvor mye penger du har i banken."
+    },
+    {
+      "speaker": "v",
+      "text": "Unnskyld! Da spør jeg om noe annet. Ville du alltid bli reingjeter?"
+    },
+    {
+      "speaker": "m",
+      "text": "Nei. Jeg studerte jus i Oslo i tre år. Men om våren kjente jeg lukten av smeltet snø, og da ville jeg bare hjem."
+    },
+    {
+      "speaker": "v",
+      "text": "Hva sa familien?"
+    },
+    {
+      "speaker": "m",
+      "text": "Mamma sa at jeg skulle gjøre ferdig studiene først. Så jeg gjorde det. Nå er jeg både advokat og gjeter."
+    },
+    {
+      "speaker": "v",
+      "text": "Hvordan ser en vanlig dag ut?"
+    },
+    {
+      "speaker": "m",
+      "text": "Det finnes ikke. Dyrene bestemmer. I april flytter vi dem til kysten. Det tar ti dager, og vi kjører om natta, for da er snøen hard."
+    },
+    {
+      "speaker": "v",
+      "text": "Bruker du ny teknologi?"
+    },
+    {
+      "speaker": "m",
+      "text": "Ja, drone. Men den beste hjelperen er fortsatt hunden. Hunden går ikke tom for strøm."
+    },
+    {
+      "speaker": "v",
+      "text": "Hva er vanskeligst nå?"
+    },
+    {
+      "speaker": "m",
+      "text": "Været. Før kom snøen og ble liggende. Nå regner det om vinteren, og så fryser det. Da ligger maten under is, og dyrene får ikke tak i den."
+    },
+    {
+      "speaker": "v",
+      "text": "Hva gjør dere da?"
+    },
+    {
+      "speaker": "m",
+      "text": "Vi kjører ut mat. Det er dyrt, men vi har ikke noe valg."
+    },
+    {
+      "speaker": "v",
+      "text": "Hva drømmer du om?"
+    },
+    {
+      "speaker": "m",
+      "text": "At datteren min skal kunne velge selv. Akkurat som jeg fikk."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Hangi soru sorulmamalı?",
+      "options": [
+        "Kaç ren geyiği olduğu",
+        "Nerede yaşadığı",
+        "Evli olup olmadığı",
+        "Kaç yaşında olduğu"
+      ],
+      "answer": 0,
+      "feedback": "Bankadaki parayı sormak gibiymiş.",
+      "evidence": "Det er som å spørre hvor mye penger du har i banken."
+    },
+    {
+      "id": "q2",
+      "prompt": "Máret Oslo'da ne okudu?",
+      "options": [
+        "Veterinerlik",
+        "Hukuk",
+        "Tarih",
+        "Biyoloji"
+      ],
+      "answer": 1,
+      "feedback": "\"Jus\" hukuk, \"advokat\" avukat.",
+      "evidence": "Jeg studerte jus i Oslo i tre år."
+    },
+    {
+      "id": "q3",
+      "prompt": "Sürüyü neden gece taşıyorlar?",
+      "options": [
+        "Gündüz trafik var",
+        "Gece daha sıcak",
+        "Kar gece sert",
+        "Kurtlar uyuyor"
+      ],
+      "answer": 2,
+      "feedback": "\"Hard\" sert.",
+      "evidence": "og vi kjører om natta, for da er snøen hard."
+    },
+    {
+      "id": "q4",
+      "prompt": "Köpek neden drondan iyi?",
+      "options": [
+        "Daha hızlı",
+        "Daha sessiz",
+        "Şarjı bitmez",
+        "Daha ucuz"
+      ],
+      "answer": 2,
+      "feedback": "\"Går ikke tom for strøm\".",
+      "evidence": "Hunden går ikke tom for strøm."
+    },
+    {
+      "id": "q5",
+      "prompt": "Kışın yağmur neden sorun?",
+      "options": [
+        "Hayvanlar üşüyor",
+        "Yollar kapanıyor",
+        "Nehir taşıyor",
+        "Yiyecek buzun altında kalıyor"
+      ],
+      "answer": 3,
+      "feedback": "Yağmur donunca hayvanlar yiyeceğe ulaşamıyor.",
+      "evidence": "Da ligger maten under is, og dyrene får ikke tak i den."
+    }
+  ]
+}
